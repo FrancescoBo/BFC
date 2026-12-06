@@ -19,3 +19,4 @@ Lo schema (SCHEMA.md) prevede solo gol e cartellini di giocatori; restano fuori:
 - 2025/26 Serie A, mid QmcCNcAa/COJmNlGG/4GwJgMje/8QoAiiRO/zyM0V69T/pYP8VRQQ/0KY1f8ad/Y7mJJOS7: cartellini agli allenatori e agli avversari non salvati nello schema solo se allenatori: Fabregas C. (Como) giallo 75′ (COJmNlGG); Allegri M. (Milan) rosso 90′ (4GwJgMje).
 - 2025/26 Serie A, mid Uw5mJ1VQ: giallo 88′ all'allenatore Palladino R. (Fiorentina)
 - 2025/26 Serie A, mid d2rOeG3D: giallo 67′ all'allenatore Italiano V. (Bologna)
+- 2025/26 Europa League, cartellini agli allenatori (non nello schema): rkX6hFdk 88′ giallo Niccolini D. (Bologna); Qmq7nsVi 84′ giallo Italiano V. (Bologna); SdRfxrkf 35′ giallo O'Neill Ma. (Celtic); 828yhKAT 87′ giallo Gasperini G. (Roma) e 120+3′ giallo Italiano V. (Bologna).

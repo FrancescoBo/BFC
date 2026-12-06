@@ -12,3 +12,6 @@ Giocatori comparsi su diretta.it (formazioni/eventi) ma non presenti in players.
 - `markovic-petar` — Markovic P. (diretta.it: markovic-petar/6VlBzrgo)
 - `castaldo-francesco` — Castaldo F. (diretta.it: castaldo-francesco/p8l7Ih7e)
 - `gnudi-riccardo` — Gnudi R. (diretta.it: gnudi-riccardo/zgDCs68e)
+- `baroncioni-davide` — Baroncioni D. (diretta.it: baroncioni-davide/INJFYCXQ)
+- `lai-luca` — Lai L. (diretta.it: lai-luca/SjjLJIrN)
+- `negri-simone` — Negri S. (diretta.it: negri-simone/WnHqoy8j)
