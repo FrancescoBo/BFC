@@ -22,3 +22,10 @@ Altri autogol: `S07zFit1` (Verona–Bologna, Castro 88′), `ngME3hD4` (Bologna�
 - Il motivo del cartellino può avere un'aggiunta: "(Eccesso di Foga, Salterà la prossima partita)": si salva il testo com'è.
 - **Cartellini agli allenatori** compaiono come cartellini normali ma senza motivo (es. Italiano V. rosso al 56′ in Bologna–Inter, `2akYwcQj`); non si salvano (vedi `data/qa/eventi-non-salvati.md`).
 - Alcune partite hanno un layout diverso nella scheda "Formazioni": i giocatori non hanno il link `/giocatore/slug/ID/` ma solo `data-analytics-player-id` (l'ID) e il nome; lo slug va ricavato da un'altra partita in cui lo stesso ID compare con il link.
+
+## Supplementari e rigori (stagione 2025/26)
+
+- La sintesi è divisa in sezioni con intestazione `1° TEMPO` / `2° TEMPO` e, quando servono, **`SUPPLEMENTARI`** e **`RIGORI`**. Il punteggio nell'intestazione è quello **del solo periodo** (casa – trasferta): `ft` = somma dei due tempi, `aet` = `ft` + supplementari (cumulativo), `pens` = punteggio della sola serie di rigori.
+- Esempio supplementari: Roma–Bologna 19/03/2026 (`828yhKAT`): 1° tempo 1-2, 2° tempo 2-1 → `ft` [3,3]; supplementari 0-1 (Cambiaghi 111′) → `aet` [3,4]. In questa sezione i minuti vanno oltre 90 (91…120+3).
+- Esempio rigori: Bologna–Lazio Coppa Italia 11/02/2026 (`0KKE2Vjf`), 1-1 dopo 90′, rigori 1-4; Bologna–Inter Supercoppa 19/12/2025 (`WEk4h6tH`), 1-1 dopo 90′, rigori 3-2. In Coppa Italia e Supercoppa non ci sono supplementari (si va ai rigori dopo 90′, in linea con i minuti dell'Excel, tutti ≤ 90).
+- Nella sezione `RIGORI` ogni tiro realizzato è una riga con la stessa icona `incidents_penalty-goal`, ma il "minuto" è il **numero d'ordine del tiro** (1, 2, 3…), non un minuto di gioco; i rigori sbagliati non compaiono. Queste righe **non** vanno salvate come gol (altrimenti falserebbero il conteggio gol): il solo risultato dei rigori è in `score.pens`. Le sequenze sono nel log `data/qa/eventi-non-salvati.md`.
