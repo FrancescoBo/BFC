@@ -8,3 +8,7 @@ Giocatori comparsi su diretta.it (formazioni/eventi) ma non presenti in players.
 - `ravaglioli-tommaso` — Ravaglioli T. (diretta.it: ravaglioli-tommaso/40yqsrCk)
 - `happonen-ukko` — Happonen U. (diretta.it: happonen-ukko/lUlgw4EB)
 - `tomasevic-bodin` — Tomasevic B. (diretta.it: tomasevic-bodin/GAPnv7gP)
+- `franceschelli-matteo` — Franceschelli M. (diretta.it: franceschelli-matteo/vyetX1Zo)
+- `markovic-petar` — Markovic P. (diretta.it: markovic-petar/6VlBzrgo)
+- `castaldo-francesco` — Castaldo F. (diretta.it: castaldo-francesco/p8l7Ih7e)
+- `gnudi-riccardo` — Gnudi R. (diretta.it: gnudi-riccardo/zgDCs68e)
