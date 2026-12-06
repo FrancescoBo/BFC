@@ -68,7 +68,7 @@ for m in matches:
     if ev is None:
         errors.append(f'{mid}: events mancante')
     else:
-        bol_home = m['home'] == 'Bologna'
+        bol_home = m['home'].strip() == 'Bologna'
         def goals(max_min=None, min_min=None):
             b = o = 0
             for e in ev:
