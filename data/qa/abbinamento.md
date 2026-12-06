@@ -10,7 +10,7 @@ Su diretta.it le partite 2024/25 + 2025/26 sono 107, come i seed (51 + 56). Abbi
 
 | seed | diretta.it | problema |
 |---|---|---|
-| `2024-09-28-shakhtar-champions-league` (data 2024-09-28) | Bologna–Shakhtar 0-0, **18/09/2024**, id `dSuJ09iR` | La data del seed è diversa (28/09 invece di 18/09). Il 28/09/2024 diretta.it ha solo Bologna–Atalanta 1-1 (Serie A), già abbinata. Probabile errore di battitura nel seed; **non forzato**: `diretta` resta `null` e lo status `seed` finché non si decide se correggere la data del seed. |
+| `2024-09-28-shakhtar-champions-league` (data 2024-09-28) | Bologna–Shakhtar 0-0, **18/09/2024**, id `dSuJ09iR` | La data del seed è diversa (28/09 invece di 18/09). Il 28/09/2024 diretta.it ha solo Bologna–Atalanta 1-1 (Serie A), già abbinata. Probabile errore di battitura nel seed; **corretto in seguito**: confermato dal proprietario, data e id del seed portati al 18/09/2024 (`2024-09-18-shakhtar-champions-league`), partita arricchita. |
 
 ## Nomi avversario diversi (abbinati comunque: data e competizione combaciano)
 

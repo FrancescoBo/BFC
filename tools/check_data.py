@@ -16,6 +16,7 @@ players = {p['id']: p for p in json.load(open(os.path.join(root, 'data/players.j
 matches = []
 for fn in sorted(glob.glob(os.path.join(root, 'data/seasons/*.json'))):
     matches += json.load(open(fn, encoding='utf-8'))['matches']
+coaches = {c['id']: c for c in json.load(open(os.path.join(root, 'data/coaches.json'), encoding='utf-8'))}
 errors, warns, diffs = [], [], []
 n_seed = n_enr = 0
 ids_seen = set()
@@ -46,6 +47,14 @@ for m in matches:
     mid = m['id']
     if mid in ids_seen: errors.append(f'{mid}: id duplicato')
     ids_seen.add(mid)
+    if m.get('coach') not in coaches: errors.append(f'{mid}: allenatore mancante o sconosciuto ({m.get("coach")})')
+    so = m.get('shootout')
+    if so is not None or m['score'].get('pens'):
+        if not so: errors.append(f'{mid}: ci sono i rigori ma manca "shootout"')
+        else:
+            bh = m['home'].strip() == 'Bologna'
+            nb = sum(1 for k in so if k['team'] == 'BOL' and k['scored']); no = sum(1 for k in so if k['team'] == 'OPP' and k['scored'])
+            if m['score'].get('pens') != ([nb, no] if bh else [no, nb]): errors.append(f'{mid}: rigori segnati {nb}-{no} (Bologna-avversario) ≠ score.pens {m["score"].get("pens")}')
     for p in m['mins']:
         if p not in players: errors.append(f'{mid}: giocatore sconosciuto in mins: {p}')
     if m['status'] == 'seed':

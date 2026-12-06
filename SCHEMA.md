@@ -15,6 +15,10 @@ Lista di oggetti:
 | `diretta` | stringa o null | parte finale del link diretta.it: `slug/ID`, da `/giocatore/slug/ID/` (es. `casale-nicolo/WAb3qgda`) |
 | `role` | stringa o null | `P`, `D`, `C`, `A` (portiere, difensore, centrocampista, attaccante), da diretta.it |
 
+## data/coaches.json
+
+Lista di allenatori con gli stessi campi di `players.json` (senza `role`): `id` (slug), `surname`, `name`, `nationality`, `birth`, `diretta` (`slug/ID`). Ogni partita rimanda all'allenatore con il campo `coach`.
+
 ## data/seasons/AAAA-AA.json
 
 `{ "season": "2025/26", "matches": [ ... ] }`
@@ -36,6 +40,8 @@ Lista di oggetti:
 | `mins` | oggetto | `{ idGiocatore: minuti }` dal file Excel, **non modificare**; solo giocatori con minuti > 0 |
 | `lineups` | oggetto | solo se `enriched`: `{ "starters": [11 id], "bench": [id] }` (solo Bologna; `bench` = tutti i convocati in panchina) |
 | `subs` | lista | solo Bologna: `{ "min": 46, "extra": null, "in": id, "out": id }` |
+| `coach` | stringa | id dell'allenatore del Bologna (`data/coaches.json`); `coach_note` (facoltativo) segnala se su diretta.it in panchina risulta un altro (es. allenatore squalificato) |
+| `shootout` | lista | solo se ci sono stati i rigori: tutti i tiri della serie, vedi sotto. **Non** fa parte di `events`: non conta nei gol delle statistiche |
 | `events` | lista | gol e cartellini di entrambe le squadre, vedi sotto. Assente nelle partite `seed` |
 
 ### Turno (`round`)
@@ -64,6 +70,16 @@ Per le statistiche: V/N/P si calcola sul punteggio dopo i supplementari se ci so
 
 Nelle partite `seed` il campo `ft` è già compilato se la partita si è chiusa nei 90′; per le partite finite ai supplementari c'è solo `aet`, per quelle finite ai rigori è tutto `null` fino all'arricchimento.
 
+### Serie di rigori (`shootout`)
+
+```json
+{ "seq": 1, "n": 1, "team": "OPP", "player": null, "player_name": "Tavares N.", "scored": true }
+```
+
+- `seq`: ordine del tiro nella serie; `n`: numero del tiro per quella squadra; `team`: `BOL` o `OPP`; `player`: id (Bologna) o `null`; `scored`: segnato o sbagliato.
+- I gol segnati ai rigori non sono mai gol "di partita": restano fuori dalle statistiche. `score.pens` deve coincidere con i tiri segnati (controllato da `check_data.py`).
+- Se i minuti dell'Excel erano 90 ma ci sono stati i supplementari (anche senza gol), `score.aet` = `score.ft` e `mins` vanno a 120 (sub-entrati: `120 − m + 1`).
+
 ### Eventi (`events`)
 
 Gol:
@@ -90,7 +106,7 @@ Cartellini:
 
 ## Minuti (convenzione diretta.it)
 
-`mins` è quello del file Excel e **non si corregge mai a mano**. La convenzione è: un titolare conta dal 1′, un subentrato dal suo minuto d'ingresso, e il minuto di uscita è incluso:
+`mins` è quello del file Excel e normalmente **non si corregge a mano**; eccezioni decise dal proprietario (2025/26): le due partite con supplementari a 0 gol (Coppa Italia–Lazio, Supercoppa–Inter) e due differenze di 1′/20′ (Fiorentina–Bologna, Como–Bologna) sono state portate ai minuti ricostruiti. La convenzione è: un titolare conta dal 1′, un subentrato dal suo minuto d'ingresso, e il minuto di uscita è incluso:
 
 - titolare mai sostituito: 90 (o 120 se supplementari);
 - sostituito al `m`: `m` minuti; subentrato al `m` e rimasto fino alla fine: `90 − m + 1` (`120 − m + 1` con supplementari);
