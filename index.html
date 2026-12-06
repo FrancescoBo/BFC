@@ -412,7 +412,7 @@ function viewMatches(v){
 
 function viewHeat(v){
   const ms=matches(),st=pstats(ms),ids=Object.keys(st).sort((a,b)=>st[b].min-st[a].min);
-  const card=h('div',{class:'card'},h('h2',{},'Chi ha giocato quando'),h('p',{class:'note'},'Righe = giocatori (per minuti totali), colonne = partite in ordine di data. Più scuro = più minuti. Striscia in alto = competizione (stesso colore per ogni turno).'),legend(COMPS.filter(c=>S.comps.has(c))),h('div',{id:'hm',style:'overflow-x:auto'}));
+  const card=h('div',{class:'card'},h('h2',{},'Chi ha giocato quando'),h('p',{class:'note'},'Righe = giocatori (per minuti totali), colonne = partite in ordine di data. Più scuro = più minuti. Passando sul giocatore se ne evidenzia la riga; clic sul nome per aprirne la scheda. Striscia in alto = competizione (stesso colore per ogni turno).'),legend(COMPS.filter(c=>S.comps.has(c))),h('div',{id:'hm',style:'overflow-x:auto'}));
   v.append(card); const box=$('#hm',card);
   const lw=96,GAP=22,nS=new Set(ms.map(m=>m.season)).size,W=Math.max(box.clientWidth||900,ms.length*7+lw+20+GAP*nS),n=ms.length,cw=(W-lw-10-GAP*Math.max(nS-1,0))/n,rh=15,top=34,H=top+ids.length*rh+4;
   let g='',x=lw,xs=[];
@@ -420,9 +420,15 @@ function viewHeat(v){
   const Wt=x+10;
   segs.forEach((q,j)=>{ g+=`<rect x="${q.a-3}" y="0" width="${q.b-q.a+6}" height="${H}" rx="6" style="fill:var(--surface2);fill-opacity:${j%2?0:.55}"/><text x="${(q.a+q.b)/2}" y="11" text-anchor="middle" style="font-weight:700">${q.s}</text>`; });
   ms.forEach((m,i)=>{g+=`<rect data-h="c${i}" x="${xs[i]}" y="16" width="${Math.max(1,cw-1)}" height="8" rx="1.5" style="fill:${cc(m.comp)}"/>`;});
-  ids.forEach((id,r)=>{const y=top+r*rh;g+=`<text x="${lw-6}" y="${y+11}" text-anchor="end" class="t">${esc(byId[id].s)}</text>`;
+  ids.forEach((id,r)=>{const y=top+r*rh;g+=`<text x="${lw-6}" y="${y+11}" text-anchor="end" class="t nm" data-r="${r}" style="cursor:pointer">${esc(byId[id].s)}</text><rect data-r="${r}" x="0" y="${y}" width="${lw}" height="${rh-1}" fill="transparent" style="cursor:pointer"/>`;
     ms.forEach((m,i)=>{const mn=m.mins[id]||0;g+=`<rect data-h="${r}|${i}" x="${xs[i]}" y="${y}" width="${Math.max(1,cw-1)}" height="${rh-2}" rx="1.5" style="fill:${mn?'var(--s1)':'var(--surface2)'};fill-opacity:${mn?(0.15+0.85*Math.min(mn,90)/90).toFixed(2):1}"/>`;});});
+  g+=`<rect id="hrow" x="${lw-2}" y="0" width="${Wt-lw-6}" height="${rh-1}" rx="3" fill="none" style="stroke:var(--text);stroke-width:2;pointer-events:none;display:none"/>`;
   box.innerHTML=`<svg width="${Wt}" height="${H}" role="img" aria-label="Mappa dei minuti giocati">${g}</svg>`;
+  { const svg=box.firstChild, hr=svg.querySelector('#hrow'); let cur=null;
+    const rowOf=e=>{ const t=e.target; if(t.dataset&&t.dataset.r!==undefined) return +t.dataset.r; const d=t.dataset&&t.dataset.h; return d&&d.includes('|')?+d.split('|')[0]:null; };
+    const setRow=r=>{ if(r===cur)return; svg.querySelectorAll('text.nm').forEach(t=>t.style.fontWeight=''); cur=r; if(r==null){hr.style.display='none';return;} hr.setAttribute('y',top+r*rh-1); hr.style.display=''; const t=svg.querySelector(`text.nm[data-r="${r}"]`); if(t)t.style.fontWeight='700'; };
+    svg.addEventListener('mouseover',e=>setRow(rowOf(e))); svg.addEventListener('mouseleave',()=>setRow(null));
+    svg.addEventListener('click',e=>{ const t=e.target; if(t.dataset&&t.dataset.r!==undefined){ S.player=ids[+t.dataset.r]; S.tab='player'; location.hash='player'; render(); } }); }
   bind(box,k=>{ if(k[0]==='c'){const m=ms[+k.slice(1)];return{title:`${fd(m.date)} · ${m.venue==='C'?'vs':'@'} ${m.opp}`,rows:[{v:cs(m.comp),l:roundLabel(m),c:cc(m.comp)}]};}
     const[r,i]=k.split('|'),id=ids[r],m=ms[i],mn=m.mins[id]||0;return{title:pname(byId[id]),rows:[{v:mn?mn+'′':'—',l:mn?'minuti':'non ha giocato'},{v:fd(m.date),l:`${m.venue==='C'?'vs':'@'} ${m.opp}`,c:cc(m.comp)}]};});
 }
