@@ -6,3 +6,5 @@ Giocatori comparsi su diretta.it (formazioni/eventi) ma non presenti in players.
 - `byar-naim` — Byar N. (diretta.it: byar-naim/SMAMBU2R)
 - `ilic-mihajlo` — Ilic M. (diretta.it: ilic-mihajlo/IqRZ72qL)
 - `ravaglioli-tommaso` — Ravaglioli T. (diretta.it: ravaglioli-tommaso/40yqsrCk)
+- `happonen-ukko` — Happonen U. (diretta.it: happonen-ukko/lUlgw4EB)
+- `tomasevic-bodin` — Tomasevic B. (diretta.it: tomasevic-bodin/GAPnv7gP)
