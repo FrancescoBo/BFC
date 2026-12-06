@@ -15,3 +15,4 @@ Giocatori comparsi su diretta.it (formazioni/eventi) ma non presenti in players.
 - `baroncioni-davide` — Baroncioni D. (diretta.it: baroncioni-davide/INJFYCXQ)
 - `lai-luca` — Lai L. (diretta.it: lai-luca/SjjLJIrN)
 - `negri-simone` — Negri S. (diretta.it: negri-simone/WnHqoy8j)
+- 2026/27: aggiunti con anagrafica da diretta.it: Giacomone G., Alhassane R., Darmian M., Theate A., Amondarain M., Badori K., Libra M., Dovbyk A., Enem J., Mbangula S., Piccoli R.; `lo-monaco-l` (Lo Monaco L.) senza dati.

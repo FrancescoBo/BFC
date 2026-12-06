@@ -3,7 +3,7 @@
 Dashboard a schede sui giocatori del Bologna: presenze, minuti, titolare/subentrato, gol, assist e cartellini, per competizione e stagione.
 È una pagina statica (`index.html`) che legge `data/bfc-data.js`: nessun server, si pubblica con GitHub Pages.
 
-**Stato attuale:** stagioni 2024/25 e 2025/26 (107 partite, 42 giocatori). I minuti e i risultati arrivano dal file Excel di partenza;
+**Stato attuale:** stagioni 2024/25, 2025/26 e 2026/27 fino alla 14ª giornata (121 partite, 67 giocatori). I minuti e i risultati arrivano dal file Excel di partenza;
 formazioni, cambi, gol e cartellini si raccolgono partita per partita da diretta.it (vedi `prompts/`).
 
 ## Struttura
@@ -14,6 +14,7 @@ data/
   players.json           anagrafica giocatori (id, cognome, nome, nazionalità, nascita, id diretta.it, ruolo)
   seasons/2024-25.json   una file per stagione: partite con minuti, formazioni, cambi, eventi
   seasons/2025-26.json
+  seasons/2026-27.json
   bfc-data.js            GENERATO da tools/build_data.py (è quello che legge la pagina)
   qa/                    report dei controlli (report.md, minutes_diff.csv) e note sui dubbi
 tools/

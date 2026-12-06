@@ -21,3 +21,5 @@ Lo schema (SCHEMA.md) prevede solo gol e cartellini di giocatori; restano fuori:
 - 2025/26 Serie A, mid d2rOeG3D: giallo 67′ all'allenatore Italiano V. (Bologna)
 - 2025/26 Europa League, cartellini agli allenatori (non nello schema): rkX6hFdk 88′ giallo Niccolini D. (Bologna); Qmq7nsVi 84′ giallo Italiano V. (Bologna); SdRfxrkf 35′ giallo O'Neill Ma. (Celtic); 828yhKAT 87′ giallo Gasperini G. (Roma) e 120+3′ giallo Italiano V. (Bologna).
 - 2025/26 Supercoppa `AghUs7w2` (Napoli–Bologna): giallo 26′ all'allenatore Conte A. (Napoli).
+- 2026/27 Serie A, cartellini agli allenatori (non nello schema): Atalanta–Bologna (`EqX2s4IN`) giallo a Tedesco D.; Bologna–Sassuolo (`WdymjY0e`) rosso 90+4′ a Tedesco D.; Bologna–Roma (`6JLye6uf`) giallo a Gasperini G. (Roma, omesso).
+- 2026/27 Serie A: icone `var` e `penalty-missed` (rigori sbagliati, es. Cutrone P. 81′ e Malen D. 53′) non nello schema.
