@@ -140,6 +140,8 @@ for(const m of D.matches){
   m.gf=m.ga=null; m.res=null; m.so=null;
   if(fin){ const [a,b]=fin; m.gf=m.venue==='C'?a:b; m.ga=m.venue==='C'?b:a; m.res=m.gf>m.ga?'V':m.gf<m.ga?'P':'N'; }
   if(m.pens){ m.res='N'; if(sc.pens){ const [a,b]=sc.pens; const gf=m.venue==='C'?a:b, ga=m.venue==='C'?b:a; m.so=gf>ga?'V':'P'; } }
+  else if(sc.aet && sc.ft && sc.ft[0]===sc.ft[1] && m.res!=='N'){ m.so=m.res; m.res='N'; } /* deciso ai supplementari: nelle statistiche è un pareggio */
+  m.dec = !!(m.pens||m.so); /* deciso oltre i 90' */
   m.hasEv = Array.isArray(m.events);
   const ids=Object.keys(m.mins||{}).filter(k=>m.mins[k]>0);
   const d=new Date(m.date); let sw=0,sm=0;
@@ -163,7 +165,8 @@ function scoreHTML(m){
   if(!main){ main=m.excel_score||'?'; extra+=' <span class="muted">(da dettagliare)</span>'; }
   return `<b>${esc(main)}</b>${extra}`;
 }
-const pillHTML = m => `<span class="pill ${m.so||m.res||'N'}">${m.pens?(m.so||'N')+'*':(m.res||'?')}</span>`;
+const pillHTML = m => `<span class="pill ${m.so||m.res||'N'}">${m.dec?(m.so||'N')+'*':(m.res||'?')}</span>`;
+const scoreText = m => { const sc=m.score||{}, f=a=>a?`${a[0]}-${a[1]}`:null; let t=f(sc.ft)||(!sc.aet&&m.excel_score)||''; if(sc.aet) t+=(t?' · ':'')+'d.t.s. '+f(sc.aet); if(sc.pens) t+=' · d.c.r. '+f(sc.pens); return t||'?'; };
 
 /* ---------- stato e selezione ---------- */
 const S = {season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1), player:null, sort:{k:'min',d:-1}, open:null, q:''};
@@ -297,7 +300,7 @@ function viewOverview(v){
   const skipped=ms.length-reg.length;
   v.append(h('div',{class:'grid g6'},
     k('Partite',ms.length,''),
-    k('V · N · P',`${cnt.V}·${cnt.N}·${cnt.P}`,'rigori = pareggio'),
+    k('V · N · P',`${cnt.V}·${cnt.N}·${cnt.P}`,'supplementari e rigori = pareggio'),
     k('Gol fatti – subiti',`${gf} – ${ga}`,skipped?`${skipped} partite senza punteggio completo escluse`:'90′ e supplementari, rigori esclusi'),
     k('Porte inviolate',cs0,'su '+reg.length+' partite'),
     k('Giocatori utilizzati',Object.keys(st).length,''),
@@ -376,24 +379,24 @@ function evText(e){
 }
 function viewMatches(v){
   const ms=matches().slice().reverse();
-  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{},'Sequenza risultati'),h('p',{class:'note'},'Dalla più recente alla meno recente; V = vittoria, N = pareggio, P = sconfitta; * = deciso ai rigori (contato come pareggio)'),
-    h('div',{style:'display:flex;flex-wrap:wrap;gap:3px'},ms.map(m=>h('span',{class:'pill '+(m.so||m.res||'N'),title:`${fd(m.date)} ${m.opp}`,style:'min-width:20px;padding:1px 3px;font-size:11px'},m.pens?(m.so||'N')+'*':(m.res||'?'))))));
+  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{},'Sequenza risultati'),h('p',{class:'note'},'Dalla più recente alla meno recente; V = vittoria, N = pareggio, P = sconfitta; * = deciso ai supplementari o ai rigori (nelle statistiche è un pareggio)'),
+    h('div',{style:'display:flex;flex-wrap:wrap;gap:3px'},ms.map(m=>h('span',{class:'pill '+(m.so||m.res||'N'),title:`${m.home.trim()}-${m.away.trim()}\n${m.comp}\n${fd(m.date)}\n${scoreText(m)}`,style:'min-width:20px;padding:1px 3px;font-size:11px'},m.dec?(m.so||'N')+'*':(m.res||'?'))))));
   const rows=[];
   for(const m of ms){
     const open=S.open===m.id;
     rows.push(h('tr',{class:'clk',onclick:()=>{S.open=open?null:m.id;render(true);}},
       h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl'},roundLabel(m)),
       h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city||'—'),h('td',{html:scoreHTML(m)}),
-      h('td',{html:pillHTML(m)}),h('td',{},Object.values(m.mins).filter(x=>x>0).length),h('td',{},m.age!=null?f1(m.age):'—')));
+      h('td',{html:pillHTML(m)}),h('td',{},m.age!=null?f1(m.age):'—')));
     if(open){
       const pl=Object.entries(m.mins).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]);
       const st=new Set((m.lineups&&m.lineups.starters)||[]);
-      rows.push(h('tr',{},h('td',{colspan:10,class:'tl'},h('div',{class:'lineup'},pl.map(([id,mn])=>h('span',{html:`${st.has(id)?'<b>●</b> ':''}${esc(byId[id].s)} <b>${mn}′</b>`}))),
+      rows.push(h('tr',{},h('td',{colspan:9,class:'tl'},h('div',{class:'lineup'},pl.map(([id,mn])=>h('span',{html:`${st.has(id)?'<b>●</b> ':''}${esc(byId[id].s)} <b>${mn}′</b>`}))),
         h('div',{class:'ev',html:m.hasEv?((m.events||[]).filter(e=>e.type!=='sub').map(e=>esc(evText(e))).join('<br>')||'Nessun evento'):'Eventi (gol, cartellini, cambi) non ancora raccolti'}))));
     }
   }
   v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere chi ha giocato (● = titolare, quando disponibile) e gli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati.'),
-    h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'),h('th',{},'Giocatori'),h('th',{},'Età media'))),h('tbody',{},rows)))));
+    h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'),h('th',{},'Età media'))),h('tbody',{},rows)))));
 }
 
 function viewHeat(v){
@@ -439,7 +442,7 @@ function viewData(v){
 <h3>Minuti</h3>
 <p>Convenzione di diretta.it, identica a quella del file Excel di partenza: un titolare conta dal 1′, un subentrato dal minuto d'ingresso, entrambi fino al minuto di uscita <b>incluso</b>. Quindi minuti = uscita − ingresso + 1: chi esce al 46′ ha 46 minuti, chi entra al 46′ ne ha 45 (90 − 46 + 1). Il recupero non si somma: un ingresso al 90+2′ vale 1 minuto. Nei supplementari la fine è il 120′.</p>
 <h3>Risultato</h3>
-<p>Si salvano separatamente il punteggio dei 90′, quello dopo i supplementari (cumulativo) e i rigori (solo la serie dal dischetto). Per le statistiche una partita finita ai rigori è un <b>pareggio</b> (V/N/P, gol fatti e subiti escludono i rigori); una vittoria ai supplementari è una vittoria.</p>
+<p>Si salvano separatamente il punteggio dei 90′, quello dopo i supplementari (cumulativo) e i rigori (solo la serie dal dischetto). Per le statistiche una partita decisa ai supplementari o ai rigori è un <b>pareggio</b> (V/N/P); i gol fatti e subiti includono i supplementari ed escludono i rigori. Nella scheda Partite queste gare sono segnate comunque in verde/rosso con l'asterisco (V*, P*).</p>
 <h3>Competizione e turno</h3>
 <p>La competizione (Serie A, Coppa Italia, …) e il turno (giornata, ottavi, quarti, andata/ritorno…) sono campi distinti. Nelle schede aggregate, come “Minuti per partita”, contano solo la competizione (stesso colore per ogni turno); il turno resta nei dati della singola partita.</p>
 <h3>Cartellini e gol</h3>
