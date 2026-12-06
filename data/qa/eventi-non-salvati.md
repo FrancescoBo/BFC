@@ -1,0 +1,16 @@
+# Eventi letti su diretta.it ma non salvati
+
+Lo schema (SCHEMA.md) prevede solo gol e cartellini di giocatori; restano fuori:
+
+- rigori sbagliati (`incidents_penalty-missed`) e decisioni VAR (`incidents_var`);
+- cambi della squadra avversaria;
+- cartellini agli allenatori (compaiono senza motivo):
+
+## 2024/25 Serie A
+- 2024-10-19-genoa-serie-a: Gilardino A. (all. Genoa), giallo 41′
+- 2024-12-07-juventus-serie-a: Motta T. (all. Juventus), rosso 51′
+- 2025-01-15-inter-serie-a: Inzaghi S. (all. Inter), giallo 73′
+- 2025-04-20-inter-serie-a: Italiano V. (all. Bologna), rosso 56′
+
+## Da notare
+- 2025-02-01-como-serie-a (Bologna–Como 2-0): diretta.it mostra per Fadera A. (Como) un giallo e un rosso diretto allo stesso minuto (38′, "Condotta antisportiva"); salvati entrambi com'erano. Probabilmente è una doppia ammonizione mostrata con le icone generiche.
