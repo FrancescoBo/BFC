@@ -401,7 +401,7 @@ function goToPlayer(id){ S.player=id; S.tab='player'; location.hash='player'; re
 function matchDetail(m){
   const lu=m.lineups, mins=m.mins||{}, ev=evsOf(m);
   const icons=id=>{ let o=''; for(const e of ev.filter(e=>e.p===id)){ if(e.t==='G')o+='<i class="ic g" title="gol"></i>'; else if(e.t==='OG')o+='<i class="ic og" title="autogol"></i>'; else if(e.t==='Y')o+='<i class="ic y" title="giallo"></i>'; else if(e.t==='R')o+='<i class="ic r" title="rosso"></i>'; } return o; };
-  const line=(id,extra)=>{ const p=byId[id]; return h('div',{class:'ml'},h('a',{class:'pl',html:pnameHTML(p),onclick:()=>goToPlayer(id)}),h('span',{class:'ics',html:icons(id)}),h('span',{class:'mm',html:`${mins[id]||0}′${extra||''}`})); };
+  const line=(id,extra)=>{ const p=byId[id]; const fl=FLAG[p.nat]?`<img class="flag" src="assets/flags/${FLAG[p.nat]}.svg" alt="${esc(p.nat)}" title="${esc(p.nat)}" width="18" height="14">`:'<span style="display:inline-block;width:18px"></span>'; return h('div',{class:'ml'},h('span',{html:fl,style:'display:inline-flex'}),h('a',{class:'pl',html:pnameHTML(p),onclick:()=>goToPlayer(id)}),h('span',{class:'ics',html:icons(id)}),h('span',{class:'mm',html:`${mins[id]||0}′${extra||''}`})); };
   const kids=[];
   if(lu&&lu.starters){
     const subs=m.subs||[], inSub=new Map(subs.map(x=>[x.in,x]));
