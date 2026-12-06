@@ -386,7 +386,7 @@ function viewMatches(v){
     const open=S.open===m.id;
     rows.push(h('tr',{class:'clk',onclick:()=>{S.open=open?null:m.id;render(true);}},
       h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl'},roundLabel(m)),
-      h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city||'—'),h('td',{html:scoreHTML(m)}),
+      h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city?m.city+(m.country?` (${m.country})`:''):'—'),h('td',{html:scoreHTML(m)}),
       h('td',{html:pillHTML(m)}),h('td',{},m.age!=null?f1(m.age):'—')));
     if(open){
       const pl=Object.entries(m.mins).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]);
