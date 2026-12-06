@@ -415,7 +415,7 @@ function matchDetail(m){
     kids.push(h('div',{class:'mcol'},h('h4',{},'Hanno giocato'),...pl.map(([id])=>line(id))));
   }
   const c=D.coaches&&D.coaches.find(c=>c.id===m.coach); let cn='';
-  if(c){ cn=`<a class="pl" data-coach="${esc(c.id)}">${esc(c.name)} <b>${esc(c.surname)}</b></a>`; if(m.coach_note){ const r=/risulta\s+(.+?)\.?$/.exec(m.coach_note); cn+=` <span class="muted">(${r?'in panchina: '+esc(r[1]):esc(m.coach_note)})</span>`; } }
+  if(c){ cn=(FLAG[c.nat]?`<img class="flag" src="assets/flags/${FLAG[c.nat]}.svg" alt="${esc(c.nat)}" title="${esc(c.nat)}" width="18" height="14">`:'')+`<a class="pl" data-coach="${esc(c.id)}">${esc(c.name)} <b>${esc(c.surname)}</b></a>`; if(m.coach_note){ const r=/risulta\s+(.+?)\.?$/.exec(m.coach_note); cn+=` <span class="muted">(${r?'in panchina: '+esc(r[1]):esc(m.coach_note)})</span>`; } }
   kids.push(h('div',{class:'mcol'},h('h4',{},'Allenatore'),h('div',{class:'ml',html:cn||'<span class="muted">—</span>',onclick:e=>{const a=e.target.closest('[data-coach]'); if(a) goToCoach(a.dataset.coach);}})));
   return h('div',{},h('div',{class:'mgrid'},kids),h('details',{class:'ev'},h('summary',{},'Cronologia eventi'),h('div',{html:m.hasEv?((m.events||[]).filter(e=>e.type!=='sub').map(e=>esc(evText(e))).join('<br>')||'Nessun evento'):'Eventi (gol, cartellini, cambi) non ancora raccolti'})));
 }
