@@ -85,6 +85,15 @@ svg text.t{fill:var(--text)}
 .empty{color:var(--text2);padding:30px 0;text-align:center}
 select,input[type=search]{font:inherit;padding:6px 9px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--text)}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 24px;padding:8px 4px}
+.mcol h4{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--text2)}
+.ml{display:flex;align-items:center;gap:8px;padding:2px 0;font-size:13px}
+.ml .pl{cursor:pointer;color:var(--text)}.ml .pl:hover{text-decoration:underline;color:var(--s1)}
+.ml .ics{display:inline-flex;gap:3px;align-items:center}.ml .mm{margin-left:auto;font-variant-numeric:tabular-nums}
+.ic{display:inline-block}.ic.g{width:9px;height:9px;border-radius:50%;background:var(--text)}
+.ic.og{width:7px;height:7px;border-radius:50%;border:2px solid var(--card-r)}
+.ic.y,.ic.r{width:7px;height:10px;border-radius:1.5px}.ic.y{background:var(--card-y)}.ic.r{background:var(--card-r)}
+details.ev summary{cursor:pointer;color:var(--text2);padding:4px}
 .lineup{display:flex;flex-wrap:wrap;gap:6px 8px;padding:8px 4px}
 .lineup span{background:var(--surface2);border-radius:5px;padding:2px 8px;font-size:12px}
 .lineup span b{font-variant-numeric:tabular-nums}
@@ -388,6 +397,26 @@ function evText(e){
   if(e.type==='card') return `${t} ${{yellow:'giallo',red:'rosso',second_yellow:'doppio giallo'}[e.card]} ${who}${tm}`;
   return `${t} ${e.type}`;
 }
+function goToPlayer(id){ S.player=id; S.tab='player'; location.hash='player'; render(); }
+function matchDetail(m){
+  const lu=m.lineups, mins=m.mins||{}, ev=evsOf(m);
+  const icons=id=>{ let o=''; for(const e of ev.filter(e=>e.p===id)){ if(e.t==='G')o+='<i class="ic g" title="gol"></i>'; else if(e.t==='OG')o+='<i class="ic og" title="autogol"></i>'; else if(e.t==='Y')o+='<i class="ic y" title="giallo"></i>'; else if(e.t==='R')o+='<i class="ic r" title="rosso"></i>'; } return o; };
+  const line=(id,extra)=>{ const p=byId[id]; return h('div',{class:'ml'},h('a',{class:'pl',html:pnameHTML(p),onclick:()=>goToPlayer(id)}),h('span',{class:'ics',html:icons(id)}),h('span',{class:'mm',html:`${mins[id]||0}′${extra||''}`})); };
+  const kids=[];
+  if(lu&&lu.starters){
+    const subs=m.subs||[], inSub=new Map(subs.map(x=>[x.in,x]));
+    kids.push(h('div',{class:'mcol'},h('h4',{},'Titolari'),...lu.starters.filter(id=>byId[id]).map(id=>line(id))));
+    const ent=subs.filter(x=>byId[x.in]&&(mins[x.in]||0)>0).sort((x,y)=>x.min-y.min);
+    kids.push(h('div',{class:'mcol'},h('h4',{},'Subentrati'),...(ent.length?ent.map(x=>line(x.in,` <span class="muted">· dal ${x.min}′${x.extra?'+'+x.extra:''}${byId[x.out]?' per '+esc(byId[x.out].s):''}</span>`)):[h('div',{class:'muted'},'Nessuno')])));
+  } else {
+    const pl=Object.entries(mins).filter(e=>e[1]>0).sort((x,y)=>y[1]-x[1]);
+    kids.push(h('div',{class:'mcol'},h('h4',{},'Hanno giocato'),...pl.map(([id])=>line(id))));
+  }
+  const c=D.coaches&&D.coaches.find(c=>c.id===m.coach); let cn='';
+  if(c){ cn=`${esc(c.name)} <b>${esc(c.surname)}</b>`; if(m.coach_note){ const r=/risulta\s+(.+?)\.?$/.exec(m.coach_note); cn+=` <span class="muted">(${r?'in panchina: '+esc(r[1]):esc(m.coach_note)})</span>`; } }
+  kids.push(h('div',{class:'mcol'},h('h4',{},'Allenatore'),h('div',{class:'ml',html:cn||'<span class="muted">—</span>'})));
+  return h('div',{},h('div',{class:'mgrid'},kids),h('details',{class:'ev'},h('summary',{},'Cronologia eventi'),h('div',{html:m.hasEv?((m.events||[]).filter(e=>e.type!=='sub').map(e=>esc(evText(e))).join('<br>')||'Nessun evento'):'Eventi (gol, cartellini, cambi) non ancora raccolti'})));
+}
 function viewMatches(v){
   const ms=matches().slice().reverse();
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{},'Sequenza risultati'),h('p',{class:'note'},'Dalla più recente alla meno recente; V = vittoria, N = pareggio, P = sconfitta; * = deciso ai supplementari o ai rigori (nelle statistiche è un pareggio)'),
@@ -399,14 +428,9 @@ function viewMatches(v){
       h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl'},roundLabel(m)),
       h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city?m.city+(m.country?` (${m.country})`:''):'—'),h('td',{html:scoreHTML(m)}),
       h('td',{html:pillHTML(m)}),h('td',{},m.age!=null?f1(m.age):'—')));
-    if(open){
-      const pl=Object.entries(m.mins).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]);
-      const st=new Set((m.lineups&&m.lineups.starters)||[]);
-      rows.push(h('tr',{},h('td',{colspan:9,class:'tl'},h('div',{class:'lineup'},pl.map(([id,mn])=>h('span',{html:`${st.has(id)?'<b>●</b> ':''}${esc(byId[id].s)} <b>${mn}′</b>`}))),
-        h('div',{class:'ev',html:m.hasEv?((m.events||[]).filter(e=>e.type!=='sub').map(e=>esc(evText(e))).join('<br>')||'Nessun evento'):'Eventi (gol, cartellini, cambi) non ancora raccolti'}))));
-    }
+    if(open) rows.push(h('tr',{},h('td',{colspan:9,class:'tl'},matchDetail(m))));
   }
-  v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere chi ha giocato (● = titolare, quando disponibile) e gli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati.'),
+  v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere titolari, subentrati e allenatore (con minuti, gol ● e cartellini; clic sul nome per la scheda del giocatore) e la cronologia degli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'),h('th',{},'Età media'))),h('tbody',{},rows)))));
 }
 
