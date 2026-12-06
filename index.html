@@ -133,7 +133,7 @@ const cc = c => `var(--s${COMP_N[c]||5})`;
 const cs = c => COMP_SHORT[c]||c;
 
 for(const m of D.matches){
-  m.comp=m.competition; m.venue=m.home==='Bologna'?'C':'T'; m.opp=m.venue==='C'?m.away:m.home;
+  m.comp=m.competition; m.venue=m.home.trim()==='Bologna'?'C':'T'; m.opp=m.venue==='C'?m.away:m.home;
   const sc=m.score||{}; const fin=sc.aet||sc.ft;
   m.pens = !!sc.pens || /dcr/.test(m.excel_score||'');
   m.aet = !!sc.aet;
@@ -382,18 +382,18 @@ function viewMatches(v){
   for(const m of ms){
     const open=S.open===m.id;
     rows.push(h('tr',{class:'clk',onclick:()=>{S.open=open?null:m.id;render();}},
-      h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl'},roundLabel(m)),
-      h('td',{class:'tl'},(m.venue==='C'?'vs ':'@ ')+m.opp),h('td',{html:scoreHTML(m)}),
+      h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl'},roundLabel(m)),
+      h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city||'—'),h('td',{html:scoreHTML(m)}),
       h('td',{html:pillHTML(m)}),h('td',{},Object.values(m.mins).filter(x=>x>0).length),h('td',{},m.age!=null?f1(m.age):'—')));
     if(open){
       const pl=Object.entries(m.mins).filter(e=>e[1]>0).sort((a,b)=>b[1]-a[1]);
       const st=new Set((m.lineups&&m.lineups.starters)||[]);
-      rows.push(h('tr',{},h('td',{colspan:8,class:'tl'},h('div',{class:'lineup'},pl.map(([id,mn])=>h('span',{html:`${st.has(id)?'<b>●</b> ':''}${esc(byId[id].s)} <b>${mn}′</b>`}))),
+      rows.push(h('tr',{},h('td',{colspan:10,class:'tl'},h('div',{class:'lineup'},pl.map(([id,mn])=>h('span',{html:`${st.has(id)?'<b>●</b> ':''}${esc(byId[id].s)} <b>${mn}′</b>`}))),
         h('div',{class:'ev',html:m.hasEv?((m.events||[]).filter(e=>e.type!=='sub').map(e=>esc(evText(e))).join('<br>')||'Nessun evento'):'Eventi (gol, cartellini, cambi) non ancora raccolti'}))));
     }
   }
   v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere chi ha giocato (● = titolare, quando disponibile) e gli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati.'),
-    h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Avversario'),h('th',{},'Ris.'),h('th',{},'Esito'),h('th',{},'Giocatori'),h('th',{},'Età media'))),h('tbody',{},rows)))));
+    h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'),h('th',{},'Giocatori'),h('th',{},'Età media'))),h('tbody',{},rows)))));
 }
 
 function viewHeat(v){

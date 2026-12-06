@@ -33,6 +33,8 @@ Lista di allenatori con gli stessi campi di `players.json` (senza `role`): `id` 
 | `round` | oggetto | il **turno**, vedi sotto |
 | `date` | `YYYY-MM-DD` | |
 | `home`, `away` | stringa | nomi come nel file Excel (`Bologna` per il Bologna) |
+| `num` | intero | numero progressivo della partita nella storia del club (da bolognafc.it/storia/rossoblu, stagioni 2024/25 = 3993…4099) |
+| `city` | stringa | città in cui si è giocata, da bolognafc.it (es. `Roma` per Lazio–Bologna, `Riyadh` per la Supercoppa) |
 | `score` | oggetto | `{ "ft": [h,a] o null, "aet": [h,a] o null, "pens": [h,a] o null }` — vedi sotto |
 | `excel_score` | stringa | risultato originale del file Excel, **non modificare** (tracciabilità) |
 | `diretta` | stringa o null | id partita su diretta.it (parametro `mid`) |

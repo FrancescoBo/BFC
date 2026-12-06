@@ -48,6 +48,8 @@ for m in matches:
     if mid in ids_seen: errors.append(f'{mid}: id duplicato')
     ids_seen.add(mid)
     if m.get('coach') not in coaches: errors.append(f'{mid}: allenatore mancante o sconosciuto ({m.get("coach")})')
+    if not isinstance(m.get('num'), int): errors.append(f'{mid}: num (numero progressivo) mancante')
+    if not str(m.get('city') or '').strip(): errors.append(f'{mid}: city mancante')
     so = m.get('shootout')
     if so is not None or m['score'].get('pens'):
         if not so: errors.append(f'{mid}: ci sono i rigori ma manca "shootout"')
