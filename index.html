@@ -381,7 +381,7 @@ function viewMatches(v){
   const rows=[];
   for(const m of ms){
     const open=S.open===m.id;
-    rows.push(h('tr',{class:'clk',onclick:()=>{S.open=open?null:m.id;render();}},
+    rows.push(h('tr',{class:'clk',onclick:()=>{S.open=open?null:m.id;render(true);}},
       h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl'},roundLabel(m)),
       h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city||'—'),h('td',{html:scoreHTML(m)}),
       h('td',{html:pillHTML(m)}),h('td',{},Object.values(m.mins).filter(x=>x>0).length),h('td',{},m.age!=null?f1(m.age):'—')));
@@ -449,7 +449,9 @@ function viewData(v){
 }
 
 const VIEWS={overview:viewOverview,players:viewPlayers,player:viewPlayer,matches:viewMatches,heat:viewHeat,events:viewEvents,data:viewData};
-function render(){ buildFilters(); const v=$('#view'); v.replaceChildren(); tip.hidden=true; VIEWS[S.tab](v); }
+function render(keep){ const x=scrollX,y=scrollY,v0=$('#view'),h0=v0.offsetHeight,tw=[...v0.querySelectorAll('.tw')].map(e=>[e.scrollLeft,e.scrollTop]);
+  buildFilters(); const v=$('#view'); if(keep) v.style.minHeight=h0+'px'; v.replaceChildren(); tip.hidden=true; VIEWS[S.tab](v);
+  if(keep){ [...v.querySelectorAll('.tw')].forEach((e,i)=>{ if(tw[i]){e.scrollLeft=tw[i][0];e.scrollTop=tw[i][1];} }); scrollTo(x,y); v.style.minHeight=''; } }
 addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(VIEWS[t]&&t!==S.tab){S.tab=t;render();}});
 render();
 </script>
