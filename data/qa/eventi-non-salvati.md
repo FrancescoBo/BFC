@@ -14,3 +14,5 @@ Lo schema (SCHEMA.md) prevede solo gol e cartellini di giocatori; restano fuori:
 
 ## Da notare
 - 2025-02-01-como-serie-a (Bologna–Como 2-0): diretta.it mostra per Fadera A. (Como) un giallo e un rosso diretto allo stesso minuto (38′, "Condotta antisportiva"); salvati entrambi com'erano. Probabilmente è una doppia ammonizione mostrata con le icone generiche.
+- 2024/25 Champions League, mid hxY9wOmn 77′: giallo all'allenatore Italiano V. (Bologna)
+- 2024/25 Champions League, mid YZNY7HuB: 90+5′ giallo all'allenatore Italiano V. (Bologna)
