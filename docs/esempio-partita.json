@@ -1,0 +1,169 @@
+{
+ "id": "2026-11-07-parma-serie-a",
+ "season": "2026/27",
+ "competition": "Serie A",
+ "round": {
+  "label": "11",
+  "stage": "matchday",
+  "number": 11,
+  "leg": null
+ },
+ "date": "2026-11-07",
+ "home": "Parma",
+ "away": "Bologna",
+ "score": {
+  "ft": [
+   1,
+   2
+  ],
+  "aet": null,
+  "pens": null
+ },
+ "excel_score": "1-2",
+ "diretta": "Ek6gQZI5",
+ "status": "enriched",
+ "mins": {
+  "orsolini-riccardo": 45,
+  "skorupski-lukasz": 90,
+  "odgaard-jens": 59,
+  "miranda-juan": 26,
+  "pobega-tommaso": 90,
+  "cambiaghi-nicolo": 75,
+  "bernardeschi-federico": 90,
+  "zortea-nadir": 46,
+  "casale-nicolo": 59,
+  "vitik-martin": 16,
+  "helland-eivind": 32,
+  "piccoli-roberto": 32,
+  "darmian-matteo": 90,
+  "mbangula-samuel": 65,
+  "theate-arthur": 90,
+  "ferguson-lewis": 90
+ },
+ "lineups": {
+  "starters": [
+   "skorupski-lukasz",
+   "darmian-matteo",
+   "casale-nicolo",
+   "theate-arthur",
+   "zortea-nadir",
+   "ferguson-lewis",
+   "pobega-tommaso",
+   "miranda-juan",
+   "bernardeschi-federico",
+   "odgaard-jens",
+   "cambiaghi-nicolo"
+  ],
+  "bench": [
+   "orsolini-riccardo",
+   "piccoli-roberto",
+   "helland-eivind",
+   "mbangula-samuel",
+   "vitik-martin"
+  ]
+ },
+ "subs": [
+  {
+   "min": 26,
+   "extra": null,
+   "in": "mbangula-samuel",
+   "out": "miranda-juan"
+  },
+  {
+   "min": 46,
+   "extra": null,
+   "in": "orsolini-riccardo",
+   "out": "zortea-nadir"
+  },
+  {
+   "min": 59,
+   "extra": null,
+   "in": "piccoli-roberto",
+   "out": "odgaard-jens"
+  },
+  {
+   "min": 59,
+   "extra": null,
+   "in": "helland-eivind",
+   "out": "casale-nicolo"
+  },
+  {
+   "min": 75,
+   "extra": null,
+   "in": "vitik-martin",
+   "out": "cambiaghi-nicolo"
+  }
+ ],
+ "events": [
+  {
+   "type": "card",
+   "card": "red",
+   "min": 9,
+   "extra": null,
+   "team": "OPP",
+   "player": null,
+   "player_name": "Ndiaye A.",
+   "reason": "Trattenuta"
+  },
+  {
+   "type": "card",
+   "card": "yellow",
+   "min": 14,
+   "extra": null,
+   "team": "OPP",
+   "player": null,
+   "player_name": "Romero D.",
+   "reason": "Eccesso di foga"
+  },
+  {
+   "type": "card",
+   "card": "yellow",
+   "min": 20,
+   "extra": null,
+   "team": "BOL",
+   "player": "casale-nicolo",
+   "player_name": "Casale N.",
+   "reason": "Atterramento"
+  },
+  {
+   "type": "goal",
+   "min": 53,
+   "extra": null,
+   "team": "BOL",
+   "player": "theate-arthur",
+   "player_name": "Theate A.",
+   "assist": "cambiaghi-nicolo",
+   "kind": "open"
+  },
+  {
+   "type": "goal",
+   "min": 72,
+   "extra": null,
+   "team": "BOL",
+   "player": "orsolini-riccardo",
+   "player_name": "Orsolini R.",
+   "assist": null,
+   "kind": "penalty"
+  },
+  {
+   "type": "card",
+   "card": "yellow",
+   "min": 80,
+   "extra": null,
+   "team": "BOL",
+   "player": "vitik-martin",
+   "player_name": "Vitik M.",
+   "reason": "Fallo"
+  },
+  {
+   "type": "goal",
+   "min": 81,
+   "extra": null,
+   "team": "OPP",
+   "player": null,
+   "player_name": "Sierro V.",
+   "assist": null,
+   "kind": "penalty"
+  }
+ ]
+}

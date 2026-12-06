@@ -1,0 +1,100 @@
+# Schema dati (v1)
+
+Tutti i file sono JSON in UTF-8. Gli identificativi dei giocatori sono slug (`cognome-nome` senza accenti, minuscolo) e sono la chiave in tutti i file.
+
+## data/players.json
+
+Lista di oggetti:
+
+| campo | tipo | note |
+|---|---|---|
+| `id` | stringa | slug, univoco (`orsolini-riccardo`) |
+| `surname`, `name` | stringa | `name` può essere vuoto (es. brasiliani con un solo nome) |
+| `nationality` | stringa | in italiano, come nel file Excel |
+| `birth` | `YYYY-MM-DD` | |
+| `diretta` | stringa o null | parte finale del link diretta.it: `slug/ID`, da `/giocatore/slug/ID/` (es. `casale-nicolo/WAb3qgda`) |
+| `role` | stringa o null | `P`, `D`, `C`, `A` (portiere, difensore, centrocampista, attaccante), da diretta.it |
+
+## data/seasons/AAAA-AA.json
+
+`{ "season": "2025/26", "matches": [ ... ] }`
+
+### Partita
+
+| campo | tipo | note |
+|---|---|---|
+| `id` | stringa | `AAAA-MM-GG-avversario-competizione`, univoco; non cambia mai |
+| `season` | stringa | `2025/26` |
+| `competition` | stringa | `Serie A`, `Coppa Italia`, `Supercoppa italiana`, `Champions League`, `Europa League` (altre da aggiungere) |
+| `round` | oggetto | il **turno**, vedi sotto |
+| `date` | `YYYY-MM-DD` | |
+| `home`, `away` | stringa | nomi come nel file Excel (`Bologna` per il Bologna) |
+| `score` | oggetto | `{ "ft": [h,a] o null, "aet": [h,a] o null, "pens": [h,a] o null }` — vedi sotto |
+| `excel_score` | stringa | risultato originale del file Excel, **non modificare** (tracciabilità) |
+| `diretta` | stringa o null | id partita su diretta.it (parametro `mid`) |
+| `status` | `seed` o `enriched` | |
+| `mins` | oggetto | `{ idGiocatore: minuti }` dal file Excel, **non modificare**; solo giocatori con minuti > 0 |
+| `lineups` | oggetto | solo se `enriched`: `{ "starters": [11 id], "bench": [id] }` (solo Bologna; `bench` = tutti i convocati in panchina) |
+| `subs` | lista | solo Bologna: `{ "min": 46, "extra": null, "in": id, "out": id }` |
+| `events` | lista | gol e cartellini di entrambe le squadre, vedi sotto. Assente nelle partite `seed` |
+
+### Turno (`round`)
+
+`{ "label": "Quarti di finale - Ritorno", "stage": "qf", "number": null, "leg": 2 }`
+
+- `label`: testo mostrato.
+- `stage`: `matchday` (giornata di campionato), `league_phase` (fase campionato di Champions/Europa League), `r32` (sedicesimi), `r16` (ottavi), `qf`, `sf`, `final`.
+- `number`: numero di giornata per `matchday` e `league_phase`, altrimenti null.
+- `leg`: 1 andata, 2 ritorno, null se gara unica.
+
+La **competizione** e il **turno** sono sempre separati: le viste aggregate (per esempio i colori in "Minuti per partita") usano solo `competition`.
+
+### Risultato (`score`)
+
+Tutti i punteggi sono `[casa, trasferta]` (stesso ordine di `home`, `away`).
+
+- `ft`: punteggio dopo i 90′ (recuperi compresi).
+- `aet`: punteggio **dopo i supplementari**, cumulativo (comprende i gol dei 90′). `null` se non si sono giocati.
+- `pens`: solo la serie dei rigori (es. `[5,4]`). `null` se non ci sono stati.
+
+Esempi: partita normale `ft:[2,1]`; 1-1 ai 90′, 2-2 dopo i supplementari, 5-4 ai rigori → `ft:[1,1], aet:[2,2], pens:[5,4]`.
+Nel file Excel e su diretta.it il risultato dopo i rigori somma i tiri dal dischetto (qui sarebbe 7-6): **non va salvato così**.
+
+Per le statistiche: V/N/P si calcola sul punteggio dopo i supplementari se ci sono (altrimenti sui 90′); se ci sono i rigori la partita è un **pareggio**. Gol fatti e subiti escludono i rigori.
+
+Nelle partite `seed` il campo `ft` è già compilato se la partita si è chiusa nei 90′; per le partite finite ai supplementari c'è solo `aet`, per quelle finite ai rigori è tutto `null` fino all'arricchimento.
+
+### Eventi (`events`)
+
+Gol:
+
+```json
+{ "type": "goal", "min": 72, "extra": null, "team": "BOL", "player": "orsolini-riccardo", "player_name": "Orsolini R.",
+  "assist": null, "kind": "penalty" }
+```
+
+- `team`: `BOL` o `OPP` = squadra **del giocatore che compie l'evento**. Per un autogol `team` è la squadra dell'autore e `kind` è `own_goal`: il gol conta per l'altra squadra.
+- `kind`: `open` (azione/gioco), `penalty`, `own_goal`. (Punizioni dirette ecc. restano `open` finché non serve distinguerle.)
+- `player`: id per i giocatori del Bologna; `null` per gli avversari, di cui si salva solo `player_name` come scritto su diretta.it.
+- `assist`: id del giocatore del Bologna che ha fatto l'assist, altrimenti null. Per gol avversari null.
+- `min` e `extra`: `90+3′` → `min: 90, extra: 3`. Nei supplementari `min` va da 91 a 120 (`105+1′` → `min: 105, extra: 1`). Gol con `min > 90` e senza recupero del 90′ sono dei supplementari.
+
+Cartellini:
+
+```json
+{ "type": "card", "card": "yellow", "min": 20, "extra": null, "team": "BOL", "player": "casale-nicolo", "player_name": "Casale N.", "reason": "Atterramento" }
+```
+
+- `card`: `yellow`, `red` (rosso diretto), `second_yellow` (doppia ammonizione).
+- `reason`: il motivo scritto da diretta.it, se presente.
+
+## Minuti (convenzione diretta.it)
+
+`mins` è quello del file Excel e **non si corregge mai a mano**. La convenzione è: un titolare conta dal 1′, un subentrato dal suo minuto d'ingresso, e il minuto di uscita è incluso:
+
+- titolare mai sostituito: 90 (o 120 se supplementari);
+- sostituito al `m`: `m` minuti; subentrato al `m` e rimasto fino alla fine: `90 − m + 1` (`120 − m + 1` con supplementari);
+- espulso al `m`: `m` minuti (vale anche per la doppia ammonizione);
+- i minuti di recupero non si sommano: un ingresso al 90+2′ vale 1 minuto.
+
+`tools/check_data.py` ricostruisce i minuti da `lineups`, `subs` e cartellini rossi e li confronta con `mins`; le differenze vanno in `data/qa/minutes_diff.csv` (non correggono `mins`).

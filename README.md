@@ -1,0 +1,52 @@
+# Bologna FC · Giocatori nella storia
+
+Dashboard a schede sui giocatori del Bologna: presenze, minuti, titolare/subentrato, gol, assist e cartellini, per competizione e stagione.
+È una pagina statica (`index.html`) che legge `data/bfc-data.js`: nessun server, si pubblica con GitHub Pages.
+
+**Stato attuale:** stagioni 2024/25 e 2025/26 (107 partite, 42 giocatori). I minuti e i risultati arrivano dal file Excel di partenza;
+formazioni, cambi, gol e cartellini si raccolgono partita per partita da diretta.it (vedi `prompts/`).
+
+## Struttura
+
+```
+index.html               la dashboard (HTML + JS, nessuna dipendenza)
+data/
+  players.json           anagrafica giocatori (id, cognome, nome, nazionalità, nascita, id diretta.it, ruolo)
+  seasons/2024-25.json   una file per stagione: partite con minuti, formazioni, cambi, eventi
+  seasons/2025-26.json
+  bfc-data.js            GENERATO da tools/build_data.py (è quello che legge la pagina)
+  qa/                    report dei controlli (report.md, minutes_diff.csv) e note sui dubbi
+tools/
+  build_data.py          unisce players.json + seasons/*.json in data/bfc-data.js
+  check_data.py          controlli di coerenza (punteggi vs gol, minuti vs formazioni, ecc.)
+docs/esempio-partita.json  una partita completa, come riferimento del formato
+prompts/                 prompt per Claude (Sonnet) per raccogliere i dati
+SCHEMA.md                descrizione di tutti i campi e delle convenzioni
+```
+
+## Uso
+
+```bash
+python3 tools/check_data.py    # controlli (scrive data/qa/report.md)
+python3 tools/build_data.py    # rigenera data/bfc-data.js
+# poi apri index.html nel browser (doppio clic, oppure: python3 -m http.server)
+```
+
+Dopo ogni modifica ai file in `data/` bisogna rieseguire `build_data.py` e fare il commit anche di `data/bfc-data.js`.
+
+## Pubblicazione
+
+GitHub → Settings → Pages → Source: *Deploy from a branch* → branch `main`, cartella `/ (root)`.
+
+## Stato di una partita
+
+- `seed`: ci sono solo i dati del file Excel (minuti, risultato così com'era nel file).
+- `enriched`: formazioni, cambi ed eventi raccolti da diretta.it e superati i controlli.
+
+La dashboard funziona con partite in entrambi gli stati e dichiara quante partite hanno gli eventi.
+
+## Convenzioni principali (dettagli in SCHEMA.md)
+
+- **Minuti** come su diretta.it: titolare dal 1′, subentrato dal minuto d'ingresso, entrambi fino al minuto di uscita incluso (uscita − ingresso + 1).
+- **Risultato** in tre parti: 90′, dopo i supplementari (cumulativo), rigori (solo la serie dal dischetto). Ai rigori = pareggio nelle statistiche.
+- **Competizione e turno** sono campi separati; le schede aggregate usano solo la competizione.
