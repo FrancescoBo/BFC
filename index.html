@@ -6,25 +6,26 @@
 <title>Bologna FC · Giocatori nella storia</title>
 <style>
 :root{
-  --bg:#f3f4f6; --surface:#fff; --surface2:#eceff3; --text:#14202f; --text2:#5b6879; --line:#d9dde4; --hover:#eef2f8;
+  --bg:#dfdfe3; --surface:#fff; --surface2:#eceef2; --text:#172a3c; --text2:#5b6879; --line:#d9dde4; --hover:#eef2f8;
   --s1:#2f64b5; --s2:#e07a2f; --s3:#1f9d82; --s4:#e0a21a; --s5:#d46a9a; --s6:#7a5cc4;
   --good:#0a8a1c; --crit:#dc3c3d; --card-y:#e0a21a; --card-r:#a21c26;
-  --brand-red:#a21c26; --brand-navy:#1a2f48;
-  --bar:#1a2f48; --chip-on:#1a2f48; --chip-on-text:#fff; --chip-comp-on:#1a2f48; --bar-g:#1a2f48;
+  --brand-red:#8b2638; --brand-navy:#172a3c;
+  --bar:#172a3c; --chip-on:#172a3c; --chip-on-text:#fff; --chip-comp-on:#172a3c; --bar-g:#172a3c;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
   :root:where(:not([data-theme="light"])){
     --bg:#0a121e; --surface:#101d31; --surface2:#18293f; --text:#eceff4; --text2:#93a3b8; --line:#233650; --hover:#162842;
-    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#14243b; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
+    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#172a3c; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#0a121e; --surface:#101d31; --surface2:#18293f; --text:#eceff4; --text2:#93a3b8; --line:#233650; --hover:#162842;
-    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#14243b; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
+    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#172a3c; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 "Roboto Condensed","Arial Narrow",system-ui,sans-serif}
+@font-face{font-family:'Roboto Condensed';font-weight:400;font-style:normal;font-display:swap;src:url(assets/fonts/roboto-condensed-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Roboto Condensed';font-weight:700;font-style:normal;font-display:swap;src:url(assets/fonts/roboto-condensed-latin-700-normal.woff2) format('woff2')}
 header{background:var(--brand-navy);color:#fff;position:relative}
 header::after{content:"";display:block;height:5px;background:linear-gradient(90deg,var(--brand-red) 0 50%,#2a5aa8 50% 100%)}
