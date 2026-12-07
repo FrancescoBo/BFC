@@ -172,6 +172,7 @@ const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const pname = p => p.n ? `${p.n} ${p.s}` : p.s;
 const pnameHTML = p => p.n ? `${esc(p.n)} <b>${esc(p.s)}</b>` : `<b>${esc(p.s)}</b>`;
 const FLAG={'Italia':'it','Svizzera':'ch','Polonia':'pl','Spagna':'es','Norvegia':'no','Marocco':'ma','Croazia':'hr','Svezia':'se','Inghilterra':'gb-eng','Argentina':'ar','Olanda':'nl','Austria':'at','Scozia':'gb-sct','Danimarca':'dk','Repubblica Ceca':'cz','Colombia':'co','Portogallo':'pt','Grecia':'gr','Ghana':'gh','Serbia':'rs','Finlandia':'fi','Montenegro':'me','Niger':'ne','Belgio':'be','Ucraina':'ua','Venezuela':'ve','Francia':'fr','Uruguay':'uy','Gambia':'gm','Cile':'cl','Senegal':'sn','Giappone':'jp','Nigeria':'ng','Paraguay':'py','Albania':'al','Islanda':'is','Brasile':'br','Suriname':'sr','Canada':'ca','Bulgaria':'bg'};
+const flagHTML = n => FLAG[n]?`<img class="flag" src="assets/flags/${FLAG[n]}.svg" alt="${esc(n)}" title="${esc(n)}" width="18" height="14"> `:'<span style="display:inline-block;width:18px;margin-right:4px"></span>';
 const natHTML = n => n ? (FLAG[n]?`<img class="flag" src="assets/flags/${FLAG[n]}.svg" alt="" width="18" height="14"> `:'')+esc(n) : '';
 const ROLES={P:'Portiere',D:'Difensore',C:'Centrocampista',A:'Attaccante'};
 const f1 = x => x.toFixed(1).replace('.',',');
@@ -416,7 +417,7 @@ function viewPlayers(v){
   const q=h('input',{type:'search',placeholder:'Cerca giocatore…',oninput:e=>{S.q=e.target.value;draw();}}); q.value=S.q||'';
   v.append(h('div',{class:'row'},q,h('span',{class:'flabel',style:'margin:0'},'Clic su una riga per aprire la scheda del giocatore')));
   const box=h('div',{class:'card'}); v.append(box);
-  const cols=[['name','Giocatore','tl'],['seas','Stagioni'],['first','Esordio'],['last','Ultima partita'],['pres','Pres.'],['st','Tit.'],['sb','Sub.'],['min','Minuti'],['mpp','Min/pres.'],['full','Complete (≥90′)'],['G','Gol'],['A','Assist'],['Y','Gialli'],['R','Rossi']];
+  const cols=[['name','Giocatore','tl'],['seas','Stagioni'],['first','Esordio'],['last','Ultima partita'],['pres','Pres.'],['st','Tit.'],['sb','Sub.'],['min','Minuti'],['G','Gol'],['A','Assist'],['Y','Gialli'],['R','Rossi']];
   function draw(){
     const qq=(S.q||'').toLowerCase();
     let rows=st.map(s=>({...s,name:byId[s.id].s+' '+byId[s.id].n,mpp:s.min/s.pres,seas:s.ss.size})).filter(r=>r.name.toLowerCase().includes(qq));
@@ -424,10 +425,10 @@ function viewPlayers(v){
     const mx=Math.max(...rows.map(r=>r.min),1);
     const head=h('tr',{},cols.map(([key,l,flag])=>h('th',{class:'sort '+(flag==='tl'?'tl':''),onclick:()=>{S.sort=S.sort.k===key?{k:key,d:-S.sort.d}:{k:key,d:key==='name'?1:-1};draw();},html:(ICO[key]||'')+esc(l)+(S.sort.k===key?(S.sort.d<0?' ↓':' ↑'):'')})));
     const body=rows.map(r=>h('tr',{class:'clk',onclick:()=>{S.player=r.id;S.tab='player';location.hash='player';render();}},
-      h('td',{class:'tl',html:`${pnameHTML(byId[r.id])} <span class="muted">${natHTML(byId[r.id].nat)}</span>`}),h('td',{},r.seas),h('td',{},fd(r.first)),h('td',{},fd(r.last)),h('td',{},r.pres),h('td',{},dl(r,'st')),h('td',{},dl(r,'sb')),
+      h('td',{class:'tl',html:`${flagHTML(byId[r.id].nat)}${pnameHTML(byId[r.id])}`}),h('td',{},r.seas),h('td',{},fd(r.first)),h('td',{},fd(r.last)),h('td',{},r.pres),h('td',{},dl(r,'st')),h('td',{},dl(r,'sb')),
       h('td',{html:`<span class="bar" style="width:${Math.round(r.min/mx*70)}px;margin-right:6px"></span>${fmt(r.min)}`}),
-      h('td',{},Math.round(r.mpp)),h('td',{},r.full),h('td',{},dv(r.G)),h('td',{},dv(r.A)),h('td',{html:COV>0?`<i class="cd y"></i>${r.Y}`:'—'}),h('td',{html:COV>0?`<i class="cd r"></i>${r.R}`:'—'})));
-    box.replaceChildren(h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))),h('p',{class:'note',style:'margin-top:8px'},`${rows.length} giocatori. “Complete” = partite con almeno 90 minuti. Stagioni = stagioni con almeno un minuto giocato; esordio/ultima partita = prima e ultima presenza con minuti nel filtro. Doppia ammonizione conta come rosso.`));
+      h('td',{},dv(r.G)),h('td',{},dv(r.A)),h('td',{html:COV>0?`<i class="cd y"></i>${r.Y}`:'—'}),h('td',{html:COV>0?`<i class="cd r"></i>${r.R}`:'—'})));
+    box.replaceChildren(h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))),h('p',{class:'note',style:'margin-top:8px'},`${rows.length} giocatori. Stagioni = stagioni con almeno un minuto giocato; esordio/ultima partita = prima e ultima presenza con minuti nel filtro. Doppia ammonizione conta come rosso.`));
   }
   draw();
 }
@@ -450,7 +451,7 @@ function viewCoaches(v){
     const mx=Math.max(...rows.map(r=>r.pres),1);
     const head=h('tr',{},cols.map(([key,l,flag])=>h('th',{class:'sort '+(flag==='tl'?'tl':''),onclick:()=>{S.sortC=S.sortC.k===key?{k:key,d:-S.sortC.d}:{k:key,d:key==='name'?1:-1};draw();},html:esc(l)+(S.sortC.k===key?(S.sortC.d<0?' ↓':' ↑'):'')})));
     const body=rows.map(r=>{ const c=cl.find(x=>x.id===r.id); return h('tr',{class:'clk',onclick:()=>goToCoach(r.id)},
-      h('td',{class:'tl',html:`${pnameHTML(c)} <span class="muted">${natHTML(c.nat)}</span>`}),
+      h('td',{class:'tl',html:`${flagHTML(c.nat)}${pnameHTML(c)}`}),
       h('td',{html:`<span class="bar" style="width:${Math.round(r.pres/mx*70)}px;margin-right:6px"></span>${r.pres}`}),
       h('td',{},r.V),h('td',{},r.N),h('td',{},r.P),h('td',{},r.pres?Math.round(r.pctV)+'%':'—'),h('td',{},r.pts),h('td',{},f1(r.ppg)),h('td',{},r.GF),h('td',{},r.GA),h('td',{},r.seas),h('td',{},fd(r.first)),h('td',{},fd(r.last))); });
     box.replaceChildren(h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))),h('p',{class:'note',style:'margin-top:8px'},`${rows.length} allenatori. Supplementari e rigori contano come pareggi; punti = 3 per vittoria, 1 per pareggio. Stagioni = stagioni con almeno una panchina; esordio/ultima partita = prima e ultima panchina nel filtro.`));
