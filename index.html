@@ -250,6 +250,7 @@ function buildFilters(){
   const fs=$('#f-season'); fs.replaceChildren(h('span',{class:'flabel'},'Stagione'));
   for(const s of ['all',...SEASONS]) fs.append(h('button',{class:'chip',type:'button','aria-pressed':S.season===s,onclick:()=>{S.season=s;render();}},s==='all'?'Tutte':s));
   const fc=$('#f-comp'); fc.replaceChildren(h('span',{class:'flabel'},'Competizione'));
+  fc.append(h('button',{class:'chip',type:'button','aria-pressed':S.comps.size===COMPS.length,onclick:()=>{S.comps=new Set(COMPS);render();}},'Tutte'));
   for(const c of COMPS) fc.append(h('button',{class:'chip comp',type:'button','aria-pressed':S.comps.has(c),onclick:()=>{ if(S.comps.has(c)){ if(S.comps.size>1) S.comps.delete(c);} else S.comps.add(c); render();}},h('span',{class:'dot',style:`background:${cc(c)}`}),cs(c)));
   const t=$('#tabs'); t.replaceChildren();
   for(const [k,l] of TABS) t.append(h('button',{role:'tab','aria-selected':S.tab===k,onclick:()=>{S.tab=k;location.hash=k;render();}},l));
