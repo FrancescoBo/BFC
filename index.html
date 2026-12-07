@@ -95,7 +95,7 @@ select,input[type=search],input[type=number],input[type=date]{font:inherit;paddi
 .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 24px;padding:8px 4px}
 .mcol h4{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--text2)}
 .ml{display:flex;align-items:center;gap:8px;padding:2px 0;font-size:13px}
-.cab{display:inline-flex;align-items:center;margin-right:10px;font-weight:600;font-size:12px}.cab.off{opacity:.35}.cab .cd{margin-right:4px}
+.cab{display:inline-flex;align-items:center;margin-right:4px;font:inherit;font-weight:600;font-size:12px;line-height:1.3;padding:1px 9px 1px 7px;border-radius:999px;cursor:pointer;border:1px solid var(--chip-on);background:var(--chip-on);color:var(--chip-on-text)}.cab.off{background:var(--surface);color:var(--text2);border-color:var(--line)}.cab.off .cd{opacity:.45}.cab:hover{filter:brightness(1.12)}.cab .cd{margin-right:4px;box-shadow:0 0 0 1px rgba(255,255,255,.6)}.cab.off .cd{box-shadow:none}
 .mlink{cursor:pointer;color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.mlink:hover{color:var(--s1);text-decoration-color:currentColor}
 .ml .pl{cursor:pointer;color:var(--text)}.ml .pl:hover{text-decoration:underline;color:var(--s1)}
 .ml .ics{display:inline-flex;gap:3px;align-items:center}.ml .mm{margin-left:auto;font-variant-numeric:tabular-nums}
@@ -473,7 +473,7 @@ const astI='<i class="ico-a">A</i>';
 const ICO={G:ballI,A:astI};
 const COMP_AB={'Serie A':'A','Serie B':'B','Coppa Italia':'CI','Champions League':'UCL','Europa League':'UEL','Conference League':'UECL','Supercoppa italiana':'SC'};
 const compsOfSeason=se=>COMPS.filter(c=>D.matches.some(m=>m.season===se&&m.comp===c));
-const compBadges=se=>compsOfSeason(se).map(c=>`<span class="cab${S.comps.has(c)?'':' off'}" title="${esc(c)}${S.comps.has(c)?'':' (esclusa dal filtro)'}"><i class="cd" style="background:${cc(c)};height:10px"></i>${COMP_AB[c]||esc(cs(c))}</span>`).join('');
+const compBadges=se=>compsOfSeason(se).map(c=>`<button type="button" class="cab${S.comps.has(c)?'':' off'}" data-ct="${esc(c)}" aria-pressed="${S.comps.has(c)}" title="${esc(c)}${S.comps.has(c)?' · clic per escluderla':' · esclusa dal filtro, clic per includerla'}"><i class="cd" style="background:${cc(c)};height:10px"></i>${COMP_AB[c]||esc(cs(c))}</button>`).join('');
 function groupRows(rows,mode,keys){
   if(!mode) return rows;
   const o=[], f=mode==='season'?r=>r.season:r=>r.comp;
@@ -543,7 +543,7 @@ function evText(e){
   if(e.type==='card') return `${t} ${{yellow:'giallo',red:'rosso',second_yellow:'doppio giallo'}[e.card]} ${who}${tm}`;
   return `${t} ${e.type}`;
 }
-document.addEventListener('click',e=>{ const a=e.target.closest&&e.target.closest('[data-gm]'); if(a) goToMatch(a.dataset.gm); });
+document.addEventListener('click',e=>{ const t=e.target.closest&&e.target.closest('[data-ct]'); if(t){ const c=t.dataset.ct; if(S.comps.has(c)){ if(S.comps.size>1) S.comps.delete(c); } else S.comps.add(c); render(true); return; } const a=e.target.closest&&e.target.closest('[data-gm]'); if(a) goToMatch(a.dataset.gm); });
 function goToMatch(id){ if(!matches().some(m=>m.id===id)){ S.season='all'; S.range=null; S.comps=new Set(COMPS); } S.tab='matches'; S.open=id; location.hash='matches'; render(); const r=document.querySelector('[data-mid="'+CSS.escape(id)+'"]'); if(r) r.scrollIntoView({block:'start'}); else scrollTo(0,0); }
 function goToCoach(id){ S.coach=id; S.tab='coach'; location.hash='coach'; render(); }
 function goToPlayer(id){ S.player=id; S.tab='player'; location.hash='player'; render(); }
