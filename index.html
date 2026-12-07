@@ -360,9 +360,10 @@ function chartHBars(box,items,{color='var(--s1)',unit='',tipf,lw=108,rich=false}
     let lab=`<text x="${lw-8}" y="${y+14}" text-anchor="end" class="t">${esc(it.l)}</text>`;
     if(rich&&it.s&&byId[it.s.id]){ const p=byId[it.s.id], fg=FLAG[p.nat], tx=fg?lw-8-24:lw-8;
       lab=`<text x="${tx}" y="${y+14}" text-anchor="end" class="t">${p.n?esc(p.n)+' ':''}<tspan style="font-weight:700">${esc(p.s)}</tspan></text>`+(fg?`<image href="assets/flags/${fg}.svg" x="${lw-8-18}" y="${y+2}" width="18" height="14"><title>${esc(p.nat)}</title></image>`:''); }
-    g+=lab+`<rect data-h="${i}" x="${lw}" y="${y}" width="${w}" height="18" rx="3" style="fill:${color}"/><text x="${lw+w+6}" y="${y+13}" class="t" style="font-weight:600">${fmt(it.v)}${unit}</text><rect data-h="${i}" x="0" y="${y-2}" width="${W}" height="${rh}" fill="transparent"/>`;});
+    g+=lab+`<rect data-h="${i}" x="${lw}" y="${y}" width="${w}" height="18" rx="3" style="fill:${color}"/><text x="${lw+w+6}" y="${y+13}" class="t" style="font-weight:600">${fmt(it.v)}${unit}</text><rect data-h="${i}" x="0" y="${y-2}" width="${W}" height="${rh}" fill="transparent"/>`+(rich&&it.s?`<rect data-h="${i}" data-p="${esc(it.s.id)}" x="0" y="${y-2}" width="${lw}" height="${rh}" fill="transparent" style="cursor:pointer"/>`:'');});
   box.innerHTML=`<svg width="${W}" height="${H}">${g}</svg>`;
   bind(box,i=>tipf(items[i]));
+  if(rich) box.addEventListener('click',e=>{ const t=e.target.closest('[data-p]'); if(t){ e.stopPropagation(); goToPlayer(t.dataset.p); scrollTo(0,0); } });
 }
 
 /* ---------- schede ---------- */
