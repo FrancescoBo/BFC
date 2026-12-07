@@ -639,12 +639,18 @@ function viewHeat(v){
   const hp=S.hp||(S.hp={from:'',to:''});
   let ms=matches(); if(hp.from) ms=ms.filter(m=>m.date>=hp.from); if(hp.to) ms=ms.filter(m=>m.date<=hp.to);
   const agg=S.season==='all'&&!S.range&&!hp.from&&!hp.to; /* tutto il periodo disponibile: un quadratino per stagione */
-  const st=pstats(ms),ids=Object.keys(st).sort((a,b)=>st[b].min-st[a].min);
+  const st=pstats(ms);
+  /* stessi filtri e stesso ordinamento della scheda Giocatori */
+  const qq=(S.q||'').toLowerCase(), {k:sk,d:sd}=S.sort, nm=id=>byId[id].s+' '+byId[id].n;
+  const val=id=>{const t=st[id]; return sk==='name'?nm(id):sk==='seas'?t.ss.size:t[sk];};
+  const ids=Object.keys(st).filter(id=>nm(id).toLowerCase().includes(qq)&&(!S.cont||(CONT_OF[byId[id].nat]||'Altro')===S.cont)&&(!S.nat||(byId[id].nat||'Sconosciuta')===S.nat))
+    .sort((a,b)=>{const x=val(a),y=val(b); return sk==='name'?sd*x.localeCompare(y):(typeof x==='string')?sd*(x<y?-1:x>y?1:0):sd*(x-y);});
+  const fl=[S.q&&`nome “${S.q}”`,S.cont&&S.cont,S.nat&&S.nat].filter(Boolean).join(', ');
   const di=(k)=>{const i=h('input',{type:'date',value:hp[k],min:D.matches.reduce((x,m)=>m.date<x?m.date:x,'9999'),max:D.matches.reduce((x,m)=>m.date>x?m.date:x,''),onchange:e=>{hp[k]=e.target.value;render(true);}});return i;};
   const ctl=h('div',{class:'row',style:'margin-bottom:10px;gap:8px;align-items:center;flex-wrap:wrap'},h('span',{class:'flabel',style:'margin:0'},'Periodo'),'dal',di('from'),'al',di('to'),h('button',{class:'chip',type:'button',onclick:()=>{hp.from=hp.to='';render(true);}},'Tutto il periodo'));
   const note=agg?'Righe = giocatori (per minuti totali), colonne = stagioni. L’intensità del colore è proporzionale alla percentuale di minuti giocati sui minuti disponibili in stagione (90′ per ogni partita nel filtro). Scegli un periodo più breve per vedere una colonna per partita. Clic sul nome per aprire la scheda.'
     :'Righe = giocatori (per minuti totali), colonne = partite in ordine di data. Più scuro = più minuti. Se in una stagione un giocatore non ha minuti, quella stagione è lasciata bianca (riquadro tratteggiato). Passando sul giocatore se ne evidenzia la riga; clic sul nome per aprirne la scheda. Striscia in alto = competizione (stesso colore per ogni turno).';
-  const card=h('div',{class:'card'},h('h2',{},'Chi ha giocato quando'),ctl,h('p',{class:'note'},note),agg?'':legend(COMPS.filter(c=>S.comps.has(c))),h('div',{id:'hm',style:'overflow-x:auto'}));
+  const card=h('div',{class:'card'},h('h2',{},'Chi ha giocato quando'),ctl,(fl||sk!=='min'||sd!==-1)?h('p',{class:'note'},'Giocatori come nella scheda Giocatori'+(fl?' · filtro: '+fl:'')+' · ordinati per '+({name:'nome',seas:'stagioni',first:'esordio',last:'ultima partita',pres:'presenze',st:'titolare',sb:'subentrato',min:'minuti',G:'gol',A:'assist',Y:'gialli',R:'rossi'}[sk]||sk)+(sd<0?' (decrescente)':' (crescente)')):null,h('p',{class:'note'},note),agg?'':legend(COMPS.filter(c=>S.comps.has(c))),h('div',{id:'hm',style:'overflow-x:auto'}));
   v.append(card); const box=$('#hm',card);
   if(!ms.length){ box.append(h('div',{class:'empty'},'Nessuna partita nel periodo scelto')); return; }
   const lw=200,GAP=22,rh=agg?20:15,top=34;
