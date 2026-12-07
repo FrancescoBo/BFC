@@ -68,7 +68,8 @@ th,td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--line);white
 th:first-child,td:first-child,th.tl,td.tl{text-align:left}
 th{font-size:12.3px;text-transform:uppercase;letter-spacing:.05em;color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
 th.sort{cursor:pointer;user-select:none}th.sort:hover{color:var(--text)}
-tbody tr.gold,tbody tr.gold:hover{background:rgba(224,162,26,.30)}tbody tr.gold td:first-child{box-shadow:inset 4px 0 0 #d4a017}tbody tr.clk{cursor:pointer}tbody tr.clk:hover{background:var(--hover)}
+tbody tr.gold,tbody tr.gold:hover{background:rgba(224,162,26,.30)}tbody tr.gold td:first-child{box-shadow:inset 4px 0 0 #d4a017}.cocc{height:20px;vertical-align:-5px;margin-left:4px}
+tbody tr.clk{cursor:pointer}tbody tr.clk:hover{background:var(--hover)}
 .tw{overflow:auto;max-height:640px}
 .muted{color:var(--text2);font-weight:400}
 .btn{background:var(--surface2);border:1px solid var(--line);color:var(--text);border-radius:6px;padding:5px 12px;cursor:pointer;font:inherit;font-size:13.3px}.btn:hover{border-color:var(--chip-on)}
@@ -653,10 +654,10 @@ function viewMatches(v){
   for(const m of ms){
     const open=S.open===m.id;
     rows.push(h('tr',{class:'clk'+(won(m)?' gold':''),title:won(m)?'Trofeo vinto':null,'data-mid':m.id,onclick:()=>{S.open=open?null:m.id;render(true);}},
-      h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl',html:esc(roundLabel(m))+(won(m)?' 🏆':'')}),
+      h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl',html:esc(roundLabel(m))+(won(m)&&m.comp==='Coppa Italia'?' <img class="cocc" src="assets/coccarda-coppa-italia.png" alt="Coppa Italia" onerror="this.remove()">':'')}),
       h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city?m.city+(m.country?` (${m.country})`:''):'—'),h('td',{html:scoreHTML(m)}),
       h('td',{html:pillHTML(m)})));
-    if(open) rows.push(h('tr',{},h('td',{colspan:9,class:'tl'},matchDetail(m))));
+    if(open) rows.push(h('tr',{class:won(m)?'gold':''},h('td',{colspan:9,class:'tl'},matchDetail(m))));
   }
   v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere titolari, subentrati e allenatore (con minuti, gol (pallone), assist (A) e cartellini; clic sul nome per la scheda del giocatore) e la cronologia degli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},rows)))));
