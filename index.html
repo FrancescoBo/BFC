@@ -615,6 +615,12 @@ function matchDetail(m){
   kids.push(h('div',{class:'mcol'},h('h4',{},'Allenatore'),h('div',{class:'ml',html:cn||'<span class="muted">—</span>',onclick:e=>{const a=e.target.closest('[data-coach]'); if(a) goToCoach(a.dataset.coach);}})));
   return h('div',{onclick:e=>{const a=e.target.closest('[data-p]'); if(a){e.stopPropagation(); goToPlayer(a.dataset.p); scrollTo(0,0);}}},h('div',{class:'mgrid'},kids),h('details',{class:'ev'},h('summary',{},'Cronologia eventi'),h('div',{html:m.hasEv?((m.events||[]).filter(e=>e.type!=='sub').map(evHTML).join('<br>')||'Nessun evento'):'Eventi (gol, cartellini, cambi) non ancora raccolti'})));
 }
+function palmaresC(id){
+  const ss=new Set(D.matches.filter(m=>m.coach===id).map(m=>m.season));
+  const tr=D.matches.filter(m=>wonFinal(m)&&ss.has(m.season)).sort((a,b)=>a.date<b.date?-1:1);
+  if(!tr.length) return null;
+  return h('div',{class:'note',style:'margin:10px 0 0'},...tr.map(m=>h('div',{class:'pal',html:trophyIcon(m.comp)+' <span>'+esc(m.comp)+' '+esc(m.season)+'</span>'})));
+}
 function viewCoach(v){
   const ms=matches(), cs_=D.coaches||[];
   const byC={}; for(const m of ms){ if(m.coach) (byC[m.coach]=byC[m.coach]||[]).push(m); }
@@ -627,7 +633,7 @@ function viewCoach(v){
   const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `<a class="mlink" data-gm="${esc(m.id)}" title="Apri la partita">${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})</a>`; };
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(c)}),
     h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(c.nat),c.b?`nato il ${fd(c.b)}`:null,'Allenatore'].filter(Boolean).join(' · ')}),
-    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita: <b>${mdesc(all[0],c.b)}</b><br>Ultima partita: <b>${mdesc(all[all.length-1],c.b)}</b>`})));
+    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita: <b>${mdesc(all[0],c.b)}</b><br>Ultima partita: <b>${mdesc(all[all.length-1],c.b)}</b>`}),palmaresC(c.id)));
   const pc0=(a,b)=>b?Math.round(a/b*100)+'%':' ';
   const rec=l=>{const r={pres:0,V:0,N:0,P:0,GF:0,GA:0}; for(const m of l){ r.pres++; if(m.res)r[m.res]++; if(m.gf!=null){r.GF+=m.gf;r.GA+=m.ga;} } return r; };
   const t=rec(mine), pts=t.V*3+t.N, pp=t.pres?pts/t.pres:0;
