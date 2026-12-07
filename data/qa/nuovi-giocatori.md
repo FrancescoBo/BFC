@@ -16,3 +16,5 @@ Giocatori comparsi su diretta.it (formazioni/eventi) ma non presenti in players.
 - `lai-luca` — Lai L. (diretta.it: lai-luca/SjjLJIrN)
 - `negri-simone` — Negri S. (diretta.it: negri-simone/WnHqoy8j)
 - 2026/27: aggiunti con anagrafica da diretta.it: Giacomone G., Alhassane R., Darmian M., Theate A., Amondarain M., Badori K., Libra M., Dovbyk A., Enem J., Mbangula S., Piccoli R.; `lo-monaco-l` (Lo Monaco L.) senza dati.
+- 2022/23: aggiunti con anagrafica da diretta.it: Sansone N., Cambiaso A., Soriano R., Kasius D. (nome di battesimo "Denso" come da diretta.it), Barrow M., Vignato E., Medel G., Amey W., Angeli M., Bardi F., Mbaye I., Motolese M., Raimondo A., Raffaelli F., Kyriakopoulos G. Allenatori: Mihajlovic S. (G1–G5 e Coppa 1/32), Vigiani L. (6ª giornata, interim), Motta T. (dalla 7ª). Nazionalità di alcuni giovani (Amey, Angeli, Bardi) dedotta dal paese del profilo/nazionali giovanili italiane.
+- 2022/23, discrepanze di data con bolognafc.it (si usa diretta.it): Bologna-Lecce 23/10 (bolognafc 24/10), Verona-Bologna 21/04 (bolognafc 22/04).
