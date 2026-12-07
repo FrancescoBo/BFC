@@ -171,7 +171,7 @@ const fd = iso => { const [y,m,d]=iso.split('-'); return `${d}/${m}/${y}`; };
 const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pname = p => p.n ? `${p.n} ${p.s}` : p.s;
 const pnameHTML = p => p.n ? `${esc(p.n)} <b>${esc(p.s)}</b>` : `<b>${esc(p.s)}</b>`;
-const FLAG={'Italia':'it','Svizzera':'ch','Polonia':'pl','Spagna':'es','Norvegia':'no','Marocco':'ma','Croazia':'hr','Svezia':'se','Inghilterra':'gb-eng','Argentina':'ar','Olanda':'nl','Austria':'at','Scozia':'gb-sct','Danimarca':'dk','Repubblica Ceca':'cz','Colombia':'co','Portogallo':'pt','Grecia':'gr','Ghana':'gh','Serbia':'rs','Finlandia':'fi','Montenegro':'me','Niger':'ne','Belgio':'be','Ucraina':'ua','Venezuela':'ve','Francia':'fr','Uruguay':'uy','Gambia':'gm','Cile':'cl','Senegal':'sn','Giappone':'jp','Nigeria':'ng','Paraguay':'py','Albania':'al','Islanda':'is','Brasile':'br','Suriname':'sr','Canada':'ca','Bulgaria':'bg'};
+const FLAG={'Italia':'it','Svizzera':'ch','Polonia':'pl','Spagna':'es','Norvegia':'no','Marocco':'ma','Croazia':'hr','Svezia':'se','Inghilterra':'gb-eng','Argentina':'ar','Olanda':'nl','Austria':'at','Scozia':'gb-sct','Danimarca':'dk','Repubblica Ceca':'cz','Colombia':'co','Portogallo':'pt','Grecia':'gr','Ghana':'gh','Serbia':'rs','Finlandia':'fi','Montenegro':'me','Niger':'ne','Belgio':'be','Ucraina':'ua','Venezuela':'ve','Francia':'fr','Uruguay':'uy','Gambia':'gm','Cile':'cl','Senegal':'sn','Giappone':'jp','Nigeria':'ng','Paraguay':'py','Albania':'al','Islanda':'is','Brasile':'br','Suriname':'sr','Canada':'ca','Bulgaria':'bg','Romania':'ro','Ungheria':'hu','Repubblica Dominicana':'do','Costa Rica':'cr','Mali':'ml','Algeria':'dz','Guinea':'gn','Tunisia':'tn','Liechtenstein':'li'};
 const flagHTML = n => FLAG[n]?`<img class="flag" src="assets/flags/${FLAG[n]}.svg" alt="${esc(n)}" title="${esc(n)}" width="18" height="14"> `:'<span style="display:inline-block;width:18px;margin-right:4px"></span>';
 const natHTML = n => n ? (FLAG[n]?`<img class="flag" src="assets/flags/${FLAG[n]}.svg" alt="" width="18" height="14"> `:'')+esc(n) : '';
 const ROLES={P:'Portiere',D:'Difensore',C:'Centrocampista',A:'Attaccante'};
@@ -486,12 +486,11 @@ function viewPlayer(v){
   const sel=h('select',{onchange:e=>{S.player=e.target.value;render();}},ids.map(id=>{const o=h('option',{value:id},`${pname(byId[id])} (${(stAll[id]||Z).pres} pres.)`);if(id===S.player)o.selected=true;return o;}));
   const p=byId[S.player], s=stAll[S.player]||Z;
   v.append(h('div',{class:'row'},sel));
-  const yrs=p.b?Math.floor((Date.now()-new Date(p.b))/31557600000):null;
   const all=D.matches.filter(m=>m.mins&&m.mins[p.id]>0).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
-  const mdesc=m=>m?`${fd(m.date)} · ${esc(m.home.trim())}-${esc(m.away.trim())} (${esc(cs(m.comp))})`:'—';
+  const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})`; };
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:20px',html:pnameHTML(p)}),
-    h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(p.nat),p.b?`nato il ${fd(p.b)} (${yrs} anni)`:null,ROLES[p.role]||p.role].filter(Boolean).join(' · ')}),
-    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0])}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1])}</b>`})));
+    h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(p.nat),p.b?`nato il ${fd(p.b)}`:null,ROLES[p.role]||p.role].filter(Boolean).join(' · ')}),
+    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0],p.b)}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1],p.b)}</b>`})));
   const k=(l,val,sub)=>h('div',{class:'card kpi'},h('div',{class:'l',html:(l==='Gol'?ballI:l==='Assist'?astI:'')+esc(l)}),h('div',{class:'v'},val),h('div',{class:'s'},sub||' '));
   v.append(h('div',{class:'grid g6'},k('Presenze',s.pres,s.lu?`${s.st} tit. · ${s.sb} sub.`:`su ${ms.length} partite`),k('Minuti',fmt(s.min),s.pres?Math.round(s.min/s.pres)+' a presenza':' '),k('Complete',s.full,'≥ 90′'),k('Gol',dv(s.G)),k('Assist',dv(s.A)),k('Cartellini',COV>0?`${s.Y} + ${s.R}`:'—','gialli + rossi')));
   const combos=[]; for(const m of ms){ if(!(m.mins[p.id]>0))continue; const key=m.season+'|'+m.comp; let c=combos.find(c=>c.key===key); if(!c)combos.push(c={key,season:m.season,comp:m.comp,pres:0,min:0,G:0,A:0,Y:0,R:0}); c.pres++;c.min+=m.mins[p.id]; for(const e of evsOf(m)) if(e.p===p.id&&c[e.t]!==undefined)c[e.t]++; }
@@ -567,12 +566,11 @@ function viewCoach(v){
   if(!ids.includes(S.coach)) S.coach=ids[0];
   const c=cs_.find(c=>c.id===S.coach), mine=byC[c.id]||[];
   v.append(h('div',{class:'row'},h('select',{onchange:e=>{S.coach=e.target.value;render();}},ids.map(id=>{const cc_=cs_.find(x=>x.id===id),o=h('option',{value:id},`${cc_.n} ${cc_.s} (${(byC[id]||[]).length} panchine)`);if(id===S.coach)o.selected=true;return o;}))));
-  const yrs=c.b?Math.floor((Date.now()-new Date(c.b))/31557600000):null;
   const all=D.matches.filter(m=>m.coach===c.id).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
-  const mdesc=m=>m?`${fd(m.date)} · ${esc(m.home.trim())}-${esc(m.away.trim())} (${esc(cs(m.comp))})`:'—';
+  const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})`; };
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:20px',html:pnameHTML(c)}),
-    h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(c.nat),c.b?`nato il ${fd(c.b)} (${yrs} anni)`:null,'Allenatore'].filter(Boolean).join(' · ')}),
-    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0])}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1])}</b>`})));
+    h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(c.nat),c.b?`nato il ${fd(c.b)}`:null,'Allenatore'].filter(Boolean).join(' · ')}),
+    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0],c.b)}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1],c.b)}</b>`})));
   const pc0=(a,b)=>b?Math.round(a/b*100)+'%':' ';
   const rec=l=>{const r={pres:0,V:0,N:0,P:0,GF:0,GA:0}; for(const m of l){ r.pres++; if(m.res)r[m.res]++; if(m.gf!=null){r.GF+=m.gf;r.GA+=m.ga;} } return r; };
   const t=rec(mine), pts=t.V*3+t.N, pp=t.pres?pts/t.pres:0;
