@@ -453,11 +453,12 @@ function viewCoaches(v){
 }
 
 function viewPlayer(v){
-  const ms=matches(), stAll=pstats(ms); const ids=Object.keys(stAll).sort((a,b)=>stAll[b].min-stAll[a].min);
-  if(!ids.length){v.append(h('div',{class:'empty'},'Nessun giocatore nel filtro'));return;}
+  const ms=matches(), stAll=pstats(ms); const Z={pres:0,min:0,full:0,st:0,sb:0,lu:0,G:0,A:0,Y:0,R:0};
+  const ids=Object.keys(pstats(D.matches)).sort((a,b)=>((stAll[b]||Z).min-(stAll[a]||Z).min)||(byId[a].s+byId[a].n).localeCompare(byId[b].s+byId[b].n));
+  if(!ids.length){v.append(h('div',{class:'empty'},'Nessun giocatore'));return;}
   if(!ids.includes(S.player)) S.player=ids[0];
-  const sel=h('select',{onchange:e=>{S.player=e.target.value;render();}},ids.map(id=>{const o=h('option',{value:id},`${pname(byId[id])} (${stAll[id].pres} pres.)`);if(id===S.player)o.selected=true;return o;}));
-  const p=byId[S.player], s=stAll[S.player];
+  const sel=h('select',{onchange:e=>{S.player=e.target.value;render();}},ids.map(id=>{const o=h('option',{value:id},`${pname(byId[id])} (${(stAll[id]||Z).pres} pres.)`);if(id===S.player)o.selected=true;return o;}));
+  const p=byId[S.player], s=stAll[S.player]||Z;
   v.append(h('div',{class:'row'},sel));
   const yrs=p.b?Math.floor((Date.now()-new Date(p.b))/31557600000):null;
   const all=D.matches.filter(m=>m.mins&&m.mins[p.id]>0).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
@@ -466,7 +467,7 @@ function viewPlayer(v){
     h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(p.nat),p.b?`nato il ${fd(p.b)} (${yrs} anni)`:null,ROLES[p.role]||p.role].filter(Boolean).join(' · ')}),
     h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0])}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1])}</b>`})));
   const k=(l,val,sub)=>h('div',{class:'card kpi'},h('div',{class:'l'},l),h('div',{class:'v'},val),h('div',{class:'s'},sub||' '));
-  v.append(h('div',{class:'grid g6'},k('Presenze',s.pres,s.lu?`${s.st} tit. · ${s.sb} sub.`:`su ${ms.length} partite`),k('Minuti',fmt(s.min),Math.round(s.min/s.pres)+' a presenza'),k('Complete',s.full,'≥ 90′'),k('Gol',dv(s.G)),k('Assist',dv(s.A)),k('Cartellini',COV>0?`${s.Y} + ${s.R}`:'—','gialli + rossi')));
+  v.append(h('div',{class:'grid g6'},k('Presenze',s.pres,s.lu?`${s.st} tit. · ${s.sb} sub.`:`su ${ms.length} partite`),k('Minuti',fmt(s.min),s.pres?Math.round(s.min/s.pres)+' a presenza':' '),k('Complete',s.full,'≥ 90′'),k('Gol',dv(s.G)),k('Assist',dv(s.A)),k('Cartellini',COV>0?`${s.Y} + ${s.R}`:'—','gialli + rossi')));
   const combos=[]; for(const m of ms){ if(!(m.mins[p.id]>0))continue; const key=m.season+'|'+m.comp; let c=combos.find(c=>c.key===key); if(!c)combos.push(c={key,season:m.season,comp:m.comp,pres:0,min:0,G:0,A:0,Y:0,R:0}); c.pres++;c.min+=m.mins[p.id]; for(const e of evsOf(m)) if(e.p===p.id&&c[e.t]!==undefined)c[e.t]++; }
   const order=c=>SEASONS.indexOf(c.season)*10+COMPS.indexOf(c.comp); combos.sort((a,b)=>order(a)-order(b));
   let rowsC=combos; if(S.compact){ rowsC=[]; for(const c of combos){ let r=rowsC.find(x=>x.season===c.season); if(!r)rowsC.push(r={season:c.season,comp:null,pres:0,min:0,G:0,A:0,Y:0,R:0}); for(const k of ['pres','min','G','A','Y','R'])r[k]+=c[k]; } }
@@ -521,21 +522,22 @@ function matchDetail(m){
 function viewCoach(v){
   const ms=matches(), cs_=D.coaches||[];
   const byC={}; for(const m of ms){ if(m.coach) (byC[m.coach]=byC[m.coach]||[]).push(m); }
-  const ids=cs_.map(c=>c.id).filter(id=>byC[id]);
-  if(!ids.length){v.append(h('div',{class:'empty'},'Nessun allenatore nel filtro'));return;}
+  const anyC=new Set(D.matches.filter(m=>m.coach).map(m=>m.coach)); const ids=cs_.map(c=>c.id).filter(id=>anyC.has(id)).sort((a,b)=>((byC[b]||[]).length-(byC[a]||[]).length));
+  if(!ids.length){v.append(h('div',{class:'empty'},'Nessun allenatore'));return;}
   if(!ids.includes(S.coach)) S.coach=ids[0];
-  const c=cs_.find(c=>c.id===S.coach), mine=byC[c.id];
-  v.append(h('div',{class:'row'},h('select',{onchange:e=>{S.coach=e.target.value;render();}},ids.map(id=>{const cc_=cs_.find(x=>x.id===id),o=h('option',{value:id},`${cc_.n} ${cc_.s} (${byC[id].length} panchine)`);if(id===S.coach)o.selected=true;return o;}))));
+  const c=cs_.find(c=>c.id===S.coach), mine=byC[c.id]||[];
+  v.append(h('div',{class:'row'},h('select',{onchange:e=>{S.coach=e.target.value;render();}},ids.map(id=>{const cc_=cs_.find(x=>x.id===id),o=h('option',{value:id},`${cc_.n} ${cc_.s} (${(byC[id]||[]).length} panchine)`);if(id===S.coach)o.selected=true;return o;}))));
   const yrs=c.b?Math.floor((Date.now()-new Date(c.b))/31557600000):null;
   const all=D.matches.filter(m=>m.coach===c.id).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
   const mdesc=m=>m?`${fd(m.date)} · ${esc(m.home.trim())}-${esc(m.away.trim())} (${esc(cs(m.comp))})`:'—';
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:20px',html:pnameHTML(c)}),
     h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(c.nat),c.b?`nato il ${fd(c.b)} (${yrs} anni)`:null,'Allenatore'].filter(Boolean).join(' · ')}),
     h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0])}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1])}</b>`})));
+  const pc0=(a,b)=>b?Math.round(a/b*100)+'%':' ';
   const rec=l=>{const r={pres:0,V:0,N:0,P:0,GF:0,GA:0}; for(const m of l){ r.pres++; if(m.res)r[m.res]++; if(m.gf!=null){r.GF+=m.gf;r.GA+=m.ga;} } return r; };
   const t=rec(mine), pts=t.V*3+t.N, pp=t.pres?pts/t.pres:0;
   const k=(l,val,sub)=>h('div',{class:'card kpi'},h('div',{class:'l'},l),h('div',{class:'v'},val),h('div',{class:'s'},sub||' '));
-  v.append(h('div',{class:'grid g6'},k('Panchine',t.pres),k('Vittorie',t.V,Math.round(t.V/t.pres*100)+'%'),k('Pareggi',t.N,Math.round(t.N/t.pres*100)+'%'),k('Sconfitte',t.P,Math.round(t.P/t.pres*100)+'%'),k('Punti',pts,f1(pp)+' a partita'),k('Gol',`${t.GF}–${t.GA}`,'fatti – subiti')));
+  v.append(h('div',{class:'grid g6'},k('Panchine',t.pres),k('Vittorie',t.V,pc0(t.V,t.pres)),k('Pareggi',t.N,pc0(t.N,t.pres)),k('Sconfitte',t.P,pc0(t.P,t.pres)),k('Punti',pts,f1(pp)+' a partita'),k('Gol',`${t.GF}–${t.GA}`,'fatti – subiti')));
   v.append(h('div',{style:'margin-top:16px'}));
   const combos=[]; for(const m of mine){ const key=m.season+'|'+m.comp; let x=combos.find(x=>x.key===key); if(!x)combos.push(x={key,season:m.season,comp:m.comp,l:[]}); x.l.push(m); }
   const order=x=>SEASONS.indexOf(x.season)*10+COMPS.indexOf(x.comp); combos.sort((a,b)=>order(a)-order(b));
