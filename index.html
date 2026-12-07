@@ -672,12 +672,12 @@ function viewEvents(v){
   ms.forEach(m=>(m.events||[]).filter(e=>e.type==='goal'&&((e.team==='BOL')!==(e.kind==='own_goal'))).forEach(e=>{const b=bins.find(b=>e.min>=b.a&&e.min<=b.b);if(b)b.v++;}));
   const cards=st.filter(s=>s.Y||s.R).sort((a,b)=>(b.R-a.R)||(b.Y-a.Y)).slice(0,12);
   v.append(h('div',{class:'grid g2'},
-    h('div',{class:'card'},h('h2',{},'Marcatori'),h('p',{class:'note'},'Primi 10 nel filtro (rigori inclusi, autogol esclusi)'),h('div',{id:'e1'})),
-    h('div',{class:'card'},h('h2',{},'Assist'),h('p',{class:'note'},'Primi 10 nel filtro'),h('div',{id:'e2'})),
+    h('div',{class:'card'},h('h2',{},'Classifica marcatori – top 10'),h('p',{class:'note'},'Primi 10 nel filtro (rigori inclusi, autogol esclusi)'),h('div',{id:'e1'})),
+    h('div',{class:'card'},h('h2',{},'Classifica assist – top 10'),h('p',{class:'note'},'Primi 10 nel filtro'),h('div',{id:'e2'})),
     h('div',{class:'card'},h('h2',{},'Quando segna il Bologna'),h('p',{class:'note'},'Gol per fascia di minuto (compresi i gol su autogol avversari)'),h('div',{id:'e3'})),
-    h('div',{class:'card'},h('h2',{},'Cartellini'),h('p',{class:'note'},'Chi ne ha di più nel filtro'),h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'Giocatore'),h('th',{},'Gialli'),h('th',{},'Rossi'),h('th',{},'Minuti per giallo'))),h('tbody',{},cards.map(s=>h('tr',{},h('td',{class:'tl'},pname(byId[s.id])),h('td',{html:`<i class="cd y"></i>${s.Y}`}),h('td',{html:`<i class="cd r"></i>${s.R}`}),h('td',{},s.Y?Math.round(s.min/s.Y):'—')))))))));
-  chartHBars($('#e1',v),topG,{tipf:it=>({title:pname(byId[it.s.id]),rows:[{v:it.s.G,l:'gol'},{v:it.s.pres,l:'presenze'},{v:Math.round(it.s.min/Math.max(it.s.G,1)),l:'minuti per gol'}]})});
-  chartHBars($('#e2',v),topA,{color:'var(--s3)',tipf:it=>({title:pname(byId[it.s.id]),rows:[{v:it.s.A,l:'assist'}]})});
+    h('div',{class:'card'},h('h2',{},'Cartellini'),h('p',{class:'note'},'Chi ne ha di più nel filtro'),h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'Giocatore'),h('th',{},'Gialli'),h('th',{},'Rossi'),h('th',{},'Minuti per giallo'))),h('tbody',{},cards.map(s=>h('tr',{},h('td',{class:'tl',html:flagHTML(byId[s.id].nat)+pnameHTML(byId[s.id])}),h('td',{html:`<i class="cd y"></i>${s.Y}`}),h('td',{html:`<i class="cd r"></i>${s.R}`}),h('td',{},s.Y?Math.round(s.min/s.Y):'—')))))))));
+  chartHBars($('#e1',v),topG,{rich:true,lw:196,tipf:it=>({title:pname(byId[it.s.id]),rows:[{v:it.s.G,l:'gol'},{v:it.s.pres,l:'presenze'},{v:Math.round(it.s.min/Math.max(it.s.G,1)),l:'minuti per gol'}]})});
+  chartHBars($('#e2',v),topA,{rich:true,lw:196,color:'var(--s3)',tipf:it=>({title:pname(byId[it.s.id]),rows:[{v:it.s.A,l:'assist'}]})});
   chartHBars($('#e3',v),bins.map(b=>({l:b.l,v:b.v})),{tipf:it=>({title:it.l,rows:[{v:it.v,l:'gol'}]})});
 }
 
