@@ -270,11 +270,15 @@ let rt; addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(render,150
 function legend(comps){ return h('div',{class:'legend'},comps.map(c=>h('span',{html:`<i style="background:${cc(c)}"></i>${esc(cs(c))}`}))); }
 
 function chartCompBars(box){
-  const seasons = S.season==='all'?SEASONS:[S.season]; const comps=COMPS.filter(c=>S.comps.has(c));
+  const all = S.season==='all'; const seasons = all?SEASONS.slice().sort().reverse():[S.season]; const comps=COMPS.filter(c=>S.comps.has(c));
   const rows=seasons.map(s=>{const o={};comps.forEach(c=>o[c]=0);matches().filter(m=>m.season===s).forEach(m=>o[m.comp]++);return{s,o,tot:Object.values(o).reduce((a,b)=>a+b,0)};});
-  const W=box.clientWidth||520, lw=58, rh=38, H=rows.length*rh+8, mx=Math.max(1,...rows.map(r=>r.tot)), sc=(W-lw-36)/mx;
+  /* blocchi di 5 stagioni, dalla più recente */
+  const GH=24; rows.forEach((r,i)=>{ r.blk=all?Math.floor(i/5):0; r.first=all&&i%5===0; });
+  const W=box.clientWidth||520, lw=58, rh=38, nb=all?Math.ceil(rows.length/5):0, H=rows.length*rh+nb*GH+8, mx=Math.max(1,...rows.map(r=>r.tot)), sc=(W-lw-36)/mx;
   let g='';
-  rows.forEach((r,i)=>{ let x=lw; const y=i*rh+6;
+  rows.forEach((r,i)=>{ const y=i*rh+(all?(r.blk+1)*GH:0)+6; let x=lw;
+    if(r.first){ const blk=rows.slice(r.blk*5,r.blk*5+5); const a=blk[blk.length-1].s, b=blk[0].s;
+      g+=`<text x="0" y="${y-10}" class="t" style="font-weight:700;opacity:.7">${a===b?a:a+' – '+b}</text><line x1="0" x2="${W}" y1="${y-6}" y2="${y-6}" stroke="currentColor" opacity=".15"/>`; }
     g+=`<text x="0" y="${y+17}" class="t lnk" data-s="${r.s}" style="cursor:pointer;font-weight:600">${r.s}</text>`;
     for(const c of comps){ const n=r.o[c]; if(!n) continue; const w=n*sc;
       g+=`<rect data-h="${i}|${c}" data-s="${r.s}" data-c="${esc(c)}" style="cursor:pointer;fill:${cc(c)}" x="${x}" y="${y}" width="${Math.max(0,w-2)}" height="24" rx="3"/>`;
@@ -381,7 +385,7 @@ function viewOverview(v){
     k('Partite',ms.length,''),
     k('V · N · P',`${cnt.V}·${cnt.N}·${cnt.P}`,'supplementari e rigori = pareggio'),
     k('Gol fatti – subiti',`${gf} – ${ga}`,skipped?`${skipped} partite senza punteggio completo escluse`:'90′ e supplementari, rigori esclusi'),
-    k('Porte inviolate',cs0,'su '+reg.length+' partite'),
+    k('Clean sheet',cs0,'su '+reg.length+' partite'),
     k('Giocatori utilizzati',Object.keys(st).length,''),
     k('Età media',f1(age),'anni, pesata sui minuti')));
   const c1=h('div',{class:'card'},h('h2',{},'Partite per competizione'),h('p',{class:'note'},'Una barra per stagione, segmenti = competizioni · clic sulla stagione o su un segmento per vedere le partite'),h('div',{id:'ch1'}));
@@ -389,11 +393,11 @@ function viewOverview(v){
   const c2=h('div',{class:'card'},h('h2',{},A.view==='season'?'Età media della squadra, per stagione':'Età media della squadra, partita per partita'),
     h('p',{class:'note'},A.view==='season'?'Una scatola per stagione: trattino = media, scatola = dal 25° al 75° percentile, baffi = minimo e massimo delle età medie delle singole partite (pesate sui minuti giocati)':'Pesata sui minuti giocati'),
     ageControls(),h('div',{id:'ch2'}));
-  const c3=h('div',{class:'card'},h('h2',{},'Più minuti giocati'),h('p',{class:'note'},'Primi 10 nel filtro attuale'),h('div',{id:'ch3'}));
+  const c3=h('div',{class:'card'},h('h2',{},'Presenze per minuti – top 10'),h('p',{class:'note'},'Primi 10 per minuti giocati nel filtro attuale'),h('div',{id:'ch3'}));
   const rows=COMPS.filter(c=>S.comps.has(c)).map(c=>{const l=ms.filter(m=>m.comp===c);if(!l.length)return null;const r=l.filter(m=>m.gf!=null);const n={V:0,N:0,P:0};l.forEach(m=>{if(m.res)n[m.res]++;});return h('tr',{class:'clk',title:'Vedi le partite',onclick:()=>goMatches(null,c)},h('td',{html:`<i class="cd" style="background:${cc(c)};height:10px"></i>${esc(c)}`}),h('td',{},l.length),h('td',{},n.V),h('td',{},n.N),h('td',{},n.P),h('td',{},r.reduce((a,m)=>a+m.gf,0)+'–'+r.reduce((a,m)=>a+m.ga,0)),h('td',{},Object.keys(pstats(l)).length));}).filter(Boolean);
   const c4=h('div',{class:'card'},h('h2',{},'Per competizione'),h('p',{class:'note'},'Bilancio e giocatori utilizzati · clic su una riga per vedere le partite'),h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'Competizione'),h('th',{},'Part.'),h('th',{},'V'),h('th',{},'N'),h('th',{},'P'),h('th',{},'Gol'),h('th',{},'Giocatori'))),h('tbody',{},rows))));
-  const c5=h('div',{class:'card'},h('h2',{},'Più partite giocate'),h('p',{class:'note'},'Primi 10 nel filtro attuale · clic per la scheda Giocatori ordinata per presenze'),h('div',{id:'ch5'}));
-  const c6=h('div',{class:'card'},h('h2',{},'Più gol'),h('p',{class:'note'},'Primi 10 nel filtro attuale (rigori inclusi, autogol esclusi) · clic per la scheda Giocatori ordinata per gol'+(COV<ms.length?` · eventi raccolti per ${COV} partite su ${ms.length}`:'')),h('div',{id:'ch6'}));
+  const c5=h('div',{class:'card'},h('h2',{},'Classifica presenze – top 10'),h('p',{class:'note'},'Primi 10 nel filtro attuale · clic per la scheda Giocatori ordinata per presenze'),h('div',{id:'ch5'}));
+  const c6=h('div',{class:'card'},h('h2',{},'Classifica marcatori – top 10'),h('p',{class:'note'},'Primi 10 nel filtro attuale (rigori inclusi, autogol esclusi) · clic per la scheda Giocatori ordinata per gol'+(COV<ms.length?` · eventi raccolti per ${COV} partite su ${ms.length}`:'')),h('div',{id:'ch6'}));
   const toPlayers=(k)=>{ S.sort={k,d:-1}; S.q=''; S.tab='players'; location.hash='players'; render(); scrollTo(0,0); };
   for(const [c,k] of [[c5,'pres'],[c6,'G']]){ c.style.cursor='pointer'; c.title='Apri la scheda Giocatori'; c.addEventListener('click',()=>toPlayers(k)); }
   v.append(h('div',{class:'grid g2',style:'margin-top:16px'},c1,c4,c5,c6,c2,c3));
