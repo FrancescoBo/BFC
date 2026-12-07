@@ -194,10 +194,11 @@ const scoreText = m => { const sc=m.score||{}, f=a=>a?`${a[0]}-${a[1]}`:null; le
 const S = {season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1).split('/')[0], player:(location.hash.split('/')[0]==='#player'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, sort:{k:'min',d:-1}, open:null, q:'', compact:false, coach:(location.hash.split('/')[0]==='#coach'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, qc:'', sortC:{k:'pres',d:-1}, age:{view:'match',mode:'filter',years:3,from:'',to:''}};
 const TABS = [['overview','Panoramica'],['players','Giocatori'],['coaches','Allenatori'],['player','Scheda giocatore'],['coach','Scheda allenatore'],['matches','Partite'],['heat','Minuti per partita'],['events','Gol e cartellini'],['data','Dati e convenzioni']];
 if(!TABS.some(t=>t[0]===S.tab)) S.tab='overview';
-const matches = () => D.matches.filter(m => (S.season==='all'||m.season===S.season) && S.comps.has(m.comp));
+const matches = () => D.matches.filter(m => (S.season==='all'?(!S.range||(m.season>=S.range[0]&&m.season<=S.range[1])):m.season===S.season) && S.comps.has(m.comp));
 /* porta alla scheda Partite impostando i filtri (stagione e/o competizione; null = lascia com'è) */
-function goMatches(season,comp){
-  if(season) S.season=season;
+function goMatches(season,comp,range){
+  S.range=range||null;
+  if(season) S.season=season; else if(range) S.season='all';
   if(comp) S.comps=new Set([comp]);
   S.tab='matches'; S.open=null; location.hash='matches'; render(); scrollTo(0,0);
 }
@@ -252,7 +253,8 @@ function bannerText(list){
 }
 function buildFilters(){
   const fs=$('#f-season'); fs.replaceChildren(h('span',{class:'flabel'},'Stagione'));
-  for(const s of ['all',...SEASONS]) fs.append(h('button',{class:'chip',type:'button','aria-pressed':S.season===s,onclick:()=>{S.season=s;render();}},s==='all'?'Tutte':s));
+  if(S.range&&S.season==='all') fs.append(h('button',{class:'chip',type:'button','aria-pressed':true,title:'Clic per tornare a tutte le stagioni',onclick:()=>{S.range=null;render();}},blockLabel([S.range[1],S.range[0]])+' ×'));
+  for(const s of ['all',...SEASONS]) fs.append(h('button',{class:'chip',type:'button','aria-pressed':S.season===s&&!S.range,onclick:()=>{S.season=s;S.range=null;render();}},s==='all'?'Tutte':s));
   const fc=$('#f-comp'); fc.replaceChildren(h('span',{class:'flabel'},'Competizione'));
   fc.append(h('button',{class:'chip',type:'button','aria-pressed':S.comps.size===COMPS.length,onclick:()=>{S.comps=new Set(COMPS);render();}},'Tutte'));
   for(const c of COMPS) fc.append(h('button',{class:'chip comp',type:'button','aria-pressed':S.comps.has(c),onclick:()=>{ if(S.comps.has(c)){ if(S.comps.size>1) S.comps.delete(c);} else S.comps.add(c); render();}},h('span',{class:'dot',style:`background:${cc(c)}`}),cs(c)));
@@ -270,25 +272,26 @@ let rt; addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(render,150
 /* ---------- grafici ---------- */
 function legend(comps){ return h('div',{class:'legend'},comps.map(c=>h('span',{html:`<i style="background:${cc(c)}"></i>${esc(cs(c))}`}))); }
 
+function blockLabel(ss){ const a=ss[ss.length-1], b=ss[0]; /* ss in ordine decrescente */ return a===b?a:a.slice(0,4)+'-'+b.slice(5,7); }
 function chartCompBars(box){
-  const all = S.season==='all'; const seasons = all?SEASONS.slice().sort().reverse():[S.season]; const comps=COMPS.filter(c=>S.comps.has(c));
-  const rows=seasons.map(s=>{const o={};comps.forEach(c=>o[c]=0);matches().filter(m=>m.season===s).forEach(m=>o[m.comp]++);return{s,o,tot:Object.values(o).reduce((a,b)=>a+b,0)};});
-  /* blocchi di 5 stagioni, dalla più recente */
-  const GH=24; rows.forEach((r,i)=>{ r.blk=all?Math.floor(i/5):0; r.first=all&&i%5===0; });
-  const W=box.clientWidth||520, lw=58, rh=38, nb=all?Math.ceil(rows.length/5):0, H=rows.length*rh+nb*GH+8, mx=Math.max(1,...rows.map(r=>r.tot)), sc=(W-lw-36)/mx;
+  const all = S.season==='all'; const comps=COMPS.filter(c=>S.comps.has(c));
+  /* con "Tutte" le stagioni sono sommate in blocchi di 5 (dalla più recente); con una stagione sola, una barra */
+  const desc=SEASONS.slice().sort().reverse(); const groups=[];
+  if(all) for(let i=0;i<desc.length;i+=5) groups.push(desc.slice(i,i+5)); else groups.push([S.season]);
+  const ms0=matches();
+  const rows=groups.map(g=>{const o={};comps.forEach(c=>o[c]=0);ms0.filter(m=>g.includes(m.season)).forEach(m=>o[m.comp]++);return{s:blockLabel(g),g,lo:g[g.length-1],hi:g[0],o,tot:Object.values(o).reduce((a,b)=>a+b,0)};});
+  const W=box.clientWidth||520, lw=64, rh=38, H=rows.length*rh+8, mx=Math.max(1,...rows.map(r=>r.tot)), sc=(W-lw-40)/mx;
   let g='';
-  rows.forEach((r,i)=>{ const y=i*rh+(all?(r.blk+1)*GH:0)+6; let x=lw;
-    if(r.first){ const blk=rows.slice(r.blk*5,r.blk*5+5); const a=blk[blk.length-1].s, b=blk[0].s;
-      g+=`<text x="0" y="${y-10}" class="t" style="font-weight:700;opacity:.7">${a===b?a:a+' – '+b}</text><line x1="0" x2="${W}" y1="${y-6}" y2="${y-6}" stroke="currentColor" opacity=".15"/>`; }
-    g+=`<text x="0" y="${y+17}" class="t lnk" data-s="${r.s}" style="cursor:pointer;font-weight:600">${r.s}</text>`;
+  rows.forEach((r,i)=>{ let x=lw; const y=i*rh+6;
+    g+=`<text x="0" y="${y+17}" class="t lnk" data-b="${i}" style="cursor:pointer;font-weight:600">${r.s}</text>`;
     for(const c of comps){ const n=r.o[c]; if(!n) continue; const w=n*sc;
-      g+=`<rect data-h="${i}|${c}" data-s="${r.s}" data-c="${esc(c)}" style="cursor:pointer;fill:${cc(c)}" x="${x}" y="${y}" width="${Math.max(0,w-2)}" height="24" rx="3"/>`;
+      g+=`<rect data-h="${i}|${c}" data-b="${i}" data-c="${esc(c)}" style="cursor:pointer;fill:${cc(c)}" x="${x}" y="${y}" width="${Math.max(0,w-2)}" height="24" rx="3"/>`;
       if(w>22) g+=`<text x="${x+(w-2)/2}" y="${y+16}" text-anchor="middle" style="pointer-events:none;fill:#fff;font-weight:600;font-size:11px;paint-order:stroke;stroke:rgba(0,0,0,.35);stroke-width:2px">${n}</text>`;
       x+=w; }
     g+=`<text x="${x+4}" y="${y+16}" class="t" style="font-weight:600">${r.tot}</text>`; });
-  box.replaceChildren(legend(comps)); box.insertAdjacentHTML('beforeend',`<svg width="${W}" height="${H}" role="img" aria-label="Partite per competizione e stagione">${g}</svg>`);
+  box.replaceChildren(legend(comps)); box.insertAdjacentHTML('beforeend',`<svg width="${W}" height="${H}" role="img" aria-label="Partite per competizione e periodo">${g}</svg>`);
   bind(box,k=>{const[i,c]=k.split('|');return{title:`${rows[i].s} · ${c}`,rows:[{v:rows[i].o[c],l:'partite (clic per vederle)',c:cc(c)}]};});
-  box.addEventListener('click',e=>{ const t=e.target.closest('[data-s]'); if(!t) return; goMatches(t.dataset.s, t.dataset.c||null); });
+  box.addEventListener('click',e=>{ const t=e.target.closest('[data-b]'); if(!t) return; const r=rows[+t.dataset.b]; goMatches(all?null:r.lo, t.dataset.c||null, all?[r.lo,r.hi]:null); });
 }
 
 /* partite per il grafico dell'età: periodo scelto nel riquadro (la competizione segue sempre il filtro in alto) */
@@ -596,7 +599,7 @@ function viewCoach(v){
 function viewMatches(v){
   const ms=matches().slice().reverse();
   { const cv=S.comps.size===COMPS.length?'all':S.comps.size===1?[...S.comps][0]:'multi';
-    const ss=h('select',{onchange:e=>{S.season=e.target.value;S.open=null;render();}},['all',...SEASONS].map(x=>{const o=h('option',{value:x},x==='all'?'Tutte le stagioni':x);if(x===S.season)o.selected=true;return o;}));
+    const ss=h('select',{onchange:e=>{S.season=e.target.value;S.range=null;S.open=null;render();}},['all',...SEASONS].map(x=>{const o=h('option',{value:x},x==='all'?'Tutte le stagioni':x);if(x===S.season)o.selected=true;return o;}));
     const sc=h('select',{onchange:e=>{S.comps=e.target.value==='all'?new Set(COMPS):new Set([e.target.value]);S.open=null;render();}},[['all','Tutte le competizioni'],...(cv==='multi'?[['multi','Selezione multipla (filtri in alto)']]:[]),...COMPS.map(c=>[c,c])].map(([x,l])=>{const o=h('option',{value:x},l);if(x===cv)o.selected=true;if(x==='multi')o.disabled=true;return o;}));
     v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Filtra partite'),ss,sc,h('span',{class:'muted',style:'font-size:12px'},`${ms.length} partite · gli stessi filtri valgono per tutte le schede`))); }
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{},'Sequenza risultati'),h('p',{class:'note'},'Dalla più recente alla meno recente; V = vittoria, N = pareggio, P = sconfitta; * = deciso ai supplementari o ai rigori (nelle statistiche è un pareggio)'),
