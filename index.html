@@ -610,11 +610,11 @@ function viewMatches(v){
     rows.push(h('tr',{class:'clk','data-mid':m.id,onclick:()=>{S.open=open?null:m.id;render(true);}},
       h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl'},roundLabel(m)),
       h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city?m.city+(m.country?` (${m.country})`:''):'—'),h('td',{html:scoreHTML(m)}),
-      h('td',{html:pillHTML(m)}),h('td',{},m.age!=null?f1(m.age):'—')));
+      h('td',{html:pillHTML(m)})));
     if(open) rows.push(h('tr',{},h('td',{colspan:9,class:'tl'},matchDetail(m))));
   }
   v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere titolari, subentrati e allenatore (con minuti, gol (pallone), assist (A) e cartellini; clic sul nome per la scheda del giocatore) e la cronologia degli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati.'),
-    h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'),h('th',{},'Età media'))),h('tbody',{},rows)))));
+    h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},rows)))));
 }
 
 function viewHeat(v){
