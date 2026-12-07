@@ -25,11 +25,13 @@
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@font-face{font-family:'Roboto Condensed';font-weight:700;font-style:normal;font-display:swap;src:url(assets/fonts/roboto-condensed-latin-700-normal.woff2) format('woff2')}
 header{background:var(--brand-navy);color:#fff;position:relative}
 header::after{content:"";display:block;height:5px;background:linear-gradient(90deg,var(--brand-red) 0 50%,#2a5aa8 50% 100%)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0 14px}
-h1{margin:0;font-size:21px;letter-spacing:.2px}
+.hdl{display:flex;align-items:center;gap:14px}.crest{height:54px;width:auto;display:block}
+h1{margin:0;font-family:'Roboto Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:28px;letter-spacing:.5px;line-height:1.1}
 .sub{opacity:.75;font-size:13px;margin-top:2px}
 .btn-theme{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:6px;padding:5px 10px;cursor:pointer;font:inherit;font-size:12px}
 .filters{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
@@ -124,8 +126,8 @@ footer{color:var(--text2);font-size:12px;padding:24px 0 40px}
 </head>
 <body>
 <header><div class="wrap hd">
-  <div><h1>Bologna FC · Giocatori nella storia</h1>
-  <div class="sub" id="sub"></div></div>
+  <div class="hdl"><img class="crest" src="assets/stemma.png" alt="" onerror="this.remove()"><div><h1>Bologna FC 1909</h1>
+  <div class="sub" id="sub"></div></div></div>
   <button class="btn-theme" id="theme" type="button">Tema chiaro/scuro</button>
 </div></header>
 
