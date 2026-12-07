@@ -506,6 +506,7 @@ function viewPlayer(v){
   { let a=0; ms.forEach((m,i)=>{ if(i===n-1||ms[i+1].season!==m.season){ g+=`<text x="${L+(a+i+1)/2*bw}" y="${H-1}" text-anchor="middle" style="font-weight:700">${m.season}</text>`; a=i+1; } }); }
   box.innerHTML=`<svg width="${W}" height="${H}" role="img" aria-label="Minuti per partita">${g}</svg>`;
   const EVN={G:'gol',A:'assist',Y:'giallo',R:'rosso',OG:'autogol'};
+  box.style.cursor='pointer'; box.addEventListener('click',e=>{ const t=e.target.closest('[data-h]'); if(t) goToMatch(ms[+t.dataset.h].id); });
   bind(box,i=>{const m=ms[i],mn=m.mins[p.id]||0,rows=[{v:mn?mn+'′':'—',l:mn?'minuti':'non ha giocato',c:cc(m.comp)}];for(const e of evsOf(m).filter(e=>e.p===p.id))rows.push({v:e.m+'′',l:EVN[e.t]});return{title:`${fd(m.date)} · ${m.venue==='C'?'vs':'@'} ${m.opp}`,rows:[{v:roundLabel(m),l:cs(m.comp)},...rows]};});
 }
 
@@ -523,6 +524,7 @@ function evText(e){
   if(e.type==='card') return `${t} ${{yellow:'giallo',red:'rosso',second_yellow:'doppio giallo'}[e.card]} ${who}${tm}`;
   return `${t} ${e.type}`;
 }
+function goToMatch(id){ S.tab='matches'; S.open=id; location.hash='matches'; render(); const r=document.querySelector('[data-mid="'+CSS.escape(id)+'"]'); if(r) r.scrollIntoView({block:'start'}); else scrollTo(0,0); }
 function goToCoach(id){ S.coach=id; S.tab='coach'; location.hash='coach'; render(); }
 function goToPlayer(id){ S.player=id; S.tab='player'; location.hash='player'; render(); }
 function matchDetail(m){
@@ -576,7 +578,7 @@ function viewCoach(v){
       h('tr',{style:'font-weight:700'},h('td',{},'Totale'),h('td',{class:'tl'},''),h('td',{},t.pres),h('td',{},t.V),h('td',{},t.N),h('td',{},t.P),h('td',{},pct(t)),h('td',{},t.GF+'–'+t.GA)))))));
   const seasons=[...new Set(mine.map(m=>m.season))];
   const strip=h('div',{class:'card',style:'margin-top:16px'},h('h2',{},'Risultati partita per partita'),h('p',{class:'note'},'Una casella per partita, in ordine di data e divise per stagione; V = vittoria, N = pareggio, P = sconfitta; * = deciso ai supplementari o ai rigori (nelle statistiche è un pareggio). Passa sopra una casella per i dettagli.'),legend(COMPS.filter(c=>S.comps.has(c))),
-    ...seasons.map(se=>h('div',{style:'margin-top:10px'},h('div',{class:'flabel',style:'margin:0 0 4px'},se),h('div',{style:'display:flex;flex-wrap:wrap;gap:3px'},mine.filter(m=>m.season===se).map(m=>h('span',{class:'pill '+(m.so||m.res||'N'),title:`${m.home.trim()}-${m.away.trim()}\n${m.comp}\n${fd(m.date)}\n${scoreText(m)}`,style:'min-width:24px;padding:2px 4px;font-size:11px;box-shadow:inset 0 -3px 0 '+cc(m.comp)},m.dec?(m.so||'N')+'*':(m.res||'?')))))));
+    ...seasons.map(se=>h('div',{style:'margin-top:10px'},h('div',{class:'flabel',style:'margin:0 0 4px'},se),h('div',{style:'display:flex;flex-wrap:wrap;gap:3px'},mine.filter(m=>m.season===se).map(m=>h('span',{class:'pill '+(m.so||m.res||'N'),onclick:()=>goToMatch(m.id),title:`${m.home.trim()}-${m.away.trim()}\n${m.comp}\n${fd(m.date)}\n${scoreText(m)}`,style:'cursor:pointer;min-width:24px;padding:2px 4px;font-size:11px;box-shadow:inset 0 -3px 0 '+cc(m.comp)},m.dec?(m.so||'N')+'*':(m.res||'?')))))));
   v.append(h('div',{style:'margin-top:16px'}),strip);
   const nn=mine.filter(m=>m.coach_note).length;
   if(nn) v.append(h('p',{class:'note',style:'margin-top:8px'},`In ${nn} partite diretta.it segnala in panchina un altro allenatore (squalifica o altro): sono comunque attribuite a ${c.n} ${c.s}.`));
@@ -592,7 +594,7 @@ function viewMatches(v){
   const rows=[];
   for(const m of ms){
     const open=S.open===m.id;
-    rows.push(h('tr',{class:'clk',onclick:()=>{S.open=open?null:m.id;render(true);}},
+    rows.push(h('tr',{class:'clk','data-mid':m.id,onclick:()=>{S.open=open?null:m.id;render(true);}},
       h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl'},roundLabel(m)),
       h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city?m.city+(m.country?` (${m.country})`:''):'—'),h('td',{html:scoreHTML(m)}),
       h('td',{html:pillHTML(m)}),h('td',{},m.age!=null?f1(m.age):'—')));
