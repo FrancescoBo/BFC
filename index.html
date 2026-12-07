@@ -24,7 +24,7 @@
     --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#172a3c; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 "Roboto Condensed","Arial Narrow",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);font:16.3px/1.45 "Roboto Condensed","Arial Narrow",system-ui,sans-serif}
 @font-face{font-family:'Roboto Condensed';font-weight:400;font-style:normal;font-display:swap;src:url(assets/fonts/roboto-condensed-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Roboto Condensed';font-weight:700;font-style:normal;font-display:swap;src:url(assets/fonts/roboto-condensed-latin-700-normal.woff2) format('woff2')}
 header{background:var(--brand-navy);color:#fff;position:relative}
@@ -32,25 +32,25 @@ header::after{content:"";display:block;height:5px;background:linear-gradient(90d
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0 14px}
 .hdl{display:flex;align-items:center;gap:18px}.crest{height:51px;width:auto;display:block}
-h1{margin:0;font-family:'Roboto Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:24px;letter-spacing:.5px;line-height:1.1}
-.sub{opacity:.75;font-size:13px;margin-top:2px}
-.btn-theme{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:6px;padding:5px 10px;cursor:pointer;font:inherit;font-size:12px}
+h1{margin:0;font-family:'Roboto Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:25.3px;letter-spacing:.5px;line-height:1.1}
+.sub{opacity:.75;font-size:14.3px;margin-top:2px}
+.btn-theme{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:6px;padding:5px 10px;cursor:pointer;font:inherit;font-size:13.3px}
 .filters{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 .filters .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding-top:10px;padding-bottom:10px}
 .fgroup{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.flabel{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--text2);margin-right:2px}
-.chip{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:4px 11px;cursor:pointer;font:inherit;font-size:13px;display:inline-flex;align-items:center;gap:6px}
+.flabel{font-size:12.3px;text-transform:uppercase;letter-spacing:.06em;color:var(--text2);margin-right:2px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:4px 11px;cursor:pointer;font:inherit;font-size:14.3px;display:inline-flex;align-items:center;gap:6px}
 .chip:hover{background:var(--hover)}
 .chip[aria-pressed="true"]{background:var(--chip-on);color:var(--chip-on-text);border-color:var(--chip-on)}
 .chip.comp[aria-pressed="true"]{background:var(--chip-comp-on);border-color:var(--chip-comp-on)}
 .chip .dot{width:9px;height:9px;border-radius:2px;display:inline-block}
 .chip[aria-pressed="false"].comp .dot{opacity:.35}
-.count{margin-left:auto;font-size:12px;color:var(--text2)}
+.count{margin-left:auto;font-size:13.3px;color:var(--text2)}
 nav.tabs{display:flex;gap:2px;overflow-x:auto;border-bottom:1px solid var(--line);margin:18px 0 16px}
 nav.tabs button{border:0;background:none;padding:9px 14px;font:inherit;color:var(--text2);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
 nav.tabs button:hover{color:var(--text)}
 nav.tabs button[aria-selected="true"]{color:var(--text);border-bottom-color:var(--brand-red);font-weight:600}
-.banner{background:#fff6d6;border:1px solid #ecd37b;color:#5a4500;border-radius:8px;padding:9px 13px;margin-bottom:16px;font-size:13px}
+.banner{background:#fff6d6;border:1px solid #ecd37b;color:#5a4500;border-radius:8px;padding:9px 13px;margin-bottom:16px;font-size:14.3px}
 @media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .banner{background:#3a3112;border-color:#6b5a1e;color:#f0dc9a}}
 :root[data-theme="dark"] .banner{background:#3a3112;border-color:#6b5a1e;color:#f0dc9a}
 .grid{display:grid;gap:16px}
@@ -58,37 +58,37 @@ nav.tabs button[aria-selected="true"]{color:var(--text);border-bottom-color:var(
 .g6{grid-template-columns:repeat(6,minmax(0,1fr))}.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:900px){.g2{grid-template-columns:1fr}.g5,.g6{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
-.card h2{margin:0 0 2px;font-size:14px}
-.card .note{color:var(--text2);font-size:12px;margin:0 0 10px}
-.kpi .l{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--text2)}
-.kpi .v{white-space:nowrap;font-size:24px;font-weight:650;line-height:1.15;margin-top:3px;font-variant-numeric:tabular-nums}
-.kpi .s{font-size:12px;color:var(--text2)}
+.card h2{margin:0 0 2px;font-size:15.3px}
+.card .note{color:var(--text2);font-size:13.3px;margin:0 0 10px}
+.kpi .l{font-size:12.3px;text-transform:uppercase;letter-spacing:.06em;color:var(--text2)}
+.kpi .v{white-space:nowrap;font-size:25.3px;font-weight:650;line-height:1.15;margin-top:3px;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:13.3px;color:var(--text2)}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
 th,td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
 th:first-child,td:first-child,th.tl,td.tl{text-align:left}
-th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
+th{font-size:12.3px;text-transform:uppercase;letter-spacing:.05em;color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
 th.sort{cursor:pointer;user-select:none}th.sort:hover{color:var(--text)}
 tbody tr.clk{cursor:pointer}tbody tr.clk:hover{background:var(--hover)}
 .tw{overflow:auto;max-height:640px}
 .muted{color:var(--text2);font-weight:400}
-.btn{background:var(--surface2);border:1px solid var(--line);color:var(--text);border-radius:6px;padding:5px 12px;cursor:pointer;font:inherit;font-size:12px}.btn:hover{border-color:var(--chip-on)}
+.btn{background:var(--surface2);border:1px solid var(--line);color:var(--text);border-radius:6px;padding:5px 12px;cursor:pointer;font:inherit;font-size:13.3px}.btn:hover{border-color:var(--chip-on)}
 .flag{vertical-align:-2px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
-.pill{display:inline-block;min-width:22px;text-align:center;border-radius:4px;padding:1px 6px;font-weight:700;font-size:12px;color:#fff}
+.pill{display:inline-block;min-width:22px;text-align:center;border-radius:4px;padding:1px 6px;font-weight:700;font-size:13.3px;color:#fff}
 .pill.V{background:var(--good)}.pill.N{background:#7b7f87}.pill.P{background:var(--crit)}
 .cd{display:inline-block;width:9px;height:12px;border-radius:2px;vertical-align:-2px;margin-right:4px}
 .cd.y{background:var(--card-y)}.cd.r{background:var(--card-r)}
 .bar{height:8px;border-radius:2px;background:var(--bar);display:inline-block;vertical-align:middle}
-.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--text2);margin-bottom:6px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.3px;color:var(--text2);margin-bottom:6px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
-svg text{fill:var(--text2);font-size:11px;font-family:inherit}
+svg text{fill:var(--text2);font-size:12.3px;font-family:inherit}
 svg text.t{fill:var(--text)}
-#tip{position:fixed;z-index:50;pointer-events:none;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 10px;box-shadow:0 4px 18px rgba(0,0,0,.18);font-size:12px;max-width:280px}
+#tip{position:fixed;z-index:50;pointer-events:none;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 10px;box-shadow:0 4px 18px rgba(0,0,0,.18);font-size:13.3px;max-width:280px}
 #tip .tt{font-weight:600;margin-bottom:3px}
 #tip .tr b{font-variant-numeric:tabular-nums}
 #tip .tr span{color:var(--text2)}
 #tip .key{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
 .empty{color:var(--text2);padding:30px 0;text-align:center}
-.ico{vertical-align:-2px;margin-right:4px}.ico-a{display:inline-block;font-style:normal;font-weight:700;font-size:10px;line-height:14px;width:14px;height:14px;text-align:center;border-radius:50%;background:var(--s1);color:#fff;margin-right:4px;vertical-align:1px}
+.ico{vertical-align:-2px;margin-right:4px}.ico-a{display:inline-block;font-style:normal;font-weight:700;font-size:11.3px;line-height:14px;width:14px;height:14px;text-align:center;border-radius:50%;background:var(--s1);color:#fff;margin-right:4px;vertical-align:1px}
 .seg{display:flex;gap:4px;flex-wrap:wrap}.seg .btn[aria-pressed=true]{background:var(--chip-on);color:var(--chip-on-text);border-color:var(--chip-on)}
 .agectl{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-bottom:10px}
 input[type=number]{width:62px}
@@ -96,9 +96,9 @@ input[type=number]{width:62px}
 select,input[type=search],input[type=number],input[type=date]{font:inherit;padding:6px 9px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--text)}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 24px;padding:8px 4px}
-.mcol h4{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--text2)}
-.ml{display:flex;align-items:center;gap:8px;padding:2px 0;font-size:13px}
-.cab{display:inline-flex;align-items:center;margin-right:4px;font:inherit;font-weight:600;font-size:12px;line-height:1.3;padding:1px 9px 1px 7px;border-radius:999px;cursor:pointer;border:1px solid var(--chip-on);background:var(--chip-on);color:var(--chip-on-text)}.cab.off{background:var(--surface);color:var(--text2);border-color:var(--line)}.cab.off .cd{opacity:.45}.cab:hover{filter:brightness(1.12)}.cab .cd{margin-right:4px;box-shadow:0 0 0 1px rgba(255,255,255,.6)}.cab.off .cd{box-shadow:none}
+.mcol h4{margin:0 0 6px;font-size:13.3px;text-transform:uppercase;letter-spacing:.04em;color:var(--text2)}
+.ml{display:flex;align-items:center;gap:8px;padding:2px 0;font-size:14.3px}
+.cab{display:inline-flex;align-items:center;margin-right:4px;font:inherit;font-weight:600;font-size:13.3px;line-height:1.3;padding:1px 9px 1px 7px;border-radius:999px;cursor:pointer;border:1px solid var(--chip-on);background:var(--chip-on);color:var(--chip-on-text)}.cab.off{background:var(--surface);color:var(--text2);border-color:var(--line)}.cab.off .cd{opacity:.45}.cab:hover{filter:brightness(1.12)}.cab .cd{margin-right:4px;box-shadow:0 0 0 1px rgba(255,255,255,.6)}.cab.off .cd{box-shadow:none}
 .mlink{cursor:pointer;color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.mlink:hover{color:var(--s1);text-decoration-color:currentColor}
 .ml .pl{cursor:pointer;color:var(--text)}.ml .pl:hover{text-decoration:underline;color:var(--s1)}
 .ml .ics{display:inline-flex;gap:3px;align-items:center}.ml .mm{margin-left:auto;font-variant-numeric:tabular-nums}
@@ -107,12 +107,12 @@ select,input[type=search],input[type=number],input[type=date]{font:inherit;paddi
 .ic.y,.ic.r{width:7px;height:10px;border-radius:1.5px}.ic.y{background:var(--card-y)}.ic.r{background:var(--card-r)}
 details.ev summary{cursor:pointer;color:var(--text2);padding:4px}
 .lineup{display:flex;flex-wrap:wrap;gap:6px 8px;padding:8px 4px}
-.lineup span{background:var(--surface2);border-radius:5px;padding:2px 8px;font-size:12px}
+.lineup span{background:var(--surface2);border-radius:5px;padding:2px 8px;font-size:13.3px}
 .lineup span b{font-variant-numeric:tabular-nums}
-.ev{font-size:12px;color:var(--text2);padding:2px 4px 8px;line-height:1.7}
-.doc h3{margin:18px 0 6px;font-size:14px}.doc p,.doc li{max-width:78ch}.doc li{margin:3px 0}
-.doc code{background:var(--surface2);padding:0 4px;border-radius:4px;font-size:12px}
-footer{color:var(--text2);font-size:12px;padding:24px 0 40px}
+.ev{font-size:13.3px;color:var(--text2);padding:2px 4px 8px;line-height:1.7}
+.doc h3{margin:18px 0 6px;font-size:15.3px}.doc p,.doc li{max-width:78ch}.doc li{margin:3px 0}
+.doc code{background:var(--surface2);padding:0 4px;border-radius:4px;font-size:13.3px}
+footer{color:var(--text2);font-size:13.3px;padding:24px 0 40px}
 @media(max-width:700px){.filters{position:static}}
 
 .pk{position:relative;display:inline-block}
@@ -304,7 +304,7 @@ function chartCompBars(box){
     g+=`<text x="0" y="${y+17}" class="t lnk" data-b="${i}" style="cursor:pointer;font-weight:600">${r.s}</text>`;
     for(const c of comps){ const n=r.o[c]; if(!n) continue; const w=n*sc;
       g+=`<rect data-h="${i}|${c}" data-b="${i}" data-c="${esc(c)}" style="cursor:pointer;fill:${cc(c)}" x="${x}" y="${y}" width="${Math.max(0,w-2)}" height="24" rx="3"/>`;
-      if(w>22) g+=`<text x="${x+(w-2)/2}" y="${y+16}" text-anchor="middle" style="pointer-events:none;fill:#fff;font-weight:600;font-size:11px;paint-order:stroke;stroke:rgba(0,0,0,.35);stroke-width:2px">${n}</text>`;
+      if(w>22) g+=`<text x="${x+(w-2)/2}" y="${y+16}" text-anchor="middle" style="pointer-events:none;fill:#fff;font-weight:600;font-size:12.3px;paint-order:stroke;stroke:rgba(0,0,0,.35);stroke-width:2px">${n}</text>`;
       x+=w; }
     g+=`<text x="${x+4}" y="${y+16}" class="t" style="font-weight:600">${r.tot}</text>`; });
   box.replaceChildren(legend(comps)); box.insertAdjacentHTML('beforeend',`<svg width="${W}" height="${H}" role="img" aria-label="Partite per competizione e periodo">${g}</svg>`);
@@ -534,7 +534,7 @@ function viewPlayer(v){
   v.append(h('div',{class:'row'},sel));
   const all=D.matches.filter(m=>m.mins&&m.mins[p.id]>0).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
   const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `<a class="mlink" data-gm="${esc(m.id)}" title="Apri la partita">${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})</a>`; };
-  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:20px',html:pnameHTML(p)}),
+  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(p)}),
     h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(p.nat),p.b?`nato il ${fd(p.b)}`:null,ROLES[p.role]||p.role].filter(Boolean).join(' · ')}),
     h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0],p.b)}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1],p.b)}</b>`})));
   const k=(l,val,sub)=>h('div',{class:'card kpi'},h('div',{class:'l',html:(l==='Gol'?ballI:l==='Assist'?astI:'')+esc(l)}),h('div',{class:'v'},val),h('div',{class:'s'},sub||' '));
@@ -558,7 +558,7 @@ function viewPlayer(v){
   sm.forEach((m,i)=>{const x=L+i*bw,mn=m.mins[p.id]||0; if(prev&&prev!==m.season)g+=`<line x1="${x}" x2="${x}" y1="10" y2="${H}" style="stroke:var(--line)"/>`; prev=m.season;
     if(mn){const hh=mn/mx*(base-30);g+=`<rect data-h="${i}" x="${x+.5}" y="${base-hh}" width="${Math.max(1,bw-1.5)}" height="${hh}" rx="1.5" style="fill:${cc(m.comp)}"/>`;}
     else g+=`<rect data-h="${i}" x="${x+.5}" y="${base-2}" width="${Math.max(1,bw-1.5)}" height="2" style="fill:var(--line)"/>`;
-    let ey=base-(mn?mn/mx*(base-30):2)-6; for(const e of evsOf(m).filter(e=>e.p===p.id&&(e.t==='G'||e.t==='A'||e.t==='Y'||e.t==='R'))){const cx=x+bw/2; if(e.t==='G'){g+=ballSvg(cx-5,ey-5,10);} else if(e.t==='A'){g+=`<circle cx="${cx}" cy="${ey}" r="5" style="fill:var(--s1)"/><text x="${cx}" y="${ey+3.2}" text-anchor="middle" style="font-size:8px;font-weight:700;fill:#fff">A</text>`;} else g+=`<rect x="${cx-2.5}" y="${ey-4}" width="5" height="8" rx="1" style="fill:${e.t==='Y'?'var(--card-y)':'var(--card-r)'}"/>`; ey-=9;}
+    let ey=base-(mn?mn/mx*(base-30):2)-6; for(const e of evsOf(m).filter(e=>e.p===p.id&&(e.t==='G'||e.t==='A'||e.t==='Y'||e.t==='R'))){const cx=x+bw/2; if(e.t==='G'){g+=ballSvg(cx-5,ey-5,10);} else if(e.t==='A'){g+=`<circle cx="${cx}" cy="${ey}" r="5" style="fill:var(--s1)"/><text x="${cx}" y="${ey+3.2}" text-anchor="middle" style="font-size:9.3px;font-weight:700;fill:#fff">A</text>`;} else g+=`<rect x="${cx-2.5}" y="${ey-4}" width="5" height="8" rx="1" style="fill:${e.t==='Y'?'var(--card-y)':'var(--card-r)'}"/>`; ey-=9;}
     g+=`<rect data-h="${i}" x="${x}" y="0" width="${bw}" height="${H}" fill="transparent"/>`;});
   { let a=0; sm.forEach((m,i)=>{ if(i===n-1||sm[i+1].season!==m.season){ g+=`<text x="${L+(a+i+1)/2*bw}" y="${H-1}" text-anchor="middle" style="font-weight:700">${m.season}</text>`; a=i+1; } }); }
   box.innerHTML=`<svg width="${W}" height="${H}" role="img" aria-label="Minuti per partita">${g}</svg>`;
@@ -615,7 +615,7 @@ function viewCoach(v){
   v.append(h('div',{class:'row'},picker(personItems(ids,id=>cs_.find(x=>x.id===id)),S.coach,id=>{S.coach=id;render();},'Cerca allenatore…')));
   const all=D.matches.filter(m=>m.coach===c.id).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
   const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `<a class="mlink" data-gm="${esc(m.id)}" title="Apri la partita">${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})</a>`; };
-  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:20px',html:pnameHTML(c)}),
+  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(c)}),
     h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(c.nat),c.b?`nato il ${fd(c.b)}`:null,'Allenatore'].filter(Boolean).join(' · ')}),
     h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0],c.b)}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1],c.b)}</b>`})));
   const pc0=(a,b)=>b?Math.round(a/b*100)+'%':' ';
@@ -636,7 +636,7 @@ function viewCoach(v){
       h('tr',{style:'font-weight:700'},h('td',{},'Totale'),h('td',{class:'tl'},''),h('td',{},t.pres),h('td',{},t.V),h('td',{},t.N),h('td',{},t.P),h('td',{},pct(t)),h('td',{},t.GF+'–'+t.GA)))))));
   const seasons=[...new Set(mine.map(m=>m.season))];
   const strip=h('div',{class:'card',style:'margin-top:16px'},h('h2',{},'Risultati partita per partita'),h('p',{class:'note'},'Una casella per partita, in ordine di data e divise per stagione; V = vittoria, N = pareggio, P = sconfitta; * = deciso ai supplementari o ai rigori (nelle statistiche è un pareggio). Passa sopra una casella per i dettagli.'),legend(COMPS.filter(c=>S.comps.has(c))),
-    ...seasons.map(se=>h('div',{style:'margin-top:10px'},h('div',{class:'flabel',style:'margin:0 0 4px'},se),h('div',{style:'display:flex;flex-wrap:wrap;gap:3px'},mine.filter(m=>m.season===se).map(m=>h('span',{class:'pill '+(m.so||m.res||'N'),onclick:()=>goToMatch(m.id),title:`${m.home.trim()}-${m.away.trim()}\n${m.comp}\n${fd(m.date)}\n${scoreText(m)}`,style:'cursor:pointer;min-width:24px;padding:2px 4px;font-size:11px;box-shadow:inset 0 -3px 0 '+cc(m.comp)},m.dec?(m.so||'N')+'*':(m.res||'?')))))));
+    ...seasons.map(se=>h('div',{style:'margin-top:10px'},h('div',{class:'flabel',style:'margin:0 0 4px'},se),h('div',{style:'display:flex;flex-wrap:wrap;gap:3px'},mine.filter(m=>m.season===se).map(m=>h('span',{class:'pill '+(m.so||m.res||'N'),onclick:()=>goToMatch(m.id),title:`${m.home.trim()}-${m.away.trim()}\n${m.comp}\n${fd(m.date)}\n${scoreText(m)}`,style:'cursor:pointer;min-width:24px;padding:2px 4px;font-size:12.3px;box-shadow:inset 0 -3px 0 '+cc(m.comp)},m.dec?(m.so||'N')+'*':(m.res||'?')))))));
   v.append(h('div',{style:'margin-top:16px'}),strip);
   const nn=mine.filter(m=>m.coach_note).length;
   if(nn) v.append(h('p',{class:'note',style:'margin-top:8px'},`In ${nn} partite diretta.it segnala in panchina un altro allenatore (squalifica o altro): sono comunque attribuite a ${c.n} ${c.s}.`));
@@ -646,9 +646,9 @@ function viewMatches(v){
   { const cv=S.comps.size===COMPS.length?'all':S.comps.size===1?[...S.comps][0]:'multi';
     const ss=h('select',{onchange:e=>{S.season=e.target.value;S.range=null;S.open=null;render();}},['all',...SEASONS].map(x=>{const o=h('option',{value:x},x==='all'?'Tutte le stagioni':x);if(x===S.season)o.selected=true;return o;}));
     const sc=h('select',{onchange:e=>{S.comps=e.target.value==='all'?new Set(COMPS):new Set([e.target.value]);S.open=null;render();}},[['all','Tutte le competizioni'],...(cv==='multi'?[['multi','Selezione multipla (filtri in alto)']]:[]),...COMPS.map(c=>[c,c])].map(([x,l])=>{const o=h('option',{value:x},l);if(x===cv)o.selected=true;if(x==='multi')o.disabled=true;return o;}));
-    v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Filtra partite'),ss,sc,h('span',{class:'muted',style:'font-size:12px'},`${ms.length} partite · gli stessi filtri valgono per tutte le schede`))); }
+    v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Filtra partite'),ss,sc,h('span',{class:'muted',style:'font-size:13.3px'},`${ms.length} partite · gli stessi filtri valgono per tutte le schede`))); }
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{},'Sequenza risultati'),h('p',{class:'note'},'Dalla più recente alla meno recente; V = vittoria, N = pareggio, P = sconfitta; * = deciso ai supplementari o ai rigori (nelle statistiche è un pareggio)'),
-    h('div',{style:'display:flex;flex-wrap:wrap;gap:3px'},ms.map(m=>h('span',{class:'pill '+(m.so||m.res||'N'),title:`${m.home.trim()}-${m.away.trim()}\n${m.comp}\n${fd(m.date)}\n${scoreText(m)}`,style:'min-width:20px;padding:1px 3px;font-size:11px'},m.dec?(m.so||'N')+'*':(m.res||'?'))))));
+    h('div',{style:'display:flex;flex-wrap:wrap;gap:3px'},ms.map(m=>h('span',{class:'pill '+(m.so||m.res||'N'),title:`${m.home.trim()}-${m.away.trim()}\n${m.comp}\n${fd(m.date)}\n${scoreText(m)}`,style:'min-width:20px;padding:1px 3px;font-size:12.3px'},m.dec?(m.so||'N')+'*':(m.res||'?'))))));
   const rows=[];
   for(const m of ms){
     const open=S.open===m.id;
@@ -690,7 +690,7 @@ function viewHeat(v){
   if(agg){ cols.forEach((c,i)=>{ xs.push(x); segs.push({s:c.season,a:x,b:x+cw}); x+=cw; }); }
   else ms.forEach((m,i)=>{ if(i&&ms[i-1].season!==m.season) x+=GAP; if(!i||ms[i-1].season!==m.season) segs.push({s:m.season,a:x,b:x}); xs.push(x); x+=cw; segs[segs.length-1].b=x; });
   const Wt=x+10;
-  segs.forEach((q,j)=>{ if(agg) g+=`<text x="${(q.a+q.b)/2}" y="22" text-anchor="middle" style="font-weight:700;font-size:11px">${q.s}</text>`; else g+=`<rect x="${q.a-3}" y="0" width="${q.b-q.a+6}" height="${H}" rx="6" style="fill:var(--surface2);fill-opacity:${j%2?0:.55}"/><text x="${(q.a+q.b)/2}" y="11" text-anchor="middle" style="font-weight:700">${q.s}</text>`; });
+  segs.forEach((q,j)=>{ if(agg) g+=`<text x="${(q.a+q.b)/2}" y="22" text-anchor="middle" style="font-weight:700;font-size:12.3px">${q.s}</text>`; else g+=`<rect x="${q.a-3}" y="0" width="${q.b-q.a+6}" height="${H}" rx="6" style="fill:var(--surface2);fill-opacity:${j%2?0:.55}"/><text x="${(q.a+q.b)/2}" y="11" text-anchor="middle" style="font-weight:700">${q.s}</text>`; });
   if(!agg) ms.forEach((m,i)=>{g+=`<rect data-h="c${i}" x="${xs[i]}" y="16" width="${Math.max(1,cw-1)}" height="8" rx="1.5" style="fill:${cc(m.comp)}"/>`;});
   const avail=agg?cols.map(c=>c.l.length*90):null;
   const minsIn=(id,c)=>c.l.reduce((a,m)=>a+(m.mins[id]||0),0);
@@ -699,7 +699,7 @@ function viewHeat(v){
     if(agg){ cols.forEach((c,i)=>{ const mn=minsIn(id,c),pc=mn/avail[i]; if(!mn){ g+=`<rect data-z="${r}" x="${xs[i]}" y="${y-1}" width="${cw-2}" height="${rh}" rx="3" style="fill:var(--surface);stroke:var(--border);stroke-dasharray:3 3"/>`; return; }
         const op=(0.1+0.9*Math.min(pc,1)).toFixed(2);
         g+=`<rect data-h="${r}|${i}" x="${xs[i]}" y="${y}" width="${cw-2}" height="${rh-2}" rx="3" style="fill:var(--s1);fill-opacity:${op}"/>`;
-        if(cw>34) g+=`<text x="${xs[i]+(cw-2)/2}" y="${y+rh-6}" text-anchor="middle" style="pointer-events:none;font-size:10px;font-weight:600;fill:${pc>.45?'#fff':'var(--text)'}">${Math.round(pc*100)}%</text>`; }); return; }
+        if(cw>34) g+=`<text x="${xs[i]+(cw-2)/2}" y="${y+rh-6}" text-anchor="middle" style="pointer-events:none;font-size:11.3px;font-weight:600;fill:${pc>.45?'#fff':'var(--text)'}">${Math.round(pc*100)}%</text>`; }); return; }
     const zero=segs.map(q=>!ms.some(m=>m.season===q.s&&(m.mins[id]||0)>0));
     segs.forEach((q,j)=>{ if(zero[j]) g+=`<rect data-z="${r}" x="${q.a}" y="${y-1}" width="${q.b-q.a}" height="${rh}" rx="3" style="fill:var(--surface);stroke:var(--border);stroke-dasharray:3 3"/>`; });
     ms.forEach((m,i)=>{const sj=segs.findIndex(q=>q.s===m.season); if(zero[sj]) return; const mn=m.mins[id]||0;g+=`<rect data-h="${r}|${i}" x="${xs[i]}" y="${y}" width="${Math.max(1,cw-1)}" height="${rh-2}" rx="1.5" style="fill:${mn?'var(--s1)':'var(--surface2)'};fill-opacity:${mn?(0.15+0.85*Math.min(mn,90)/90).toFixed(2):1}"/>`;});});
@@ -739,7 +739,7 @@ function viewData(v){
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{},'Stato della raccolta'),h('p',{class:'note'},'“Arricchite” = partite con formazioni, cambi ed eventi da diretta.it, già controllate'),
     h('table',{},h('thead',{},h('tr',{},h('th',{},'Stagione'),h('th',{},'Partite'),h('th',{},'Arricchite'),h('th',{},'Con eventi'),h('th',{},'Con punteggio 90′'))),h('tbody',{},bySeason))));
   v.append(h('div',{class:'card doc',html:`
-<h2 style="font-size:17px">Convenzioni sui dati</h2>
+<h2 style="font-size:18.3px">Convenzioni sui dati</h2>
 <h3>Minuti</h3>
 <p>Convenzione di diretta.it, identica a quella del file Excel di partenza: un titolare conta dal 1′, un subentrato dal minuto d'ingresso, entrambi fino al minuto di uscita <b>incluso</b>. Quindi minuti = uscita − ingresso + 1: chi esce al 46′ ha 46 minuti, chi entra al 46′ ne ha 45 (90 − 46 + 1). Il recupero non si somma: un ingresso al 90+2′ vale 1 minuto. Nei supplementari la fine è il 120′.</p>
 <h3>Risultato</h3>
