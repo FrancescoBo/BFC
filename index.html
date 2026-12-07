@@ -214,7 +214,8 @@ function pstats(list){
     const st=new Set((m.lineups&&m.lineups.starters)||[]), sb=new Set((m.subs||[]).map(s=>s.in));
     for(const [id,v] of Object.entries(m.mins)){
       if(!(v>0)) continue;
-      const s=o[id]||(o[id]={id,pres:0,min:0,full:0,st:0,sb:0,lu:0,G:0,A:0,Y:0,R:0});
+      const s=o[id]||(o[id]={id,pres:0,min:0,full:0,st:0,sb:0,lu:0,G:0,A:0,Y:0,R:0,first:m.date,last:m.date,ss:new Set()});
+      if(m.date<s.first)s.first=m.date; if(m.date>s.last)s.last=m.date; s.ss.add(m.season);
       s.pres++; s.min+=v; if(v>=90) s.full++;
       if(m.lineups){ s.lu++; if(st.has(id)) s.st++; else if(sb.has(id)) s.sb++; }
     }
@@ -409,18 +410,18 @@ function viewPlayers(v){
   const q=h('input',{type:'search',placeholder:'Cerca giocatore…',oninput:e=>{S.q=e.target.value;draw();}}); q.value=S.q||'';
   v.append(h('div',{class:'row'},q,h('span',{class:'flabel',style:'margin:0'},'Clic su una riga per aprire la scheda del giocatore')));
   const box=h('div',{class:'card'}); v.append(box);
-  const cols=[['name','Giocatore','tl'],['pres','Pres.'],['st','Tit.'],['sb','Sub.'],['min','Minuti'],['mpp','Min/pres.'],['full','Complete (≥90′)'],['G','Gol'],['A','Assist'],['Y','Gialli'],['R','Rossi']];
+  const cols=[['name','Giocatore','tl'],['seas','Stagioni'],['first','Esordio'],['last','Ultima partita'],['pres','Pres.'],['st','Tit.'],['sb','Sub.'],['min','Minuti'],['mpp','Min/pres.'],['full','Complete (≥90′)'],['G','Gol'],['A','Assist'],['Y','Gialli'],['R','Rossi']];
   function draw(){
     const qq=(S.q||'').toLowerCase();
-    let rows=st.map(s=>({...s,name:byId[s.id].s+' '+byId[s.id].n,mpp:s.min/s.pres})).filter(r=>r.name.toLowerCase().includes(qq));
-    const {k,d}=S.sort; rows.sort((a,b)=>k==='name'?d*a.name.localeCompare(b.name):d*(a[k]-b[k]));
+    let rows=st.map(s=>({...s,name:byId[s.id].s+' '+byId[s.id].n,mpp:s.min/s.pres,seas:s.ss.size})).filter(r=>r.name.toLowerCase().includes(qq));
+    const {k,d}=S.sort; rows.sort((a,b)=>k==='name'?d*a.name.localeCompare(b.name):(k==='first'||k==='last')?d*(a[k]<b[k]?-1:a[k]>b[k]?1:0):d*(a[k]-b[k]));
     const mx=Math.max(...rows.map(r=>r.min),1);
     const head=h('tr',{},cols.map(([key,l,flag])=>h('th',{class:'sort '+(flag==='tl'?'tl':''),onclick:()=>{S.sort=S.sort.k===key?{k:key,d:-S.sort.d}:{k:key,d:key==='name'?1:-1};draw();},html:esc(l)+(S.sort.k===key?(S.sort.d<0?' ↓':' ↑'):'')})));
     const body=rows.map(r=>h('tr',{class:'clk',onclick:()=>{S.player=r.id;S.tab='player';location.hash='player';render();}},
-      h('td',{class:'tl',html:`${pnameHTML(byId[r.id])} <span class="muted">${natHTML(byId[r.id].nat)}</span>`}),h('td',{},r.pres),h('td',{},dl(r,'st')),h('td',{},dl(r,'sb')),
+      h('td',{class:'tl',html:`${pnameHTML(byId[r.id])} <span class="muted">${natHTML(byId[r.id].nat)}</span>`}),h('td',{},r.seas),h('td',{},fd(r.first)),h('td',{},fd(r.last)),h('td',{},r.pres),h('td',{},dl(r,'st')),h('td',{},dl(r,'sb')),
       h('td',{html:`<span class="bar" style="width:${Math.round(r.min/mx*70)}px;margin-right:6px"></span>${fmt(r.min)}`}),
       h('td',{},Math.round(r.mpp)),h('td',{},r.full),h('td',{},dv(r.G)),h('td',{},dv(r.A)),h('td',{html:COV>0?`<i class="cd y"></i>${r.Y}`:'—'}),h('td',{html:COV>0?`<i class="cd r"></i>${r.R}`:'—'})));
-    box.replaceChildren(h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))),h('p',{class:'note',style:'margin-top:8px'},`${rows.length} giocatori. “Complete” = partite con almeno 90 minuti. Doppia ammonizione conta come rosso.`));
+    box.replaceChildren(h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))),h('p',{class:'note',style:'margin-top:8px'},`${rows.length} giocatori. “Complete” = partite con almeno 90 minuti. Stagioni = stagioni con almeno un minuto giocato; esordio/ultima partita = prima e ultima presenza con minuti nel filtro. Doppia ammonizione conta come rosso.`));
   }
   draw();
 }
@@ -430,12 +431,12 @@ function viewCoaches(v){
   const byC={}; for(const m of ms){ if(m.coach) (byC[m.coach]=byC[m.coach]||[]).push(m); }
   const base=cl.filter(c=>byC[c.id]).map(c=>{ const l=byC[c.id], r={id:c.id,name:c.s+' '+c.n,pres:0,V:0,N:0,P:0,GF:0,GA:0};
     for(const m of l){ r.pres++; if(m.res)r[m.res]++; if(m.gf!=null){r.GF+=m.gf;r.GA+=m.ga;} }
-    const ds=l.map(m=>m.date).sort(); r.pts=r.V*3+r.N; r.ppg=r.pres?r.pts/r.pres:0; r.pctV=r.pres?r.V/r.pres*100:0; r.first=ds[0]; r.last=ds[ds.length-1]; return r; });
+    const ds=l.map(m=>m.date).sort(); r.pts=r.V*3+r.N; r.ppg=r.pres?r.pts/r.pres:0; r.pctV=r.pres?r.V/r.pres*100:0; r.first=ds[0]; r.last=ds[ds.length-1]; r.seas=new Set(l.map(m=>m.season)).size; return r; });
   if(!base.length){v.append(h('div',{class:'empty'},'Nessun allenatore nel filtro'));return;}
   const q=h('input',{type:'search',placeholder:'Cerca allenatore…',oninput:e=>{S.qc=e.target.value;draw();}}); q.value=S.qc||'';
   v.append(h('div',{class:'row'},q,h('span',{class:'flabel',style:'margin:0'},'Clic su una riga per aprire la scheda dell’allenatore')));
   const box=h('div',{class:'card'}); v.append(box);
-  const cols=[['name','Allenatore','tl'],['pres','Panchine'],['V','V'],['N','N'],['P','P'],['pctV','% vittorie'],['pts','Punti'],['ppg','Punti a partita'],['GF','Gol fatti'],['GA','Gol subiti'],['first','Prima'],['last','Ultima']];
+  const cols=[['name','Allenatore','tl'],['pres','Panchine'],['V','V'],['N','N'],['P','P'],['pctV','% vittorie'],['pts','Punti'],['ppg','Punti a partita'],['GF','Gol fatti'],['GA','Gol subiti'],['seas','Stagioni'],['first','Esordio'],['last','Ultima partita']];
   function draw(){
     const qq=(S.qc||'').toLowerCase();
     const rows=base.filter(r=>r.name.toLowerCase().includes(qq)); const {k,d}=S.sortC;
@@ -445,8 +446,8 @@ function viewCoaches(v){
     const body=rows.map(r=>{ const c=cl.find(x=>x.id===r.id); return h('tr',{class:'clk',onclick:()=>goToCoach(r.id)},
       h('td',{class:'tl',html:`${pnameHTML(c)} <span class="muted">${natHTML(c.nat)}</span>`}),
       h('td',{html:`<span class="bar" style="width:${Math.round(r.pres/mx*70)}px;margin-right:6px"></span>${r.pres}`}),
-      h('td',{},r.V),h('td',{},r.N),h('td',{},r.P),h('td',{},r.pres?Math.round(r.pctV)+'%':'—'),h('td',{},r.pts),h('td',{},f1(r.ppg)),h('td',{},r.GF),h('td',{},r.GA),h('td',{},fd(r.first)),h('td',{},fd(r.last))); });
-    box.replaceChildren(h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))),h('p',{class:'note',style:'margin-top:8px'},`${rows.length} allenatori. Supplementari e rigori contano come pareggi; punti = 3 per vittoria, 1 per pareggio. Prima/ultima = prima e ultima panchina nel filtro.`));
+      h('td',{},r.V),h('td',{},r.N),h('td',{},r.P),h('td',{},r.pres?Math.round(r.pctV)+'%':'—'),h('td',{},r.pts),h('td',{},f1(r.ppg)),h('td',{},r.GF),h('td',{},r.GA),h('td',{},r.seas),h('td',{},fd(r.first)),h('td',{},fd(r.last))); });
+    box.replaceChildren(h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))),h('p',{class:'note',style:'margin-top:8px'},`${rows.length} allenatori. Supplementari e rigori contano come pareggi; punti = 3 per vittoria, 1 per pareggio. Stagioni = stagioni con almeno una panchina; esordio/ultima partita = prima e ultima panchina nel filtro.`));
   }
   draw();
 }
