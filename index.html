@@ -52,8 +52,8 @@ nav.tabs button[aria-selected="true"]{color:var(--text);border-bottom-color:var(
 :root[data-theme="dark"] .banner{background:#3a3112;border-color:#6b5a1e;color:#f0dc9a}
 .grid{display:grid;gap:16px}
 .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.g6{grid-template-columns:repeat(6,minmax(0,1fr))}
-@media(max-width:900px){.g2{grid-template-columns:1fr}.g6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.g6{grid-template-columns:repeat(6,minmax(0,1fr))}.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:900px){.g2{grid-template-columns:1fr}.g5,.g6{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
 .card h2{margin:0 0 2px;font-size:14px}
 .card .note{color:var(--text2);font-size:12px;margin:0 0 10px}
@@ -494,7 +494,7 @@ function viewPlayer(v){
     h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(p.nat),p.b?`nato il ${fd(p.b)}`:null,ROLES[p.role]||p.role].filter(Boolean).join(' · ')}),
     h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0],p.b)}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1],p.b)}</b>`})));
   const k=(l,val,sub)=>h('div',{class:'card kpi'},h('div',{class:'l',html:(l==='Gol'?ballI:l==='Assist'?astI:'')+esc(l)}),h('div',{class:'v'},val),h('div',{class:'s'},sub||' '));
-  v.append(h('div',{class:'grid g6'},k('Presenze',s.pres,s.lu?`${s.st} tit. · ${s.sb} sub.`:`su ${ms.length} partite`),k('Minuti',fmt(s.min),s.pres?Math.round(s.min/s.pres)+' a presenza':' '),k('Complete',s.full,'≥ 90′'),k('Gol',dv(s.G)),k('Assist',dv(s.A)),k('Cartellini',COV>0?`${s.Y} + ${s.R}`:'—','gialli + rossi')));
+  v.append(h('div',{class:'grid g5'},k('Presenze',s.pres,s.lu?`${s.st} tit. · ${s.sb} sub.`:`su ${ms.length} partite`),k('Minuti',fmt(s.min),s.pres?Math.round(s.min/s.pres)+' a presenza':' '),k('Gol',dv(s.G)),k('Assist',dv(s.A)),k('Cartellini',COV>0?`${s.Y} + ${s.R}`:'—','gialli + rossi')));
   const combos=[]; for(const m of ms){ if(!(m.mins[p.id]>0))continue; const key=m.season+'|'+m.comp; let c=combos.find(c=>c.key===key); if(!c)combos.push(c={key,season:m.season,comp:m.comp,pres:0,min:0,G:0,A:0,Y:0,R:0}); c.pres++;c.min+=m.mins[p.id]; for(const e of evsOf(m)) if(e.p===p.id&&c[e.t]!==undefined)c[e.t]++; }
   const order=c=>SEASONS.indexOf(c.season)*10+COMPS.indexOf(c.comp); combos.sort((a,b)=>order(a)-order(b));
   const rowsC=groupRows(combos,S.compact,['pres','min','G','A','Y','R']);
