@@ -546,7 +546,7 @@ function viewPlayer(v){
   const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `<a class="mlink" data-gm="${esc(m.id)}" title="Apri la partita">${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})</a>`; };
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(p)}),
     h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(p.nat),p.b?`nato il ${fd(p.b)}`:null,ROLES[p.role]||p.role].filter(Boolean).join(' · ')}),
-    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0],p.b)}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1],p.b)}</b>`}),palmares(p.id)));
+    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita: <b>${mdesc(all[0],p.b)}</b><br>Ultima partita: <b>${mdesc(all[all.length-1],p.b)}</b>`}),palmares(p.id)));
   const k=(l,val,sub)=>h('div',{class:'card kpi'},h('div',{class:'l',html:(l==='Gol'?ballI:l==='Assist'?astI:'')+esc(l)}),h('div',{class:'v'},val),h('div',{class:'s'},sub||' '));
   v.append(h('div',{class:'grid g5'},k('Presenze',s.pres,s.lu?`${s.st} tit. · ${s.sb} sub.`:`su ${ms.length} partite`),k('Minuti',fmt(s.min),s.pres?Math.round(s.min/s.pres)+' a presenza':' '),k('Gol',dv(s.G)),k('Assist',dv(s.A)),k('Cartellini',COV>0?`${s.Y} + ${s.R}`:'—','gialli + rossi')));
   const combos=[]; for(const m of ms){ if(!(m.mins[p.id]>0))continue; const key=m.season+'|'+m.comp; let c=combos.find(c=>c.key===key); if(!c)combos.push(c={key,season:m.season,comp:m.comp,pres:0,min:0,G:0,A:0,Y:0,R:0}); c.pres++;c.min+=m.mins[p.id]; for(const e of evsOf(m)) if(e.p===p.id&&c[e.t]!==undefined)c[e.t]++; }
@@ -627,7 +627,7 @@ function viewCoach(v){
   const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `<a class="mlink" data-gm="${esc(m.id)}" title="Apri la partita">${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})</a>`; };
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(c)}),
     h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(c.nat),c.b?`nato il ${fd(c.b)}`:null,'Allenatore'].filter(Boolean).join(' · ')}),
-    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0],c.b)}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1],c.b)}</b>`})));
+    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita: <b>${mdesc(all[0],c.b)}</b><br>Ultima partita: <b>${mdesc(all[all.length-1],c.b)}</b>`})));
   const pc0=(a,b)=>b?Math.round(a/b*100)+'%':' ';
   const rec=l=>{const r={pres:0,V:0,N:0,P:0,GF:0,GA:0}; for(const m of l){ r.pres++; if(m.res)r[m.res]++; if(m.gf!=null){r.GF+=m.gf;r.GA+=m.ga;} } return r; };
   const t=rec(mine), pts=t.V*3+t.N, pp=t.pres?pts/t.pres:0;
