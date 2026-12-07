@@ -68,7 +68,7 @@ th,td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--line);white
 th:first-child,td:first-child,th.tl,td.tl{text-align:left}
 th{font-size:12.3px;text-transform:uppercase;letter-spacing:.05em;color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
 th.sort{cursor:pointer;user-select:none}th.sort:hover{color:var(--text)}
-tbody tr.gold,tbody tr.gold:hover{background:rgba(224,162,26,.30)}tbody tr.gold td:first-child{box-shadow:inset 4px 0 0 #d4a017}.cocc{height:20px;vertical-align:-5px;margin-left:4px}
+tbody tr.gold,tbody tr.gold:hover{background:rgba(224,162,26,.30)}tbody tr.gold td:first-child{box-shadow:inset 4px 0 0 #d4a017}.cocc{height:20px;vertical-align:-5px;margin-left:4px}.pal{display:flex;align-items:center;gap:6px;margin-top:3px}.pal .cocc{margin:0}
 tbody tr.clk{cursor:pointer}tbody tr.clk:hover{background:var(--hover)}
 .tw{overflow:auto;max-height:640px}
 .muted{color:var(--text2);font-weight:400}
@@ -191,6 +191,9 @@ const pnameHTML = p => p.n ? `${esc(p.n)} <b>${esc(p.s)}</b>` : `<b>${esc(p.s)}<
 const FLAG={'Italia':'it','Svizzera':'ch','Polonia':'pl','Spagna':'es','Norvegia':'no','Marocco':'ma','Croazia':'hr','Svezia':'se','Inghilterra':'gb-eng','Argentina':'ar','Olanda':'nl','Austria':'at','Scozia':'gb-sct','Danimarca':'dk','Repubblica Ceca':'cz','Colombia':'co','Portogallo':'pt','Grecia':'gr','Ghana':'gh','Serbia':'rs','Finlandia':'fi','Montenegro':'me','Niger':'ne','Belgio':'be','Ucraina':'ua','Venezuela':'ve','Francia':'fr','Uruguay':'uy','Gambia':'gm','Cile':'cl','Senegal':'sn','Giappone':'jp','Nigeria':'ng','Paraguay':'py','Albania':'al','Islanda':'is','Brasile':'br','Suriname':'sr','Canada':'ca','Bulgaria':'bg','Romania':'ro','Repubblica Dominicana':'do','Ungheria':'hu','Costa Rica':'cr','Mali':'ml','Algeria':'dz','Guinea':'gn','Tunisia':'tn','Liechtenstein':'li','Slovacchia':'sk','Slovenia':'si'};
 const CONT={Europa:['Italia','Svizzera','Polonia','Spagna','Norvegia','Croazia','Svezia','Inghilterra','Olanda','Austria','Scozia','Danimarca','Repubblica Ceca','Portogallo','Grecia','Serbia','Finlandia','Montenegro','Belgio','Ucraina','Francia','Albania','Islanda','Bulgaria','Romania','Ungheria','Liechtenstein','Slovacchia','Slovenia'],Africa:['Marocco','Ghana','Niger','Gambia','Senegal','Nigeria','Mali','Algeria','Guinea','Tunisia'],'Sud America':['Argentina','Colombia','Venezuela','Uruguay','Cile','Paraguay','Brasile'],'Nord e Centro America':['Canada','Suriname','Repubblica Dominicana','Costa Rica'],Asia:['Giappone']};
 const CONT_OF={}; for(const[k,l]of Object.entries(CONT)) l.forEach(n=>CONT_OF[n]=k);
+const wonFinal=m=>(m.comp==='Coppa Italia'||m.comp==='Supercoppa italiana')&&(m.round||{}).stage==='final'&&(m.so||m.res)==='V'; /* trofeo: finale vinta */
+const COCC='<img class="cocc" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Coccarda_Coppa_Italia.svg/120px-Coccarda_Coppa_Italia.svg.png" alt="Coppa Italia" onerror="if(!this.dataset.l){this.dataset.l=1;this.src=\'assets/coccarda-coppa-italia.png\'}else this.remove()">';
+const trophyIcon=c=>c==='Coppa Italia'?COCC:'🏆';
 const flagHTML = n => FLAG[n]?`<img class="flag" src="assets/flags/${FLAG[n]}.svg" alt="${esc(n)}" title="${esc(n)}" width="18" height="14"> `:'<span style="display:inline-block;width:18px;margin-right:4px"></span>';
 const natHTML = n => n ? (FLAG[n]?`<img class="flag" src="assets/flags/${FLAG[n]}.svg" alt="" width="18" height="14"> `:'')+esc(n) : '';
 const ROLES={P:'Portiere',D:'Difensore',C:'Centrocampista',A:'Attaccante'};
@@ -525,6 +528,12 @@ function picker(items,cur,onpick,ph){
   root.append(btn); return root;
 }
 const personItems=(ids,get)=>ids.map(id=>get(id)).sort((a,b)=>a.s.localeCompare(b.s,'it')||a.n.localeCompare(b.n,'it')).map(p=>({id:p.id,key:(p.s+' '+p.n).toLowerCase(),html:flagHTML(p.nat)+pnameHTML(p)}));
+function palmares(id){
+  const played=new Set(D.matches.filter(m=>m.mins&&m.mins[id]>0).map(m=>m.season));
+  const tr=D.matches.filter(m=>wonFinal(m)&&played.has(m.season)).sort((a,b)=>a.date<b.date?-1:1);
+  if(!tr.length) return null;
+  return h('div',{class:'note',style:'margin:10px 0 0'},h('b',{},'Palmarès'),...tr.map(m=>h('div',{class:'pal',html:trophyIcon(m.comp)+' <span>'+esc(m.comp)+' '+esc(m.season)+'</span>'})));
+}
 function viewPlayer(v){
   const ms=matches(), stAll=pstats(ms); const Z={pres:0,min:0,full:0,st:0,sb:0,lu:0,G:0,A:0,Y:0,R:0};
   const ids=Object.keys(pstats(D.matches)).sort((a,b)=>((stAll[b]||Z).min-(stAll[a]||Z).min)||(byId[a].s+byId[a].n).localeCompare(byId[b].s+byId[b].n));
@@ -537,7 +546,7 @@ function viewPlayer(v){
   const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `<a class="mlink" data-gm="${esc(m.id)}" title="Apri la partita">${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})</a>`; };
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(p)}),
     h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(p.nat),p.b?`nato il ${fd(p.b)}`:null,ROLES[p.role]||p.role].filter(Boolean).join(' · ')}),
-    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0],p.b)}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1],p.b)}</b>`})));
+    h('div',{class:'note',style:'margin:6px 0 0',html:`Prima partita nel database: <b>${mdesc(all[0],p.b)}</b><br>Ultima partita nel database: <b>${mdesc(all[all.length-1],p.b)}</b>`}),palmares(p.id)));
   const k=(l,val,sub)=>h('div',{class:'card kpi'},h('div',{class:'l',html:(l==='Gol'?ballI:l==='Assist'?astI:'')+esc(l)}),h('div',{class:'v'},val),h('div',{class:'s'},sub||' '));
   v.append(h('div',{class:'grid g5'},k('Presenze',s.pres,s.lu?`${s.st} tit. · ${s.sb} sub.`:`su ${ms.length} partite`),k('Minuti',fmt(s.min),s.pres?Math.round(s.min/s.pres)+' a presenza':' '),k('Gol',dv(s.G)),k('Assist',dv(s.A)),k('Cartellini',COV>0?`${s.Y} + ${s.R}`:'—','gialli + rossi')));
   const combos=[]; for(const m of ms){ if(!(m.mins[p.id]>0))continue; const key=m.season+'|'+m.comp; let c=combos.find(c=>c.key===key); if(!c)combos.push(c={key,season:m.season,comp:m.comp,pres:0,min:0,G:0,A:0,Y:0,R:0}); c.pres++;c.min+=m.mins[p.id]; for(const e of evsOf(m)) if(e.p===p.id&&c[e.t]!==undefined)c[e.t]++; }
@@ -650,11 +659,11 @@ function viewMatches(v){
     v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Filtra partite'),ss,sc,h('span',{class:'muted',style:'font-size:13.3px'},`${ms.length} partite · gli stessi filtri valgono per tutte le schede`))); }
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{},'Sequenza risultati'),h('p',{class:'note'},'Dalla più recente alla meno recente; V = vittoria, N = pareggio, P = sconfitta; * = deciso ai supplementari o ai rigori (nelle statistiche è un pareggio)'),
     h('div',{style:'display:flex;flex-wrap:wrap;gap:3px'},ms.map(m=>h('span',{class:'pill '+(m.so||m.res||'N'),title:`${m.home.trim()}-${m.away.trim()}\n${m.comp}\n${fd(m.date)}\n${scoreText(m)}`,style:'min-width:20px;padding:1px 3px;font-size:12.3px'},m.dec?(m.so||'N')+'*':(m.res||'?'))))));
-  const rows=[]; const won=m=>(m.comp==='Coppa Italia'||m.comp==='Supercoppa italiana')&&(m.round||{}).stage==='final'&&(m.so||m.res)==='V'; /* trofeo: finale vinta */
+  const rows=[]; const won=wonFinal;
   for(const m of ms){
     const open=S.open===m.id;
     rows.push(h('tr',{class:'clk'+(won(m)?' gold':''),title:won(m)?'Trofeo vinto':null,'data-mid':m.id,onclick:()=>{S.open=open?null:m.id;render(true);}},
-      h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl',html:esc(roundLabel(m))+(won(m)&&m.comp==='Coppa Italia'?' <img class="cocc" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Coccarda_Coppa_Italia.svg/120px-Coccarda_Coppa_Italia.svg.png" alt="Coppa Italia" onerror="if(!this.dataset.l){this.dataset.l=1;this.src=\'assets/coccarda-coppa-italia.png\'}else this.remove()">':'')}),
+      h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl',html:esc(roundLabel(m))+(won(m)?' '+trophyIcon(m.comp):'')}),
       h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city?m.city+(m.country?` (${m.country})`:''):'—'),h('td',{html:scoreHTML(m)}),
       h('td',{html:pillHTML(m)})));
     if(open) rows.push(h('tr',{class:won(m)?'gold':''},h('td',{colspan:9,class:'tl'},matchDetail(m))));
