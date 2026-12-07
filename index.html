@@ -510,11 +510,12 @@ function viewPlayer(v){
   bind(box,i=>{const m=ms[i],mn=m.mins[p.id]||0,rows=[{v:mn?mn+'′':'—',l:mn?'minuti':'non ha giocato',c:cc(m.comp)}];for(const e of evsOf(m).filter(e=>e.p===p.id))rows.push({v:e.m+'′',l:EVN[e.t]});return{title:`${fd(m.date)} · ${m.venue==='C'?'vs':'@'} ${m.opp}`,rows:[{v:roundLabel(m),l:cs(m.comp)},...rows]};});
 }
 
+const plA=(id,txt)=>byId[id]?`<a class="pl" data-p="${esc(id)}">${esc(txt||byId[id].s)}</a>`:esc(txt||'?');
 function evHTML(e){
-  const who=e.player&&byId[e.player]?byId[e.player].s:(e.player_name||'?'), tm=e.team==='BOL'?'':' <span class="muted">(avv.)</span>';
+  const bol=e.team==='BOL', who=e.player&&byId[e.player]?byId[e.player].s:(e.player_name||'?'), whoH=bol&&e.player&&byId[e.player]?plA(e.player):esc(who), tm=e.team==='BOL'?'':' <span class="muted">(avv.)</span>';
   const t=`<span class="muted">${e.min}${e.extra?'+'+e.extra:''}′</span>`;
-  if(e.type==='goal'){ const own=e.kind==='own_goal', k=e.kind==='penalty'?' (rig.)':own?' (autogol)':''; const a=e.assist&&byId[e.assist]?` ${astI}${esc(byId[e.assist].s)}`:''; return `${t} ${own?'<i class="ic og" title="autogol"></i> ':ballI}${esc(who)}${tm}${k}${a}`; }
-  if(e.type==='card'){ const ic={yellow:'<i class="ic y"></i>',red:'<i class="ic r"></i>',second_yellow:'<i class="ic y"></i><i class="ic r"></i>'}[e.card]||''; return `${t} ${ic} ${esc(who)}${tm}`; }
+  if(e.type==='goal'){ const own=e.kind==='own_goal', k=e.kind==='penalty'?' (rig.)':own?' (autogol)':''; const a=e.assist&&byId[e.assist]?` ${astI}${bol?plA(e.assist):esc(byId[e.assist].s)}`:''; return `${t} ${own?'<i class="ic og" title="autogol"></i> ':ballI}${whoH}${tm}${k}${a}`; }
+  if(e.type==='card'){ const ic={yellow:'<i class="ic y"></i>',red:'<i class="ic r"></i>',second_yellow:'<i class="ic y"></i><i class="ic r"></i>'}[e.card]||''; return `${t} ${ic} ${whoH}${tm}`; }
   return `${t} ${esc(e.type)}`;
 }
 function evText(e){
@@ -536,7 +537,7 @@ function matchDetail(m){
     const subs=m.subs||[], inSub=new Map(subs.map(x=>[x.in,x]));
     kids.push(h('div',{class:'mcol'},h('h4',{},'Titolari'),...lu.starters.filter(id=>byId[id]).map(id=>line(id))));
     const ent=subs.filter(x=>byId[x.in]&&(mins[x.in]||0)>0).sort((x,y)=>x.min-y.min);
-    kids.push(h('div',{class:'mcol'},h('h4',{},'Subentrati'),...(ent.length?ent.map(x=>line(x.in,` <span class="muted">· dal ${x.min}′${x.extra?'+'+x.extra:''}${byId[x.out]?' per '+esc(byId[x.out].s):''}</span>`)):[h('div',{class:'muted'},'Nessuno')])));
+    kids.push(h('div',{class:'mcol'},h('h4',{},'Subentrati'),...(ent.length?ent.map(x=>line(x.in,` <span class="muted">· dal ${x.min}′${x.extra?'+'+x.extra:''}${byId[x.out]?' per <a class="pl" data-p="'+esc(x.out)+'">'+esc(byId[x.out].s)+'</a>':''}</span>`)):[h('div',{class:'muted'},'Nessuno')])));
   } else {
     const pl=Object.entries(mins).filter(e=>e[1]>0).sort((x,y)=>y[1]-x[1]);
     kids.push(h('div',{class:'mcol'},h('h4',{},'Hanno giocato'),...pl.map(([id])=>line(id))));
@@ -544,7 +545,7 @@ function matchDetail(m){
   const c=D.coaches&&D.coaches.find(c=>c.id===m.coach); let cn='';
   if(c){ cn=(FLAG[c.nat]?`<img class="flag" src="assets/flags/${FLAG[c.nat]}.svg" alt="${esc(c.nat)}" title="${esc(c.nat)}" width="18" height="14">`:'')+`<a class="pl" data-coach="${esc(c.id)}">${esc(c.name)} <b>${esc(c.surname)}</b></a>`; if(m.coach_note){ const r=/risulta\s+(.+?)\.?$/.exec(m.coach_note); cn+=` <span class="muted">(${r?'in panchina: '+esc(r[1]):esc(m.coach_note)})</span>`; } }
   kids.push(h('div',{class:'mcol'},h('h4',{},'Allenatore'),h('div',{class:'ml',html:cn||'<span class="muted">—</span>',onclick:e=>{const a=e.target.closest('[data-coach]'); if(a) goToCoach(a.dataset.coach);}})));
-  return h('div',{},h('div',{class:'mgrid'},kids),h('details',{class:'ev'},h('summary',{},'Cronologia eventi'),h('div',{html:m.hasEv?((m.events||[]).filter(e=>e.type!=='sub').map(evHTML).join('<br>')||'Nessun evento'):'Eventi (gol, cartellini, cambi) non ancora raccolti'})));
+  return h('div',{onclick:e=>{const a=e.target.closest('[data-p]'); if(a){e.stopPropagation(); goToPlayer(a.dataset.p); scrollTo(0,0);}}},h('div',{class:'mgrid'},kids),h('details',{class:'ev'},h('summary',{},'Cronologia eventi'),h('div',{html:m.hasEv?((m.events||[]).filter(e=>e.type!=='sub').map(evHTML).join('<br>')||'Nessun evento'):'Eventi (gol, cartellini, cambi) non ancora raccolti'})));
 }
 function viewCoach(v){
   const ms=matches(), cs_=D.coaches||[];
