@@ -7,7 +7,7 @@
 <style>
 :root{
   --bg:#f4f5f7; --surface:#fff; --surface2:#f0f1f4; --text:#191919; --text2:#666; --line:#e3e5ea; --hover:#eef3fb;
-  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac; --s6:#8e6bd8;
   --good:#0a8a1c; --crit:#dc3c3d; --card-y:#f2a600; --card-r:#ec4647;
   --brand-red:#c8102e; --brand-navy:#0b2a4a;
   color-scheme:light;
@@ -15,12 +15,12 @@
 @media (prefers-color-scheme:dark){
   :root:where(:not([data-theme="light"])){
     --bg:#0f1013; --surface:#191919; --surface2:#242427; --text:#efefef; --text2:#9c9c9c; --line:#2f3035; --hover:#1f2733;
-    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --good:#0aac23; --card-y:#d28e05; --card-r:#eb6263; color-scheme:dark;
+    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#a78bf0; --good:#0aac23; --card-y:#d28e05; --card-r:#eb6263; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#0f1013; --surface:#191919; --surface2:#242427; --text:#efefef; --text2:#9c9c9c; --line:#2f3035; --hover:#1f2733;
-  --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --good:#0aac23; --card-y:#d28e05; --card-r:#eb6263; color-scheme:dark;
+  --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#a78bf0; --good:#0aac23; --card-y:#d28e05; --card-r:#eb6263; color-scheme:dark;
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -141,11 +141,11 @@ const byId = {};
 (D.coaches||[]).forEach(c=>{ c.s=c.surname; c.n=c.name||''; c.nat=c.nationality||''; c.b=c.birth; });
 D.players.forEach(p => { p.s=p.surname; p.n=p.name||''; p.nat=p.nationality||''; p.b=p.birth; byId[p.id]=p; });
 const bd = {}; D.players.forEach(p => { if(p.b) bd[p.id]=new Date(p.b); });
-const COMP_ORDER = ['Serie A','Coppa Italia','Champions League','Europa League','Conference League','Supercoppa italiana']; /* campionato, coppa nazionale, coppe europee, altre */
+const COMP_ORDER = ['Serie A','Serie B','Coppa Italia','Champions League','Europa League','Conference League','Supercoppa italiana']; /* campionato, coppa nazionale, coppe europee, altre */
 const COMPS = COMP_ORDER.filter(c => D.matches.some(m => m.competition===c)).concat([...new Set(D.matches.map(m=>m.competition))].filter(c=>!COMP_ORDER.includes(c)));
 const SEASONS = D.meta.seasons;
-const COMP_N = {}; COMPS.forEach((c,i)=>COMP_N[c]=Math.min(i+1,5));
-const COMP_SHORT = {'Serie A':'Serie A','Champions League':'Champions League','Coppa Italia':'Coppa Italia','Europa League':'Europa League','Supercoppa italiana':'Supercoppa'};
+const COMP_N = {}; COMPS.forEach((c,i)=>COMP_N[c]=({'Serie B':6})[c]||Math.min(i+1-(COMPS.includes('Serie B')&&i>COMPS.indexOf('Serie B')?1:0),5));
+const COMP_SHORT = {'Serie A':'Serie A','Serie B':'Serie B','Champions League':'Champions League','Coppa Italia':'Coppa Italia','Europa League':'Europa League','Supercoppa italiana':'Supercoppa'};
 const cc = c => `var(--s${COMP_N[c]||5})`;
 const cs = c => COMP_SHORT[c]||c;
 
