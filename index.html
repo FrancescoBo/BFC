@@ -175,7 +175,7 @@ const fd = iso => { const [y,m,d]=iso.split('-'); return `${d}/${m}/${y}`; };
 const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pname = p => p.n ? `${p.n} ${p.s}` : p.s;
 const pnameHTML = p => p.n ? `${esc(p.n)} <b>${esc(p.s)}</b>` : `<b>${esc(p.s)}</b>`;
-const FLAG={'Italia':'it','Svizzera':'ch','Polonia':'pl','Spagna':'es','Norvegia':'no','Marocco':'ma','Croazia':'hr','Svezia':'se','Inghilterra':'gb-eng','Argentina':'ar','Olanda':'nl','Austria':'at','Scozia':'gb-sct','Danimarca':'dk','Repubblica Ceca':'cz','Colombia':'co','Portogallo':'pt','Grecia':'gr','Ghana':'gh','Serbia':'rs','Finlandia':'fi','Montenegro':'me','Niger':'ne','Belgio':'be','Ucraina':'ua','Venezuela':'ve','Francia':'fr','Uruguay':'uy','Gambia':'gm','Cile':'cl','Senegal':'sn','Giappone':'jp','Nigeria':'ng','Paraguay':'py','Albania':'al','Islanda':'is','Brasile':'br','Suriname':'sr','Canada':'ca','Bulgaria':'bg','Romania':'ro','Repubblica Dominicana':'do','Ungheria':'hu','Costa Rica':'cr','Mali':'ml','Algeria':'dz','Guinea':'gn','Tunisia':'tn','Liechtenstein':'li'};
+const FLAG={'Italia':'it','Svizzera':'ch','Polonia':'pl','Spagna':'es','Norvegia':'no','Marocco':'ma','Croazia':'hr','Svezia':'se','Inghilterra':'gb-eng','Argentina':'ar','Olanda':'nl','Austria':'at','Scozia':'gb-sct','Danimarca':'dk','Repubblica Ceca':'cz','Colombia':'co','Portogallo':'pt','Grecia':'gr','Ghana':'gh','Serbia':'rs','Finlandia':'fi','Montenegro':'me','Niger':'ne','Belgio':'be','Ucraina':'ua','Venezuela':'ve','Francia':'fr','Uruguay':'uy','Gambia':'gm','Cile':'cl','Senegal':'sn','Giappone':'jp','Nigeria':'ng','Paraguay':'py','Albania':'al','Islanda':'is','Brasile':'br','Suriname':'sr','Canada':'ca','Bulgaria':'bg','Romania':'ro','Repubblica Dominicana':'do','Ungheria':'hu','Costa Rica':'cr','Mali':'ml','Algeria':'dz','Guinea':'gn','Tunisia':'tn','Liechtenstein':'li','Slovacchia':'sk','Slovenia':'si'};
 const flagHTML = n => FLAG[n]?`<img class="flag" src="assets/flags/${FLAG[n]}.svg" alt="${esc(n)}" title="${esc(n)}" width="18" height="14"> `:'<span style="display:inline-block;width:18px;margin-right:4px"></span>';
 const natHTML = n => n ? (FLAG[n]?`<img class="flag" src="assets/flags/${FLAG[n]}.svg" alt="" width="18" height="14"> `:'')+esc(n) : '';
 const ROLES={P:'Portiere',D:'Difensore',C:'Centrocampista',A:'Attaccante'};
@@ -195,7 +195,7 @@ const pillHTML = m => `<span class="pill ${m.so||m.res||'N'}">${m.dec?(m.so||'N'
 const scoreText = m => { const sc=m.score||{}, f=a=>a?`${a[0]}-${a[1]}`:null; let t=f(sc.ft)||(!sc.aet&&m.excel_score)||''; if(sc.aet) t+=(t?' · ':'')+'d.t.s. '+f(sc.aet); if(sc.pens) t+=' · d.c.r. '+f(sc.pens); return t||'?'; };
 
 /* ---------- stato e selezione ---------- */
-const S = {season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1).split('/')[0], player:(location.hash.split('/')[0]==='#player'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, sort:{k:'min',d:-1}, open:null, q:'', compact:false, coach:(location.hash.split('/')[0]==='#coach'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, qc:'', sortC:{k:'pres',d:-1}, age:{view:'match',mode:'filter',years:3,from:'',to:''}};
+const S = {season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1).split('/')[0], player:(location.hash.split('/')[0]==='#player'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, sort:{k:'min',d:-1}, open:null, q:'', nat:'', compact:false, coach:(location.hash.split('/')[0]==='#coach'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, qc:'', sortC:{k:'pres',d:-1}, age:{view:'match',mode:'filter',years:3,from:'',to:''}};
 const TABS = [['overview','Panoramica'],['players','Giocatori'],['coaches','Allenatori'],['player','Scheda giocatore'],['coach','Scheda allenatore'],['matches','Partite'],['heat','Minuti per partita'],['events','Gol e cartellini'],['data','Dati e convenzioni']];
 if(!TABS.some(t=>t[0]===S.tab)) S.tab='overview';
 const matches = () => D.matches.filter(m => (S.season==='all'?(!S.range||(m.season>=S.range[0]&&m.season<=S.range[1])):m.season===S.season) && S.comps.has(m.comp));
@@ -345,15 +345,17 @@ function chartAgeBox(box,ms){
 
 function chartAge(box,ms){
   if(ms.length<2){box.innerHTML='<div class="empty">Troppe poche partite nel filtro</div>';return;}
-  const W=box.clientWidth||520,H=230,L=34,R=10,T=10,B=26;
+  const W=box.clientWidth||520,H=250,L=34,R=10,T=10,B=48;
   const t=m=>Date.parse(m.date); const t0=t(ms[0]),t1=t(ms[ms.length-1]);
   const ages=ms.map(m=>m.age); const lo=Math.floor(Math.min(...ages)-.3),hi=Math.ceil(Math.max(...ages)+.3);
   const X=m=>L+(t(m)-t0)/(t1-t0)*(W-L-R), Y=a=>T+(1-(a-lo)/(hi-lo))*(H-T-B);
   let g='';
   for(let a=lo;a<=hi;a+=1) g+=`<line x1="${L}" x2="${W-R}" y1="${Y(a)}" y2="${Y(a)}" style="stroke:var(--line)"/><text x="${L-6}" y="${Y(a)+4}" text-anchor="end">${a}</text>`;
   const mn=['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];
-  const span=(t1-t0)/864e5, step=span>500?[0,8]:span>200?[0,2,4,6,8,10]:[0,1,2,3,4,5,6,7,8,9,10,11];
-  for(let y=new Date(t0).getFullYear();y<=new Date(t1).getFullYear();y++) for(const mo of step){const tt=Date.UTC(y,mo,1);if(tt>=t0&&tt<=t1)g+=`<text x="${L+(tt-t0)/(t1-t0)*(W-L-R)}" y="${H-8}" text-anchor="middle">${mn[mo]} ${String(y).slice(2)}</text>`;}
+  const span=(t1-t0)/864e5; let tk=[];
+  for(let y=new Date(t0).getFullYear();y<=new Date(t1).getFullYear();y++) for(let mo=0;mo<12;mo++){const tt=Date.UTC(y,mo,1); if(tt>=t0&&tt<=t1&&(span>500?mo%6===0:span>200?mo%2===0:true)) tk.push([tt,mn[mo]+' '+String(y).slice(2)]);}
+  while(tk.length>(W-L-R)/16) tk=tk.filter((_,i)=>i%2===0);
+  tk.forEach(([tt,lb])=>{const x=L+(tt-t0)/(t1-t0)*(W-L-R); g+=`<line x1="${x}" x2="${x}" y1="${H-B}" y2="${H-B+4}" style="stroke:var(--line)"/><text transform="translate(${x+4} ${H-B+8}) rotate(-90)" text-anchor="end" style="dominant-baseline:central">${lb}</text>`;});
   const avg=ages.reduce((a,b)=>a+b,0)/ages.length;
   g+=`<line x1="${L}" x2="${W-R}" y1="${Y(avg)}" y2="${Y(avg)}" style="stroke:var(--text2);stroke-dasharray:4 4"/><text x="${L+4}" y="${Y(avg)-5}">media ${f1(avg)}</text>`;
   g+=`<path d="${ms.map((m,i)=>((i&&t(m)-t(ms[i-1])<60*864e5)?'L':'M')+X(m).toFixed(1)+' '+Y(m.age).toFixed(1)).join('')}" fill="none" style="stroke:var(--s1)" stroke-width="2" stroke-linejoin="round"/>`;
@@ -422,12 +424,16 @@ function viewOverview(v){
 function viewPlayers(v){
   const ms=matches(), st=Object.values(pstats(ms));
   const q=h('input',{type:'search',placeholder:'Cerca giocatore…',oninput:e=>{S.q=e.target.value;draw();}}); q.value=S.q||'';
-  v.append(h('div',{class:'row'},q,h('span',{class:'flabel',style:'margin:0'},'Clic su una riga per aprire la scheda del giocatore')));
+  const cnt={}; st.forEach(s=>{const n=byId[s.id].nat||'Sconosciuta'; cnt[n]=(cnt[n]||0)+1;});
+  if(S.nat&&!cnt[S.nat]) S.nat='';
+  const sel=h('select',{'aria-label':'Nazionalità',onchange:e=>{S.nat=e.target.value;draw();}},h('option',{value:''},'Tutte le nazionalità'),...Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||a.localeCompare(b)).map(n=>h('option',{value:n},`${n} (${cnt[n]})`)));
+  sel.value=S.nat||'';
+  v.append(h('div',{class:'row'},q,sel,h('span',{class:'flabel',style:'margin:0'},'Clic su una riga per aprire la scheda del giocatore')));
   const box=h('div',{class:'card'}); v.append(box);
   const cols=[['name','Giocatore','tl'],['seas','Stagioni'],['first','Esordio'],['last','Ultima partita'],['pres','Pres.'],['st','Tit.'],['sb','Sub.'],['min','Minuti'],['G','Gol'],['A','Assist'],['Y','Gialli'],['R','Rossi']];
   function draw(){
     const qq=(S.q||'').toLowerCase();
-    let rows=st.map(s=>({...s,name:byId[s.id].s+' '+byId[s.id].n,mpp:s.min/s.pres,seas:s.ss.size})).filter(r=>r.name.toLowerCase().includes(qq));
+    let rows=st.map(s=>({...s,name:byId[s.id].s+' '+byId[s.id].n,mpp:s.min/s.pres,seas:s.ss.size})).filter(r=>r.name.toLowerCase().includes(qq)&&(!S.nat||(byId[r.id].nat||'Sconosciuta')===S.nat));
     const {k,d}=S.sort; rows.sort((a,b)=>k==='name'?d*a.name.localeCompare(b.name):(k==='first'||k==='last')?d*(a[k]<b[k]?-1:a[k]>b[k]?1:0):d*(a[k]-b[k]));
     const mx=Math.max(...rows.map(r=>r.min),1);
     const head=h('tr',{},cols.map(([key,l,flag])=>h('th',{class:'sort '+(flag==='tl'?'tl':''),onclick:()=>{S.sort=S.sort.k===key?{k:key,d:-S.sort.d}:{k:key,d:key==='name'?1:-1};draw();},html:(ICO[key]||'')+esc(l)+(S.sort.k===key?(S.sort.d<0?' ↓':' ↑'):'')})));
