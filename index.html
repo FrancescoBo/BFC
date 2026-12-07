@@ -83,6 +83,7 @@ svg text.t{fill:var(--text)}
 #tip .tr span{color:var(--text2)}
 #tip .key{display:inline-block;width:12px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
 .empty{color:var(--text2);padding:30px 0;text-align:center}
+.seg{display:flex;gap:4px;flex-wrap:wrap}.seg .btn[aria-pressed=true]{background:var(--s1);color:#fff;border-color:var(--s1)}
 .agectl{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-bottom:10px}
 input[type=number]{width:62px}
 .kpi.clk-k:hover{border-color:var(--s1)}
@@ -188,7 +189,7 @@ const pillHTML = m => `<span class="pill ${m.so||m.res||'N'}">${m.dec?(m.so||'N'
 const scoreText = m => { const sc=m.score||{}, f=a=>a?`${a[0]}-${a[1]}`:null; let t=f(sc.ft)||(!sc.aet&&m.excel_score)||''; if(sc.aet) t+=(t?' · ':'')+'d.t.s. '+f(sc.aet); if(sc.pens) t+=' · d.c.r. '+f(sc.pens); return t||'?'; };
 
 /* ---------- stato e selezione ---------- */
-const S = {season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1), player:null, sort:{k:'min',d:-1}, open:null, q:'', compact:false, coach:null, qc:'', sortC:{k:'pres',d:-1}, age:{view:'match',mode:'filter',years:3,from:'',to:''}};
+const S = {season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1).split('/')[0], player:(location.hash.split('/')[0]==='#player'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, sort:{k:'min',d:-1}, open:null, q:'', compact:false, coach:(location.hash.split('/')[0]==='#coach'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, qc:'', sortC:{k:'pres',d:-1}, age:{view:'match',mode:'filter',years:3,from:'',to:''}};
 const TABS = [['overview','Panoramica'],['players','Giocatori'],['coaches','Allenatori'],['player','Scheda giocatore'],['coach','Scheda allenatore'],['matches','Partite'],['heat','Minuti per partita'],['events','Gol e cartellini'],['data','Dati e convenzioni']];
 if(!TABS.some(t=>t[0]===S.tab)) S.tab='overview';
 const matches = () => D.matches.filter(m => (S.season==='all'||m.season===S.season) && S.comps.has(m.comp));
@@ -452,6 +453,17 @@ function viewCoaches(v){
   draw();
 }
 
+function groupRows(rows,mode,keys){
+  if(!mode) return rows;
+  const o=[], f=mode==='season'?r=>r.season:r=>r.comp;
+  for(const r of rows){ let q=o.find(y=>f(y)===f(r)); if(!q){ q={season:mode==='season'?r.season:null,comp:mode==='comp'?r.comp:null}; for(const k of keys)q[k]=0; o.push(q); } for(const k of keys)q[k]+=r[k]; }
+  if(mode==='comp') o.sort((a,b)=>COMPS.indexOf(a.comp)-COMPS.indexOf(b.comp));
+  return o;
+}
+function compactCtl(){
+  return h('div',{class:'seg'},[[false,'Stagione e competizione'],['season','Per stagione'],['comp','Per competizione']].map(([m,l])=>h('button',{type:'button',class:'btn','aria-pressed':S.compact===m,onclick:()=>{S.compact=m;render(true);}},l)));
+}
+const compTitle=()=>S.compact==='season'?'Per stagione':S.compact==='comp'?'Per competizione':'Per stagione e competizione';
 function viewPlayer(v){
   const ms=matches(), stAll=pstats(ms); const Z={pres:0,min:0,full:0,st:0,sb:0,lu:0,G:0,A:0,Y:0,R:0};
   const ids=Object.keys(pstats(D.matches)).sort((a,b)=>((stAll[b]||Z).min-(stAll[a]||Z).min)||(byId[a].s+byId[a].n).localeCompare(byId[b].s+byId[b].n));
@@ -470,11 +482,11 @@ function viewPlayer(v){
   v.append(h('div',{class:'grid g6'},k('Presenze',s.pres,s.lu?`${s.st} tit. · ${s.sb} sub.`:`su ${ms.length} partite`),k('Minuti',fmt(s.min),s.pres?Math.round(s.min/s.pres)+' a presenza':' '),k('Complete',s.full,'≥ 90′'),k('Gol',dv(s.G)),k('Assist',dv(s.A)),k('Cartellini',COV>0?`${s.Y} + ${s.R}`:'—','gialli + rossi')));
   const combos=[]; for(const m of ms){ if(!(m.mins[p.id]>0))continue; const key=m.season+'|'+m.comp; let c=combos.find(c=>c.key===key); if(!c)combos.push(c={key,season:m.season,comp:m.comp,pres:0,min:0,G:0,A:0,Y:0,R:0}); c.pres++;c.min+=m.mins[p.id]; for(const e of evsOf(m)) if(e.p===p.id&&c[e.t]!==undefined)c[e.t]++; }
   const order=c=>SEASONS.indexOf(c.season)*10+COMPS.indexOf(c.comp); combos.sort((a,b)=>order(a)-order(b));
-  let rowsC=combos; if(S.compact){ rowsC=[]; for(const c of combos){ let r=rowsC.find(x=>x.season===c.season); if(!r)rowsC.push(r={season:c.season,comp:null,pres:0,min:0,G:0,A:0,Y:0,R:0}); for(const k of ['pres','min','G','A','Y','R'])r[k]+=c[k]; } }
+  const rowsC=groupRows(combos,S.compact,['pres','min','G','A','Y','R']);
   const tot=combos.reduce((a,c)=>{for(const k of ['pres','min','G','A','Y','R'])a[k]+=c[k];return a;},{pres:0,min:0,G:0,A:0,Y:0,R:0});
-  const tb=h('div',{class:'card'},h('div',{class:'row',style:'justify-content:space-between;align-items:center'},h('h2',{},S.compact?'Per stagione':'Per stagione e competizione'),h('button',{class:'btn',onclick:()=>{S.compact=!S.compact;render(true);}},S.compact?'Dividi per competizione':'Compatta per stagione')),h('p',{class:'note'},'La stessa tabella, estesa a tutte le stagioni, diventa la carriera al Bologna'),h('div',{class:'tw'},h('table',{},
+  const tb=h('div',{class:'card'},h('div',{class:'row',style:'justify-content:space-between;align-items:center'},h('h2',{},compTitle()),compactCtl()),h('p',{class:'note'},'La stessa tabella, estesa a tutte le stagioni, diventa la carriera al Bologna'),h('div',{class:'tw'},h('table',{},
     h('thead',{},h('tr',{},h('th',{},'Stagione'),h('th',{class:'tl'},'Competizione'),h('th',{},'Pres.'),h('th',{},'Minuti'),h('th',{},'Gol'),h('th',{},'Ass.'),h('th',{},'Gialli'),h('th',{},'Rossi'))),
-    h('tbody',{},rowsC.map(c=>h('tr',{},h('td',{},c.season),h('td',{class:'tl',html:c.comp?`<i class="cd" style="background:${cc(c.comp)};height:10px"></i>${esc(c.comp)}`:'<span class="muted">Tutte</span>'}),h('td',{},c.pres),h('td',{},fmt(c.min)),h('td',{},dv(c.G)),h('td',{},dv(c.A)),h('td',{},dv(c.Y)),h('td',{},dv(c.R)))),
+    h('tbody',{},rowsC.map(c=>h('tr',{},h('td',{html:c.season||'<span class="muted">Tutte</span>'}),h('td',{class:'tl',html:c.comp?`<i class="cd" style="background:${cc(c.comp)};height:10px"></i>${esc(c.comp)}`:'<span class="muted">Tutte</span>'}),h('td',{},c.pres),h('td',{},fmt(c.min)),h('td',{},dv(c.G)),h('td',{},dv(c.A)),h('td',{},dv(c.Y)),h('td',{},dv(c.R)))),
       h('tr',{style:'font-weight:700'},h('td',{},'Totale'),h('td',{class:'tl'},''),h('td',{},tot.pres),h('td',{},fmt(tot.min)),h('td',{},dv(tot.G)),h('td',{},dv(tot.A)),h('td',{},dv(tot.Y)),h('td',{},dv(tot.R)))))));
   const strip=h('div',{class:'card',style:'margin-top:16px'},h('h2',{},'Minuti partita per partita'),h('p',{class:'note'},'Ogni barra è una partita del filtro, in ordine di data e divise per stagione; colore = competizione (qualunque turno); tacche vuote = non ha giocato. Sopra le barre: gol (cerchio) e cartellini.'),legend(COMPS.filter(c=>S.comps.has(c))),h('div',{id:'strip'}));
   v.append(h('div',{style:'margin-top:16px'}),tb,strip);
@@ -542,12 +554,12 @@ function viewCoach(v){
   const combos=[]; for(const m of mine){ const key=m.season+'|'+m.comp; let x=combos.find(x=>x.key===key); if(!x)combos.push(x={key,season:m.season,comp:m.comp,l:[]}); x.l.push(m); }
   const order=x=>SEASONS.indexOf(x.season)*10+COMPS.indexOf(x.comp); combos.sort((a,b)=>order(a)-order(b));
   let rowsC=combos.map(x=>({season:x.season,comp:x.comp,...rec(x.l)}));
-  if(S.compact){ const o=[]; for(const r of rowsC){ let q=o.find(y=>y.season===r.season); if(!q)o.push(q={season:r.season,comp:null,pres:0,V:0,N:0,P:0,GF:0,GA:0}); for(const kk of ['pres','V','N','P','GF','GA'])q[kk]+=r[kk]; } rowsC=o; }
+  rowsC=groupRows(rowsC,S.compact,['pres','V','N','P','GF','GA']);
   const pct=r=>r.pres?Math.round(r.V/r.pres*100)+'%':'—';
-  v.append(h('div',{class:'card'},h('div',{class:'row',style:'justify-content:space-between;align-items:center'},h('h2',{},S.compact?'Per stagione':'Per stagione e competizione'),h('button',{class:'btn',onclick:()=>{S.compact=!S.compact;render(true);}},S.compact?'Dividi per competizione':'Compatta per stagione')),
+  v.append(h('div',{class:'card'},h('div',{class:'row',style:'justify-content:space-between;align-items:center'},h('h2',{},compTitle()),compactCtl()),
     h('p',{class:'note'},'Supplementari e rigori contano come pareggi, come nel resto della dashboard'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'Stagione'),h('th',{class:'tl'},'Competizione'),h('th',{},'Panchine'),h('th',{},'V'),h('th',{},'N'),h('th',{},'P'),h('th',{},'% vittorie'),h('th',{},'Gol')))
-    ,h('tbody',{},rowsC.map(r=>h('tr',{},h('td',{},r.season),h('td',{class:'tl',html:r.comp?`<i class="cd" style="background:${cc(r.comp)};height:10px"></i>${esc(r.comp)}`:'<span class="muted">Tutte</span>'}),h('td',{},r.pres),h('td',{},r.V),h('td',{},r.N),h('td',{},r.P),h('td',{},pct(r)),h('td',{},r.GF+'–'+r.GA))),
+    ,h('tbody',{},rowsC.map(r=>h('tr',{},h('td',{html:r.season||'<span class="muted">Tutte</span>'}),h('td',{class:'tl',html:r.comp?`<i class="cd" style="background:${cc(r.comp)};height:10px"></i>${esc(r.comp)}`:'<span class="muted">Tutte</span>'}),h('td',{},r.pres),h('td',{},r.V),h('td',{},r.N),h('td',{},r.P),h('td',{},pct(r)),h('td',{},r.GF+'–'+r.GA))),
       h('tr',{style:'font-weight:700'},h('td',{},'Totale'),h('td',{class:'tl'},''),h('td',{},t.pres),h('td',{},t.V),h('td',{},t.N),h('td',{},t.P),h('td',{},pct(t)),h('td',{},t.GF+'–'+t.GA)))))));
   const seasons=[...new Set(mine.map(m=>m.season))];
   const strip=h('div',{class:'card',style:'margin-top:16px'},h('h2',{},'Risultati partita per partita'),h('p',{class:'note'},'Una casella per partita, in ordine di data e divise per stagione; V = vittoria, N = pareggio, P = sconfitta; * = deciso ai supplementari o ai rigori (nelle statistiche è un pareggio). Passa sopra una casella per i dettagli.'),legend(COMPS.filter(c=>S.comps.has(c))),
@@ -640,9 +652,10 @@ function viewData(v){
 
 const VIEWS={overview:viewOverview,players:viewPlayers,coaches:viewCoaches,player:viewPlayer,coach:viewCoach,matches:viewMatches,heat:viewHeat,events:viewEvents,data:viewData};
 function render(keep){ const x=scrollX,y=scrollY,v0=$('#view'),h0=v0.offsetHeight,tw=[...v0.querySelectorAll('.tw')].map(e=>[e.scrollLeft,e.scrollTop]);
-  buildFilters(); const v=$('#view'); if(keep) v.style.minHeight=h0+'px'; v.replaceChildren(); tip.hidden=true; VIEWS[S.tab](v);
+  buildFilters(); { const id=S.tab==='player'?S.player:S.tab==='coach'?S.coach:null; const hh='#'+S.tab+(id?'/'+encodeURIComponent(id):''); if(location.hash!==hh) history.replaceState(null,'',hh); }
+  const v=$('#view'); if(keep) v.style.minHeight=h0+'px'; v.replaceChildren(); tip.hidden=true; VIEWS[S.tab](v);
   if(keep){ [...v.querySelectorAll('.tw')].forEach((e,i)=>{ if(tw[i]){e.scrollLeft=tw[i][0];e.scrollTop=tw[i][1];} }); scrollTo(x,y); v.style.minHeight=''; } }
-addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(VIEWS[t]&&t!==S.tab){S.tab=t;render();}});
+addEventListener('hashchange',()=>{const t=location.hash.slice(1).split('/')[0];if(VIEWS[t]&&t!==S.tab){S.tab=t;render();}});
 render();
 </script>
 </body>
