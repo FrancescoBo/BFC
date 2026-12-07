@@ -654,7 +654,7 @@ function viewMatches(v){
   for(const m of ms){
     const open=S.open===m.id;
     rows.push(h('tr',{class:'clk'+(won(m)?' gold':''),title:won(m)?'Trofeo vinto':null,'data-mid':m.id,onclick:()=>{S.open=open?null:m.id;render(true);}},
-      h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl',html:esc(roundLabel(m))+(won(m)&&m.comp==='Coppa Italia'?' <img class="cocc" src="assets/coccarda-coppa-italia.png" alt="Coppa Italia" onerror="this.remove()">':'')}),
+      h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl',html:esc(roundLabel(m))+(won(m)&&m.comp==='Coppa Italia'?' <img class="cocc" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Coccarda_Coppa_Italia.svg/120px-Coccarda_Coppa_Italia.svg.png" alt="Coppa Italia" onerror="if(!this.dataset.l){this.dataset.l=1;this.src=\'assets/coccarda-coppa-italia.png\'}else this.remove()">':'')}),
       h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city?m.city+(m.country?` (${m.country})`:''):'—'),h('td',{html:scoreHTML(m)}),
       h('td',{html:pillHTML(m)})));
     if(open) rows.push(h('tr',{class:won(m)?'gold':''},h('td',{colspan:9,class:'tl'},matchDetail(m))));
