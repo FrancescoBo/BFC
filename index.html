@@ -68,7 +68,7 @@ th,td{padding:6px 8px;text-align:right;border-bottom:1px solid var(--line);white
 th:first-child,td:first-child,th.tl,td.tl{text-align:left}
 th{font-size:12.3px;text-transform:uppercase;letter-spacing:.05em;color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
 th.sort{cursor:pointer;user-select:none}th.sort:hover{color:var(--text)}
-tbody tr.clk{cursor:pointer}tbody tr.clk:hover{background:var(--hover)}
+tbody tr.gold,tbody tr.gold:hover{background:rgba(224,162,26,.30)}tbody tr.gold td:first-child{box-shadow:inset 4px 0 0 #d4a017}tbody tr.clk{cursor:pointer}tbody tr.clk:hover{background:var(--hover)}
 .tw{overflow:auto;max-height:640px}
 .muted{color:var(--text2);font-weight:400}
 .btn{background:var(--surface2);border:1px solid var(--line);color:var(--text);border-radius:6px;padding:5px 12px;cursor:pointer;font:inherit;font-size:13.3px}.btn:hover{border-color:var(--chip-on)}
@@ -649,11 +649,11 @@ function viewMatches(v){
     v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Filtra partite'),ss,sc,h('span',{class:'muted',style:'font-size:13.3px'},`${ms.length} partite · gli stessi filtri valgono per tutte le schede`))); }
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{},'Sequenza risultati'),h('p',{class:'note'},'Dalla più recente alla meno recente; V = vittoria, N = pareggio, P = sconfitta; * = deciso ai supplementari o ai rigori (nelle statistiche è un pareggio)'),
     h('div',{style:'display:flex;flex-wrap:wrap;gap:3px'},ms.map(m=>h('span',{class:'pill '+(m.so||m.res||'N'),title:`${m.home.trim()}-${m.away.trim()}\n${m.comp}\n${fd(m.date)}\n${scoreText(m)}`,style:'min-width:20px;padding:1px 3px;font-size:12.3px'},m.dec?(m.so||'N')+'*':(m.res||'?'))))));
-  const rows=[];
+  const rows=[]; const won=m=>(m.comp==='Coppa Italia'||m.comp==='Supercoppa italiana')&&(m.round||{}).stage==='final'&&(m.so||m.res)==='V'; /* trofeo: finale vinta */
   for(const m of ms){
     const open=S.open===m.id;
-    rows.push(h('tr',{class:'clk','data-mid':m.id,onclick:()=>{S.open=open?null:m.id;render(true);}},
-      h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl'},roundLabel(m)),
+    rows.push(h('tr',{class:'clk'+(won(m)?' gold':''),title:won(m)?'Trofeo vinto':null,'data-mid':m.id,onclick:()=>{S.open=open?null:m.id;render(true);}},
+      h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl',html:esc(roundLabel(m))+(won(m)?' 🏆':'')}),
       h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city?m.city+(m.country?` (${m.country})`:''):'—'),h('td',{html:scoreHTML(m)}),
       h('td',{html:pillHTML(m)})));
     if(open) rows.push(h('tr',{},h('td',{colspan:9,class:'tl'},matchDetail(m))));
