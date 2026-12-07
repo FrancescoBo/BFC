@@ -266,7 +266,7 @@ function buildFilters(){
   const ms=matches(); COV=ms.filter(m=>m.hasEv).length;
   $('#count').textContent=`${ms.length} partite nel filtro`;
   const bt=bannerText(ms); const b=$('#banner'); b.textContent=bt; b.hidden=!bt||['overview','heat','data'].includes(S.tab);
-  $('#sub').textContent=`Stagioni ${SEASONS.join(' · ')} · dati aggiornati al ${fd(D.meta.built)}`;
+  { const ds=D.matches.map(m=>m.date).sort(); $('#sub').textContent=`Dati dal ${fd(ds[0])} al ${fd(ds[ds.length-1])}`; }
   $('#foot').textContent=`${D.players.length} giocatori · ${D.matches.length} partite · schema v${D.meta.schema}`;
 }
 $('#theme').addEventListener('click',()=>{const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark';render();});
