@@ -111,6 +111,15 @@ details.ev summary{cursor:pointer;color:var(--text2);padding:4px}
 .doc code{background:var(--surface2);padding:0 4px;border-radius:4px;font-size:12px}
 footer{color:var(--text2);font-size:12px;padding:24px 0 40px}
 @media(max-width:700px){.filters{position:static}}
+
+.pk{position:relative;display:inline-block}
+.pk>button{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--text);cursor:pointer;min-width:260px;text-align:left;display:flex;align-items:center;gap:6px}
+.pk>button:after{content:'▾';margin-left:auto;color:var(--text2)}
+.pk .pop{position:absolute;z-index:30;top:calc(100% + 4px);left:0;min-width:300px;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:6px}
+.pk .pop input{width:100%;box-sizing:border-box;margin-bottom:6px}
+.pk .lst{max-height:340px;overflow:auto}
+.pk .it{display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:5px;cursor:pointer;white-space:nowrap}
+.pk .it:hover,.pk .it.on{background:var(--surface2)}
 </style>
 </head>
 <body>
@@ -497,12 +506,27 @@ function compactCtl(){
   return h('div',{class:'seg'},[[false,'Stagione e competizione'],['season','Per stagione'],['comp','Per competizione']].map(([m,l])=>h('button',{type:'button',class:'btn','aria-pressed':S.compact===m,onclick:()=>{S.compact=m;render(true);}},l)));
 }
 const compTitle=()=>S.compact==='season'?'Per stagione':S.compact==='comp'?'Per competizione':'Per stagione e competizione';
+function picker(items,cur,onpick,ph){
+  const root=h('div',{class:'pk'}), it0=items.find(x=>x.id===cur)||items[0];
+  const btn=h('button',{type:'button','aria-haspopup':'listbox',html:it0.html});
+  let pop=null;
+  const close=()=>{ if(pop){pop.remove();pop=null;} document.removeEventListener('mousedown',out,true); };
+  const out=e=>{ if(!root.contains(e.target)) close(); };
+  btn.onclick=()=>{ if(pop){close();return;}
+    const q=h('input',{type:'search',placeholder:ph||'Cerca…'}), lst=h('div',{class:'lst',role:'listbox'});
+    const draw=()=>{ const t=q.value.trim().toLowerCase(); lst.replaceChildren(...items.filter(x=>!t||x.key.includes(t)).map(x=>h('div',{class:'it'+(x.id===cur?' on':''),role:'option',html:x.html,onclick:()=>{close();onpick(x.id);}}))); };
+    q.oninput=draw; q.onkeydown=e=>{ if(e.key==='Escape') close(); else if(e.key==='Enter'){ const f=lst.firstChild; if(f) f.click(); } };
+    pop=h('div',{class:'pop'},q,lst); root.append(pop); draw(); document.addEventListener('mousedown',out,true); q.focus();
+    const on=lst.querySelector('.on'); if(on) lst.scrollTop=on.offsetTop-lst.clientHeight/2; };
+  root.append(btn); return root;
+}
+const personItems=(ids,get)=>ids.map(id=>get(id)).sort((a,b)=>a.s.localeCompare(b.s,'it')||a.n.localeCompare(b.n,'it')).map(p=>({id:p.id,key:(p.s+' '+p.n).toLowerCase(),html:flagHTML(p.nat)+pnameHTML(p)}));
 function viewPlayer(v){
   const ms=matches(), stAll=pstats(ms); const Z={pres:0,min:0,full:0,st:0,sb:0,lu:0,G:0,A:0,Y:0,R:0};
   const ids=Object.keys(pstats(D.matches)).sort((a,b)=>((stAll[b]||Z).min-(stAll[a]||Z).min)||(byId[a].s+byId[a].n).localeCompare(byId[b].s+byId[b].n));
   if(!ids.length){v.append(h('div',{class:'empty'},'Nessun giocatore'));return;}
   if(!ids.includes(S.player)) S.player=ids[0];
-  const sel=h('select',{onchange:e=>{S.player=e.target.value;render();}},ids.map(id=>{const o=h('option',{value:id},`${pname(byId[id])} (${(stAll[id]||Z).pres} pres.)`);if(id===S.player)o.selected=true;return o;}));
+  const sel=picker(personItems(ids,id=>byId[id]),S.player,id=>{S.player=id;render();},'Cerca giocatore…');
   const p=byId[S.player], s=stAll[S.player]||Z;
   v.append(h('div',{class:'row'},sel));
   const all=D.matches.filter(m=>m.mins&&m.mins[p.id]>0).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
@@ -585,7 +609,7 @@ function viewCoach(v){
   if(!ids.length){v.append(h('div',{class:'empty'},'Nessun allenatore'));return;}
   if(!ids.includes(S.coach)) S.coach=ids[0];
   const c=cs_.find(c=>c.id===S.coach), mine=byC[c.id]||[];
-  v.append(h('div',{class:'row'},h('select',{onchange:e=>{S.coach=e.target.value;render();}},ids.map(id=>{const cc_=cs_.find(x=>x.id===id),o=h('option',{value:id},`${cc_.n} ${cc_.s} (${(byC[id]||[]).length} panchine)`);if(id===S.coach)o.selected=true;return o;}))));
+  v.append(h('div',{class:'row'},picker(personItems(ids,id=>cs_.find(x=>x.id===id)),S.coach,id=>{S.coach=id;render();},'Cerca allenatore…')));
   const all=D.matches.filter(m=>m.coach===c.id).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
   const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `<a class="mlink" data-gm="${esc(m.id)}" title="Apri la partita">${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})</a>`; };
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:20px',html:pnameHTML(c)}),
