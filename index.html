@@ -388,8 +388,10 @@ function viewOverview(v){
   const c3=h('div',{class:'card'},h('h2',{},'Più minuti giocati'),h('p',{class:'note'},'Primi 10 nel filtro attuale'),h('div',{id:'ch3'}));
   const rows=COMPS.filter(c=>S.comps.has(c)).map(c=>{const l=ms.filter(m=>m.comp===c);if(!l.length)return null;const r=l.filter(m=>m.gf!=null);const n={V:0,N:0,P:0};l.forEach(m=>{if(m.res)n[m.res]++;});return h('tr',{class:'clk',title:'Vedi le partite',onclick:()=>goMatches(null,c)},h('td',{html:`<i class="cd" style="background:${cc(c)};height:10px"></i>${esc(c)}`}),h('td',{},l.length),h('td',{},n.V),h('td',{},n.N),h('td',{},n.P),h('td',{},r.reduce((a,m)=>a+m.gf,0)+'–'+r.reduce((a,m)=>a+m.ga,0)),h('td',{},Object.keys(pstats(l)).length));}).filter(Boolean);
   const c4=h('div',{class:'card'},h('h2',{},'Per competizione'),h('p',{class:'note'},'Bilancio e giocatori utilizzati · clic su una riga per vedere le partite'),h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'Competizione'),h('th',{},'Part.'),h('th',{},'V'),h('th',{},'N'),h('th',{},'P'),h('th',{},'Gol'),h('th',{},'Giocatori'))),h('tbody',{},rows))));
-  const c5=h('div',{class:'card'},h('h2',{},'Più partite giocate'),h('p',{class:'note'},'Primi 10 nel filtro attuale'),h('div',{id:'ch5'}));
-  const c6=h('div',{class:'card'},h('h2',{},'Più gol'),h('p',{class:'note'},'Primi 10 nel filtro attuale (rigori inclusi, autogol esclusi)'+(COV<ms.length?` · eventi raccolti per ${COV} partite su ${ms.length}`:'')),h('div',{id:'ch6'}));
+  const c5=h('div',{class:'card'},h('h2',{},'Più partite giocate'),h('p',{class:'note'},'Primi 10 nel filtro attuale · clic per la scheda Giocatori ordinata per presenze'),h('div',{id:'ch5'}));
+  const c6=h('div',{class:'card'},h('h2',{},'Più gol'),h('p',{class:'note'},'Primi 10 nel filtro attuale (rigori inclusi, autogol esclusi) · clic per la scheda Giocatori ordinata per gol'+(COV<ms.length?` · eventi raccolti per ${COV} partite su ${ms.length}`:'')),h('div',{id:'ch6'}));
+  const toPlayers=(k)=>{ S.sort={k,d:-1}; S.q=''; S.tab='players'; location.hash='players'; render(); scrollTo(0,0); };
+  for(const [c,k] of [[c5,'pres'],[c6,'G']]){ c.style.cursor='pointer'; c.title='Apri la scheda Giocatori'; c.addEventListener('click',()=>toPlayers(k)); }
   v.append(h('div',{class:'grid g2',style:'margin-top:16px'},c1,c4,c5,c6,c2,c3));
   { const arr=Object.values(st);
     const tp=arr.slice().sort((x,y)=>y.pres-x.pres||y.min-x.min).slice(0,10).map(q=>({l:byId[q.id].s,v:q.pres,s:q}));
