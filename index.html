@@ -95,7 +95,7 @@ select,input[type=search],input[type=number],input[type=date]{font:inherit;paddi
 .ml{display:flex;align-items:center;gap:8px;padding:2px 0;font-size:13px}
 .ml .pl{cursor:pointer;color:var(--text)}.ml .pl:hover{text-decoration:underline;color:var(--s1)}
 .ml .ics{display:inline-flex;gap:3px;align-items:center}.ml .mm{margin-left:auto;font-variant-numeric:tabular-nums}
-.ic{display:inline-block}.ic.g{width:9px;height:9px;border-radius:50%;background:var(--text)}
+.ic{display:inline-block;margin-right:3px;vertical-align:-1px}.ev .ico,.ics .ico{margin-right:2px}.ic.g{width:9px;height:9px;border-radius:50%;background:var(--text)}
 .ic.og{width:7px;height:7px;border-radius:50%;border:2px solid var(--card-r)}
 .ic.y,.ic.r{width:7px;height:10px;border-radius:1.5px}.ic.y{background:var(--card-y)}.ic.r{background:var(--card-r)}
 details.ev summary{cursor:pointer;color:var(--text2);padding:4px}
@@ -509,6 +509,13 @@ function viewPlayer(v){
   bind(box,i=>{const m=ms[i],mn=m.mins[p.id]||0,rows=[{v:mn?mn+'′':'—',l:mn?'minuti':'non ha giocato',c:cc(m.comp)}];for(const e of evsOf(m).filter(e=>e.p===p.id))rows.push({v:e.m+'′',l:EVN[e.t]});return{title:`${fd(m.date)} · ${m.venue==='C'?'vs':'@'} ${m.opp}`,rows:[{v:roundLabel(m),l:cs(m.comp)},...rows]};});
 }
 
+function evHTML(e){
+  const who=e.player&&byId[e.player]?byId[e.player].s:(e.player_name||'?'), tm=e.team==='BOL'?'':' <span class="muted">(avv.)</span>';
+  const t=`<span class="muted">${e.min}${e.extra?'+'+e.extra:''}′</span>`;
+  if(e.type==='goal'){ const own=e.kind==='own_goal', k=e.kind==='penalty'?' (rig.)':own?' (autogol)':''; const a=e.assist&&byId[e.assist]?` ${astI}${esc(byId[e.assist].s)}`:''; return `${t} ${own?'<i class="ic og" title="autogol"></i> ':ballI}${esc(who)}${tm}${k}${a}`; }
+  if(e.type==='card'){ const ic={yellow:'<i class="ic y"></i>',red:'<i class="ic r"></i>',second_yellow:'<i class="ic y"></i><i class="ic r"></i>'}[e.card]||''; return `${t} ${ic} ${esc(who)}${tm}`; }
+  return `${t} ${esc(e.type)}`;
+}
 function evText(e){
   const who=e.player&&byId[e.player]?byId[e.player].s:(e.player_name||'?'), tm=e.team==='BOL'?'':' (avv.)';
   const t=`${e.min}${e.extra?'+'+e.extra:''}′`;
@@ -520,7 +527,7 @@ function goToCoach(id){ S.coach=id; S.tab='coach'; location.hash='coach'; render
 function goToPlayer(id){ S.player=id; S.tab='player'; location.hash='player'; render(); }
 function matchDetail(m){
   const lu=m.lineups, mins=m.mins||{}, ev=evsOf(m);
-  const icons=id=>{ let o=''; for(const e of ev.filter(e=>e.p===id)){ if(e.t==='G')o+='<i class="ic g" title="gol"></i>'; else if(e.t==='OG')o+='<i class="ic og" title="autogol"></i>'; else if(e.t==='Y')o+='<i class="ic y" title="giallo"></i>'; else if(e.t==='R')o+='<i class="ic r" title="rosso"></i>'; } return o; };
+  const icons=id=>{ let o=''; for(const e of ev.filter(e=>e.p===id)){ if(e.t==='G')o+=ballI.replace('class="ico"','class="ico" title="gol"').replace('width="14" height="14"','width="12" height="12"');else if(e.t==='A')o+='<i class="ico-a" title="assist">A</i>'; else if(e.t==='OG')o+='<i class="ic og" title="autogol"></i>'; else if(e.t==='Y')o+='<i class="ic y" title="giallo"></i>'; else if(e.t==='R')o+='<i class="ic r" title="rosso"></i>'; } return o; };
   const line=(id,extra)=>{ const p=byId[id]; const fl=FLAG[p.nat]?`<img class="flag" src="assets/flags/${FLAG[p.nat]}.svg" alt="${esc(p.nat)}" title="${esc(p.nat)}" width="18" height="14">`:'<span style="display:inline-block;width:18px"></span>'; return h('div',{class:'ml'},h('span',{html:fl,style:'display:inline-flex'}),h('a',{class:'pl',html:pnameHTML(p),onclick:()=>goToPlayer(id)}),h('span',{class:'ics',html:icons(id)}),h('span',{class:'mm',html:`${mins[id]||0}′${extra||''}`})); };
   const kids=[];
   if(lu&&lu.starters){
@@ -535,7 +542,7 @@ function matchDetail(m){
   const c=D.coaches&&D.coaches.find(c=>c.id===m.coach); let cn='';
   if(c){ cn=(FLAG[c.nat]?`<img class="flag" src="assets/flags/${FLAG[c.nat]}.svg" alt="${esc(c.nat)}" title="${esc(c.nat)}" width="18" height="14">`:'')+`<a class="pl" data-coach="${esc(c.id)}">${esc(c.name)} <b>${esc(c.surname)}</b></a>`; if(m.coach_note){ const r=/risulta\s+(.+?)\.?$/.exec(m.coach_note); cn+=` <span class="muted">(${r?'in panchina: '+esc(r[1]):esc(m.coach_note)})</span>`; } }
   kids.push(h('div',{class:'mcol'},h('h4',{},'Allenatore'),h('div',{class:'ml',html:cn||'<span class="muted">—</span>',onclick:e=>{const a=e.target.closest('[data-coach]'); if(a) goToCoach(a.dataset.coach);}})));
-  return h('div',{},h('div',{class:'mgrid'},kids),h('details',{class:'ev'},h('summary',{},'Cronologia eventi'),h('div',{html:m.hasEv?((m.events||[]).filter(e=>e.type!=='sub').map(e=>esc(evText(e))).join('<br>')||'Nessun evento'):'Eventi (gol, cartellini, cambi) non ancora raccolti'})));
+  return h('div',{},h('div',{class:'mgrid'},kids),h('details',{class:'ev'},h('summary',{},'Cronologia eventi'),h('div',{html:m.hasEv?((m.events||[]).filter(e=>e.type!=='sub').map(evHTML).join('<br>')||'Nessun evento'):'Eventi (gol, cartellini, cambi) non ancora raccolti'})));
 }
 function viewCoach(v){
   const ms=matches(), cs_=D.coaches||[];
@@ -591,7 +598,7 @@ function viewMatches(v){
       h('td',{html:pillHTML(m)}),h('td',{},m.age!=null?f1(m.age):'—')));
     if(open) rows.push(h('tr',{},h('td',{colspan:9,class:'tl'},matchDetail(m))));
   }
-  v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere titolari, subentrati e allenatore (con minuti, gol ● e cartellini; clic sul nome per la scheda del giocatore) e la cronologia degli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati.'),
+  v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere titolari, subentrati e allenatore (con minuti, gol (pallone), assist (A) e cartellini; clic sul nome per la scheda del giocatore) e la cronologia degli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'),h('th',{},'Età media'))),h('tbody',{},rows)))));
 }
 
