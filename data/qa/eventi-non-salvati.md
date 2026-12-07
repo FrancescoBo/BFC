@@ -23,3 +23,5 @@ Lo schema (SCHEMA.md) prevede solo gol e cartellini di giocatori; restano fuori:
 - 2025/26 Supercoppa `AghUs7w2` (Napoli–Bologna): giallo 26′ all'allenatore Conte A. (Napoli).
 - 2026/27 Serie A, cartellini agli allenatori (non nello schema): Atalanta–Bologna (`EqX2s4IN`) giallo a Tedesco D.; Bologna–Sassuolo (`WdymjY0e`) rosso 90+4′ a Tedesco D.; Bologna–Roma (`6JLye6uf`) giallo a Gasperini G. (Roma, omesso).
 - 2026/27 Serie A: icone `var` e `penalty-missed` (rigori sbagliati, es. Cutrone P. 81′ e Malen D. 53′) non nello schema.
+- 2023/24 cartellini ad allenatori (non nello schema): Motta T. (Bologna) giallo nelle partite mid M5gKsCQj 40′, OzgujL0K 72′, lzv7zeJN 59′, n9Ui4WxS 86′ e rosso in SdRqI7Kg 41′ e h88CREhq 83′; Baroni M. (Verona) giallo 45+4′ in UBlT9Fig; Inzaghi S. (Inter) giallo 71′ in WE9vQnal.
+- 2023/24: icone `var` e `penalty-missed` non nello schema (es. rigore sbagliato da un giocatore del Bologna in Bologna–Cagliari 02/09/2023, mid r1iTvehJ 75′).

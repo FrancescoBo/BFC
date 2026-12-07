@@ -14,3 +14,7 @@ Da segnalare:
 - 2026/27: per le 14 partite non c'è il file Excel: `mins` = minuti ricostruiti da formazioni/cambi/rossi (convenzione diretta). Confronto con i totali della pagina rosa di diretta.it: differenze di 0-4 minuti a stagione per giocatore (es. Cambiaghi 1010 vs 1008, Pessina 180 = 180).
 - 2026/27: Lo Monaco L. (panchina in Milan–Bologna, senza minuti): pagina giocatore non raggiungibile, anagrafica vuota (id `lo-monaco-l`).
 - 2026/27: l'allenatore è Tedesco D. nelle prime 4 giornate, Palladino R. dalla 5ª (Bologna–Torino 19/09/2026).
+- 2023/24: nessun file Excel: `mins` = minuti ricostruiti da formazioni/cambi/rossi (convenzione diretta, supplementari = 120′). Nessun confronto indipendente sui minuti.
+- 2023/24: sul sito del Bologna la tabella salta il numero 3960 (tra 3959 del 22/10/2023 e 3961 del 28/10/2023): i `num` sono quelli del sito.
+- 2023/24: anagrafica dei giocatori presa tramite sintesi della pagina diretta.it; per Gasperini T. e Stivanello R. la nazionalità "Italia" potrebbe derivare dal breadcrumb della pagina.
+- 2023/24: Fiorentina–Bologna di Coppa Italia (09/01/2024): ordine dei tiri dal dischetto come mostrato da diretta.it (Bologna sempre prima dell'avversario per ogni numero di tiro): l'ordine reale può differire.
