@@ -6,26 +6,27 @@
 <title>Bologna FC · Giocatori nella storia</title>
 <style>
 :root{
-  --bg:#f4f5f7; --surface:#fff; --surface2:#f0f1f4; --text:#191919; --text2:#666; --line:#e3e5ea; --hover:#eef3fb;
-  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#f2a600; --s5:#ee7fac; --s6:#8e6bd8;
-  --good:#0a8a1c; --crit:#dc3c3d; --card-y:#f2a600; --card-r:#ec4647;
-  --brand-red:#c8102e; --brand-navy:#0b2a4a;
+  --bg:#f3f4f6; --surface:#fff; --surface2:#eceff3; --text:#14202f; --text2:#5b6879; --line:#d9dde4; --hover:#eef2f8;
+  --s1:#2f64b5; --s2:#e07a2f; --s3:#1f9d82; --s4:#e0a21a; --s5:#d46a9a; --s6:#7a5cc4;
+  --good:#0a8a1c; --crit:#dc3c3d; --card-y:#e0a21a; --card-r:#a21c26;
+  --brand-red:#a21c26; --brand-navy:#1a2f48;
+  --bar:#1a2f48; --chip-on:#1a2f48; --chip-on-text:#fff; --chip-comp-on:#1a2f48; --bar-g:#1a2f48;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
   :root:where(:not([data-theme="light"])){
     --bg:#0f1013; --surface:#191919; --surface2:#242427; --text:#efefef; --text2:#9c9c9c; --line:#2f3035; --hover:#1f2733;
-    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#a78bf0; --good:#0aac23; --card-y:#d28e05; --card-r:#eb6263; color-scheme:dark;
+    --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#a78bf0; --good:#0aac23; --card-y:#d28e05; --card-r:#eb6263; --bar:#338ced; --bar-g:#00a888; --chip-on:#efefef; --chip-on-text:#191919; --chip-comp-on:#efefef; --brand-red:#c8102e; --brand-navy:#0b2a4a; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#0f1013; --surface:#191919; --surface2:#242427; --text:#efefef; --text2:#9c9c9c; --line:#2f3035; --hover:#1f2733;
-  --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#a78bf0; --good:#0aac23; --card-y:#d28e05; --card-r:#eb6263; color-scheme:dark;
+  --s1:#338ced; --s2:#e76624; --s3:#00a888; --s4:#d28e05; --s5:#e24d8b; --s6:#a78bf0; --good:#0aac23; --card-y:#d28e05; --card-r:#eb6263; --bar:#338ced; --bar-g:#00a888; --chip-on:#efefef; --chip-on-text:#191919; --chip-comp-on:#efefef; --brand-red:#c8102e; --brand-navy:#0b2a4a; color-scheme:dark;
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header{background:var(--brand-navy);color:#fff;position:relative}
-header::after{content:"";display:block;height:5px;background:linear-gradient(90deg,var(--brand-red) 0 50%,#16407a 50% 100%)}
+header::after{content:"";display:block;height:5px;background:linear-gradient(90deg,var(--brand-red) 0 50%,#2a5aa8 50% 100%)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0 14px}
 h1{margin:0;font-size:21px;letter-spacing:.2px}
@@ -37,7 +38,8 @@ h1{margin:0;font-size:21px;letter-spacing:.2px}
 .flabel{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--text2);margin-right:2px}
 .chip{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:4px 11px;cursor:pointer;font:inherit;font-size:13px;display:inline-flex;align-items:center;gap:6px}
 .chip:hover{background:var(--hover)}
-.chip[aria-pressed="true"]{background:var(--text);color:var(--surface);border-color:var(--text)}
+.chip[aria-pressed="true"]{background:var(--chip-on);color:var(--chip-on-text);border-color:var(--chip-on)}
+.chip.comp[aria-pressed="true"]{background:var(--chip-comp-on);border-color:var(--chip-comp-on)}
 .chip .dot{width:9px;height:9px;border-radius:2px;display:inline-block}
 .chip[aria-pressed="false"].comp .dot{opacity:.35}
 .count{margin-left:auto;font-size:12px;color:var(--text2)}
@@ -72,7 +74,7 @@ tbody tr.clk{cursor:pointer}tbody tr.clk:hover{background:var(--hover)}
 .pill.V{background:var(--good)}.pill.N{background:#7b7f87}.pill.P{background:var(--crit)}
 .cd{display:inline-block;width:9px;height:12px;border-radius:2px;vertical-align:-2px;margin-right:4px}
 .cd.y{background:var(--card-y)}.cd.r{background:var(--card-r)}
-.bar{height:8px;border-radius:2px;background:var(--s1);display:inline-block;vertical-align:middle}
+.bar{height:8px;border-radius:2px;background:var(--bar);display:inline-block;vertical-align:middle}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--text2);margin-bottom:6px}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 svg text{fill:var(--text2);font-size:11px;font-family:inherit}
@@ -363,7 +365,7 @@ function chartAge(box,ms){
   ov.addEventListener('pointerleave',()=>{xh.style.display='none';xd.style.display='none';tip.hidden=true;});
 }
 
-function chartHBars(box,items,{color='var(--s1)',unit='',tipf,lw=108,rich=false}={}){
+function chartHBars(box,items,{color='var(--bar)',unit='',tipf,lw=108,rich=false}={}){
   if(!items.length){box.innerHTML='<div class="empty">Nessun dato nel filtro</div>';return;}
   const W=box.clientWidth||520,rh=26,H=items.length*rh+4,mx=Math.max(...items.map(i=>i.v),1),sc=(W-lw-46)/mx;
   let g='';
@@ -409,7 +411,7 @@ function viewOverview(v){
     const tp=arr.slice().sort((x,y)=>y.pres-x.pres||y.min-x.min).slice(0,10).map(q=>({l:byId[q.id].s,v:q.pres,s:q}));
     chartHBars($('#ch5',v),tp,{rich:true,lw:196,unit:'',tipf:it=>({title:pname(byId[it.s.id]),rows:[{v:it.s.pres,l:'presenze'},{v:fmt(it.s.min),l:'minuti'},{v:Math.round(it.s.min/it.s.pres),l:'minuti a presenza'}]})});
     const tg=arr.filter(q=>q.G>0).sort((x,y)=>y.G-x.G||x.min-y.min).slice(0,10).map(q=>({l:byId[q.id].s,v:q.G,s:q}));
-    chartHBars($('#ch6',v),tg,{rich:true,lw:196,color:'var(--s3)',tipf:it=>({title:pname(byId[it.s.id]),rows:[{v:it.s.G,l:'gol'},{v:it.s.pres,l:'presenze'},{v:Math.round(it.s.min/it.s.G),l:'minuti per gol'}]})}); }
+    chartHBars($('#ch6',v),tg,{rich:true,lw:196,color:'var(--bar-g)',tipf:it=>({title:pname(byId[it.s.id]),rows:[{v:it.s.G,l:'gol'},{v:it.s.pres,l:'presenze'},{v:Math.round(it.s.min/it.s.G),l:'minuti per gol'}]})}); }
   chartCompBars($('#ch1',v)); { const am=ageMatches(); (A.view==='season'?chartAgeBox:chartAge)($('#ch2',v),am); }
   const top=Object.values(st).sort((a,b)=>b.min-a.min).slice(0,10).map(s=>({l:byId[s.id].s,v:s.min,s}));
   chartHBars($('#ch3',v),top,{unit:'′',rich:true,lw:196,tipf:it=>({title:pname(byId[it.s.id]),rows:[{v:fmt(it.s.min),l:'minuti'},{v:it.s.pres,l:'presenze'},{v:Math.round(it.s.min/it.s.pres),l:'minuti a presenza'}]})});
@@ -676,7 +678,7 @@ function viewEvents(v){
     h('div',{class:'card'},h('h2',{},'Classifica assist – top 10'),h('p',{class:'note'},'Primi 10 nel filtro'),h('div',{id:'e2'})),
     h('div',{class:'card'},h('h2',{},'Quando segna il Bologna'),h('p',{class:'note'},'Gol per fascia di minuto (compresi i gol su autogol avversari)'),h('div',{id:'e3'})),
     h('div',{class:'card'},h('h2',{},'Cartellini'),h('p',{class:'note'},'Chi ne ha di più nel filtro'),h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'Giocatore'),h('th',{},'Gialli'),h('th',{},'Rossi'),h('th',{},'Minuti per giallo'))),h('tbody',{},cards.map(s=>h('tr',{},h('td',{class:'tl',html:flagHTML(byId[s.id].nat)+pnameHTML(byId[s.id])}),h('td',{html:`<i class="cd y"></i>${s.Y}`}),h('td',{html:`<i class="cd r"></i>${s.R}`}),h('td',{},s.Y?Math.round(s.min/s.Y):'—')))))))));
-  chartHBars($('#e1',v),topG,{rich:true,lw:196,tipf:it=>({title:pname(byId[it.s.id]),rows:[{v:it.s.G,l:'gol'},{v:it.s.pres,l:'presenze'},{v:Math.round(it.s.min/Math.max(it.s.G,1)),l:'minuti per gol'}]})});
+  chartHBars($('#e1',v),topG,{rich:true,lw:196,color:'var(--bar-g)',tipf:it=>({title:pname(byId[it.s.id]),rows:[{v:it.s.G,l:'gol'},{v:it.s.pres,l:'presenze'},{v:Math.round(it.s.min/Math.max(it.s.G,1)),l:'minuti per gol'}]})});
   chartHBars($('#e2',v),topA,{rich:true,lw:196,color:'var(--s3)',tipf:it=>({title:pname(byId[it.s.id]),rows:[{v:it.s.A,l:'assist'}]})});
   chartHBars($('#e3',v),bins.map(b=>({l:b.l,v:b.v})),{tipf:it=>({title:it.l,rows:[{v:it.v,l:'gol'}]})});
 }
