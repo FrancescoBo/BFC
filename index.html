@@ -532,7 +532,7 @@ function palmares(id){
   const played=new Set(D.matches.filter(m=>m.mins&&m.mins[id]>0).map(m=>m.season));
   const tr=D.matches.filter(m=>wonFinal(m)&&played.has(m.season)).sort((a,b)=>a.date<b.date?-1:1);
   if(!tr.length) return null;
-  return h('div',{class:'note',style:'margin:10px 0 0'},h('b',{},'Palmarès'),...tr.map(m=>h('div',{class:'pal',html:trophyIcon(m.comp)+' <span>'+esc(m.comp)+' '+esc(m.season)+'</span>'})));
+  return h('div',{class:'note',style:'margin:10px 0 0'},...tr.map(m=>h('div',{class:'pal',html:trophyIcon(m.comp)+' <span>'+esc(m.comp)+' '+esc(m.season)+'</span>'})));
 }
 function viewPlayer(v){
   const ms=matches(), stAll=pstats(ms); const Z={pres:0,min:0,full:0,st:0,sb:0,lu:0,G:0,A:0,Y:0,R:0};
