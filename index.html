@@ -835,7 +835,7 @@ function seasonView(v,EU){
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(shown)))));
   const pbox=playersCard(shown,comp+' '+key+(S.opp?' contro '+S.opp:''));
   v.append(back);
-  if(EU){ const cd=EUR[key]; drawBracket(v,cd,{RO:['16','8','QF','SF','F'],W7:1254,eu:true,title:'Europa League '+key+' - fase a eliminazione diretta (Play Off)'});
+  if(EU){ const cd=EUR[key]; drawBracket(v,cd,{RO:['16','8','QF','SF','F'],W7:1254,eu:true,title:'Europa League '+key+' - fase a eliminazione diretta (Play Off)',note:'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nei turni a due partite sono indicati i due risultati (andata · ritorno). Fonte: diretta.it · Icona del vincitore: Pixel perfect da Flaticon'});
     $('svg',v).addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=smAll.find(x=>x.opp.trim()===gg.dataset.opp&&(x.round||{}).stage!=='league_phase'); if(!m) return; S.opp=null; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); }); }
   v.append(h('div',{class:'grid g2',style:'align-items:start'},tab,ch),mb,pbox);
   const box=$('#sprog',ch), pr=EU?EUR[key].prog:PROG[key];
@@ -1053,11 +1053,11 @@ function drawBracket(v,cd,o){
       if(bo) g+=`<rect class="bfcbox${T.r==='F'&&w?' gold':''}" x="${x}" y="${yy}" width="${BW}" height="${BH/2}"${s?' clip-path="inset(0 0 0 0 round 0 0 5px 5px)"':' clip-path="inset(0 0 0 0 round 5px 5px 0 0)"'}/>`;
       g+=`<text x="${x+7}" y="${yy+14}" class="t"${T.r==='F'&&w?' data-champ="1"':''} style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${esc(nm)}</text><text x="${x+BW-7}" y="${yy+14}" text-anchor="end" class="t" style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${sc(T,s)}</text>`; });
     g+=`<line x1="${x}" x2="${x+BW}" y1="${y+BH/2}" y2="${y+BH/2}" stroke="var(--line)" stroke-width="0.6"/></g>`; }
-  v.append(h('div',{class:'card'},h('h2',{},o.title||(cd.name+' - tabellone')),h('p',{class:'note'},'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nelle semifinali sono indicati i due risultati (andata · ritorno). Fonte: diretta.it'),
+  v.append(h('div',{class:'card'},h('h2',{},o.title||(cd.name+' - tabellone')),h('p',{class:'note'},(o.note||'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nelle semifinali sono indicati i due risultati (andata · ritorno). Fonte: diretta.it')),
     h('div',{style:'overflow:visible'},h('div',{html:`<svg viewBox="0 0 ${W} ${H}" width="${(W/o.W7*100).toFixed(2)}%" style="display:block;height:auto;margin:0 auto" role="img" aria-label="Tabellone">${g}</svg>`}))));
   { const sv=$('svg',v); const k=sv.getBoundingClientRect().width/W; sv.style.setProperty('--fs',(12.8/k).toFixed(2)+'px'); }
   const cs=$('text[data-champ]',v), mm=COCC.match(/src="([^"]+)"/);
-  if(cs&&mm&&!o.eu){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',mm[1]); im.setAttribute('x',bb.x+bb.width+5); { const k2=$('svg',v).getBoundingClientRect().width/W, base=+cs.getAttribute('y'); im.setAttribute('y',(base-0.36*(12.8/k2)-8).toFixed(1)); im.setAttribute('width',16); im.setAttribute('height',16); } cs.parentNode.appendChild(im); }
+  if(cs&&(o.eu||mm)){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',o.eu?'https://cdn-icons-png.flaticon.com/256/1200/1200778.png':mm[1]); im.setAttribute('x',bb.x+bb.width+5); { const k2=$('svg',v).getBoundingClientRect().width/W, base=+cs.getAttribute('y'); im.setAttribute('y',(base-0.36*(12.8/k2)-8).toFixed(1)); im.setAttribute('width',16); im.setAttribute('height',16); } cs.parentNode.appendChild(im); }
 }
 function viewCup(v){
   const key=(S.cup||'').replace('-','/'), cd=CUP[key];
