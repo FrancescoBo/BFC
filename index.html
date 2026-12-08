@@ -783,7 +783,7 @@ function posHTML(n,key,d){
 }
 function viewSeason(v){
   const key=(S.stag||'').replace('-','/'); const d=STAND[key];
-  const back=h('p',{},h('a',{class:'pl',onclick:()=>{S.tab='results';location.hash='results';render();scrollTo(0,0);}},'← Stagioni'));
+  const back=seasonNav(key,'Serie A');
   if(!d){ v.append(back,h('div',{class:'card'},'Stagione non disponibile.')); return; }
   const rows=d.rows.split(';').map(r=>r.split(','));
   const tab=h('div',{class:'card'},h('h2',{},'Serie A '+key+' - classifica'+(d.live?' ('+d.live+')':'')),h('p',{class:'note'},'Fonte: diretta.it'),
@@ -878,7 +878,7 @@ QF|Inter|Torino|2|1|||2026-02-04
 64|Entella|Ternana|4|0|||2025-08-09`}};
 function viewCup(v){
   const key=(S.cup||'').replace('-','/'), cd=CUP[key];
-  const back=h('p',{},h('a',{class:'pl',onclick:()=>{S.tab='results';location.hash='results';render();scrollTo(0,0);}},'← Stagioni'));
+  const back=seasonNav(key,'Coppa Italia');
   if(!cd){ v.append(back,h('div',{class:'card'},'Tabellone non disponibile.')); return; }
   const RO=['64','32','16','8','QF','SF','F'], RN={'64':'1/64 di finale','32':'1/32 di finale','16':'1/16 di finale','8':'Ottavi di finale','QF':'Quarti di finale','SF':'Semifinali','F':'Finale'};
   const M=cd.rows.split('\n').map(l=>l.split('|')).map(a=>({r:a[0],h:a[1],a:a[2],sh:+a[3],sa:+a[4],ph:a[5]===''?null:+a[5],pa:a[6]===''?null:+a[6],d:a[7]})).sort((x,y)=>x.d<y.d?-1:x.d>y.d?1:0);
@@ -905,13 +905,21 @@ function viewCup(v){
   const cs=$('text[data-champ]',v), mm=COCC.match(/src="([^"]+)"/);
   if(cs&&mm){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',mm[1]); im.setAttribute('x',bb.x+bb.width+5); im.setAttribute('y',bb.y-2); im.setAttribute('width',16); im.setAttribute('height',16); cs.parentNode.appendChild(im); }
 }
-function viewResults(v){
-  // Risultati finali per stagione (fonte: diretta.it). Marcatori nel testo: underscore = corsivo, doppio asterisco = grassetto con coccarda.
-  const R=[
+const RES=[
     ['2026/27','Serie A - 8° posto _(in corso)_','Coppa Italia - 1/16 di finale _(in corso)_','',''],
     ['2025/26','Serie A - 8° posto','Coppa Italia - Quarti di finale','Europa League - Quarti di finale','Supercoppa Italiana - Finalista'],
     ['2024/25','Serie A - 9° posto','Coppa Italia - **Vincitore**\nQualificato per Europa League 2025/26\nQualificato per Supercoppa Italiana 2025/26','Champions League - 28° posto nella fase campionato','']
-  ];
+];
+function seasonNav(key,cur){
+  const row=RES.find(r=>r[0]===key); const comps=row?row.slice(1).filter(Boolean).map(c=>c.replace(/\s+-\s+.*$/,'').replace(/\s*_\(in corso\)_/,'')):[];
+  const has={'Serie A':()=>!!STAND[key],'Coppa Italia':()=>!!CUP[key]};
+  const items=comps.map(c=>{ if(c===cur) return h('b',{},c); if(has[c]&&has[c]()) return h('a',{class:'pl',style:'cursor:pointer',onclick:()=>{const k=key.replace('/','-'); if(c==='Serie A'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0);}},c); return h('span',{class:'muted'},c); });
+  const out=[h('span',{},'Stagione '+key.replace('/','-')+': ')]; items.forEach((e,i)=>{ if(i) out.push(h('span',{class:'muted'},' · ')); out.push(e); });
+  return h('p',{style:'margin:0 0 12px'},...out);
+}
+function viewResults(v){
+  // Risultati finali per stagione (fonte: diretta.it). Marcatori nel testo: underscore = corsivo, doppio asterisco = grassetto con coccarda.
+  const R=RES;
   const cell=(c,ci,sn)=>{ if(!c) return '—'; let s=esc(c); if(ci===0&&/^Serie A/.test(c)) s=s.replace(/^(Serie A - [^<(]*?)(\s*(\(in corso\)|_\(in corso\)_)?)$/,'$1$2').replace(/^(Serie A - \d+° posto)/,'<a class="pl" data-act="season" style="cursor:pointer">$1</a>'); if(ci===1&&sn==='2025/26'&&/^Coppa Italia/.test(c)) s=s.replace(/^(Coppa Italia - [^\n<]*)/,'<a class="pl" data-act="cup" style="cursor:pointer">$1</a>'); return s.replace(/_(.+?)_/g,'<i>$1</i>').replace(/\*\*(.+?)\*\*/g,(m,x)=>`<b>${x}</b> ${COCC}`).replace(/\n/g,'<br>'); };
   v.append(h('div',{class:'card'},h('h2',{},'Stagioni'),h('p',{class:'note'},'Piazzamenti e risultati finali di ogni competizione, stagione per stagione (fonte: diretta.it). Clic sul piazzamento in campionato per vedere la classifica; clic su Coppa Italia 2025/26 per il tabellone'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},['Stagione','Campionato nazionale','Coppa nazionale','Coppa europea','Altro'].map(x=>h('th',{class:x==='Stagione'?'':'tl'},x)))),
