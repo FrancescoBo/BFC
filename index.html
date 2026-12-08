@@ -830,7 +830,7 @@ function seasonView(v,EU){
     h('div',{class:'tw'},h('table',{class:'sm'},h('thead',{},h('tr',{},['Pos.','Squadra','Vittorie','Pareggi','Sconfitte','Gol fatti','Gol subiti','Punti'].map((x,i)=>h('th',{class:i===1?'tl':''},x)))),
       h('tbody',{},rs.map(r=>h('tr',rowClick(r),...r.map((c,i)=>i===0?h('td',{html:posHTML(+c,zk,d)}):h('td',{class:i===1?'tl':''},c)))))));
   const tab=h('div',{class:'card'},h('h2',{},comp+' '+key+(EU?' - classifica della fase campionato':' - classifica')+(d.live?' ('+d.live+')':'')),h('p',{class:'note'},'Fonte: diretta.it'),
-    EU?h('div',{style:'display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start'},mk(rows.slice(0,18)),mk(rows.slice(18))):mk(rows));
+    EU?h('div',{style:'display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:start'},h('div',{style:'padding-right:14px'},mk(rows.slice(0,18))),h('div',{style:'padding-left:14px;border-left:1px solid var(--line)'},mk(rows.slice(18)))):mk(rows));
   tab.append(h('div',{class:'note',style:'margin-top:8px',html:zoneLegend(zk)}));
   const ch=h('div',{class:'card'},h('h2',{},'Bologna - punti e posizione giornata per giornata'),h('p',{class:'note'},'Punti (asse sinistro, linea continua) e posizione in classifica (asse destro, tratteggiata) al termine di ogni giornata; le partite rinviate contano dal giorno del recupero'),h('div',{id:'sprog'}),h('div',{id:'sleg',class:'note',style:'margin-top:8px'}));
   const sm=smAll;
