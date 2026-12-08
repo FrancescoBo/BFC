@@ -69,6 +69,7 @@ th:first-child,td:first-child,th.tl,td.tl{text-align:left}
 th{font-size:12.3px;text-transform:uppercase;letter-spacing:.05em;color:var(--text2);font-weight:600;position:sticky;top:0;background:var(--surface)}
 th.sort{cursor:pointer;user-select:none}th.sort:hover{color:var(--text)}
 tbody tr.gold,tbody tr.gold:hover{background:rgba(224,162,26,.30)}tbody tr.gold td:first-child{box-shadow:inset 4px 0 0 #d4a017}.cocc{height:20px;vertical-align:-5px;margin-left:4px}.pal{display:flex;align-items:center;gap:6px;margin-top:3px}.pal .cocc{margin:0}
+tbody tr.sel td{box-shadow:inset 0 -2px 0 var(--s2),inset 0 2px 0 var(--s2);font-weight:700}
 tr.bfc td{background:var(--brand-navy);color:#fff;font-weight:600}
 @media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) tr.bfc td{background:#2c5282}}
 :root[data-theme="dark"] tr.bfc td{background:#2c5282}
@@ -217,7 +218,7 @@ const pillHTML = m => `<span class="pill ${m.so||m.res||'N'}">${m.dec?(m.so||'N'
 const scoreText = m => { const sc=m.score||{}, f=a=>a?`${a[0]}-${a[1]}`:null; let t=f(sc.ft)||(!sc.aet&&m.excel_score)||''; if(sc.aet) t+=(t?' · ':'')+'d.t.s. '+f(sc.aet); if(sc.pens) t+=' · d.c.r. '+f(sc.pens); return t||'?'; };
 
 /* ---------- stato e selezione ---------- */
-const S = {stag:(location.hash.split('/')[0]==='#season'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1).split('/')[0], player:(location.hash.split('/')[0]==='#player'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, sort:{k:'min',d:-1}, open:null, q:'', nat:'', cont:'', compact:false, coach:(location.hash.split('/')[0]==='#coach'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, qc:'', sortC:{k:'pres',d:-1}, age:{view:'match',mode:'filter',years:3,from:'',to:''}};
+const S = {opp:null, stag:(location.hash.split('/')[0]==='#season'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1).split('/')[0], player:(location.hash.split('/')[0]==='#player'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, sort:{k:'min',d:-1}, open:null, q:'', nat:'', cont:'', compact:false, coach:(location.hash.split('/')[0]==='#coach'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, qc:'', sortC:{k:'pres',d:-1}, age:{view:'match',mode:'filter',years:3,from:'',to:''}};
 const TABS = [['overview','Panoramica'],['results','Stagioni'],['season','Stagione'],['players','Giocatori'],['coaches','Allenatori'],['player','Scheda giocatore'],['coach','Scheda allenatore'],['matches','Partite'],['heat','Minuti per partita'],['events','Gol e cartellini'],['data','Dati e convenzioni']];
 if(!TABS.some(t=>t[0]===S.tab)) S.tab='overview';
 const matches = () => D.matches.filter(m => (S.season==='all'?(!S.range||(m.season>=S.range[0]&&m.season<=S.range[1])):m.season===S.season) && S.comps.has(m.comp));
@@ -661,12 +662,7 @@ function viewCoach(v){
   const nn=mine.filter(m=>m.coach_note).length;
   if(nn) v.append(h('p',{class:'note',style:'margin-top:8px'},`In ${nn} partite diretta.it segnala in panchina un altro allenatore (squalifica o altro): sono comunque attribuite a ${c.n} ${c.s}.`));
 }
-function viewMatches(v){
-  const ms=matches().slice().reverse();
-  { const cv=S.comps.size===COMPS.length?'all':S.comps.size===1?[...S.comps][0]:'multi';
-    const ss=h('select',{onchange:e=>{S.season=e.target.value;S.range=null;S.open=null;render();}},['all',...SEASONS].map(x=>{const o=h('option',{value:x},x==='all'?'Tutte le stagioni':x);if(x===S.season)o.selected=true;return o;}));
-    const sc=h('select',{onchange:e=>{S.comps=e.target.value==='all'?new Set(COMPS):new Set([e.target.value]);S.open=null;render();}},[['all','Tutte le competizioni'],...(cv==='multi'?[['multi','Selezione multipla (filtri in alto)']]:[]),...COMPS.map(c=>[c,c])].map(([x,l])=>{const o=h('option',{value:x},l);if(x===cv)o.selected=true;if(x==='multi')o.disabled=true;return o;}));
-    v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Filtra partite'),ss,sc,h('span',{class:'muted',style:'font-size:13.3px'},`${ms.length} partite · gli stessi filtri valgono per tutte le schede`))); }
+function matchRows(ms){
   const rows=[]; const won=wonFinal;
   for(const m of ms){
     const open=S.open===m.id;
@@ -676,6 +672,15 @@ function viewMatches(v){
       h('td',{html:pillHTML(m)})));
     if(open) rows.push(h('tr',{class:won(m)?'gold':''},h('td',{colspan:9,class:'tl'},matchDetail(m))));
   }
+  return rows;
+}
+function viewMatches(v){
+  const ms=matches().slice().reverse();
+  { const cv=S.comps.size===COMPS.length?'all':S.comps.size===1?[...S.comps][0]:'multi';
+    const ss=h('select',{onchange:e=>{S.season=e.target.value;S.range=null;S.open=null;render();}},['all',...SEASONS].map(x=>{const o=h('option',{value:x},x==='all'?'Tutte le stagioni':x);if(x===S.season)o.selected=true;return o;}));
+    const sc=h('select',{onchange:e=>{S.comps=e.target.value==='all'?new Set(COMPS):new Set([e.target.value]);S.open=null;render();}},[['all','Tutte le competizioni'],...(cv==='multi'?[['multi','Selezione multipla (filtri in alto)']]:[]),...COMPS.map(c=>[c,c])].map(([x,l])=>{const o=h('option',{value:x},l);if(x===cv)o.selected=true;if(x==='multi')o.disabled=true;return o;}));
+    v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Filtra partite'),ss,sc,h('span',{class:'muted',style:'font-size:13.3px'},`${ms.length} partite · gli stessi filtri valgono per tutte le schede`))); }
+  const rows=matchRows(ms);
   v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere titolari, subentrati e allenatore (con minuti, gol (pallone), assist (A) e cartellini; clic sul nome per la scheda del giocatore) e la cronologia degli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},rows)))));
 }
@@ -766,9 +771,15 @@ function viewSeason(v){
   const rows=d.rows.split(';').map(r=>r.split(','));
   const tab=h('div',{class:'card'},h('h2',{},'Serie A '+key+' - classifica'+(d.live?' ('+d.live+')':'')),h('p',{class:'note'},'Fonte: diretta.it'),
     h('div',{class:'tw'},h('table',{class:'sm'},h('thead',{},h('tr',{},['Pos.','Squadra','Vittorie','Pareggi','Sconfitte','Gol fatti','Gol subiti','Punti'].map((x,i)=>h('th',{class:i===1?'tl':''},x)))),
-      h('tbody',{},rows.map(r=>h('tr',{class:r[1]==='Bologna'?'bfc':''},...r.map((c,i)=>h('td',{class:i===1?'tl':''},c))))))));
+      h('tbody',{},rows.map(r=>h('tr',{class:(r[1]==='Bologna'?'bfc':'clk')+(S.opp===r[1]?' sel':''),title:r[1]==='Bologna'?null:'Clic per vedere le partite contro '+r[1],onclick:()=>{S.opp=(r[1]==='Bologna'||S.opp===r[1])?null:r[1];S.open=null;render(true);}},...r.map((c,i)=>h('td',{class:i===1?'tl':''},c))))))));
   const ch=h('div',{class:'card'},h('h2',{},'Bologna - punti e posizione giornata per giornata'),h('p',{class:'note'},'Punti (asse sinistro, linea continua) e posizione in classifica (asse destro, tratteggiata) al termine di ogni giornata; le partite rinviate contano dal giorno del recupero'),h('div',{id:'sprog'}),h('div',{id:'sleg',class:'note',style:'margin-top:8px'}));
-  v.append(back,h('div',{class:'grid g2',style:'align-items:start'},tab,ch));
+  const sm=D.matches.filter(m=>m.season===key&&m.comp==='Serie A').sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
+  const byRound={}; sm.forEach(m=>{ if((m.round||{}).number!=null) byRound[m.round.number]=m; });
+  const shown=S.opp?sm.filter(m=>m.opp.trim()===S.opp):sm;
+  const mb=h('div',{class:'card',id:'smatches',style:'margin-top:16px'},h('h2',{},'Partite'+(S.opp?' contro '+S.opp:'')),
+    h('p',{class:'note'},(S.opp?'':'Serie A '+key+'. ')+'Clic su una squadra in classifica per vedere solo le partite contro di lei; clic su una riga per il dettaglio. ',S.opp?h('a',{class:'pl',onclick:()=>{S.opp=null;S.open=null;render(true);}},'Mostra tutte'):''),
+    h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(shown)))));
+  v.append(back,h('div',{class:'grid g2',style:'align-items:start'},tab,ch),mb);
   const box=$('#sprog',ch), pr=PROG[key];
   if(!pr){ box.textContent='Evoluzione non ancora disponibile per questa stagione.'; return; }
   const pts=pr.split(';').map(x=>x.split(',').map(Number)), n=pts.length, W=box.clientWidth||520, H=340, L=46, R=48, T=10, B=26, pw=W-L-R, ph=H-T-B;
@@ -781,7 +792,8 @@ function viewSeason(v){
   g+=`<text transform="translate(10,${T+ph/2}) rotate(-90)" text-anchor="middle" class="t" style="font-size:12px;font-weight:700;fill:var(--s1)">Punti</text><text transform="translate(${W-8},${T+ph/2}) rotate(90)" text-anchor="middle" class="t" style="font-size:12px;font-weight:700;fill:var(--s2)">Posizione</text>`;
   g+=`<polyline fill="none" stroke="var(--s1)" stroke-width="2.2" points="${pts.map((p,i)=>X(i)+','+Yp(p[0])).join(' ')}"/>`;
   g+=`<polyline fill="none" stroke="var(--s2)" stroke-width="2" stroke-dasharray="5 3" points="${pts.map((p,i)=>X(i)+','+Yr(p[1])).join(' ')}"/>`;
-  g+=pts.map((p,i)=>`<circle cx="${X(i)}" cy="${Yp(p[0])}" r="2.4" fill="var(--s1)"/><circle cx="${X(i)}" cy="${Yr(p[1])}" r="2.4" fill="var(--s2)"/><rect x="${X(i)-pw/(n-1)/2}" y="${T}" width="${pw/(n-1)}" height="${ph}" fill="transparent"><title>Giornata ${i+1}: ${p[0]} punti, ${p[1]}° posto</title></rect>`).join('');
+  g+=pts.map((p,i)=>`<circle cx="${X(i)}" cy="${Yp(p[0])}" r="2.4" fill="var(--s1)"/><circle cx="${X(i)}" cy="${Yr(p[1])}" r="2.4" fill="var(--s2)"/><rect x="${X(i)-pw/(n-1)/2}" y="${T}" width="${pw/(n-1)}" height="${ph}" fill="transparent" style="cursor:pointer" data-g="${i+1}"><title>${(()=>{const m=byRound[i+1];return 'Giornata '+(i+1)+': '+p[0]+' punti, '+p[1]+'° posto'+(m?'\n'+m.home.trim()+'-'+m.away.trim()+' · '+fd(m.date)+' · '+scoreText(m)+' ('+(m.so||m.res||'?')+')':'');})()}</title></rect>`).join('');
+  box.addEventListener('click',e=>{ const g=e.target.dataset&&e.target.dataset.g; const m=g&&byRound[+g]; if(!m) return; S.opp=null; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); });
   box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="Punti e posizione del Bologna giornata per giornata">${g}</svg>`;
   const sw=(c,o)=>`<i style="display:inline-block;width:11px;height:11px;border-radius:2px;background:${c};opacity:${o};vertical-align:-1px;margin:0 3px 0 10px"></i>`;
   $('#sleg',ch).innerHTML=`<span style="color:var(--s1)">━</span> Punti <span style="color:var(--s2);margin-left:10px">╌╌</span> Posizione<span style="white-space:nowrap">${sw(cc('Champions League'),.35)}Champions League</span> <span style="white-space:nowrap">${sw(cc('Europa League'),.35)}Europa League</span> <span style="white-space:nowrap">${sw('#7f8c9f',.45)}Conference League</span> <span style="white-space:nowrap">${sw(cc('Serie B'),.35)}Retrocessione</span>`;
