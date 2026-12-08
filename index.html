@@ -281,7 +281,7 @@ function buildFilters(){
   fc.append(h('button',{class:'chip',type:'button','aria-pressed':S.comps.size===COMPS.length,onclick:()=>{S.comps=new Set(COMPS);render();}},'Tutte'));
   for(const c of COMPS) fc.append(h('button',{class:'chip comp',type:'button','aria-pressed':S.comps.has(c),onclick:()=>{ if(S.comps.has(c)){ if(S.comps.size>1) S.comps.delete(c);} else S.comps.add(c); render();}},h('span',{class:'dot',style:`background:${cc(c)}`}),cs(c)));
   const t=$('#tabs'); t.replaceChildren();
-  for(const [k,l] of TABS) t.append(h('button',{role:'tab','aria-selected':S.tab===k,onclick:()=>{S.tab=k;location.hash=k;render();}},l));
+  for(const [k,l] of TABS){ if(k==='player'||k==='coach') continue; const act=S.tab===k||(k==='players'&&S.tab==='player')||(k==='coaches'&&S.tab==='coach'); t.append(h('button',{role:'tab','aria-selected':act,onclick:()=>{S.tab=k;location.hash=k;render();}},l));}
   const ms=matches(); COV=ms.filter(m=>m.hasEv).length;
   $('#count').textContent=`${ms.length} partite nel filtro`;
   const bt=bannerText(ms); const b=$('#banner'); b.textContent=bt; b.hidden=!bt||['overview','heat','data'].includes(S.tab);
