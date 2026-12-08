@@ -758,9 +758,9 @@ function viewEvents(v){
   chartHBars($('#e3',v),bins.map(b=>({l:b.l,v:b.v})),{tipf:it=>({title:it.l,rows:[{v:it.v,l:'gol'}]})});
 }
 
-const PROG={'2025/26':'0,16;3,10;3,13;6,11;7,9;10,7;13,5;14,5;15,6;18,5;21,5;24,5;24,6;25,5;25,6;25,6;26,7;26,7;26,8;27,9;30,8;30,8;30,10;30,10;33,8;36,8;39,8;39,8;42,8;42,9;45,8;48,8;48,8;48,9;49,9;52,8;55,8;56,8'}; /* Bologna: punti,posizione dopo ogni giornata (da diretta.it: partite rinviate contate al recupero; spareggio per differenza reti e gol fatti) */
+const PROG={'2024/25':'1,9;1,19;2,18;3,17;6,13;7,13;8,13;9,12;12,10;12,11;15,9;18,8;18,8;21,8;22,8;25,7;28,7;28,7;28,7;29,8;33,7;34,8;37,7;38,8;41,8;41,8;47,6;50,6;53,4;56,4;57,4;57,5;60,4;61,5;62,7;62,7;62,8;62,9','2026/27':'0,14;0,15;1,15;1,16;2,18;5,14;5,15;8,13;11,11;14,9;17,8;18,9;19,9;22,8','2025/26':'0,16;3,10;3,13;6,11;7,9;10,7;13,5;14,5;15,6;18,5;21,5;24,5;24,6;25,5;25,6;25,6;26,7;26,7;26,8;27,9;30,8;30,8;30,10;30,10;33,8;36,8;39,8;39,8;42,8;42,9;45,8;48,8;48,8;48,9;49,9;52,8;55,8;56,8'}; /* Bologna: punti,posizione dopo ogni giornata (da diretta.it: partite rinviate contate al recupero; spareggio per differenza reti e gol fatti) */
 const ZONES={'2025/26':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],
- '2024/25':[[1,4,'Champions League'],[5,5,'Europa League'],[6,6,'Conference League'],[9,9,'Europa League'],[18,20,'Retrocessione']],
+ '2024/25':[[1,4,'Champions League'],[5,5,'Europa League'],[6,6,'Conference League'],[18,20,'Retrocessione']],
  '2026/27':[[1,4,'Champions League'],[5,5,'Europa League'],[6,6,'Conference League'],[18,20,'Retrocessione']]};
 const zoneCol=c=>c==='Retrocessione'?cc('Serie B'):c==='Conference League'?'#7f8c9f':cc(c);
 const SCUD='<svg class="scud" viewBox="0 0 24 28" width="15" height="17" aria-label="Campione" style="margin-left:5px"><path d="M2 2h20v13c0 6-5 9.5-10 11C7 24.500 2 21 2 15z" fill="#fff" stroke="var(--text)" stroke-width="1.6"/><path d="M3 2.800h6.300v20.500C6 21.500 3 19 3 15z" fill="#009246"/><path d="M14.700 2.800H21v12.200c0 4-3 6.500-6.300 8.300z" fill="#ce2b37"/></svg>';
@@ -812,7 +812,7 @@ function viewSeason(v){
   v.append(back,h('div',{class:'grid g2',style:'align-items:start'},tab,ch),mb,pbox);
   const box=$('#sprog',ch), pr=PROG[key];
   if(!pr){ box.textContent='Evoluzione non ancora disponibile per questa stagione.'; return; }
-  const pts=pr.split(';').map(x=>x.split(',').map(Number)), n=pts.length, W=box.clientWidth||520, H=340, L=46, R=48, T=10, B=26, pw=W-L-R, ph=H-T-B;
+  const pts=pr.split(';').map(x=>x.split(',').map(Number)), n=38, W=box.clientWidth||520, H=340, L=46, R=48, T=10, B=26, pw=W-L-R, ph=H-T-B;
   const mxp=Math.ceil(Math.max(...pts.map(p=>p[0]))/10)*10, X=i=>L+(n>1?i*pw/(n-1):0), Yp=p=>T+ph-p/mxp*ph, Yr=r=>T+(r-1)/19*ph;
   let g='';
   for(const [a,b,c] of (ZONES[key]||[])){ const col=zoneCol(c); g+=`<rect x="${L}" y="${Yr(a)-ph/38}" width="${pw}" height="${(b-a+1)*ph/19}" fill="${col}" opacity="${c==='Conference League'?0.3:0.16}"><title>${c}</title></rect>`; }
