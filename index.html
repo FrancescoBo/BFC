@@ -884,7 +884,7 @@ function viewCup(v){
   for(const T of ties){ const nx=ties.filter(x=>ri(x.r)===ri(T.r)+1); T.win=T.r==='F'?(T.ga>T.gb?T.A:T.B):[T.A,T.B].find(x=>nx.some(y=>y.A===x||y.B===x))||null; T.f=[T.A,T.B].map(x=>ties.find(y=>ri(y.r)===ri(T.r)-1&&(y.A===x||y.B===x))).filter(Boolean); }
   let slot=0; const fin=ties.find(x=>x.r==='F');
   (function lay(T){ if(!T.f.length){T.y=slot++;} else { T.f.forEach(lay); T.y=T.f.reduce((s,f)=>s+f.y,0)/T.f.length; } })(fin);
-  const BW=176,BH=42,GX=34,SH=BH+12,L0=8,T0=34, W=L0*2+RO.length*BW+(RO.length-1)*GX, H=T0+slot*SH+4;
+  const BW=150,BH=42,GX=22,SH=BH+12,L0=8,T0=34, W=L0*2+RO.length*BW+(RO.length-1)*GX, H=T0+slot*SH+4;
   const X=r=>L0+ri(r)*(BW+GX), Y=T=>T0+T.y*SH+ (SH-BH)/2 - 6;
   let g='';
   RO.forEach(r=>{ g+=`<text x="${X(r)+BW/2}" y="18" text-anchor="middle" class="t" style="font-weight:700;font-size:12.5px">${RN[r]}</text>`; });
@@ -895,10 +895,10 @@ function viewCup(v){
     g+=`<g><title>${esc(T.A+' - '+T.B+' · '+tip)}</title><rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="5" fill="var(--card,#fff)" stroke="var(--border,#8886)"/>`;
     [[T.A,0],[T.B,1]].forEach(([nm,s])=>{ const bo=nm==='Bologna', w=T.win===nm, yy=y+s*(BH/2);
       if(bo) g+=`<rect x="${x}" y="${yy}" width="${BW}" height="${BH/2}" rx="${s?'0':'0'}" fill="var(--brand-navy)"${s?' clip-path="inset(0 0 0 0 round 0 0 5px 5px)"':' clip-path="inset(0 0 0 0 round 5px 5px 0 0)"'}/>`;
-      g+=`<text x="${x+7}" y="${yy+14}" class="t" style="font-size:12.2px;${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${esc(nm.length>17?nm.slice(0,16)+'…':nm)}</text><text x="${x+BW-7}" y="${yy+14}" text-anchor="end" class="t" style="font-size:12.2px;${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${sc(T,s)}</text>`; });
+      g+=`<text x="${x+7}" y="${yy+14}" class="t" style="font-size:12.2px;${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${esc(nm.length>15?nm.slice(0,14)+'…':nm)}</text><text x="${x+BW-7}" y="${yy+14}" text-anchor="end" class="t" style="font-size:12.2px;${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${sc(T,s)}</text>`; });
     g+=`<line x1="${x}" x2="${x+BW}" y1="${y+BH/2}" y2="${y+BH/2}" stroke="var(--border,#8886)" stroke-width="0.6"/></g>`; }
   v.append(back,h('div',{class:'card'},h('h2',{},cd.name+' - tabellone'),h('p',{class:'note'},'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nelle semifinali sono indicati i due risultati (andata · ritorno). Fonte: diretta.it'),
-    h('div',{class:'tw',style:'overflow-x:auto'},h('div',{html:`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Tabellone Coppa Italia">${g}</svg>`}))));
+    h('div',{style:'overflow:visible'},h('div',{html:`<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;height:auto" role="img" aria-label="Tabellone Coppa Italia">${g}</svg>`}))));
 }
 function viewResults(v){
   // Risultati finali per stagione (fonte: diretta.it). Marcatori nel testo: underscore = corsivo, doppio asterisco = grassetto con coccarda.
