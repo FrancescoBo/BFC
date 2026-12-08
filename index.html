@@ -771,7 +771,7 @@ const STAND={
 };
 function posHTML(n,key,d){
   const z=(ZONES[key]||[]).find(([a,b])=>n>=a&&n<=b), col=z?zoneCol(z[2]):null;
-  const box=col?`<span class="posb" style="background:${col};color:${z[2]==='Europa League'?'#222':'#fff'}" title="${z[2]}">${n}</span>`:`${n}`;
+  const box=col?`<span class="posb" style="background:${col};color:${z[2]==='Europa League'?'#222':'#fff'}" title="${z[2]}">${n}</span>`:`<span class="posb">${n}</span>`;
   return box+(n===1&&!d.live?SCUD:'');
 }
 function viewSeason(v){
