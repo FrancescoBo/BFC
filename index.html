@@ -214,7 +214,7 @@ const scoreText = m => { const sc=m.score||{}, f=a=>a?`${a[0]}-${a[1]}`:null; le
 
 /* ---------- stato e selezione ---------- */
 const S = {season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1).split('/')[0], player:(location.hash.split('/')[0]==='#player'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, sort:{k:'min',d:-1}, open:null, q:'', nat:'', cont:'', compact:false, coach:(location.hash.split('/')[0]==='#coach'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, qc:'', sortC:{k:'pres',d:-1}, age:{view:'match',mode:'filter',years:3,from:'',to:''}};
-const TABS = [['overview','Panoramica'],['players','Giocatori'],['coaches','Allenatori'],['player','Scheda giocatore'],['coach','Scheda allenatore'],['results','Risultati'],['matches','Partite'],['heat','Minuti per partita'],['events','Gol e cartellini'],['data','Dati e convenzioni']];
+const TABS = [['overview','Panoramica'],['results','Stagioni'],['players','Giocatori'],['coaches','Allenatori'],['player','Scheda giocatore'],['coach','Scheda allenatore'],['matches','Partite'],['heat','Minuti per partita'],['events','Gol e cartellini'],['data','Dati e convenzioni']];
 if(!TABS.some(t=>t[0]===S.tab)) S.tab='overview';
 const matches = () => D.matches.filter(m => (S.season==='all'?(!S.range||(m.season>=S.range[0]&&m.season<=S.range[1])):m.season===S.season) && S.comps.has(m.comp));
 /* porta alla scheda Partite impostando i filtri (stagione e/o competizione; null = lascia com'è) */
@@ -756,7 +756,7 @@ function viewResults(v){
     ['2024/25','Serie A - 9° posto','Coppa Italia - **Vincitore**\nQualificato per Europa League 2025/26\nQualificato per Supercoppa Italiana 2025/26','Champions League - 28° posto nella fase campionato','']
   ];
   const cell=c=>{ if(!c) return '—'; return esc(c).replace(/_(.+?)_/g,'<i>$1</i>').replace(/\*\*(.+?)\*\*/g,(m,x)=>`<b>${x}</b> ${COCC}`).replace(/\n/g,'<br>'); };
-  v.append(h('div',{class:'card'},h('h2',{},'Risultati'),h('p',{class:'note'},'Piazzamenti e risultati finali di ogni competizione, stagione per stagione (fonte: diretta.it)'),
+  v.append(h('div',{class:'card'},h('h2',{},'Stagioni'),h('p',{class:'note'},'Piazzamenti e risultati finali di ogni competizione, stagione per stagione (fonte: diretta.it)'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},['Stagione','Campionato nazionale','Coppa nazionale','Coppa europea','Altro'].map(x=>h('th',{class:x==='Stagione'?'':'tl'},x)))),
       h('tbody',{},R.map(r=>h('tr',{},h('td',{},r[0]),...r.slice(1).map(c=>h('td',{class:'tl',html:cell(c)})))))))));
 }
