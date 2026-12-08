@@ -227,8 +227,8 @@ const pillHTML = m => `<span class="pill ${m.so||m.res||'N'}">${m.dec?(m.so||'N'
 const scoreText = m => { const sc=m.score||{}, f=a=>a?`${a[0]}-${a[1]}`:null; let t=f(sc.ft)||(!sc.aet&&m.excel_score)||''; if(sc.aet) t+=(t?' · ':'')+'d.t.s. '+f(sc.aet); if(sc.pens) t+=' · d.c.r. '+f(sc.pens); return t||'?'; };
 
 /* ---------- stato e selezione ---------- */
-const S = {eur:(location.hash.split('/')[0]==='#eur'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, cup:(location.hash.split('/')[0]==='#cup'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, opp:null, stag:(location.hash.split('/')[0]==='#season'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1).split('/')[0], player:(location.hash.split('/')[0]==='#player'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, sort:{k:'min',d:-1}, open:null, q:'', nat:'', cont:'', compact:false, coach:(location.hash.split('/')[0]==='#coach'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, qc:'', sortC:{k:'pres',d:-1}, age:{view:'match',mode:'filter',years:3,from:'',to:''}};
-const TABS = [['overview','Panoramica'],['results','Stagioni'],['season','Stagione'],['cup','Coppa'],['eur','Europa League'],['players','Giocatori'],['coaches','Allenatori'],['player','Scheda giocatore'],['coach','Scheda allenatore'],['matches','Partite'],['heat','Minuti per partita'],['events','Gol e cartellini'],['data','Dati e convenzioni']];
+const S = {ucl:(location.hash.split('/')[0]==='#ucl'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, eur:(location.hash.split('/')[0]==='#eur'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, cup:(location.hash.split('/')[0]==='#cup'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, opp:null, stag:(location.hash.split('/')[0]==='#season'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1).split('/')[0], player:(location.hash.split('/')[0]==='#player'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, sort:{k:'min',d:-1}, open:null, q:'', nat:'', cont:'', compact:false, coach:(location.hash.split('/')[0]==='#coach'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, qc:'', sortC:{k:'pres',d:-1}, age:{view:'match',mode:'filter',years:3,from:'',to:''}};
+const TABS = [['overview','Panoramica'],['results','Stagioni'],['season','Stagione'],['cup','Coppa'],['eur','Europa League'],['ucl','Champions League'],['players','Giocatori'],['coaches','Allenatori'],['player','Scheda giocatore'],['coach','Scheda allenatore'],['matches','Partite'],['heat','Minuti per partita'],['events','Gol e cartellini'],['data','Dati e convenzioni']];
 if(!TABS.some(t=>t[0]===S.tab)) S.tab='overview';
 const matches = () => D.matches.filter(m => (S.season==='all'?(!S.range||(m.season>=S.range[0]&&m.season<=S.range[1])):m.season===S.season) && S.comps.has(m.comp));
 /* porta alla scheda Partite impostando i filtri (stagione e/o competizione; null = lascia com'è) */
@@ -288,8 +288,8 @@ function bannerText(list){
   return '';
 }
 function buildFilters(){
-  if(S.tab==='season'||S.tab==='cup'||S.tab==='eur'){
-    const pk=((S.tab==='season'?S.stag:S.tab==='eur'?S.eur:S.cup)||'').replace('-','/'), pc=S.tab==='season'?'Serie A':S.tab==='eur'?'Europa League':'Coppa Italia';
+  if(S.tab==='season'||S.tab==='cup'||S.tab==='eur'||S.tab==='ucl'){
+    const pk=((S.tab==='season'?S.stag:S.tab==='eur'?S.eur:S.tab==='ucl'?S.ucl:S.cup)||'').replace('-','/'), pc=S.tab==='season'?'Serie A':S.tab==='eur'?'Europa League':S.tab==='ucl'?'Champions League':'Coppa Italia';
     const fs=$('#f-season'); fs.replaceChildren(h('span',{class:'flabel'},'Stagione'));
     for(const s of ['all',...SEASONS]){ const ok=s!=='all'&&pageAvail(pc,s); fs.append(h('button',{class:'chip'+(ok||s===pk||s==='all'?'':' dis'),type:'button','aria-pressed':s===pk,onclick:s==='all'?()=>{S.tab='results';location.hash='results';render();scrollTo(0,0);}:ok&&s!==pk?()=>goComp(pc,s):null},s==='all'?'Tutte':s)); }
     const fc=$('#f-comp'); fc.replaceChildren(h('span',{class:'flabel'},'Competizione'));
@@ -307,7 +307,7 @@ function buildFilters(){
 }
 function buildRest(){
   const t=$('#tabs'); t.replaceChildren();
-  for(const [k,l] of TABS){ if(k==='player'||k==='coach'||k==='season'||k==='cup'||k==='eur') continue; const act=S.tab===k||(k==='results'&&(S.tab==='season'||S.tab==='cup'||S.tab==='eur'))||(k==='players'&&S.tab==='player')||(k==='coaches'&&S.tab==='coach'); t.append(h('button',{role:'tab','aria-selected':act,onclick:()=>{S.tab=k;location.hash=k;render();}},l));}
+  for(const [k,l] of TABS){ if(k==='player'||k==='coach'||k==='season'||k==='cup'||k==='eur'||k==='ucl') continue; const act=S.tab===k||(k==='results'&&(S.tab==='season'||S.tab==='cup'||S.tab==='eur'||S.tab==='ucl'))||(k==='players'&&S.tab==='player')||(k==='coaches'&&S.tab==='coach'); t.append(h('button',{role:'tab','aria-selected':act,onclick:()=>{S.tab=k;location.hash=k;render();}},l));}
   const ms=matches(); COV=ms.filter(m=>m.hasEv).length;
   $('#count').textContent=`${ms.length} partite nel filtro`;
   const bt=bannerText(ms); const b=$('#banner'); b.textContent=bt; b.hidden=!bt||['overview','heat','data'].includes(S.tab);
@@ -779,7 +779,7 @@ function viewEvents(v){
 }
 
 const PROG={'2024/25':'1,9;1,19;2,18;3,17;6,13;7,13;8,13;9,12;12,10;12,11;15,9;18,8;18,8;21,8;22,8;25,7;28,7;28,7;28,7;29,8;33,7;34,8;37,7;38,8;41,8;41,8;47,6;50,6;53,4;56,4;57,4;57,5;60,4;61,5;62,7;62,7;62,8;62,9','2026/27':'0,14;0,15;1,15;1,16;2,18;5,14;5,15;8,13;11,11;14,9;17,8;18,9;19,9;22,8','2025/26':'0,16;3,10;3,13;6,11;7,9;10,7;13,5;14,5;15,6;18,5;21,5;24,5;24,6;25,5;25,6;25,6;26,7;26,7;26,8;27,9;30,8;30,8;30,10;30,10;33,8;36,8;39,8;39,8;42,8;42,9;45,8;48,8;48,8;48,9;49,9;52,8;55,8;56,8'}; /* Bologna: punti,posizione dopo ogni giornata (da diretta.it: partite rinviate contate al recupero; spareggio per differenza reti e gol fatti) */
-const ZONES={'EL 2025/26':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di finale)']],'2025/26':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],
+const ZONES={'EL 2025/26':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di finale)']],'CL 2024/25':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di finale)']],'2025/26':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],
  '2024/25':[[1,4,'Champions League'],[5,5,'Europa League'],[6,6,'Conference League'],[18,20,'Retrocessione']],
  '2026/27':[[1,4,'Champions League'],[5,5,'Europa League'],[6,6,'Conference League'],[18,20,'Retrocessione']]};
 const zoneCol=c=>c==='Retrocessione'?cc('Serie B'):c==='Conference League'?'#7f8c9f':c==='Ottavi di finale'?'var(--s3)':c==='Play-off (1/16 di finale)'?'var(--s4)':cc(c);
@@ -816,10 +816,11 @@ function playersCard(list,label){
   drawP();
   return pbox;
 }
-function viewSeason(v){ seasonView(v,false); }
-function viewEur(v){ seasonView(v,true); }
-function seasonView(v,EU){
-  const key=((EU?S.eur:S.stag)||'').replace('-','/'), comp=EU?'Europa League':'Serie A', zk=EU?'EL '+key:key; const d=EU?(EUR[key]?{rows:EUR[key].league,noscud:true}:null):STAND[key];
+function viewSeason(v){ seasonView(v,''); }
+function viewEur(v){ seasonView(v,'eur'); }
+function viewUcl(v){ seasonView(v,'ucl'); }
+function seasonView(v,KIND){
+  const EU=!!KIND, DS=KIND==='ucl'?UCL:EUR, key=((KIND==='ucl'?S.ucl:KIND==='eur'?S.eur:S.stag)||'').replace('-','/'), comp=KIND==='ucl'?'Champions League':EU?'Europa League':'Serie A', zk=EU?(KIND==='ucl'?'CL ':'EL ')+key:key; const d=EU?(DS[key]?{rows:DS[key].league,noscud:true}:null):STAND[key];
   const back=seasonNav(key,comp);
   const NT=EU?36:20, NR=EU?8:38, smAll=D.matches.filter(m=>m.season===key&&m.comp===comp).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0), opps=new Set(smAll.map(m=>m.opp.trim()));
   if(!d){ v.append(back,h('div',{class:'card'},'Stagione non disponibile.')); return; }
@@ -841,12 +842,12 @@ function seasonView(v,EU){
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(shown)))));
   const pbox=playersCard(shown,comp+' '+key+(S.opp?' contro '+S.opp:''));
   v.append(back);
-  if(EU){ const cd=EUR[key]; drawBracket(v,cd,{RO:['16','8','QF','SF','F'],W7:1254,eu:true,flags:true,BW:172,title:'Europa League '+key+' - fase a eliminazione diretta (Play Off)',note:'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nei turni a due partite sono indicati i due risultati (andata · ritorno). Fonte: diretta.it · Icona del vincitore: Pixel perfect da Flaticon'});
+  if(EU){ const cd=DS[key]; drawBracket(v,cd,{RO:['16','8','QF','SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:KIND==='eur'?'https://cdn-icons-png.flaticon.com/256/1200/1200778.png':null,title:comp+' '+key+' - fase a eliminazione diretta (Play Off)',note:'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nei turni a due partite sono indicati i due risultati (andata · ritorno). Fonte: diretta.it'+(KIND==='eur'?' · Icona del vincitore: Pixel perfect da Flaticon':'')});
     $('svg',v).addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=smAll.find(x=>x.opp.trim()===gg.dataset.opp&&(x.round||{}).stage!=='league_phase'); if(!m) return; S.opp=null; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); }); }
   const rt=h('div',{style:'display:flex;flex-direction:column;gap:16px'},ch), qh=EU?h('div',{style:'margin-top:16px'}):null;
   v.append(h('div',{class:'grid '+(EU?'g32':'g2'),style:'align-items:start'},tab,rt),...(qh?[qh]:[]),mb,pbox);
-  if(EU) drawBracket(qh,{rows:EUR[key].qual},{RO:['Q1','Q2','Q3','PO'],RN:{Q1:'1° turno',Q2:'2° turno',Q3:'3° turno',PO:'Spareggi'},W7:1254,flags:true,BW:172,title:'Europa League '+key+' - turni preliminari',note:'Dal 1° turno agli spareggi; tra parentesi i rigori; andata · ritorno. Fonte: diretta.it'});
-  const box=$('#sprog',ch), pr=EU?EUR[key].prog:PROG[key];
+  if(EU) drawBracket(qh,{rows:DS[key].qual},{RO:['Q1','Q2','Q3','PO'],RN:{Q1:'1° turno',Q2:'2° turno',Q3:'3° turno',PO:'Spareggi'},W7:1254,flags:true,BW:172,title:comp+' '+key+' - turni preliminari',note:'Dal 1° turno agli spareggi; tra parentesi i rigori; andata · ritorno. Fonte: diretta.it'});
+  const box=$('#sprog',ch), pr=EU?DS[key].prog:PROG[key];
   if(!pr){ box.textContent='Evoluzione non ancora disponibile per questa stagione.'; return; }
   const pts=pr.split(';').map(x=>x.split(',').map(Number)), n=NR, W=box.clientWidth||520, H=EU?380:340, L=46, R=48, T=10, B=26, pw=W-L-R, ph=H-T-B;
   const mxp=Math.ceil(Math.max(...pts.map(p=>p[0]))/10)*10, X=i=>L+(n>1?i*pw/(n-1):0), Yp=p=>T+ph-p/mxp*ph, Yr=r=>T+(r-1)/(NT-1)*ph;
@@ -865,7 +866,142 @@ function seasonView(v,EU){
   $('#sleg',ch).innerHTML=[...new Set((ZONES[zk]||[]).map(z=>z[2]))].map(c=>`<span style="white-space:nowrap">${sw(zoneCol(c),c==='Conference League'?.45:.35)}${c}</span>`).join(' ');
 }
 const TEAMCC={'Lione':'fr','Lilla':'fr','Nizza':'fr','Aston Villa':'gb-eng','Nottingham':'gb-eng','Celtic':'gb-sct','Rangers':'gb-sct','Aberdeen':'gb-sct','Hibernian':'gb-sct','Midtjylland':'dk','Betis':'es','Celta Vigo':'es','FC Porto':'pt','Braga':'pt','Friburgo':'de','Stoccarda':'de','Roma':'it','Bologna':'it','Genk':'be','Anderlecht':'be','Ferencvaros':'hu','Paks':'hu','Plzen':'cz','Sigma Olomouc':'cz','Ostrava':'cz','Stella Rossa':'rs','Partizan':'rs','PAOK':'gr','Panathinaikos':'gr','Fenerbahce':'tr','Samsunspor':'tr','Besiktas':'tr','Ludogorets':'bg','Levski':'bg','Dinamo Zagabria':'hr','Rijeka':'hr','Brann':'no','Fredrikstad':'no','Young Boys':'ch','Basilea':'ch','Servette':'ch','Lugano':'ch','Sturm Graz':'at','Salisburgo':'at','Wolfsberger':'at','FCSB':'ro','CFR Cluj':'ro','Go Ahead Eagles':'nl','Feyenoord':'nl','Utrecht':'nl','Malmo FF':'se','Hacken':'se','Maccabi Tel Aviv':'il','M. Tel Aviv':'il','H. Beer Sheva':'il','Lincoln':'gi','Dyn. Kyiv':'ua','Shakhtar':'ua','Lech':'pl','Legia':'pl','Zrinjski':'ba','Slovan Brat.':'sk','Trnava':'sk','Shkendija':'mk','KuPS':'fi','Ilves':'fi','AEK Larnaca':'cy','Drita':'xk','Prishtina':'xk','Hamrun':'mt','Breidablik':'is','Noah':'am','RFS':'lv','Shelbourne':'ie','S. Tiraspol':'md','Celje':'si','Sabah FC':'az','Aktobe':'kz'};
+Object.assign(TEAMCC,{"Slavia Praga": "cz", "Lilla": "fr", "Slovan Brat.": "sk", "Midtjylland": "dk", "Stella Rossa": "rs", "Bodo/Glimt": "no", "Qarabag": "az", "Din. Zagabria": "hr", "Galatasaray": "tr", "Young Boys": "ch", "Salzburg": "at", "Dyn. Kyiv": "ua", "Sparta Praga": "cz", "Malmo FF": "se", "Rangers": "gb-sct", "FCSB": "ro", "Union SG": "be", "Ferencvaros": "hu", "Ludogorets": "bg", "PAOK": "gr", "APOEL": "cy", "Jagiellonia": "pl", "Fenerbahce": "tr", "Twente": "nl", "Borac B.Luka": "ba", "Din. Minsk": "by", "FK Panevezys": "lt", "M. Tel Aviv": "il", "Partizan": "rs", "Santa Coloma": "ad", "RFS": "lv", "Klaksvik": "fo", "Celje": "si", "TNS": "gb-wls", "Lugano": "ch", "Petrocub": "md", "Shamrock R.": "ie", "Lincoln": "gi", "Egnatia": "al", "Larne": "gb-nir", "Differdange": "lu", "Dinamo Batumi": "ge", "Ordabasy": "kz", "Struga": "mk", "Decic": "me", "Vikingur": "is", "Virtus": "sm", "Flora": "ee", "HJK": "fi", "Hamrun": "mt", "Pyunik": "am", "FC Ballkani": "xk", "PSG": "fr", "Inter": "it", "Barcellona": "es", "Arsenal": "gb-eng", "Liverpool": "gb-eng", "Atl. Madrid": "es", "Leverkusen": "de", "Aston Villa": "gb-eng", "Atalanta": "it", "Dortmund": "de", "Borussia Dortmund": "de", "Real Madrid": "es", "Bayern": "de", "Milan": "it", "PSV": "nl", "Benfica": "pt", "Monaco": "mc", "Brest": "fr", "Feyenoord": "nl", "Juventus": "it", "Celtic": "gb-sct", "Man. City": "gb-eng", "Manchester City": "gb-eng", "Sporting": "pt", "Sporting Lisbona": "pt", "Club Brugge": "be", "Stoccarda": "de", "Shakhtar": "ua", "Bologna": "it", "Sturm Graz": "at", "RB Lipsia": "de", "Girona": "es", "Slovan Bratislava": "sk"});
 const tflag=n=>TEAMCC[n]?`<img class="flag" src="assets/flags/${TEAMCC[n]}.svg" alt="" width="18" height="14"> `:'';
+const UCL={'2024/25':{name:'Champions League 2024/25',league:'1,Liverpool,7,0,1,17,5,21;2,Barcellona,6,1,1,28,13,19;3,Arsenal,6,1,1,16,3,19;4,Inter,6,1,1,11,1,19;5,Atl. Madrid,6,0,2,20,12,18;6,Leverkusen,5,1,2,15,7,16;7,Lilla,5,1,2,17,10,16;8,Aston Villa,5,1,2,13,6,16;9,Atalanta,4,3,1,20,6,15;10,Borussia Dortmund,5,0,3,22,12,15;11,Real Madrid,5,0,3,20,12,15;12,Bayern,5,0,3,20,12,15;13,Milan,5,0,3,14,11,15;14,PSV,4,2,2,16,12,14;15,PSG,4,1,3,14,9,13;16,Benfica,4,1,3,16,12,13;17,Monaco,4,1,3,13,13,13;18,Brest,4,1,3,10,11,13;19,Feyenoord,4,1,3,18,21,13;20,Juventus,3,3,2,9,7,12;21,Celtic,3,3,2,13,14,12;22,Manchester City,3,2,3,18,14,11;23,Sporting Lisbona,3,2,3,13,12,11;24,Club Brugge,3,2,3,7,11,11;25,Din. Zagabria,3,2,3,12,19,11;26,Stoccarda,3,1,4,13,17,10;27,Shakhtar,2,1,5,8,16,7;28,Bologna,1,3,4,4,9,6;29,Stella Rossa,2,0,6,13,22,6;30,Sturm Graz,2,0,6,5,14,6;31,Sparta Praga,1,1,6,7,21,4;32,RB Lipsia,1,0,7,8,15,3;33,Girona,1,0,7,5,13,3;34,Salzburg,1,0,7,5,27,3;35,Slovan Bratislava,0,0,8,7,27,0;36,Young Boys,0,0,8,3,24,0',prog:'1,20;1,26;1,29;1,31;1,33;2,33;5,28;6,28',qual:`PO|Slavia Praga|Lilla|2|1|||2024-08-28
+PO|Slovan Brat.|Midtjylland|3|2|||2024-08-28
+PO|Stella Rossa|Bodo/Glimt|2|0|||2024-08-28
+PO|Qarabag|Din. Zagabria|0|2|||2024-08-28
+PO|Galatasaray|Young Boys|0|1|||2024-08-27
+PO|Salzburg|Dyn. Kyiv|1|1|||2024-08-27
+PO|Sparta Praga|Malmo FF|2|0|||2024-08-27
+PO|Dyn. Kyiv|Salzburg|0|2|||2024-08-21
+PO|Malmo FF|Sparta Praga|0|2|||2024-08-21
+PO|Midtjylland|Slovan Brat.|1|1|||2024-08-21
+PO|Young Boys|Galatasaray|3|2|||2024-08-21
+PO|Bodo/Glimt|Stella Rossa|2|1|||2024-08-20
+PO|Din. Zagabria|Qarabag|3|0|||2024-08-20
+PO|Lilla|Slavia Praga|2|0|||2024-08-20
+Q3|Rangers|Dyn. Kyiv|0|2|||2024-08-13
+Q3|FCSB|Sparta Praga|2|3|||2024-08-13
+Q3|Union SG|Slavia Praga|0|1|||2024-08-13
+Q3|Ferencvaros|Midtjylland|1|1|||2024-08-13
+Q3|Ludogorets|Qarabag|2|7|||2024-08-13
+Q3|PAOK|Malmo FF|3|4|||2024-08-13
+Q3|APOEL|Slovan Brat.|0|0|||2024-08-13
+Q3|Bodo/Glimt|Jagiellonia|4|1|||2024-08-13
+Q3|Fenerbahce|Lilla|1|1|||2024-08-13
+Q3|Twente|Salzburg|3|3|||2024-08-13
+Q3|Jagiellonia|Bodo/Glimt|0|1|||2024-08-07
+Q3|Slovan Brat.|APOEL|2|0|||2024-08-07
+Q3|Slavia Praga|Union SG|3|1|||2024-08-07
+Q3|Salzburg|Twente|2|1|||2024-08-06
+Q3|Lilla|Fenerbahce|2|1|||2024-08-06
+Q3|Dyn. Kyiv|Rangers|1|1|||2024-08-06
+Q3|Sparta Praga|FCSB|1|1|||2024-08-06
+Q3|Midtjylland|Ferencvaros|2|0|||2024-08-06
+Q3|Malmo FF|PAOK|2|2|||2024-08-06
+Q3|Qarabag|Ludogorets|1|2|||2024-08-06
+Q2|Borac B.Luka|PAOK|0|1|||2024-07-31
+Q2|Din. Minsk|Ludogorets|1|0|||2024-07-31
+Q2|Jagiellonia|FK Panevezys|3|1|||2024-07-31
+Q2|M. Tel Aviv|FCSB|0|1|||2024-07-31
+Q2|Partizan|Dyn. Kyiv|0|3|||2024-07-31
+Q2|Midtjylland|Santa Coloma|1|0|||2024-07-31
+Q2|RFS|Bodo/Glimt|1|3|||2024-07-31
+Q2|Klaksvik|Malmo FF|3|2|||2024-07-30
+Q2|Slovan Brat.|Celje|5|0|||2024-07-30
+Q2|TNS|Ferencvaros|1|2|||2024-07-30
+Q2|Fenerbahce|Lugano|2|1|||2024-07-30
+Q2|Petrocub|APOEL|1|1|||2024-07-30
+Q2|Sparta Praga|Shamrock R.|4|2|||2024-07-30
+Q2|Qarabag|Lincoln|5|0|||2024-07-30
+Q2|Celje|Slovan Brat.|1|1|||2024-07-24
+Q2|Ludogorets|Din. Minsk|2|0|||2024-07-24
+Q2|PAOK|Borac B.Luka|3|2|||2024-07-24
+Q2|Shamrock R.|Sparta Praga|0|2|||2024-07-23
+Q2|Lugano|Fenerbahce|3|4|||2024-07-23
+Q2|Dyn. Kyiv|Partizan|6|2|||2024-07-23
+Q2|Ferencvaros|TNS|5|0|||2024-07-23
+Q2|Santa Coloma|Midtjylland|0|3|||2024-07-23
+Q2|FCSB|M. Tel Aviv|1|1|||2024-07-23
+Q2|APOEL|Petrocub|1|0|||2024-07-23
+Q2|Malmo FF|Klaksvik|4|1|||2024-07-23
+Q2|Lincoln|Qarabag|0|2|||2024-07-23
+Q2|FK Panevezys|Jagiellonia|0|4|||2024-07-23
+Q2|Bodo/Glimt|RFS|4|0|||2024-07-23
+Q1|Egnatia|Borac B.Luka|2|1|1|4|2024-07-17
+Q1|Larne|RFS|0|4|||2024-07-17
+Q1|Differdange|Klaksvik|0|0|||2024-07-17
+Q1|Dinamo Batumi|Ludogorets|1|0|||2024-07-17
+Q1|Petrocub|Ordabasy|1|0|||2024-07-17
+Q1|Struga|Slovan Brat.|1|2|||2024-07-17
+Q1|Decic|TNS|1|1|||2024-07-16
+Q1|Shamrock R.|Vikingur|2|1|||2024-07-16
+Q1|FCSB|Virtus|4|0|||2024-07-16
+Q1|Celje|Flora|2|1|||2024-07-16
+Q1|HJK|FK Panevezys|1|1|||2024-07-16
+Q1|Lincoln|Hamrun|0|1|5|4|2024-07-16
+Q1|Pyunik|Din. Minsk|0|1|||2024-07-16
+Q1|FC Ballkani|Santa Coloma|1|2|5|6|2024-07-16
+Q1|Borac B.Luka|Egnatia|1|0|||2024-07-10
+Q1|Din. Minsk|Pyunik|0|0|||2024-07-10
+Q1|Klaksvik|Differdange|2|0|||2024-07-10
+Q1|Ludogorets|Dinamo Batumi|3|1|||2024-07-10
+Q1|RFS|Larne|3|0|||2024-07-10
+Q1|Slovan Brat.|Struga|4|2|||2024-07-10
+Q1|Flora|Celje|0|5|||2024-07-10
+Q1|Ordabasy|Petrocub|0|0|||2024-07-10
+Q1|Virtus|FCSB|1|7|||2024-07-09
+Q1|Vikingur|Shamrock R.|0|0|||2024-07-09
+Q1|TNS|Decic|3|0|||2024-07-09
+Q1|Santa Coloma|FC Ballkani|1|2|||2024-07-09
+Q1|Hamrun|Lincoln|0|1|||2024-07-09
+Q1|FK Panevezys|HJK|3|0|||2024-07-09`,rows:`F|PSG|Inter|5|0|||2025-05-31
+SF|PSG|Arsenal|2|1|||2025-05-07
+SF|Inter|Barcellona|4|3|||2025-05-06
+SF|Barcellona|Inter|3|3|||2025-04-30
+SF|Arsenal|PSG|0|1|||2025-04-29
+QF|Inter|Bayern|2|2|||2025-04-16
+QF|Real Madrid|Arsenal|1|2|||2025-04-16
+QF|Aston Villa|PSG|3|2|||2025-04-15
+QF|Dortmund|Barcellona|3|1|||2025-04-15
+QF|Barcellona|Dortmund|4|0|||2025-04-09
+QF|PSG|Aston Villa|3|1|||2025-04-09
+QF|Arsenal|Real Madrid|3|0|||2025-04-08
+QF|Bayern|Inter|1|2|||2025-04-08
+8|Arsenal|PSV|2|2|||2025-03-12
+8|Aston Villa|Club Brugge|3|0|||2025-03-12
+8|Atl. Madrid|Real Madrid|1|0|2|4|2025-03-12
+8|Lilla|Dortmund|1|2|||2025-03-12
+8|Inter|Feyenoord|2|1|||2025-03-11
+8|Leverkusen|Bayern|0|2|||2025-03-11
+8|Liverpool|PSG|0|1|1|4|2025-03-11
+8|Barcellona|Benfica|3|1|||2025-03-11
+8|Bayern|Leverkusen|3|0|||2025-03-05
+8|Benfica|Barcellona|0|1|||2025-03-05
+8|PSG|Liverpool|0|1|||2025-03-05
+8|Feyenoord|Inter|0|2|||2025-03-05
+8|Dortmund|Lilla|1|1|||2025-03-04
+8|PSV|Arsenal|1|7|||2025-03-04
+8|Real Madrid|Atl. Madrid|2|1|||2025-03-04
+8|Club Brugge|Aston Villa|1|3|||2025-03-04
+16|PSG|Brest|7|0|||2025-02-19
+16|PSV|Juventus|3|1|||2025-02-19
+16|Real Madrid|Man. City|3|1|||2025-02-19
+16|Dortmund|Sporting|0|0|||2025-02-19
+16|Atalanta|Club Brugge|1|3|||2025-02-18
+16|Bayern|Celtic|1|1|||2025-02-18
+16|Benfica|Monaco|3|3|||2025-02-18
+16|Milan|Feyenoord|1|1|||2025-02-18
+16|Celtic|Bayern|1|2|||2025-02-12
+16|Feyenoord|Milan|1|0|||2025-02-12
+16|Monaco|Benfica|0|1|||2025-02-12
+16|Club Brugge|Atalanta|2|1|||2025-02-12
+16|Juventus|PSV|2|1|||2025-02-11
+16|Man. City|Real Madrid|2|3|||2025-02-11
+16|Sporting|Dortmund|0|3|||2025-02-11
+16|Brest|PSG|0|3|||2025-02-11`}};
 const EUR={'2025/26':{name:'Europa League 2025/26',league:'1,Lione,7,0,1,18,5,21;2,Aston Villa,7,0,1,14,6,21;3,Midtjylland,6,1,1,18,8,19;4,Betis,5,2,1,13,7,17;5,FC Porto,5,2,1,13,7,17;6,Braga,5,2,1,11,5,17;7,Friburgo,5,2,1,10,4,17;8,Roma,5,1,2,13,6,16;9,Genk,5,1,2,11,7,16;10,Bologna,4,3,1,14,7,15;11,Stoccarda,5,0,3,15,9,15;12,Ferencvaros,4,3,1,12,11,15;13,Nottingham,4,2,2,15,7,14;14,Plzen,3,5,0,8,3,14;15,Stella Rossa,4,2,2,7,6,14;16,Celta Vigo,4,1,3,15,11,13;17,PAOK,3,3,2,17,14,12;18,Lilla,4,0,4,12,9,12;19,Fenerbahce,3,3,2,10,7,12;20,Panathinaikos,3,3,2,11,9,12;21,Celtic,3,2,3,13,15,11;22,Ludogorets,3,1,4,12,15,10;23,Dinamo Zagabria,3,1,4,12,16,10;24,Brann,2,3,3,9,11,9;25,Young Boys,3,0,5,10,16,9;26,Sturm Graz,2,1,5,5,11,7;27,FCSB,2,1,5,9,16,7;28,Go Ahead Eagles,2,1,5,6,14,7;29,Feyenoord,2,0,6,11,15,6;30,Basilea,2,0,6,9,13,6;31,Salisburgo,2,0,6,10,15,6;32,Rangers,1,1,6,5,14,4;33,Nizza,1,0,7,7,15,3;34,Utrecht,0,1,7,5,15,1;35,Malmo FF,0,1,7,4,15,1;36,Maccabi Tel Aviv,0,1,7,2,22,1',qual:`PO|Braga|Lincoln|5|1|||2025-08-28
 PO|FCSB|Aberdeen|3|0|||2025-08-28
 PO|Dyn. Kyiv|M. Tel Aviv|1|0|||2025-08-28
@@ -1148,7 +1284,7 @@ function drawBracket(v,cd,o){
     h('div',{style:'overflow:visible'},h('div',{html:`<svg viewBox="0 0 ${W} ${H}" width="${(o.W7?W/o.W7*100:100).toFixed(2)}%" style="display:block;height:auto;margin:0 auto" role="img" aria-label="Tabellone">${g}</svg>`}))));
   { const sv=$('svg',v); const k=sv.getBoundingClientRect().width/W; sv.style.setProperty('--fs',((o.fpx||12.8)/k).toFixed(2)+'px'); }
   const cs=$('text[data-champ]',v), mm=COCC.match(/src="([^"]+)"/);
-  if(cs&&(o.eu||mm)){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',o.eu?'https://cdn-icons-png.flaticon.com/256/1200/1200778.png':mm[1]); im.setAttribute('x',bb.x+bb.width+5); { const k2=$('svg',v).getBoundingClientRect().width/W, base=+cs.getAttribute('y'); im.setAttribute('y',(base-0.36*(12.8/k2)-8).toFixed(1)); im.setAttribute('width',16); im.setAttribute('height',16); } cs.parentNode.appendChild(im); }
+  if(cs&&(o.icon||(!o.eu&&mm))){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',o.icon||mm[1]); im.setAttribute('x',bb.x+bb.width+5); { const k2=$('svg',v).getBoundingClientRect().width/W, base=+cs.getAttribute('y'); im.setAttribute('y',(base-0.36*(12.8/k2)-8).toFixed(1)); im.setAttribute('width',16); im.setAttribute('height',16); } cs.parentNode.appendChild(im); }
 }
 function viewCup(v){
   const key=(S.cup||'').replace('-','/'), cd=CUP[key];
@@ -1163,14 +1299,14 @@ function viewCup(v){
 }
 const RES=[
     ['2026/27','Serie A - 8° posto _(in corso)_','Coppa Italia - Ottavi di finale _(in corso)_','',''],
-    ['2025/26','Serie A - 8° posto','Coppa Italia - Quarti di finale','Europa League - Quarti di finale','Supercoppa Italiana - Finalista'],
+    ['2025/26','Serie A - 8° posto','Coppa Italia - Quarti di finale','Europa League - Quarti di finale','Supercoppa Italiana - Finale'],
     ['2024/25','Serie A - 9° posto','Coppa Italia - **Vincitore**\nQualificato per Europa League 2025/26\nQualificato per Supercoppa Italiana 2025/26','Champions League - 28° posto nella fase campionato','']
 ];
-const pageAvail=(c,k)=>c==='Serie A'?!!STAND[k]:c==='Coppa Italia'?!!CUP[k]:c==='Europa League'?!!EUR[k]:false;
-function goComp(c,key){ const k=key.replace('/','-'); if(c==='Serie A'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else if(c==='Europa League'){S.eur=k;S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0); }
+const pageAvail=(c,k)=>c==='Serie A'?!!STAND[k]:c==='Coppa Italia'?!!CUP[k]:c==='Europa League'?!!EUR[k]:c==='Champions League'?!!UCL[k]:false;
+function goComp(c,key){ const k=key.replace('/','-'); if(c==='Serie A'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else if(c==='Europa League'){S.eur=k;S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+k;} else if(c==='Champions League'){S.ucl=k;S.opp=null;S.open=null;S.tab='ucl';location.hash='ucl/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0); }
 function seasonNav(key,cur){
   const row=RES.find(r=>r[0]===key); const comps=row?row.slice(1).filter(Boolean).map(c=>c.replace(/\s+-\s+[\s\S]*$/,'').replace(/\s*_\(in corso\)_/,'')):[];
-  const has={'Serie A':()=>!!STAND[key],'Coppa Italia':()=>!!CUP[key],'Europa League':()=>!!EUR[key]};
+  const has={'Serie A':()=>!!STAND[key],'Coppa Italia':()=>!!CUP[key],'Europa League':()=>!!EUR[key],'Champions League':()=>!!UCL[key]};
   const items=comps.map(c=>{ if(c===cur) return h('b',{},c); if(has[c]&&has[c]()) return h('a',{class:'pl',style:'cursor:pointer',onclick:()=>goComp(c,key)},c); return h('span',{class:'muted'},c); });
   const out=[h('span',{},'Stagione '+key.replace('/','-')+': ')]; items.forEach((e,i)=>{ if(i) out.push(h('span',{class:'muted'},' · ')); out.push(e); });
   return h('p',{style:'margin:0 0 12px'},...out);
@@ -1178,10 +1314,10 @@ function seasonNav(key,cur){
 function viewResults(v){
   // Risultati finali per stagione (fonte: diretta.it). Marcatori nel testo: underscore = corsivo, doppio asterisco = grassetto con coccarda.
   const R=RES;
-  const cell=(c,ci,sn)=>{ if(!c) return '—'; let s=esc(c); if(ci===0&&/^Serie A/.test(c)) s=s.replace(/^(Serie A - [^<(]*?)(\s*(\(in corso\)|_\(in corso\)_)?)$/,'$1$2').replace(/^(Serie A - \d+° posto)/,'<a class="pl" data-act="season" style="cursor:pointer">$1</a>'); if(ci===1&&CUP[sn]&&/^Coppa Italia/.test(c)) s=s.replace(/^(Coppa Italia - [^\n<]*)/,'<a class="pl" data-act="cup" style="cursor:pointer">$1</a>'); if(ci===2&&EUR[sn]&&/^Europa League/.test(c)) s=s.replace(/^(Europa League - [^\n<]*)/,'<a class="pl" data-act="eur" style="cursor:pointer">$1</a>'); return s.replace(/_(.+?)_/g,'<i>$1</i>').replace(/\*\*(.+?)\*\*/g,(m,x)=>`<b>${x}</b> ${COCC}`).replace(/\n/g,'<br>'); };
-  v.append(h('div',{class:'card'},h('h2',{},'Stagioni'),h('p',{class:'note'},'Piazzamenti e risultati finali di ogni competizione, stagione per stagione (fonte: diretta.it). Clic sul piazzamento in campionato per vedere la classifica; clic su Coppa Italia o su Europa League per il tabellone'),
+  const cell=(c,ci,sn)=>{ if(!c) return '—'; let s=esc(c); if(ci===0&&/^Serie A/.test(c)) s=s.replace(/^(Serie A - [^<(]*?)(\s*(\(in corso\)|_\(in corso\)_)?)$/,'$1$2').replace(/^(Serie A - \d+° posto)/,'<a class="pl" data-act="season" style="cursor:pointer">$1</a>'); if(ci===1&&CUP[sn]&&/^Coppa Italia/.test(c)) s=s.replace(/^(Coppa Italia - [^\n<]*)/,'<a class="pl" data-act="cup" style="cursor:pointer">$1</a>'); if(ci===2&&UCL[sn]&&/^Champions League/.test(c)) s=s.replace(/^(Champions League - [^\n<]*)/,'<a class="pl" data-act="ucl" style="cursor:pointer">$1</a>'); if(ci===2&&EUR[sn]&&/^Europa League/.test(c)) s=s.replace(/^(Europa League - [^\n<]*)/,'<a class="pl" data-act="eur" style="cursor:pointer">$1</a>'); return s.replace(/_(.+?)_/g,'<i>$1</i>').replace(/\*\*(.+?)\*\*/g,(m,x)=>`<b>${x}</b> ${COCC}`).replace(/\n/g,'<br>'); };
+  v.append(h('div',{class:'card'},h('h2',{},'Stagioni'),h('p',{class:'note'},'Piazzamenti e risultati finali di ogni competizione, stagione per stagione (fonte: diretta.it). Clic sul piazzamento in campionato per vedere la classifica; clic su una coppa per il tabellone'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},['Stagione','Campionato nazionale','Coppa nazionale','Coppa europea','Altro'].map(x=>h('th',{class:x==='Stagione'?'':'tl'},x)))),
-      h('tbody',{},R.map(r=>h('tr',{},h('td',{},r[0]),...r.slice(1).map((c,ci)=>h('td',{class:'tl',html:cell(c,ci,r[0]),onclick:e=>{ const a=e.target.closest('a[data-act]'); if(!a) return; if(a.dataset.act==='season'){S.stag=r[0].replace('/','-');S.tab='season';location.hash='season/'+S.stag;} else if(a.dataset.act==='eur'){S.eur=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+S.eur;} else {S.cup=r[0].replace('/','-');S.tab='cup';location.hash='cup/'+S.cup;} render();scrollTo(0,0);}})))))))));
+      h('tbody',{},R.map(r=>h('tr',{},h('td',{},r[0]),...r.slice(1).map((c,ci)=>h('td',{class:'tl',html:cell(c,ci,r[0]),onclick:e=>{ const a=e.target.closest('a[data-act]'); if(!a) return; if(a.dataset.act==='season'){S.stag=r[0].replace('/','-');S.tab='season';location.hash='season/'+S.stag;} else if(a.dataset.act==='eur'){S.eur=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+S.eur;} else if(a.dataset.act==='ucl'){S.ucl=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='ucl';location.hash='ucl/'+S.ucl;} else {S.cup=r[0].replace('/','-');S.tab='cup';location.hash='cup/'+S.cup;} render();scrollTo(0,0);}})))))))));
 }
 function viewData(v){
   const bySeason=SEASONS.map(s=>{const l=D.matches.filter(m=>m.season===s);return h('tr',{},h('td',{},s),h('td',{},l.length),h('td',{},l.filter(m=>m.status==='enriched').length),h('td',{},l.filter(m=>m.hasEv).length),h('td',{},l.filter(m=>m.score&&m.score.ft).length));});
@@ -1201,9 +1337,9 @@ function viewData(v){
 <p>Modifica i file in <code>data/</code>, poi esegui <code>python3 tools/check_data.py</code> (controlli) e <code>python3 tools/build_data.py</code> (rigenera <code>data/bfc-data.js</code>). Dettagli in <code>README.md</code> e <code>SCHEMA.md</code>.</p>`}));
 }
 
-const VIEWS={overview:viewOverview,players:viewPlayers,coaches:viewCoaches,player:viewPlayer,coach:viewCoach,results:viewResults,cup:viewCup,eur:viewEur,season:viewSeason,matches:viewMatches,heat:viewHeat,events:viewEvents,data:viewData};
+const VIEWS={overview:viewOverview,players:viewPlayers,coaches:viewCoaches,player:viewPlayer,coach:viewCoach,results:viewResults,cup:viewCup,eur:viewEur,ucl:viewUcl,season:viewSeason,matches:viewMatches,heat:viewHeat,events:viewEvents,data:viewData};
 function render(keep){ const x=scrollX,y=scrollY,v0=$('#view'),h0=v0.offsetHeight,tw=[...v0.querySelectorAll('.tw')].map(e=>[e.scrollLeft,e.scrollTop]);
-  buildFilters(); { const id=S.tab==='player'?S.player:S.tab==='coach'?S.coach:S.tab==='season'?S.stag:S.tab==='cup'?S.cup:S.tab==='eur'?S.eur:null; const hh='#'+S.tab+(id?'/'+encodeURIComponent(id):''); if(location.hash!==hh) history.replaceState(null,'',hh); }
+  buildFilters(); { const id=S.tab==='player'?S.player:S.tab==='coach'?S.coach:S.tab==='season'?S.stag:S.tab==='cup'?S.cup:S.tab==='eur'?S.eur:S.tab==='ucl'?S.ucl:null; const hh='#'+S.tab+(id?'/'+encodeURIComponent(id):''); if(location.hash!==hh) history.replaceState(null,'',hh); }
   const v=$('#view'); if(keep) v.style.minHeight=h0+'px'; v.replaceChildren(); tip.hidden=true; VIEWS[S.tab](v);
   if(keep){ [...v.querySelectorAll('.tw')].forEach((e,i)=>{ if(tw[i]){e.scrollLeft=tw[i][0];e.scrollTop=tw[i][1];} }); scrollTo(x,y); v.style.minHeight=''; } }
 addEventListener('hashchange',()=>{const t=location.hash.slice(1).split('/')[0];if(VIEWS[t]&&t!==S.tab){S.tab=t;render();}});
