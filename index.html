@@ -769,9 +769,13 @@ const STAND={
  '2025/26':{rows:'1,Inter,27,6,5,89,35,87;2,Napoli,23,7,8,58,36,76;3,Roma,23,4,11,59,31,73;4,Como,20,11,7,65,29,71;5,Milan,20,10,8,53,35,70;6,Juventus,19,12,7,61,34,69;7,Atalanta,15,14,9,51,36,59;8,Bologna,16,8,14,49,46,56;9,Lazio,14,12,12,41,40,54;10,Udinese,14,8,16,45,48,50;11,Sassuolo,14,7,17,46,50,49;12,Torino,12,9,17,44,63,45;13,Parma,11,12,15,28,46,45;14,Cagliari,11,10,17,40,53,43;15,Fiorentina,9,15,14,41,50,42;16,Genoa,10,11,17,41,51,41;17,Lecce,10,8,20,28,50,38;18,Cremonese,8,10,20,32,57,34;19,Verona,3,12,23,25,61,21;20,Pisa,2,12,24,26,71,18'},
  '2024/25':{rows:'1,Napoli,24,10,4,59,27,82;2,Inter,24,9,5,79,35,81;3,Atalanta,22,8,8,78,37,74;4,Juventus,18,16,4,58,35,70;5,Roma,20,9,9,56,35,69;6,Fiorentina,19,8,11,60,41,65;7,Lazio,18,11,9,61,49,65;8,Milan,18,9,11,61,43,63;9,Bologna,16,14,8,57,47,62;10,Como,13,10,15,49,52,49;11,Torino,10,14,14,39,45,44;12,Udinese,12,8,18,41,56,44;13,Genoa,10,13,15,37,49,43;14,Verona,10,7,21,34,66,37;15,Cagliari,9,9,20,40,56,36;16,Parma,7,15,16,44,58,36;17,Lecce,8,10,20,27,58,34;18,Empoli,6,13,19,33,59,31;19,Venezia,5,14,19,32,56,29;20,Monza,3,9,26,28,69,18'}
 };
+function zoneLegend(key){
+  const names=['Champions League','Europa League','Conference League','Retrocessione'].filter(c=>(ZONES[key]||[]).some(z=>z[2]===c));
+  return names.map(c=>`<span style="white-space:nowrap"><i style="display:inline-block;width:11px;height:11px;border-radius:2px;background:${zoneCol(c)};opacity:.35;vertical-align:-1px;margin:0 3px 0 10px"></i>${c}</span>`).join(' ');
+}
 function posHTML(n,key,d){
   const z=(ZONES[key]||[]).find(([a,b])=>n>=a&&n<=b), col=z?zoneCol(z[2]):null;
-  const box=col?`<span class="posb" style="background:${col};color:${z[2]==='Europa League'?'#222':'#fff'}" title="${z[2]}">${n}</span>`:`<span class="posb">${n}</span>`;
+  const box=col?`<span class="posb" style="background:${col};color:${z[2]==='Europa League'?'#222':'#fff'}" title="${z[2]}">${n}</span>`:`<span class="posb" style="font-weight:400">${n}</span>`;
   return box+(n===1&&!d.live?SCUD:'');
 }
 function viewSeason(v){
@@ -782,6 +786,7 @@ function viewSeason(v){
   const tab=h('div',{class:'card'},h('h2',{},'Serie A '+key+' - classifica'+(d.live?' ('+d.live+')':'')),h('p',{class:'note'},'Fonte: diretta.it'),
     h('div',{class:'tw'},h('table',{class:'sm'},h('thead',{},h('tr',{},['Pos.','Squadra','Vittorie','Pareggi','Sconfitte','Gol fatti','Gol subiti','Punti'].map((x,i)=>h('th',{class:i===1?'tl':''},x)))),
       h('tbody',{},rows.map(r=>h('tr',{class:(r[1]==='Bologna'?'bfc':'clk')+(S.opp===r[1]?' sel':''),title:r[1]==='Bologna'?null:'Clic per vedere le partite contro '+r[1],onclick:()=>{S.opp=(r[1]==='Bologna'||S.opp===r[1])?null:r[1];S.open=null;render(true);}},...r.map((c,i)=>i===0?h('td',{html:posHTML(+c,key,d)}):h('td',{class:i===1?'tl':''},c))))))));
+  tab.append(h('div',{class:'note',style:'margin-top:8px',html:zoneLegend(key)}));
   const ch=h('div',{class:'card'},h('h2',{},'Bologna - punti e posizione giornata per giornata'),h('p',{class:'note'},'Punti (asse sinistro, linea continua) e posizione in classifica (asse destro, tratteggiata) al termine di ogni giornata; le partite rinviate contano dal giorno del recupero'),h('div',{id:'sprog'}),h('div',{id:'sleg',class:'note',style:'margin-top:8px'}));
   const sm=D.matches.filter(m=>m.season===key&&m.comp==='Serie A').sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
   const byRound={}; sm.forEach(m=>{ if((m.round||{}).number!=null) byRound[m.round.number]=m; });
@@ -821,7 +826,7 @@ function viewSeason(v){
   box.addEventListener('click',e=>{ const g=e.target.dataset&&e.target.dataset.g; const m=g&&byRound[+g]; if(!m) return; S.opp=null; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); });
   box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="Punti e posizione del Bologna giornata per giornata">${g}</svg>`;
   const sw=(c,o)=>`<i style="display:inline-block;width:11px;height:11px;border-radius:2px;background:${c};opacity:${o};vertical-align:-1px;margin:0 3px 0 10px"></i>`;
-  $('#sleg',ch).innerHTML=`<span style="color:var(--s1)">━</span> Punti <span style="color:var(--s2);margin-left:10px">╌╌</span> Posizione<span style="white-space:nowrap">${sw(cc('Champions League'),.35)}Champions League</span> <span style="white-space:nowrap">${sw(cc('Europa League'),.35)}Europa League</span> <span style="white-space:nowrap">${sw('#7f8c9f',.45)}Conference League</span> <span style="white-space:nowrap">${sw(cc('Serie B'),.35)}Retrocessione</span>`;
+  $('#sleg',ch).innerHTML=`<span style="white-space:nowrap">${sw(cc('Champions League'),.35)}Champions League</span> <span style="white-space:nowrap">${sw(cc('Europa League'),.35)}Europa League</span> <span style="white-space:nowrap">${sw('#7f8c9f',.45)}Conference League</span> <span style="white-space:nowrap">${sw(cc('Serie B'),.35)}Retrocessione</span>`;
 }
 function viewResults(v){
   // Risultati finali per stagione (fonte: diretta.it). Marcatori nel testo: underscore = corsivo, doppio asterisco = grassetto con coccarda.
