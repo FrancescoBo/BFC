@@ -779,7 +779,22 @@ function viewSeason(v){
   const mb=h('div',{class:'card',id:'smatches',style:'margin-top:16px'},h('h2',{},'Partite'+(S.opp?' contro '+S.opp:'')),
     h('p',{class:'note'},(S.opp?'':'Serie A '+key+'. ')+'Clic su una squadra in classifica per vedere solo le partite contro di lei; clic su una riga per il dettaglio. ',S.opp?h('a',{class:'pl',onclick:()=>{S.opp=null;S.open=null;render(true);}},'Mostra tutte'):''),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(shown)))));
-  v.append(back,h('div',{class:'grid g2',style:'align-items:start'},tab,ch),mb);
+  const pst=Object.values(pstats(sm)), pbox=h('div',{class:'card',style:'margin-top:16px'});
+  const pcols=[['name','Giocatore','tl'],['pres','Pres.'],['st','Tit.'],['sb','Sub.'],['min','Minuti'],['G','Gol'],['A','Assist'],['Y','Gialli'],['R','Rossi']];
+  if(!S.sortSP) S.sortSP={k:'min',d:-1};
+  const drawP=()=>{
+    const rows=pst.map(s=>({...s,name:byId[s.id].s+' '+byId[s.id].n})); const {k,d}=S.sortSP;
+    rows.sort((a,b)=>k==='name'?d*a.name.localeCompare(b.name):d*(a[k]-b[k])||b.min-a.min);
+    const mx=Math.max(...rows.map(r=>r.min),1);
+    const head=h('tr',{},pcols.map(([key,l,flag])=>h('th',{class:'sort '+(flag==='tl'?'tl':''),onclick:()=>{S.sortSP=S.sortSP.k===key?{k:key,d:-S.sortSP.d}:{k:key,d:key==='name'?1:-1};drawP();},html:(ICO[key]||'')+esc(l)+(S.sortSP.k===key?(S.sortSP.d<0?' ↓':' ↑'):'')})));
+    const body=rows.map(r=>h('tr',{class:'clk',onclick:()=>{S.player=r.id;S.tab='player';location.hash='player';render();scrollTo(0,0);}},
+      h('td',{class:'tl',html:`${flagHTML(byId[r.id].nat)}${pnameHTML(byId[r.id])}`}),h('td',{},r.pres),h('td',{},dl(r,'st')),h('td',{},dl(r,'sb')),
+      h('td',{html:`<span class="bar" style="width:${Math.round(r.min/mx*70)}px;margin-right:6px"></span>${fmt(r.min)}`}),
+      h('td',{},dv(r.G)),h('td',{},dv(r.A)),h('td',{html:COV>0?`<i class="cd y"></i>${r.Y}`:'—'}),h('td',{html:COV>0?`<i class="cd r"></i>${r.R}`:'—'})));
+    pbox.replaceChildren(h('h2',{},'Giocatori'),h('p',{class:'note'},`Serie A ${key}: ${rows.length} giocatori con almeno un minuto giocato · clic su una riga per la scheda del giocatore`),h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))));
+  };
+  drawP();
+  v.append(back,h('div',{class:'grid g2',style:'align-items:start'},tab,ch),mb,pbox);
   const box=$('#sprog',ch), pr=PROG[key];
   if(!pr){ box.textContent='Evoluzione non ancora disponibile per questa stagione.'; return; }
   const pts=pr.split(';').map(x=>x.split(',').map(Number)), n=pts.length, W=box.clientWidth||520, H=340, L=46, R=48, T=10, B=26, pw=W-L-R, ph=H-T-B;
