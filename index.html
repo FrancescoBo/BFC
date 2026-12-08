@@ -73,6 +73,7 @@ tbody tr.sel td{box-shadow:inset 0 -2px 0 var(--s2),inset 0 2px 0 var(--s2);font
 tr.bfc td{background:var(--brand-navy);color:#fff;font-weight:600}
 @media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) tr.bfc td{background:#2c5282}}
 :root[data-theme="dark"] tr.bfc td{background:#2c5282}
+span.posb{display:inline-block;min-width:22px;padding:1px 0;border-radius:4px;text-align:center;font-weight:700}
 table.sm th,table.sm td{padding:4px 6px;font-size:12.8px}
 tbody tr.clk{cursor:pointer}tbody tr.clk:hover{background:var(--hover)}
 .tw{overflow:auto;max-height:640px}
@@ -758,12 +759,21 @@ function viewEvents(v){
 }
 
 const PROG={'2025/26':'0,16;3,10;3,13;6,11;7,9;10,7;13,5;14,5;15,6;18,5;21,5;24,5;24,6;25,5;25,6;25,6;26,7;26,7;26,8;27,9;30,8;30,8;30,10;30,10;33,8;36,8;39,8;39,8;42,8;42,9;45,8;48,8;48,8;48,9;49,9;52,8;55,8;56,8'}; /* Bologna: punti,posizione dopo ogni giornata (da diretta.it: partite rinviate contate al recupero; spareggio per differenza reti e gol fatti) */
-const ZONES={'2025/26':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']]};
+const ZONES={'2025/26':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],
+ '2024/25':[[1,4,'Champions League'],[5,5,'Europa League'],[6,6,'Conference League'],[9,9,'Europa League'],[18,20,'Retrocessione']],
+ '2026/27':[[1,4,'Champions League'],[5,5,'Europa League'],[6,6,'Conference League'],[18,20,'Retrocessione']]};
+const zoneCol=c=>c==='Retrocessione'?cc('Serie B'):c==='Conference League'?'#7f8c9f':cc(c);
+const SCUD='<svg class="scud" viewBox="0 0 24 28" width="15" height="17" aria-label="Campione" style="vertical-align:-3px;margin-left:5px"><path d="M2 2h20v13c0 6-5 9.5-10 11C7 24.500 2 21 2 15z" fill="#fff" stroke="var(--text)" stroke-width="1.6"/><path d="M3 2.800h6.300v20.500C6 21.500 3 19 3 15z" fill="#009246"/><path d="M14.700 2.800H21v12.200c0 4-3 6.500-6.300 8.300z" fill="#ce2b37"/></svg>';
 const STAND={
  '2026/27':{live:'dopo 14 giornate',rows:'1,Lazio,11,3,0,32,12,36;2,Roma,10,3,1,40,12,33;3,Inter,10,3,1,40,21,33;4,Milan,10,3,1,30,14,33;5,Como,9,2,3,23,12,29;6,Frosinone,7,3,4,32,24,24;7,Juventus,7,3,4,23,15,24;8,Bologna,6,4,4,18,15,22;9,Napoli,5,4,5,19,15,19;10,Atalanta,5,4,5,25,27,19;11,Genoa,5,2,7,15,22,17;12,Cagliari,5,1,8,11,21,16;13,Torino,4,3,7,18,22,15;14,Monza,4,1,9,22,29,13;15,Lecce,4,1,9,14,27,13;16,Fiorentina,3,3,8,20,30,12;17,Venezia,3,1,10,10,26,10;18,Sassuolo,2,3,9,17,33,9;19,Udinese,2,3,9,14,30,9;20,Parma,2,2,10,10,26,8'},
  '2025/26':{rows:'1,Inter,27,6,5,89,35,87;2,Napoli,23,7,8,58,36,76;3,Roma,23,4,11,59,31,73;4,Como,20,11,7,65,29,71;5,Milan,20,10,8,53,35,70;6,Juventus,19,12,7,61,34,69;7,Atalanta,15,14,9,51,36,59;8,Bologna,16,8,14,49,46,56;9,Lazio,14,12,12,41,40,54;10,Udinese,14,8,16,45,48,50;11,Sassuolo,14,7,17,46,50,49;12,Torino,12,9,17,44,63,45;13,Parma,11,12,15,28,46,45;14,Cagliari,11,10,17,40,53,43;15,Fiorentina,9,15,14,41,50,42;16,Genoa,10,11,17,41,51,41;17,Lecce,10,8,20,28,50,38;18,Cremonese,8,10,20,32,57,34;19,Verona,3,12,23,25,61,21;20,Pisa,2,12,24,26,71,18'},
  '2024/25':{rows:'1,Napoli,24,10,4,59,27,82;2,Inter,24,9,5,79,35,81;3,Atalanta,22,8,8,78,37,74;4,Juventus,18,16,4,58,35,70;5,Roma,20,9,9,56,35,69;6,Fiorentina,19,8,11,60,41,65;7,Lazio,18,11,9,61,49,65;8,Milan,18,9,11,61,43,63;9,Bologna,16,14,8,57,47,62;10,Como,13,10,15,49,52,49;11,Torino,10,14,14,39,45,44;12,Udinese,12,8,18,41,56,44;13,Genoa,10,13,15,37,49,43;14,Verona,10,7,21,34,66,37;15,Cagliari,9,9,20,40,56,36;16,Parma,7,15,16,44,58,36;17,Lecce,8,10,20,27,58,34;18,Empoli,6,13,19,33,59,31;19,Venezia,5,14,19,32,56,29;20,Monza,3,9,26,28,69,18'}
 };
+function posHTML(n,key,d){
+  const z=(ZONES[key]||[]).find(([a,b])=>n>=a&&n<=b), col=z?zoneCol(z[2]):null;
+  const box=col?`<span class="posb" style="background:${col};color:${z[2]==='Europa League'?'#222':'#fff'}" title="${z[2]}">${n}</span>`:`${n}`;
+  return box+(n===1&&!d.live?SCUD:'');
+}
 function viewSeason(v){
   const key=(S.stag||'').replace('-','/'); const d=STAND[key];
   const back=h('p',{},h('a',{class:'pl',onclick:()=>{S.tab='results';location.hash='results';render();scrollTo(0,0);}},'← Stagioni'));
@@ -771,7 +781,7 @@ function viewSeason(v){
   const rows=d.rows.split(';').map(r=>r.split(','));
   const tab=h('div',{class:'card'},h('h2',{},'Serie A '+key+' - classifica'+(d.live?' ('+d.live+')':'')),h('p',{class:'note'},'Fonte: diretta.it'),
     h('div',{class:'tw'},h('table',{class:'sm'},h('thead',{},h('tr',{},['Pos.','Squadra','Vittorie','Pareggi','Sconfitte','Gol fatti','Gol subiti','Punti'].map((x,i)=>h('th',{class:i===1?'tl':''},x)))),
-      h('tbody',{},rows.map(r=>h('tr',{class:(r[1]==='Bologna'?'bfc':'clk')+(S.opp===r[1]?' sel':''),title:r[1]==='Bologna'?null:'Clic per vedere le partite contro '+r[1],onclick:()=>{S.opp=(r[1]==='Bologna'||S.opp===r[1])?null:r[1];S.open=null;render(true);}},...r.map((c,i)=>h('td',{class:i===1?'tl':''},c))))))));
+      h('tbody',{},rows.map(r=>h('tr',{class:(r[1]==='Bologna'?'bfc':'clk')+(S.opp===r[1]?' sel':''),title:r[1]==='Bologna'?null:'Clic per vedere le partite contro '+r[1],onclick:()=>{S.opp=(r[1]==='Bologna'||S.opp===r[1])?null:r[1];S.open=null;render(true);}},...r.map((c,i)=>i===0?h('td',{html:posHTML(+c,key,d)}):h('td',{class:i===1?'tl':''},c))))))));
   const ch=h('div',{class:'card'},h('h2',{},'Bologna - punti e posizione giornata per giornata'),h('p',{class:'note'},'Punti (asse sinistro, linea continua) e posizione in classifica (asse destro, tratteggiata) al termine di ogni giornata; le partite rinviate contano dal giorno del recupero'),h('div',{id:'sprog'}),h('div',{id:'sleg',class:'note',style:'margin-top:8px'}));
   const sm=D.matches.filter(m=>m.season===key&&m.comp==='Serie A').sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
   const byRound={}; sm.forEach(m=>{ if((m.round||{}).number!=null) byRound[m.round.number]=m; });
@@ -800,7 +810,7 @@ function viewSeason(v){
   const pts=pr.split(';').map(x=>x.split(',').map(Number)), n=pts.length, W=box.clientWidth||520, H=340, L=46, R=48, T=10, B=26, pw=W-L-R, ph=H-T-B;
   const mxp=Math.ceil(Math.max(...pts.map(p=>p[0]))/10)*10, X=i=>L+(n>1?i*pw/(n-1):0), Yp=p=>T+ph-p/mxp*ph, Yr=r=>T+(r-1)/19*ph;
   let g='';
-  for(const [a,b,c] of (ZONES[key]||[])){ const col=c==='Retrocessione'?cc('Serie B'):c==='Conference League'?'#7f8c9f':cc(c); g+=`<rect x="${L}" y="${Yr(a)-ph/38}" width="${pw}" height="${(b-a+1)*ph/19}" fill="${col}" opacity="${c==='Conference League'?0.3:0.16}"><title>${c}</title></rect>`; }
+  for(const [a,b,c] of (ZONES[key]||[])){ const col=zoneCol(c); g+=`<rect x="${L}" y="${Yr(a)-ph/38}" width="${pw}" height="${(b-a+1)*ph/19}" fill="${col}" opacity="${c==='Conference League'?0.3:0.16}"><title>${c}</title></rect>`; }
   for(let p=0;p<=mxp;p+=10) g+=`<line x1="${L}" x2="${L+pw}" y1="${Yp(p)}" y2="${Yp(p)}" stroke="var(--border,#8884)" stroke-width="0.5" opacity="0.5"/><text x="${L-5}" y="${Yp(p)+4}" text-anchor="end" class="t" style="font-size:11px">${p}</text>`;
   for(const r of [1,5,10,15,20]) g+=`<text x="${L+pw+5}" y="${Yr(r)+4}" class="t" style="font-size:11px">${r}°</text>`;
   for(let i=0;i<n;i+=(n>20?4:2)) g+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle" class="t" style="font-size:11px">${i+1}</text>`;
