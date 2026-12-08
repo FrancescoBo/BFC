@@ -288,7 +288,7 @@ function buildFilters(){
   if(S.tab==='season'||S.tab==='cup'){
     const pk=((S.tab==='season'?S.stag:S.cup)||'').replace('-','/'), pc=S.tab==='season'?'Serie A':'Coppa Italia';
     const fs=$('#f-season'); fs.replaceChildren(h('span',{class:'flabel'},'Stagione'));
-    for(const s of ['all',...SEASONS]){ const ok=s!=='all'&&pageAvail(pc,s); fs.append(h('button',{class:'chip'+(ok||s===pk?'':' dis'),type:'button','aria-pressed':s===pk,onclick:ok&&s!==pk?()=>goComp(pc,s):null},s==='all'?'Tutte':s)); }
+    for(const s of ['all',...SEASONS]){ const ok=s!=='all'&&pageAvail(pc,s); fs.append(h('button',{class:'chip'+(ok||s===pk||s==='all'?'':' dis'),type:'button','aria-pressed':s===pk,onclick:s==='all'?()=>{S.tab='results';location.hash='results';render();scrollTo(0,0);}:ok&&s!==pk?()=>goComp(pc,s):null},s==='all'?'Tutte':s)); }
     const fc=$('#f-comp'); fc.replaceChildren(h('span',{class:'flabel'},'Competizione'));
     fc.append(h('button',{class:'chip dis',type:'button','aria-pressed':false},'Tutte'));
     for(const c of COMPS){ const ok=pageAvail(c,pk); fc.append(h('button',{class:'chip comp'+(ok||c===pc?'':' dis'),type:'button','aria-pressed':c===pc,onclick:ok&&c!==pc?()=>goComp(c,pk):null},h('span',{class:'dot',style:`background:${cc(c)}`}),cs(c))); }
@@ -1032,8 +1032,8 @@ function seasonNav(key,cur){
 function viewResults(v){
   // Risultati finali per stagione (fonte: diretta.it). Marcatori nel testo: underscore = corsivo, doppio asterisco = grassetto con coccarda.
   const R=RES;
-  const cell=(c,ci,sn)=>{ if(!c) return '—'; let s=esc(c); if(ci===0&&/^Serie A/.test(c)) s=s.replace(/^(Serie A - [^<(]*?)(\s*(\(in corso\)|_\(in corso\)_)?)$/,'$1$2').replace(/^(Serie A - \d+° posto)/,'<a class="pl" data-act="season" style="cursor:pointer">$1</a>'); if(ci===1&&sn==='2025/26'&&/^Coppa Italia/.test(c)) s=s.replace(/^(Coppa Italia - [^\n<]*)/,'<a class="pl" data-act="cup" style="cursor:pointer">$1</a>'); return s.replace(/_(.+?)_/g,'<i>$1</i>').replace(/\*\*(.+?)\*\*/g,(m,x)=>`<b>${x}</b> ${COCC}`).replace(/\n/g,'<br>'); };
-  v.append(h('div',{class:'card'},h('h2',{},'Stagioni'),h('p',{class:'note'},'Piazzamenti e risultati finali di ogni competizione, stagione per stagione (fonte: diretta.it). Clic sul piazzamento in campionato per vedere la classifica; clic su Coppa Italia 2025/26 per il tabellone'),
+  const cell=(c,ci,sn)=>{ if(!c) return '—'; let s=esc(c); if(ci===0&&/^Serie A/.test(c)) s=s.replace(/^(Serie A - [^<(]*?)(\s*(\(in corso\)|_\(in corso\)_)?)$/,'$1$2').replace(/^(Serie A - \d+° posto)/,'<a class="pl" data-act="season" style="cursor:pointer">$1</a>'); if(ci===1&&CUP[sn]&&/^Coppa Italia/.test(c)) s=s.replace(/^(Coppa Italia - [^\n<]*)/,'<a class="pl" data-act="cup" style="cursor:pointer">$1</a>'); return s.replace(/_(.+?)_/g,'<i>$1</i>').replace(/\*\*(.+?)\*\*/g,(m,x)=>`<b>${x}</b> ${COCC}`).replace(/\n/g,'<br>'); };
+  v.append(h('div',{class:'card'},h('h2',{},'Stagioni'),h('p',{class:'note'},'Piazzamenti e risultati finali di ogni competizione, stagione per stagione (fonte: diretta.it). Clic sul piazzamento in campionato per vedere la classifica; clic su Coppa Italia per il tabellone'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},['Stagione','Campionato nazionale','Coppa nazionale','Coppa europea','Altro'].map(x=>h('th',{class:x==='Stagione'?'':'tl'},x)))),
       h('tbody',{},R.map(r=>h('tr',{},h('td',{},r[0]),...r.slice(1).map((c,ci)=>h('td',{class:'tl',html:cell(c,ci,r[0]),onclick:e=>{ const a=e.target.closest('a[data-act]'); if(!a) return; if(a.dataset.act==='season'){S.stag=r[0].replace('/','-');S.tab='season';location.hash='season/'+S.stag;} else {S.cup=r[0].replace('/','-');S.tab='cup';location.hash='cup/'+S.cup;} render();scrollTo(0,0);}})))))))));
 }
