@@ -55,8 +55,9 @@ nav.tabs button[aria-selected="true"]{color:var(--text);border-bottom-color:var(
 :root[data-theme="dark"] .banner{background:#3a3112;border-color:#6b5a1e;color:#f0dc9a}
 .grid{display:grid;gap:16px}
 .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g32{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
 .g6{grid-template-columns:repeat(6,minmax(0,1fr))}.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
-@media(max-width:900px){.g2{grid-template-columns:1fr}.g5,.g6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.g2,.g32{grid-template-columns:1fr}.g5,.g6{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
 .card h2{margin:0 0 2px;font-size:15.3px}
 .card .note{color:var(--text2);font-size:13.3px;margin:0 0 10px}
@@ -80,7 +81,7 @@ tr.bfc td{background:var(--brand-navy);color:#fff;font-weight:600}
 span.posb{display:inline-block;min-width:22px;padding:1px 0;border-radius:4px;text-align:center;font-weight:700}
 table.sm th,table.sm td{padding:4px 6px;font-size:12.8px}
 table.sm.tight th,table.sm.tight td{padding:4px 3px}
-table.eu2{width:100%}table.eu2 td.nm{max-width:92px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}table.eu2 td,table.eu2 th{white-space:nowrap}
+table.eu2{width:100%}table.eu2 td.nm{max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}table.eu2 td,table.eu2 th{white-space:nowrap}
 button.chip.dis{opacity:.35;cursor:default}
 tbody tr.clk{cursor:pointer}tbody tr.clk:hover{background:var(--hover)}
 .tw{overflow:auto;max-height:640px}
@@ -825,7 +826,7 @@ function seasonView(v,EU){
   const rows=d.rows.split(';').map(r=>r.split(','));
   const rowClick=r=>({class:(r[1]==='Bologna'?'bfc':(EU&&!opps.has(r[1]))?'':'clk')+(S.opp===r[1]?' sel':''),title:r[1]==='Bologna'||(EU&&!opps.has(r[1]))?null:'Clic per vedere le partite contro '+r[1],onclick:()=>{if(r[1]==='Bologna'||(EU&&!opps.has(r[1]))) return; S.opp=(S.opp===r[1])?null:r[1];S.open=null;render(true);}});
   const mk=rs=>EU?h('div',{class:'tw',style:'max-height:none'},h('table',{class:'sm tight eu2'},h('thead',{},h('tr',{},['Pos.','Squadra','V-N-P','Gol','Pt.'].map((x,i)=>h('th',{class:i===1?'tl':''},x)))),
-      h('tbody',{},rs.map(r=>h('tr',rowClick(r),h('td',{html:posHTML(+r[0],zk,d)}),h('td',{class:'tl nm'},r[1]),h('td',{},r[2]+'-'+r[3]+'-'+r[4]),h('td',{},r[5]+'-'+r[6]),h('td',{style:'font-weight:700'},r[7])))))):
+      h('tbody',{},rs.map(r=>h('tr',rowClick(r),h('td',{html:posHTML(+r[0],zk,d)}),h('td',{class:'tl nm',html:tflag(r[1])+esc(r[1])}),h('td',{},r[2]+'-'+r[3]+'-'+r[4]),h('td',{},r[5]+'-'+r[6]),h('td',{style:'font-weight:700'},r[7])))))):
     h('div',{class:'tw'},h('table',{class:'sm'},h('thead',{},h('tr',{},['Pos.','Squadra','Vittorie','Pareggi','Sconfitte','Gol fatti','Gol subiti','Punti'].map((x,i)=>h('th',{class:i===1?'tl':''},x)))),
       h('tbody',{},rs.map(r=>h('tr',rowClick(r),...r.map((c,i)=>i===0?h('td',{html:posHTML(+c,zk,d)}):h('td',{class:i===1?'tl':''},c)))))));
   const tab=h('div',{class:'card'},h('h2',{},comp+' '+key+(EU?' - classifica della fase campionato':' - classifica')+(d.live?' ('+d.live+')':'')),h('p',{class:'note'},'Fonte: diretta.it'),
@@ -840,11 +841,11 @@ function seasonView(v,EU){
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(shown)))));
   const pbox=playersCard(shown,comp+' '+key+(S.opp?' contro '+S.opp:''));
   v.append(back);
-  if(EU){ const cd=EUR[key]; drawBracket(v,cd,{RO:['16','8','QF','SF','F'],W7:1254,eu:true,title:'Europa League '+key+' - fase a eliminazione diretta (Play Off)',note:'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nei turni a due partite sono indicati i due risultati (andata · ritorno). Fonte: diretta.it · Icona del vincitore: Pixel perfect da Flaticon'});
+  if(EU){ const cd=EUR[key]; drawBracket(v,cd,{RO:['16','8','QF','SF','F'],W7:1254,eu:true,flags:true,BW:172,title:'Europa League '+key+' - fase a eliminazione diretta (Play Off)',note:'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nei turni a due partite sono indicati i due risultati (andata · ritorno). Fonte: diretta.it · Icona del vincitore: Pixel perfect da Flaticon'});
     $('svg',v).addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=smAll.find(x=>x.opp.trim()===gg.dataset.opp&&(x.round||{}).stage!=='league_phase'); if(!m) return; S.opp=null; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); }); }
-  const rt=h('div',{style:'display:flex;flex-direction:column;gap:16px'},ch), qh=EU?h('div'):null; if(qh) rt.append(qh);
-  v.append(h('div',{class:'grid g2',style:'align-items:start'},tab,rt),mb,pbox);
-  if(EU) drawBracket(qh,{rows:EUR[key].qual},{RO:['Q1','Q2','Q3','PO'],RN:{Q1:'1° turno',Q2:'2° turno',Q3:'3° turno',PO:'Spareggi'},BW:128,BH:30,GX:12,gap:4,fpx:10.5,title:'Europa League '+key+' - turni preliminari',note:'Dal 1° turno agli spareggi; tra parentesi i rigori; andata · ritorno. Fonte: diretta.it'});
+  const rt=h('div',{style:'display:flex;flex-direction:column;gap:16px'},ch), qh=EU?h('div',{style:'margin-top:16px'}):null;
+  v.append(h('div',{class:'grid '+(EU?'g32':'g2'),style:'align-items:start'},tab,rt),...(qh?[qh]:[]),mb,pbox);
+  if(EU) drawBracket(qh,{rows:EUR[key].qual},{RO:['Q1','Q2','Q3','PO'],RN:{Q1:'1° turno',Q2:'2° turno',Q3:'3° turno',PO:'Spareggi'},W7:1254,flags:true,BW:172,title:'Europa League '+key+' - turni preliminari',note:'Dal 1° turno agli spareggi; tra parentesi i rigori; andata · ritorno. Fonte: diretta.it'});
   const box=$('#sprog',ch), pr=EU?EUR[key].prog:PROG[key];
   if(!pr){ box.textContent='Evoluzione non ancora disponibile per questa stagione.'; return; }
   const pts=pr.split(';').map(x=>x.split(',').map(Number)), n=NR, W=box.clientWidth||520, H=EU?380:340, L=46, R=48, T=10, B=26, pw=W-L-R, ph=H-T-B;
@@ -863,6 +864,8 @@ function seasonView(v,EU){
   const sw=(c,o)=>`<i style="display:inline-block;width:11px;height:11px;border-radius:2px;background:${c};opacity:${o};vertical-align:-1px;margin:0 3px 0 10px"></i>`;
   $('#sleg',ch).innerHTML=[...new Set((ZONES[zk]||[]).map(z=>z[2]))].map(c=>`<span style="white-space:nowrap">${sw(zoneCol(c),c==='Conference League'?.45:.35)}${c}</span>`).join(' ');
 }
+const TEAMCC={'Lione':'fr','Lilla':'fr','Nizza':'fr','Aston Villa':'gb-eng','Nottingham':'gb-eng','Celtic':'gb-sct','Rangers':'gb-sct','Aberdeen':'gb-sct','Hibernian':'gb-sct','Midtjylland':'dk','Betis':'es','Celta Vigo':'es','FC Porto':'pt','Braga':'pt','Friburgo':'de','Stoccarda':'de','Roma':'it','Bologna':'it','Genk':'be','Anderlecht':'be','Ferencvaros':'hu','Paks':'hu','Plzen':'cz','Sigma Olomouc':'cz','Ostrava':'cz','Stella Rossa':'rs','Partizan':'rs','PAOK':'gr','Panathinaikos':'gr','Fenerbahce':'tr','Samsunspor':'tr','Besiktas':'tr','Ludogorets':'bg','Levski':'bg','Dinamo Zagabria':'hr','Rijeka':'hr','Brann':'no','Fredrikstad':'no','Young Boys':'ch','Basilea':'ch','Servette':'ch','Lugano':'ch','Sturm Graz':'at','Salisburgo':'at','Wolfsberger':'at','FCSB':'ro','CFR Cluj':'ro','Go Ahead Eagles':'nl','Feyenoord':'nl','Utrecht':'nl','Malmo FF':'se','Hacken':'se','Maccabi Tel Aviv':'il','M. Tel Aviv':'il','H. Beer Sheva':'il','Lincoln':'gi','Dyn. Kyiv':'ua','Shakhtar':'ua','Lech':'pl','Legia':'pl','Zrinjski':'ba','Slovan Brat.':'sk','Trnava':'sk','Shkendija':'mk','KuPS':'fi','Ilves':'fi','AEK Larnaca':'cy','Drita':'xk','Prishtina':'xk','Hamrun':'mt','Breidablik':'is','Noah':'am','RFS':'lv','Shelbourne':'ie','S. Tiraspol':'md','Celje':'si','Sabah FC':'az','Aktobe':'kz'};
+const tflag=n=>TEAMCC[n]?`<img class="flag" src="assets/flags/${TEAMCC[n]}.svg" alt="" width="18" height="14"> `:'';
 const EUR={'2025/26':{name:'Europa League 2025/26',league:'1,Lione,7,0,1,18,5,21;2,Aston Villa,7,0,1,14,6,21;3,Midtjylland,6,1,1,18,8,19;4,Betis,5,2,1,13,7,17;5,FC Porto,5,2,1,13,7,17;6,Braga,5,2,1,11,5,17;7,Friburgo,5,2,1,10,4,17;8,Roma,5,1,2,13,6,16;9,Genk,5,1,2,11,7,16;10,Bologna,4,3,1,14,7,15;11,Stoccarda,5,0,3,15,9,15;12,Ferencvaros,4,3,1,12,11,15;13,Nottingham,4,2,2,15,7,14;14,Plzen,3,5,0,8,3,14;15,Stella Rossa,4,2,2,7,6,14;16,Celta Vigo,4,1,3,15,11,13;17,PAOK,3,3,2,17,14,12;18,Lilla,4,0,4,12,9,12;19,Fenerbahce,3,3,2,10,7,12;20,Panathinaikos,3,3,2,11,9,12;21,Celtic,3,2,3,13,15,11;22,Ludogorets,3,1,4,12,15,10;23,Dinamo Zagabria,3,1,4,12,16,10;24,Brann,2,3,3,9,11,9;25,Young Boys,3,0,5,10,16,9;26,Sturm Graz,2,1,5,5,11,7;27,FCSB,2,1,5,9,16,7;28,Go Ahead Eagles,2,1,5,6,14,7;29,Feyenoord,2,0,6,11,15,6;30,Basilea,2,0,6,9,13,6;31,Salisburgo,2,0,6,10,15,6;32,Rangers,1,1,6,5,14,4;33,Nizza,1,0,7,7,15,3;34,Utrecht,0,1,7,5,15,1;35,Malmo FF,0,1,7,4,15,1;36,Maccabi Tel Aviv,0,1,7,2,22,1',qual:`PO|Braga|Lincoln|5|1|||2025-08-28
 PO|FCSB|Aberdeen|3|0|||2025-08-28
 PO|Dyn. Kyiv|M. Tel Aviv|1|0|||2025-08-28
@@ -1127,7 +1130,7 @@ function drawBracket(v,cd,o){
   }
   let slot=0; const lay=T=>{ if(!T.f.length){T.y=slot++;} else { T.f.forEach(lay); T.y=T.f.reduce((s,f)=>s+f.y,0)/T.f.length; } };
   ties.filter(x=>x.r===LAST).forEach(lay); ties.filter(x=>x.y==null).forEach(lay);
-  const BW=o.BW||158,BH=o.BH||42,GX=o.GX||22,SH=BH+(o.gap||12),L0=8,T0=34, W=L0*2+RO.length*BW+(RO.length-1)*GX, H=T0+slot*SH+4;
+  const FL=o.flags?24:0, BW=o.BW||158,BH=o.BH||42,GX=o.GX||22,SH=BH+(o.gap||12),L0=8,T0=34, W=L0*2+RO.length*BW+(RO.length-1)*GX, H=T0+slot*SH+4;
   const X=r=>L0+ri(r)*(BW+GX), Y=T=>T0+T.y*SH+ (SH-BH)/2 - 6;
   let g='';
   RO.forEach(r=>{ g+=`<text x="${X(r)+BW/2}" y="18" text-anchor="middle" class="t" style="font-weight:700;font-size:var(--fs,12.8px)">${RN[r]}</text>`; });
@@ -1139,7 +1142,7 @@ function drawBracket(v,cd,o){
     g+=`<g${bol?` data-opp="${esc(oth)}" style="cursor:pointer"`:''}><title>${esc(T.A+' - '+T.B+' · '+tip)}</title><rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="5" fill="var(--surface)" stroke="var(--line)"/>`;
     [[T.A,0],[T.B,1]].forEach(([nm,s])=>{ const bo=nm==='Bologna', w=T.win===nm, yy=y+s*(BH/2);
       if(bo) g+=`<rect class="bfcbox${T.r==='F'&&w?' gold':''}" x="${x}" y="${yy}" width="${BW}" height="${BH/2}"${s?' clip-path="inset(0 0 0 0 round 0 0 5px 5px)"':' clip-path="inset(0 0 0 0 round 5px 5px 0 0)"'}/>`;
-      g+=`<text x="${x+7}" y="${yy+BH/3}" class="t"${T.r==='F'&&w?' data-champ="1"':''} style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${esc(nm)}</text><text x="${x+BW-7}" y="${yy+BH/3}" text-anchor="end" class="t" style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${sc(T,s)}</text>`; });
+      g+=`${o.flags&&TEAMCC[nm]?`<image href="assets/flags/${TEAMCC[nm]}.svg" x="${x+6}" y="${(yy+BH/4-7.25).toFixed(1)}" width="18" height="13.5"/>`:''}<text x="${x+7+FL}" y="${yy+BH/3}" class="t"${T.r==='F'&&w?' data-champ="1"':''} style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${esc(nm)}</text><text x="${x+BW-7}" y="${yy+BH/3}" text-anchor="end" class="t" style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${sc(T,s)}</text>`; });
     g+=`<line x1="${x}" x2="${x+BW}" y1="${y+BH/2}" y2="${y+BH/2}" stroke="var(--line)" stroke-width="0.6"/></g>`; }
   v.append(h('div',{class:'card'},h('h2',{},o.title||(cd.name+' - tabellone')),h('p',{class:'note'},(o.note||'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nelle semifinali sono indicati i due risultati (andata · ritorno). Fonte: diretta.it')),
     h('div',{style:'overflow:visible'},h('div',{html:`<svg viewBox="0 0 ${W} ${H}" width="${(o.W7?W/o.W7*100:100).toFixed(2)}%" style="display:block;height:auto;margin:0 auto" role="img" aria-label="Tabellone">${g}</svg>`}))));
