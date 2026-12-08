@@ -771,7 +771,7 @@ const STAND={
 };
 function zoneLegend(key){
   const names=['Champions League','Europa League','Conference League','Retrocessione'].filter(c=>(ZONES[key]||[]).some(z=>z[2]===c));
-  return names.map(c=>`<span style="white-space:nowrap"><i style="display:inline-block;width:11px;height:11px;border-radius:2px;background:${zoneCol(c)};opacity:.35;vertical-align:-1px;margin:0 3px 0 10px"></i>${c}</span>`).join(' ');
+  return names.map(c=>`<span style="white-space:nowrap"><i style="display:inline-block;width:11px;height:11px;border-radius:2px;background:${zoneCol(c)};vertical-align:-1px;margin:0 3px 0 10px"></i>${c}</span>`).join(' ');
 }
 function posHTML(n,key,d){
   const z=(ZONES[key]||[]).find(([a,b])=>n>=a&&n<=b), col=z?zoneCol(z[2]):null;
