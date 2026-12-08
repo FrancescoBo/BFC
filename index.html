@@ -898,10 +898,11 @@ function viewCup(v){
     g+=`<g><title>${esc(T.A+' - '+T.B+' · '+tip)}</title><rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="5" fill="var(--surface)" stroke="var(--line)"/>`;
     [[T.A,0],[T.B,1]].forEach(([nm,s])=>{ const bo=nm==='Bologna', w=T.win===nm, yy=y+s*(BH/2);
       if(bo) g+=`<rect class="bfcbox" x="${x}" y="${yy}" width="${BW}" height="${BH/2}"${s?' clip-path="inset(0 0 0 0 round 0 0 5px 5px)"':' clip-path="inset(0 0 0 0 round 5px 5px 0 0)"'}/>`;
-      g+=`<text x="${x+7}" y="${yy+14}" class="t"${T.r==='F'&&w?' data-champ="1"':''} style="font-size:12.8px;${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${esc(nm)}</text><text x="${x+BW-7}" y="${yy+14}" text-anchor="end" class="t" style="font-size:12.8px;${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${sc(T,s)}</text>`; });
+      g+=`<text x="${x+7}" y="${yy+14}" class="t"${T.r==='F'&&w?' data-champ="1"':''} style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${esc(nm)}</text><text x="${x+BW-7}" y="${yy+14}" text-anchor="end" class="t" style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${sc(T,s)}</text>`; });
     g+=`<line x1="${x}" x2="${x+BW}" y1="${y+BH/2}" y2="${y+BH/2}" stroke="var(--line)" stroke-width="0.6"/></g>`; }
   v.append(back,h('div',{class:'card'},h('h2',{},cd.name+' - tabellone'),h('p',{class:'note'},'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nelle semifinali sono indicati i due risultati (andata · ritorno). Fonte: diretta.it'),
     h('div',{style:'overflow:visible'},h('div',{html:`<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;height:auto" role="img" aria-label="Tabellone Coppa Italia">${g}</svg>`}))));
+  { const sv=$('svg',v); const k=sv.getBoundingClientRect().width/W; sv.style.setProperty('--fs',(12.8/k).toFixed(2)+'px'); }
   const cs=$('text[data-champ]',v), mm=COCC.match(/src="([^"]+)"/);
   if(cs&&mm){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',mm[1]); im.setAttribute('x',bb.x+bb.width+5); im.setAttribute('y',bb.y-2); im.setAttribute('width',16); im.setAttribute('height',16); cs.parentNode.appendChild(im); }
 }
