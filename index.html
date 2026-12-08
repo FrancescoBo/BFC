@@ -1008,7 +1008,7 @@ function viewCup(v){
     h('div',{style:'overflow:visible'},h('div',{html:`<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block;height:auto" role="img" aria-label="Tabellone Coppa Italia">${g}</svg>`}))));
   { const sv=$('svg',v); const k=sv.getBoundingClientRect().width/W; sv.style.setProperty('--fs',(12.8/k).toFixed(2)+'px'); }
   const cs=$('text[data-champ]',v), mm=COCC.match(/src="([^"]+)"/);
-  if(cs&&mm){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',mm[1]); im.setAttribute('x',bb.x+bb.width+5); im.setAttribute('y',bb.y-2); im.setAttribute('width',16); im.setAttribute('height',16); cs.parentNode.appendChild(im); }
+  if(cs&&mm){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',mm[1]); im.setAttribute('x',bb.x+bb.width+5); { const k2=$('svg',v).getBoundingClientRect().width/W, base=+cs.getAttribute('y'); im.setAttribute('y',(base-0.36*(12.8/k2)-8).toFixed(1)); im.setAttribute('width',16); im.setAttribute('height',16); } cs.parentNode.appendChild(im); }
   const cm=D.matches.filter(m=>m.season===key&&m.comp==='Coppa Italia').sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
   const mb=h('div',{class:'card',id:'smatches',style:'margin-top:16px'},h('h2',{},'Partite'),h('p',{class:'note'},'Coppa Italia '+key+'. Clic su una riga per il dettaglio; clic su una sfida del Bologna nel tabellone per aprirla qui.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(cm)))));
