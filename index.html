@@ -779,7 +779,7 @@ function viewSeason(v){
   const mb=h('div',{class:'card',id:'smatches',style:'margin-top:16px'},h('h2',{},'Partite'+(S.opp?' contro '+S.opp:'')),
     h('p',{class:'note'},(S.opp?'':'Serie A '+key+'. ')+'Clic su una squadra in classifica per vedere solo le partite contro di lei; clic su una riga per il dettaglio. ',S.opp?h('a',{class:'pl',onclick:()=>{S.opp=null;S.open=null;render(true);}},'Mostra tutte'):''),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(shown)))));
-  const pst=Object.values(pstats(sm)), pbox=h('div',{class:'card',style:'margin-top:16px'});
+  const pst=Object.values(pstats(shown)), pbox=h('div',{class:'card',style:'margin-top:16px'});
   const pcols=[['name','Giocatore','tl'],['pres','Pres.'],['st','Tit.'],['sb','Sub.'],['min','Minuti'],['G','Gol'],['A','Assist'],['Y','Gialli'],['R','Rossi']];
   if(!S.sortSP) S.sortSP={k:'min',d:-1};
   const drawP=()=>{
@@ -791,7 +791,7 @@ function viewSeason(v){
       h('td',{class:'tl',html:`${flagHTML(byId[r.id].nat)}${pnameHTML(byId[r.id])}`}),h('td',{},r.pres),h('td',{},dl(r,'st')),h('td',{},dl(r,'sb')),
       h('td',{html:`<span class="bar" style="width:${Math.round(r.min/mx*70)}px;margin-right:6px"></span>${fmt(r.min)}`}),
       h('td',{},dv(r.G)),h('td',{},dv(r.A)),h('td',{html:COV>0?`<i class="cd y"></i>${r.Y}`:'—'}),h('td',{html:COV>0?`<i class="cd r"></i>${r.R}`:'—'})));
-    pbox.replaceChildren(h('h2',{},'Giocatori'),h('p',{class:'note'},`Serie A ${key}: ${rows.length} giocatori con almeno un minuto giocato · clic su una riga per la scheda del giocatore`),h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))));
+    pbox.replaceChildren(h('h2',{},'Giocatori'),h('p',{class:'note'},`Serie A ${key}${S.opp?' contro '+S.opp:''}: ${rows.length} giocatori con almeno un minuto giocato · clic su una riga per la scheda del giocatore`),h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))));
   };
   drawP();
   v.append(back,h('div',{class:'grid g2',style:'align-items:start'},tab,ch),mb,pbox);
