@@ -71,6 +71,7 @@ th.sort{cursor:pointer;user-select:none}th.sort:hover{color:var(--text)}
 tbody tr.gold,tbody tr.gold:hover{background:rgba(224,162,26,.30)}tbody tr.gold td:first-child{box-shadow:inset 4px 0 0 #d4a017}.cocc{height:20px;vertical-align:-5px;margin-left:4px}.pal{display:flex;align-items:center;gap:6px;margin-top:3px}.pal .cocc{margin:0}
 tbody tr.sel td{box-shadow:inset 0 -2px 0 var(--s2),inset 0 2px 0 var(--s2);font-weight:700}
 rect.bfcbox{fill:var(--brand-navy)}
+rect.bfcbox.gold{fill:#b8860b !important}
 @media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) rect.bfcbox{fill:#2c5282}}
 :root[data-theme="dark"] rect.bfcbox{fill:#2c5282}
 tr.bfc td{background:var(--brand-navy);color:#fff;font-weight:600}
@@ -848,7 +849,86 @@ function viewSeason(v){
   const sw=(c,o)=>`<i style="display:inline-block;width:11px;height:11px;border-radius:2px;background:${c};opacity:${o};vertical-align:-1px;margin:0 3px 0 10px"></i>`;
   $('#sleg',ch).innerHTML=`<span style="white-space:nowrap">${sw(cc('Champions League'),.35)}Champions League</span> <span style="white-space:nowrap">${sw(cc('Europa League'),.35)}Europa League</span> <span style="white-space:nowrap">${sw('#7f8c9f',.45)}Conference League</span> <span style="white-space:nowrap">${sw(cc('Serie B'),.35)}Retrocessione</span>`;
 }
-const CUP={'2025/26':{name:'Coppa Italia 2025/26',rows:`F|Lazio|Inter|0|2|||2026-05-13
+const CUP={'2026/27':{name:'Coppa Italia 2026/27',live:true,order:['Inter|Genoa','Bologna|Palermo','Monza|Milan','Cremonese|Como','Roma|Verona','Juventus|Sassuolo','Udinese|Atalanta','Fiorentina|Napoli'],rows:`8|Bologna|Palermo|||||2026-12-15
+8|Napoli|Fiorentina|||||2026-12-16
+8|Roma|Verona|||||2027-01-12
+8|Milan|Monza|||||2027-01-13
+8|Atalanta|Udinese|||||2027-01-26
+8|Juventus|Sassuolo|2|1|||2026-12-03
+8|Como|Cremonese|0|2|||2026-12-02
+8|Inter|Genoa|1|0|||2026-12-01
+16|Fiorentina|Pisa|3|0|||2026-09-15
+16|Genoa|Südtirol|1|0|||2026-09-15
+16|Cagliari|Verona|1|2|||2026-09-03
+16|Palermo|Mantova|5|2|||2026-09-03
+16|Udinese|Venezia|2|1|||2026-09-02
+16|Sassuolo|Frosinone|1|1|4|3|2026-09-02
+16|Torino|Monza|0|1|||2026-09-01
+16|Parma|Cremonese|0|2|||2026-09-01
+32|Palermo|Lecce|2|0|||2026-08-17
+32|Cremonese|Sampdoria|2|0|||2026-08-17
+32|Sassuolo|Cesena|3|0|||2026-08-17
+32|Pisa|Empoli|1|1|4|3|2026-08-17
+32|Lazio|Mantova|0|2|||2026-08-16
+32|Verona|Entella|2|2|3|2|2026-08-16
+32|Genoa|Ascoli|4|1|||2026-08-16
+32|Frosinone|Juve Stabia|4|1|||2026-08-16
+32|Torino|Carrarese|1|0|||2026-08-15
+32|Venezia|Modena|3|2|||2026-08-15
+32|Udinese|Padova|1|0|||2026-08-15
+32|Catanzaro|Südtirol|2|2|3|4|2026-08-15
+32|Fiorentina|Benevento|4|1|||2026-08-14
+32|Monza|Avellino|3|0|||2026-08-14
+32|Cagliari|Arezzo|1|0|||2026-08-14
+32|Parma|Catania|2|0|||2026-08-14
+64|Benevento|Ravenna|5|3|||2026-08-09
+64|Arezzo|Brescia|2|0|||2026-08-09
+64|Ascoli|Potenza|3|1|||2026-08-08
+64|L.R. Vicenza|Catania|1|1|3|4|2026-08-08`},'2024/25':{name:'Coppa Italia 2024/25',rows:`F|Milan|Bologna|0|1|||2025-05-14
+SF|Bologna|Empoli|2|1|||2025-04-24
+SF|Inter|Milan|0|3|||2025-04-23
+SF|Milan|Inter|1|1|||2025-04-02
+SF|Empoli|Bologna|0|3|||2025-04-01
+QF|Juventus|Empoli|1|1|2|4|2025-02-26
+QF|Inter|Lazio|2|0|||2025-02-25
+QF|Milan|Roma|3|1|||2025-02-05
+QF|Atalanta|Bologna|0|1|||2025-02-04
+8|Inter|Udinese|2|0|||2024-12-19
+8|Roma|Sampdoria|4|1|||2024-12-18
+8|Atalanta|Cesena|6|1|||2024-12-18
+8|Juventus|Cagliari|4|0|||2024-12-17
+8|Lazio|Napoli|3|1|||2024-12-05
+8|Fiorentina|Empoli|2|2|3|4|2024-12-04
+8|Milan|Sassuolo|6|1|||2024-12-03
+8|Bologna|Monza|4|0|||2024-12-03
+16|Napoli|Palermo|5|0|||2024-09-26
+16|Monza|Brescia|3|1|||2024-09-26
+16|Genoa|Sampdoria|1|1|5|6|2024-09-25
+16|Udinese|Salernitana|3|1|||2024-09-25
+16|Pisa|Cesena|0|1|||2024-09-25
+16|Torino|Empoli|1|2|||2024-09-24
+16|Cagliari|Cremonese|1|0|||2024-09-24
+16|Lecce|Sassuolo|0|2|||2024-09-24
+32|Cagliari|Carrarese|3|1|||2024-08-12
+32|Salernitana|Spezia|3|3|5|4|2024-08-12
+32|Lecce|Mantova|2|1|||2024-08-12
+32|Frosinone|Pisa|0|3|||2024-08-12
+32|Torino|Cosenza|2|0|||2024-08-11
+32|Sampdoria|Como|1|1|4|3|2024-08-11
+32|Parma|Palermo|0|1|||2024-08-11
+32|Brescia|Venezia|3|1|||2024-08-11
+32|Napoli|Modena|0|0|4|3|2024-08-10
+32|Empoli|Catanzaro|4|1|||2024-08-10
+32|Verona|Cesena|1|2|||2024-08-10
+32|Cremonese|Bari|1|1|5|4|2024-08-10
+32|Monza|Südtirol|0|0|9|8|2024-08-09
+32|Genoa|Reggiana|1|0|||2024-08-09
+32|Udinese|Avellino|4|0|||2024-08-09
+32|Sassuolo|Cittadella|2|1|||2024-08-09
+64|Avellino|Juve Stabia|3|1|||2024-08-04
+64|Cesena|Padova|3|1|||2024-08-04
+64|Torres|Mantova|1|2|||2024-08-03
+64|Carrarese|Catania|2|1|||2024-08-03`},'2025/26':{name:'Coppa Italia 2025/26',rows:`F|Lazio|Inter|0|2|||2026-05-13
 SF|Atalanta|Lazio|1|1|1|2|2026-04-22
 SF|Inter|Como|3|2|||2026-04-21
 SF|Lazio|Atalanta|2|2|||2026-03-04
@@ -898,10 +978,16 @@ function viewCup(v){
   const back=seasonNav(key,'Coppa Italia');
   if(!cd){ v.append(back,h('div',{class:'card'},'Tabellone non disponibile.')); return; }
   const RO=['64','32','16','8','QF','SF','F'], RN={'64':'1/64 di finale','32':'1/32 di finale','16':'1/16 di finale','8':'Ottavi di finale','QF':'Quarti di finale','SF':'Semifinali','F':'Finale'};
-  const M=cd.rows.split('\n').map(l=>l.split('|')).map(a=>({r:a[0],h:a[1],a:a[2],sh:+a[3],sa:+a[4],ph:a[5]===''?null:+a[5],pa:a[6]===''?null:+a[6],d:a[7]})).sort((x,y)=>x.d<y.d?-1:x.d>y.d?1:0);
-  const ties=[]; for(const m of M){ let T=ties.find(x=>x.r===m.r&&((x.A===m.h&&x.B===m.a)||(x.A===m.a&&x.B===m.h))); if(!T){T={r:m.r,A:m.h,B:m.a,ga:0,gb:0,pa:null,pb:null,legs:[]};ties.push(T);} const f=T.A===m.h; T.ga+=f?m.sh:m.sa; T.gb+=f?m.sa:m.sh; if(m.ph!=null){T.pa=f?m.ph:m.pa;T.pb=f?m.pa:m.ph;} T.legs.push({a:f?m.sh:m.sa,b:f?m.sa:m.sh,d:m.d}); }
+  const M=cd.rows.split('\n').map(l=>l.split('|')).map(a=>({r:a[0],h:a[1],a:a[2],sh:a[3]===''?null:+a[3],sa:a[4]===''?null:+a[4],ph:a[5]===''?null:+a[5],pa:a[6]===''?null:+a[6],d:a[7]})).sort((x,y)=>x.d<y.d?-1:x.d>y.d?1:0);
+  const ties=[]; for(const m of M){ let T=ties.find(x=>x.r===m.r&&((x.A===m.h&&x.B===m.a)||(x.A===m.a&&x.B===m.h))); if(!T){T={r:m.r,A:m.h,B:m.a,ga:0,gb:0,pa:null,pb:null,legs:[]};ties.push(T);} const f=T.A===m.h; if(m.sh!=null){T.ga+=f?m.sh:m.sa; T.gb+=f?m.sa:m.sh;} else T.pend=true; if(m.ph!=null){T.pa=f?m.ph:m.pa;T.pb=f?m.pa:m.ph;} T.legs.push({a:f?m.sh:m.sa,b:f?m.sa:m.sh,d:m.d}); }
   const ri=r=>RO.indexOf(r);
   for(const T of ties){ const nx=ties.filter(x=>ri(x.r)===ri(T.r)+1); T.win=T.r==='F'?(T.ga>T.gb?T.A:T.B):[T.A,T.B].find(x=>nx.some(y=>y.A===x||y.B===x))||null; T.f=[T.A,T.B].map(x=>ties.find(y=>ri(y.r)===ri(T.r)-1&&(y.A===x||y.B===x))).filter(Boolean); }
+  if(cd.live){
+    const done=T=>!T.pend, dec=T=>done(T)?(T.ga>T.gb?T.A:T.gb>T.ga?T.B:(T.pa>T.pb?T.A:T.B)):null;
+    ties.forEach(T=>{T.win=dec(T);});
+    let prev=cd.order.map(p=>{const q=p.split('|'); return ties.find(t=>t.r==='8'&&q.includes(t.A)&&q.includes(t.B));});
+    for(const r of ['QF','SF','F']){ const nx=[]; for(let i=0;i<prev.length;i+=2){ const P={r,A:prev[i].win||'',B:prev[i+1].win||'',ga:0,gb:0,pa:null,pb:null,legs:[],f:[prev[i],prev[i+1]],win:null,ph:true}; ties.push(P); nx.push(P);} prev=nx; }
+  }
   let slot=0; const fin=ties.find(x=>x.r==='F');
   (function lay(T){ if(!T.f.length){T.y=slot++;} else { T.f.forEach(lay); T.y=T.f.reduce((s,f)=>s+f.y,0)/T.f.length; } })(fin);
   const BW=158,BH=42,GX=22,SH=BH+12,L0=8,T0=34, W=L0*2+RO.length*BW+(RO.length-1)*GX, H=T0+slot*SH+4;
@@ -911,11 +997,11 @@ function viewCup(v){
   for(const T of ties){ for(const f of T.f){ const x1=X(f.r)+BW,y1=Y(f)+BH/2,x2=X(T.r),y2=Y(T)+BH/2,xm=x1+GX/2; g+=`<polyline fill="none" stroke="var(--line)" stroke-width="1.3" points="${x1},${y1} ${xm},${y1} ${xm},${y2} ${x2},${y2}"/>`; } }
   const sc=(T,side)=>{ const ls=T.legs.map(l=>side?l.b:l.a).join(' · '); const pn=side?T.pb:T.pa; return ls+(pn!=null?' ('+pn+')':''); };
   for(const T of ties){ const x=X(T.r),y=Y(T);
-    const tip=T.legs.map(l=>`${fd(l.d)}: ${l.a}-${l.b}`).join(' / ')+(T.pa!=null?` · rigori ${T.pa}-${T.pb}`:'');
+    const tip=T.legs.map(l=>l.a==null?`${fd(l.d)}: da giocare`:`${fd(l.d)}: ${l.a}-${l.b}`).join(' / ')+(T.pa!=null?` · rigori ${T.pa}-${T.pb}`:'');
     const bol=T.A==='Bologna'||T.B==='Bologna', oth=T.A==='Bologna'?T.B:T.A;
     g+=`<g${bol?` data-opp="${esc(oth)}" style="cursor:pointer"`:''}><title>${esc(T.A+' - '+T.B+' · '+tip)}</title><rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="5" fill="var(--surface)" stroke="var(--line)"/>`;
     [[T.A,0],[T.B,1]].forEach(([nm,s])=>{ const bo=nm==='Bologna', w=T.win===nm, yy=y+s*(BH/2);
-      if(bo) g+=`<rect class="bfcbox" x="${x}" y="${yy}" width="${BW}" height="${BH/2}"${s?' clip-path="inset(0 0 0 0 round 0 0 5px 5px)"':' clip-path="inset(0 0 0 0 round 5px 5px 0 0)"'}/>`;
+      if(bo) g+=`<rect class="bfcbox${T.r==='F'&&w?' gold':''}" x="${x}" y="${yy}" width="${BW}" height="${BH/2}"${s?' clip-path="inset(0 0 0 0 round 0 0 5px 5px)"':' clip-path="inset(0 0 0 0 round 5px 5px 0 0)"'}/>`;
       g+=`<text x="${x+7}" y="${yy+14}" class="t"${T.r==='F'&&w?' data-champ="1"':''} style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${esc(nm)}</text><text x="${x+BW-7}" y="${yy+14}" text-anchor="end" class="t" style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${sc(T,s)}</text>`; });
     g+=`<line x1="${x}" x2="${x+BW}" y1="${y+BH/2}" y2="${y+BH/2}" stroke="var(--line)" stroke-width="0.6"/></g>`; }
   v.append(back,h('div',{class:'card'},h('h2',{},cd.name+' - tabellone'),h('p',{class:'note'},'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nelle semifinali sono indicati i due risultati (andata · ritorno). Fonte: diretta.it'),
@@ -930,14 +1016,14 @@ function viewCup(v){
   $('svg',v).addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=cm.find(x=>x.opp.trim()===gg.dataset.opp); if(!m) return; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); });
 }
 const RES=[
-    ['2026/27','Serie A - 8° posto _(in corso)_','Coppa Italia - 1/16 di finale _(in corso)_','',''],
+    ['2026/27','Serie A - 8° posto _(in corso)_','Coppa Italia - Ottavi di finale _(in corso)_','',''],
     ['2025/26','Serie A - 8° posto','Coppa Italia - Quarti di finale','Europa League - Quarti di finale','Supercoppa Italiana - Finalista'],
     ['2024/25','Serie A - 9° posto','Coppa Italia - **Vincitore**\nQualificato per Europa League 2025/26\nQualificato per Supercoppa Italiana 2025/26','Champions League - 28° posto nella fase campionato','']
 ];
 const pageAvail=(c,k)=>c==='Serie A'?!!STAND[k]:c==='Coppa Italia'?!!CUP[k]:false;
 function goComp(c,key){ const k=key.replace('/','-'); if(c==='Serie A'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0); }
 function seasonNav(key,cur){
-  const row=RES.find(r=>r[0]===key); const comps=row?row.slice(1).filter(Boolean).map(c=>c.replace(/\s+-\s+.*$/,'').replace(/\s*_\(in corso\)_/,'')):[];
+  const row=RES.find(r=>r[0]===key); const comps=row?row.slice(1).filter(Boolean).map(c=>c.replace(/\s+-\s+[\s\S]*$/,'').replace(/\s*_\(in corso\)_/,'')):[];
   const has={'Serie A':()=>!!STAND[key],'Coppa Italia':()=>!!CUP[key]};
   const items=comps.map(c=>{ if(c===cur) return h('b',{},c); if(has[c]&&has[c]()) return h('a',{class:'pl',style:'cursor:pointer',onclick:()=>goComp(c,key)},c); return h('span',{class:'muted'},c); });
   const out=[h('span',{},'Stagione '+key.replace('/','-')+': ')]; items.forEach((e,i)=>{ if(i) out.push(h('span',{class:'muted'},' · ')); out.push(e); });
