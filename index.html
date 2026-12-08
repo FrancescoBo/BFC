@@ -78,6 +78,7 @@ tr.bfc td{background:var(--brand-navy);color:#fff;font-weight:600}
 :root[data-theme="dark"] tr.bfc td{background:#2c5282}
 span.posb{display:inline-block;min-width:22px;padding:1px 0;border-radius:4px;text-align:center;font-weight:700}
 table.sm th,table.sm td{padding:4px 6px;font-size:12.8px}
+button.chip.dis{opacity:.35;cursor:default}
 tbody tr.clk{cursor:pointer}tbody tr.clk:hover{background:var(--hover)}
 .tw{overflow:auto;max-height:640px}
 .muted{color:var(--text2);font-weight:400}
@@ -283,12 +284,24 @@ function bannerText(list){
   return '';
 }
 function buildFilters(){
+  if(S.tab==='season'||S.tab==='cup'){
+    const pk=((S.tab==='season'?S.stag:S.cup)||'').replace('-','/'), pc=S.tab==='season'?'Serie A':'Coppa Italia';
+    const fs=$('#f-season'); fs.replaceChildren(h('span',{class:'flabel'},'Stagione'));
+    for(const s of ['all',...SEASONS]){ const ok=s!=='all'&&pageAvail(pc,s); fs.append(h('button',{class:'chip'+(ok||s===pk?'':' dis'),type:'button','aria-pressed':s===pk,onclick:ok&&s!==pk?()=>goComp(pc,s):null},s==='all'?'Tutte':s)); }
+    const fc=$('#f-comp'); fc.replaceChildren(h('span',{class:'flabel'},'Competizione'));
+    fc.append(h('button',{class:'chip dis',type:'button','aria-pressed':false},'Tutte'));
+    for(const c of COMPS){ const ok=pageAvail(c,pk); fc.append(h('button',{class:'chip comp'+(ok||c===pc?'':' dis'),type:'button','aria-pressed':c===pc,onclick:ok&&c!==pc?()=>goComp(c,pk):null},h('span',{class:'dot',style:`background:${cc(c)}`}),cs(c))); }
+    buildRest(); return;
+  }
   const fs=$('#f-season'); fs.replaceChildren(h('span',{class:'flabel'},'Stagione'));
   if(S.range&&S.season==='all') fs.append(h('button',{class:'chip',type:'button','aria-pressed':true,title:'Clic per tornare a tutte le stagioni',onclick:()=>{S.range=null;render();}},blockLabel([S.range[1],S.range[0]])+' ×'));
   for(const s of ['all',...SEASONS]) fs.append(h('button',{class:'chip',type:'button','aria-pressed':S.season===s&&!S.range,onclick:()=>{S.season=s;S.range=null;render();}},s==='all'?'Tutte':s));
   const fc=$('#f-comp'); fc.replaceChildren(h('span',{class:'flabel'},'Competizione'));
   fc.append(h('button',{class:'chip',type:'button','aria-pressed':S.comps.size===COMPS.length,onclick:()=>{S.comps=new Set(COMPS);render();}},'Tutte'));
   for(const c of COMPS) fc.append(h('button',{class:'chip comp',type:'button','aria-pressed':S.comps.has(c),onclick:()=>{ if(S.comps.has(c)){ if(S.comps.size>1) S.comps.delete(c);} else S.comps.add(c); render();}},h('span',{class:'dot',style:`background:${cc(c)}`}),cs(c)));
+  buildRest();
+}
+function buildRest(){
   const t=$('#tabs'); t.replaceChildren();
   for(const [k,l] of TABS){ if(k==='player'||k==='coach'||k==='season'||k==='cup') continue; const act=S.tab===k||(k==='results'&&(S.tab==='season'||S.tab==='cup'))||(k==='players'&&S.tab==='player')||(k==='coaches'&&S.tab==='coach'); t.append(h('button',{role:'tab','aria-selected':act,onclick:()=>{S.tab=k;location.hash=k;render();}},l));}
   const ms=matches(); COV=ms.filter(m=>m.hasEv).length;
@@ -890,7 +903,7 @@ function viewCup(v){
   const BW=158,BH=42,GX=22,SH=BH+12,L0=8,T0=34, W=L0*2+RO.length*BW+(RO.length-1)*GX, H=T0+slot*SH+4;
   const X=r=>L0+ri(r)*(BW+GX), Y=T=>T0+T.y*SH+ (SH-BH)/2 - 6;
   let g='';
-  RO.forEach(r=>{ g+=`<text x="${X(r)+BW/2}" y="18" text-anchor="middle" class="t" style="font-weight:700;font-size:12.5px">${RN[r]}</text>`; });
+  RO.forEach(r=>{ g+=`<text x="${X(r)+BW/2}" y="18" text-anchor="middle" class="t" style="font-weight:700;font-size:var(--fs,12.8px)">${RN[r]}</text>`; });
   for(const T of ties){ for(const f of T.f){ const x1=X(f.r)+BW,y1=Y(f)+BH/2,x2=X(T.r),y2=Y(T)+BH/2,xm=x1+GX/2; g+=`<polyline fill="none" stroke="var(--line)" stroke-width="1.3" points="${x1},${y1} ${xm},${y1} ${xm},${y2} ${x2},${y2}"/>`; } }
   const sc=(T,side)=>{ const ls=T.legs.map(l=>side?l.b:l.a).join(' · '); const pn=side?T.pb:T.pa; return ls+(pn!=null?' ('+pn+')':''); };
   for(const T of ties){ const x=X(T.r),y=Y(T);
@@ -911,10 +924,12 @@ const RES=[
     ['2025/26','Serie A - 8° posto','Coppa Italia - Quarti di finale','Europa League - Quarti di finale','Supercoppa Italiana - Finalista'],
     ['2024/25','Serie A - 9° posto','Coppa Italia - **Vincitore**\nQualificato per Europa League 2025/26\nQualificato per Supercoppa Italiana 2025/26','Champions League - 28° posto nella fase campionato','']
 ];
+const pageAvail=(c,k)=>c==='Serie A'?!!STAND[k]:c==='Coppa Italia'?!!CUP[k]:false;
+function goComp(c,key){ const k=key.replace('/','-'); if(c==='Serie A'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0); }
 function seasonNav(key,cur){
   const row=RES.find(r=>r[0]===key); const comps=row?row.slice(1).filter(Boolean).map(c=>c.replace(/\s+-\s+.*$/,'').replace(/\s*_\(in corso\)_/,'')):[];
   const has={'Serie A':()=>!!STAND[key],'Coppa Italia':()=>!!CUP[key]};
-  const items=comps.map(c=>{ if(c===cur) return h('b',{},c); if(has[c]&&has[c]()) return h('a',{class:'pl',style:'cursor:pointer',onclick:()=>{const k=key.replace('/','-'); if(c==='Serie A'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0);}},c); return h('span',{class:'muted'},c); });
+  const items=comps.map(c=>{ if(c===cur) return h('b',{},c); if(has[c]&&has[c]()) return h('a',{class:'pl',style:'cursor:pointer',onclick:()=>goComp(c,key)},c); return h('span',{class:'muted'},c); });
   const out=[h('span',{},'Stagione '+key.replace('/','-')+': ')]; items.forEach((e,i)=>{ if(i) out.push(h('span',{class:'muted'},' · ')); out.push(e); });
   return h('p',{style:'margin:0 0 12px'},...out);
 }
