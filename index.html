@@ -80,6 +80,7 @@ tr.bfc td{background:var(--brand-navy);color:#fff;font-weight:600}
 span.posb{display:inline-block;min-width:22px;padding:1px 0;border-radius:4px;text-align:center;font-weight:700}
 table.sm th,table.sm td{padding:4px 6px;font-size:12.8px}
 table.sm.tight th,table.sm.tight td{padding:4px 3px}
+table.eu2{width:100%}table.eu2 td.nm{max-width:92px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}table.eu2 td,table.eu2 th{white-space:nowrap}
 button.chip.dis{opacity:.35;cursor:default}
 tbody tr.clk{cursor:pointer}tbody tr.clk:hover{background:var(--hover)}
 .tw{overflow:auto;max-height:640px}
@@ -822,9 +823,13 @@ function seasonView(v,EU){
   const NT=EU?36:20, NR=EU?8:38, smAll=D.matches.filter(m=>m.season===key&&m.comp===comp).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0), opps=new Set(smAll.map(m=>m.opp.trim()));
   if(!d){ v.append(back,h('div',{class:'card'},'Stagione non disponibile.')); return; }
   const rows=d.rows.split(';').map(r=>r.split(','));
+  const rowClick=r=>({class:(r[1]==='Bologna'?'bfc':(EU&&!opps.has(r[1]))?'':'clk')+(S.opp===r[1]?' sel':''),title:r[1]==='Bologna'||(EU&&!opps.has(r[1]))?null:'Clic per vedere le partite contro '+r[1],onclick:()=>{if(r[1]==='Bologna'||(EU&&!opps.has(r[1]))) return; S.opp=(S.opp===r[1])?null:r[1];S.open=null;render(true);}});
+  const mk=rs=>EU?h('div',{class:'tw',style:'max-height:none'},h('table',{class:'sm tight eu2'},h('thead',{},h('tr',{},['Pos.','Squadra','V-N-P','Gol','Pt.'].map((x,i)=>h('th',{class:i===1?'tl':''},x)))),
+      h('tbody',{},rs.map(r=>h('tr',rowClick(r),h('td',{html:posHTML(+r[0],zk,d)}),h('td',{class:'tl nm'},r[1]),h('td',{},r[2]+'-'+r[3]+'-'+r[4]),h('td',{},r[5]+'-'+r[6]),h('td',{style:'font-weight:700'},r[7])))))):
+    h('div',{class:'tw'},h('table',{class:'sm'},h('thead',{},h('tr',{},['Pos.','Squadra','Vittorie','Pareggi','Sconfitte','Gol fatti','Gol subiti','Punti'].map((x,i)=>h('th',{class:i===1?'tl':''},x)))),
+      h('tbody',{},rs.map(r=>h('tr',rowClick(r),...r.map((c,i)=>i===0?h('td',{html:posHTML(+c,zk,d)}):h('td',{class:i===1?'tl':''},c)))))));
   const tab=h('div',{class:'card'},h('h2',{},comp+' '+key+(EU?' - classifica della fase campionato':' - classifica')+(d.live?' ('+d.live+')':'')),h('p',{class:'note'},'Fonte: diretta.it'),
-    h('div',{class:'tw',style:EU?'max-height:none':null},h('table',{class:'sm'+(EU?' tight':'')},h('thead',{},h('tr',{},['Pos.','Squadra','Vittorie','Pareggi','Sconfitte','Gol fatti','Gol subiti','Punti'].map((x,i)=>h('th',{class:i===1?'tl':''},x)))),
-      h('tbody',{},rows.map(r=>h('tr',{class:(r[1]==='Bologna'?'bfc':(EU&&!opps.has(r[1]))?'':'clk')+(S.opp===r[1]?' sel':''),title:r[1]==='Bologna'||(EU&&!opps.has(r[1]))?null:'Clic per vedere le partite contro '+r[1],onclick:()=>{if(r[1]==='Bologna'||(EU&&!opps.has(r[1]))) return; S.opp=(S.opp===r[1])?null:r[1];S.open=null;render(true);}},...r.map((c,i)=>i===0?h('td',{html:posHTML(+c,zk,d)}):h('td',{class:i===1?'tl':''},c))))))));
+    EU?h('div',{style:'display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start'},mk(rows.slice(0,18)),mk(rows.slice(18))):mk(rows));
   tab.append(h('div',{class:'note',style:'margin-top:8px',html:zoneLegend(zk)}));
   const ch=h('div',{class:'card'},h('h2',{},'Bologna - punti e posizione giornata per giornata'),h('p',{class:'note'},'Punti (asse sinistro, linea continua) e posizione in classifica (asse destro, tratteggiata) al termine di ogni giornata; le partite rinviate contano dal giorno del recupero'),h('div',{id:'sprog'}),h('div',{id:'sleg',class:'note',style:'margin-top:8px'}));
   const sm=smAll;
