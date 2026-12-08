@@ -794,6 +794,24 @@ function posHTML(n,key,d){
   const box=col?`<span class="posb" style="background:${col};color:${z[2]==='Europa League'?'#222':'#fff'}" title="${z[2]}">${n}</span>`:`<span class="posb" style="font-weight:400">${n}</span>`;
   return `<span style="display:inline-flex;align-items:center">${box}${n===1&&!d.live?SCUD:''}</span>`;
 }
+function playersCard(list,label){
+  const pst=Object.values(pstats(list)), pbox=h('div',{class:'card',style:'margin-top:16px'});
+  const pcols=[['name','Giocatore','tl'],['pres','Pres.'],['st','Tit.'],['sb','Sub.'],['min','Minuti'],['G','Gol'],['A','Assist'],['Y','Gialli'],['R','Rossi']];
+  if(!S.sortSP) S.sortSP={k:'min',d:-1};
+  const drawP=()=>{
+    const rows=pst.map(s=>({...s,name:byId[s.id].s+' '+byId[s.id].n})); const {k,d}=S.sortSP;
+    rows.sort((a,b)=>k==='name'?d*a.name.localeCompare(b.name):d*(a[k]-b[k])||b.min-a.min);
+    const mx=Math.max(...rows.map(r=>r.min),1);
+    const head=h('tr',{},pcols.map(([key,l,flag])=>h('th',{class:'sort '+(flag==='tl'?'tl':''),onclick:()=>{S.sortSP=S.sortSP.k===key?{k:key,d:-S.sortSP.d}:{k:key,d:key==='name'?1:-1};drawP();},html:(ICO[key]||'')+esc(l)+(S.sortSP.k===key?(S.sortSP.d<0?' ↓':' ↑'):'')})));
+    const body=rows.map(r=>h('tr',{class:'clk',onclick:()=>{S.player=r.id;S.tab='player';location.hash='player';render();scrollTo(0,0);}},
+      h('td',{class:'tl',html:`${flagHTML(byId[r.id].nat)}${pnameHTML(byId[r.id])}`}),h('td',{},r.pres),h('td',{},dl(r,'st')),h('td',{},dl(r,'sb')),
+      h('td',{html:`<span class="bar" style="width:${Math.round(r.min/mx*70)}px;margin-right:6px"></span>${fmt(r.min)}`}),
+      h('td',{},dv(r.G)),h('td',{},dv(r.A)),h('td',{html:COV>0?`<i class="cd y"></i>${r.Y}`:'—'}),h('td',{html:COV>0?`<i class="cd r"></i>${r.R}`:'—'})));
+    pbox.replaceChildren(h('h2',{},'Giocatori'),h('p',{class:'note'},`${label}: ${rows.length} giocatori con almeno un minuto giocato · clic su una riga per la scheda del giocatore`),h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))));
+  };
+  drawP();
+  return pbox;
+}
 function viewSeason(v){
   const key=(S.stag||'').replace('-','/'); const d=STAND[key];
   const back=seasonNav(key,'Serie A');
@@ -810,21 +828,7 @@ function viewSeason(v){
   const mb=h('div',{class:'card',id:'smatches',style:'margin-top:16px'},h('h2',{},'Partite'+(S.opp?' contro '+S.opp:'')),
     h('p',{class:'note'},(S.opp?'':'Serie A '+key+'. ')+'Clic su una squadra in classifica per vedere solo le partite contro di lei; clic su una riga per il dettaglio. ',S.opp?h('a',{class:'pl',onclick:()=>{S.opp=null;S.open=null;render(true);}},'Mostra tutte'):''),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(shown)))));
-  const pst=Object.values(pstats(shown)), pbox=h('div',{class:'card',style:'margin-top:16px'});
-  const pcols=[['name','Giocatore','tl'],['pres','Pres.'],['st','Tit.'],['sb','Sub.'],['min','Minuti'],['G','Gol'],['A','Assist'],['Y','Gialli'],['R','Rossi']];
-  if(!S.sortSP) S.sortSP={k:'min',d:-1};
-  const drawP=()=>{
-    const rows=pst.map(s=>({...s,name:byId[s.id].s+' '+byId[s.id].n})); const {k,d}=S.sortSP;
-    rows.sort((a,b)=>k==='name'?d*a.name.localeCompare(b.name):d*(a[k]-b[k])||b.min-a.min);
-    const mx=Math.max(...rows.map(r=>r.min),1);
-    const head=h('tr',{},pcols.map(([key,l,flag])=>h('th',{class:'sort '+(flag==='tl'?'tl':''),onclick:()=>{S.sortSP=S.sortSP.k===key?{k:key,d:-S.sortSP.d}:{k:key,d:key==='name'?1:-1};drawP();},html:(ICO[key]||'')+esc(l)+(S.sortSP.k===key?(S.sortSP.d<0?' ↓':' ↑'):'')})));
-    const body=rows.map(r=>h('tr',{class:'clk',onclick:()=>{S.player=r.id;S.tab='player';location.hash='player';render();scrollTo(0,0);}},
-      h('td',{class:'tl',html:`${flagHTML(byId[r.id].nat)}${pnameHTML(byId[r.id])}`}),h('td',{},r.pres),h('td',{},dl(r,'st')),h('td',{},dl(r,'sb')),
-      h('td',{html:`<span class="bar" style="width:${Math.round(r.min/mx*70)}px;margin-right:6px"></span>${fmt(r.min)}`}),
-      h('td',{},dv(r.G)),h('td',{},dv(r.A)),h('td',{html:COV>0?`<i class="cd y"></i>${r.Y}`:'—'}),h('td',{html:COV>0?`<i class="cd r"></i>${r.R}`:'—'})));
-    pbox.replaceChildren(h('h2',{},'Giocatori'),h('p',{class:'note'},`Serie A ${key}${S.opp?' contro '+S.opp:''}: ${rows.length} giocatori con almeno un minuto giocato · clic su una riga per la scheda del giocatore`),h('div',{class:'tw'},h('table',{},h('thead',{},head),h('tbody',{},body))));
-  };
-  drawP();
+  const pbox=playersCard(shown,'Serie A '+key+(S.opp?' contro '+S.opp:''));
   v.append(back,h('div',{class:'grid g2',style:'align-items:start'},tab,ch),mb,pbox);
   const box=$('#sprog',ch), pr=PROG[key];
   if(!pr){ box.textContent='Evoluzione non ancora disponibile per questa stagione.'; return; }
@@ -908,7 +912,8 @@ function viewCup(v){
   const sc=(T,side)=>{ const ls=T.legs.map(l=>side?l.b:l.a).join(' · '); const pn=side?T.pb:T.pa; return ls+(pn!=null?' ('+pn+')':''); };
   for(const T of ties){ const x=X(T.r),y=Y(T);
     const tip=T.legs.map(l=>`${fd(l.d)}: ${l.a}-${l.b}`).join(' / ')+(T.pa!=null?` · rigori ${T.pa}-${T.pb}`:'');
-    g+=`<g><title>${esc(T.A+' - '+T.B+' · '+tip)}</title><rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="5" fill="var(--surface)" stroke="var(--line)"/>`;
+    const bol=T.A==='Bologna'||T.B==='Bologna', oth=T.A==='Bologna'?T.B:T.A;
+    g+=`<g${bol?` data-opp="${esc(oth)}" style="cursor:pointer"`:''}><title>${esc(T.A+' - '+T.B+' · '+tip)}</title><rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="5" fill="var(--surface)" stroke="var(--line)"/>`;
     [[T.A,0],[T.B,1]].forEach(([nm,s])=>{ const bo=nm==='Bologna', w=T.win===nm, yy=y+s*(BH/2);
       if(bo) g+=`<rect class="bfcbox" x="${x}" y="${yy}" width="${BW}" height="${BH/2}"${s?' clip-path="inset(0 0 0 0 round 0 0 5px 5px)"':' clip-path="inset(0 0 0 0 round 5px 5px 0 0)"'}/>`;
       g+=`<text x="${x+7}" y="${yy+14}" class="t"${T.r==='F'&&w?' data-champ="1"':''} style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${esc(nm)}</text><text x="${x+BW-7}" y="${yy+14}" text-anchor="end" class="t" style="font-size:var(--fs,12.8px);${w?'font-weight:700;':'opacity:.8;'}${bo?'fill:#fff;':''}">${sc(T,s)}</text>`; });
@@ -918,6 +923,11 @@ function viewCup(v){
   { const sv=$('svg',v); const k=sv.getBoundingClientRect().width/W; sv.style.setProperty('--fs',(12.8/k).toFixed(2)+'px'); }
   const cs=$('text[data-champ]',v), mm=COCC.match(/src="([^"]+)"/);
   if(cs&&mm){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',mm[1]); im.setAttribute('x',bb.x+bb.width+5); im.setAttribute('y',bb.y-2); im.setAttribute('width',16); im.setAttribute('height',16); cs.parentNode.appendChild(im); }
+  const cm=D.matches.filter(m=>m.season===key&&m.comp==='Coppa Italia').sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
+  const mb=h('div',{class:'card',id:'smatches',style:'margin-top:16px'},h('h2',{},'Partite'),h('p',{class:'note'},'Coppa Italia '+key+'. Clic su una riga per il dettaglio; clic su una sfida del Bologna nel tabellone per aprirla qui.'),
+    h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(cm)))));
+  v.append(mb,playersCard(cm,'Coppa Italia '+key));
+  $('svg',v).addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=cm.find(x=>x.opp.trim()===gg.dataset.opp); if(!m) return; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); });
 }
 const RES=[
     ['2026/27','Serie A - 8° posto _(in corso)_','Coppa Italia - 1/16 di finale _(in corso)_','',''],
