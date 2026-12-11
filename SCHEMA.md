@@ -52,7 +52,7 @@ Lista di allenatori con gli stessi campi di `players.json` (senza `role`): `id` 
 `{ "label": "Quarti di finale - Ritorno", "stage": "qf", "number": null, "leg": 2 }`
 
 - `label`: testo mostrato.
-- `stage`: `matchday` (giornata di campionato), `league_phase` (fase campionato di Champions/Europa League), `r32` (sedicesimi), `r16` (ottavi), `qf`, `sf`, `final`.
+- `stage`: `matchday` (giornata di campionato), `league_phase` (fase campionato di Champions/Europa League), `r32` (sedicesimi), `r16` (ottavi), `qf`, `sf`, `final`. Spareggi: `po_sf`, `po_f` (play-off Serie B), `po_rel` (spareggio salvezza Serie A 2004/05, andata e ritorno con il Parma).
 - `number`: numero di giornata per `matchday` e `league_phase`, altrimenti null.
 - `leg`: 1 andata, 2 ritorno, null se gara unica.
 

@@ -1,13 +1,57 @@
 # Report controlli
 
-- partite: 907 (arricchite: 907, solo seed: 0)
+- partite: 951 (arricchite: 951, solo seed: 0)
 - errori: 0
-- avvisi: 89
+- avvisi: 133
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 2004-09-12-cagliari-serie-a: id diretta mancante
+- 2004-09-15-ternana-coppa-italia: id diretta mancante
+- 2004-09-19-milan-serie-a: id diretta mancante
+- 2004-09-22-parma-serie-a: id diretta mancante
+- 2004-09-25-roma-serie-a: id diretta mancante
+- 2004-09-29-ternana-coppa-italia: id diretta mancante
+- 2004-10-03-palermo-serie-a: id diretta mancante
+- 2004-10-17-atalanta-serie-a: id diretta mancante
+- 2004-10-24-livorno-serie-a: id diretta mancante
+- 2004-10-27-udinese-serie-a: id diretta mancante
+- 2004-10-31-siena-serie-a: id diretta mancante
+- 2004-11-07-messina-serie-a: id diretta mancante
+- 2004-11-10-inter-serie-a: id diretta mancante
+- 2004-11-14-lazio-serie-a: id diretta mancante
+- 2004-11-21-inter-coppa-italia: id diretta mancante
+- 2004-11-28-lecce-serie-a: id diretta mancante
+- 2004-12-05-fiorentina-serie-a: id diretta mancante
+- 2004-12-12-juventus-serie-a: id diretta mancante
+- 2004-12-19-reggina-serie-a: id diretta mancante
+- 2005-01-06-brescia-serie-a: id diretta mancante
+- 2005-01-09-chievo-serie-a: id diretta mancante
+- 2005-01-12-inter-coppa-italia: id diretta mancante
+- 2005-01-16-sampdoria-serie-a: id diretta mancante
+- 2005-01-22-cagliari-serie-a: id diretta mancante
+- 2005-01-30-milan-serie-a: id diretta mancante
+- 2005-02-03-parma-serie-a: id diretta mancante
+- 2005-02-06-roma-serie-a: id diretta mancante
+- 2005-02-13-palermo-serie-a: id diretta mancante
+- 2005-02-20-atalanta-serie-a: id diretta mancante
+- 2005-02-27-livorno-serie-a: id diretta mancante
+- 2005-03-06-udinese-serie-a: id diretta mancante
+- 2005-03-13-siena-serie-a: id diretta mancante
+- 2005-03-20-messina-serie-a: id diretta mancante
+- 2005-04-09-inter-serie-a: id diretta mancante
+- 2005-04-17-lazio-serie-a: id diretta mancante
+- 2005-04-20-lecce-serie-a: id diretta mancante
+- 2005-04-24-fiorentina-serie-a: id diretta mancante
+- 2005-05-01-juventus-serie-a: id diretta mancante
+- 2005-05-08-reggina-serie-a: id diretta mancante
+- 2005-05-15-brescia-serie-a: id diretta mancante
+- 2005-05-22-chievo-serie-a: id diretta mancante
+- 2005-05-29-sampdoria-serie-a: id diretta mancante
+- 2005-06-14-parma-serie-a: id diretta mancante
+- 2005-06-18-parma-serie-a: id diretta mancante
 - 2005-08-07-ravenna-coppa-italia: id diretta mancante
 - 2005-08-13-cesena-coppa-italia: id diretta mancante
 - 2005-08-29-triestina-serie-b: id diretta mancante

@@ -53,3 +53,10 @@ Da segnalare:
 - Formazioni: i report Transfermarkt riportano i 7 in panchina solo in alcune gare; altrove la panchina contiene solo i subentrati.
 - Quasi tutti i gialli senza minuto (min. n.d.). Assist: nessuno su Transfermarkt per la stagione.
 - Allenatori: Ulivieri fino alla 14ª giornata, Mandorlini dalla 15ª (14/11/2005) alla 31ª, poi di nuovo Ulivieri dalla 32ª (11/03/2006).
+
+## 2004/05 (Serie A + Coppa Italia + spareggio salvezza, 44 partite) — fonte Transfermarkt
+- Fonte unica Transfermarkt (nessun dato su diretta → `diretta` nullo). Numerazione 3161–3204 e città dal sito bolognafc.it.
+- Coppa Italia: due turni a doppia gara (Ternana, poi ottavi con l'Inter), etichettati «Trentaduesimi/Ottavi di finale - Andata/Ritorno». Andata con la Ternana: Transfermarkt 15/09/2004 (mercoledì), sito del Bologna 14/09/2004: vale Transfermarkt.
+- Spareggio salvezza con il Parma (14/06 e 18/06/2005): competizione «Serie A», turno `po_rel` (andata/ritorno). Nelle schede aggregate Serie A queste due gare sono contate con le altre di Serie A (come i play-off di Serie B).
+- Assist: presenti su Transfermarkt per questa stagione (29 su 42 gol); esclusi quelli sui rigori (Transfermarkt vi indica chi ha subito il fallo). Molti gialli senza minuto (min. n.d.).
+- Allenatore: Mazzone in tutte le partite. Giocatori «Juarez» senza nome proprio (come Adaílton).
