@@ -1,13 +1,56 @@
 # Report controlli
 
-- partite: 1105 (arricchite: 1105, solo seed: 0)
+- partite: 1149 (arricchite: 1148, solo seed: 1)
 - errori: 0
-- avvisi: 287
+- avvisi: 330
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1999-08-28-torino-serie-a: id diretta mancante
+- 1999-09-12-parma-serie-a: id diretta mancante
+- 1999-09-16-zenit-san-pietroburgo-coppa-uefa: id diretta mancante
+- 1999-09-19-reggina-serie-a: id diretta mancante
+- 1999-09-25-milan-serie-a: id diretta mancante
+- 1999-09-30-zenit-san-pietroburgo-coppa-uefa: id diretta mancante
+- 1999-10-03-lecce-serie-a: id diretta mancante
+- 1999-10-17-piacenza-serie-a: id diretta mancante
+- 1999-10-21-anderlecht-coppa-uefa: id diretta mancante
+- 1999-10-24-verona-serie-a: id diretta mancante
+- 1999-10-26-sampdoria-coppa-italia: id diretta mancante
+- 1999-10-30-venezia-serie-a: id diretta mancante
+- 1999-11-02-anderlecht-coppa-uefa: id diretta mancante
+- 1999-11-07-inter-serie-a: id diretta mancante
+- 1999-11-20-udinese-serie-a: id diretta mancante
+- 1999-11-23-galatasaray-coppa-uefa: id diretta mancante
+- 1999-11-27-fiorentina-serie-a: id diretta mancante
+- 1999-11-30-inter-coppa-italia: id diretta mancante
+- 1999-12-04-juventus-serie-a: id diretta mancante
+- 1999-12-09-galatasaray-coppa-uefa: id diretta mancante
+- 1999-12-12-roma-serie-a: id diretta mancante
+- 1999-12-15-inter-coppa-italia: id diretta mancante
+- 1999-12-19-perugia-serie-a: id diretta mancante
+- 2000-01-06-cagliari-serie-a: id diretta mancante
+- 2000-01-09-lazio-serie-a: id diretta mancante
+- 2000-01-15-bari-serie-a: id diretta mancante
+- 2000-01-23-torino-serie-a: id diretta mancante
+- 2000-01-30-parma-serie-a: id diretta mancante
+- 2000-02-06-reggina-serie-a: id diretta mancante
+- 2000-02-12-milan-serie-a: id diretta mancante
+- 2000-02-20-lecce-serie-a: id diretta mancante
+- 2000-02-27-piacenza-serie-a: id diretta mancante
+- 2000-03-05-verona-serie-a: id diretta mancante
+- 2000-03-11-venezia-serie-a: id diretta mancante
+- 2000-03-18-inter-serie-a: id diretta mancante
+- 2000-03-25-udinese-serie-a: id diretta mancante
+- 2000-04-01-fiorentina-serie-a: id diretta mancante
+- 2000-04-09-juventus-serie-a: id diretta mancante
+- 2000-04-16-roma-serie-a: id diretta mancante
+- 2000-04-22-perugia-serie-a: id diretta mancante
+- 2000-04-30-cagliari-serie-a: id diretta mancante
+- 2000-05-07-lazio-serie-a: id diretta mancante
+- 2000-05-14-bari-serie-a: id diretta mancante
 - 2000-08-26-venezia-coppa-italia: id diretta mancante
 - 2000-09-06-venezia-coppa-italia: id diretta mancante
 - 2000-10-01-roma-serie-a: id diretta mancante

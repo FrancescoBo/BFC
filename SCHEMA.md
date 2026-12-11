@@ -29,7 +29,7 @@ Lista di allenatori con gli stessi campi di `players.json` (senza `role`): `id` 
 |---|---|---|
 | `id` | stringa | `AAAA-MM-GG-avversario-competizione`, univoco; non cambia mai |
 | `season` | stringa | `2025/26` |
-| `competition` | stringa | `Serie A`, `Coppa Italia`, `Supercoppa italiana`, `Champions League`, `Europa League`, `Coppa Intertoto` (2002/03) (altre da aggiungere) |
+| `competition` | stringa | `Serie A`, `Coppa Italia`, `Supercoppa italiana`, `Champions League`, `Europa League`, `Coppa Intertoto` (2002/03), `Coppa UEFA` (1999/00) (altre da aggiungere) |
 | `round` | oggetto | il **turno**, vedi sotto |
 | `date` | `YYYY-MM-DD` | |
 | `home`, `away` | stringa | nomi come nel file Excel (`Bologna` per il Bologna) |
@@ -52,7 +52,7 @@ Lista di allenatori con gli stessi campi di `players.json` (senza `role`): `id` 
 `{ "label": "Quarti di finale - Ritorno", "stage": "qf", "number": null, "leg": 2 }`
 
 - `label`: testo mostrato.
-- `stage`: `matchday` (giornata di campionato), `league_phase` (fase campionato di Champions/Europa League), `r3` (terzo turno Intertoto), `r32` (sedicesimi), `r16` (ottavi), `qf`, `sf`, `final`. Spareggi: `po_sf`, `po_f` (play-off Serie B), `po_rel` (spareggio salvezza Serie A 2004/05, andata e ritorno con il Parma).
+- `stage`: `matchday` (giornata di campionato), `league_phase` (fase campionato di Champions/Europa League), `r1` (primo turno Coppa UEFA), `r64` (trentaduesimi), `r3` (terzo turno Intertoto), `r32` (sedicesimi), `r16` (ottavi), `qf`, `sf`, `final`. Spareggi: `po_sf`, `po_f` (play-off Serie B), `po_rel` (spareggio salvezza Serie A 2004/05, andata e ritorno con il Parma).
 - `number`: numero di giornata per `matchday` e `league_phase`, altrimenti null.
 - `leg`: 1 andata, 2 ritorno, null se gara unica.
 

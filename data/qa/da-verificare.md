@@ -89,3 +89,14 @@ Da segnalare:
 - Coppa Italia: doppia sfida con il Venezia (2-2 a Venezia, 0-1 a Bologna), eliminazione. È il «secondo turno» (8 incontri tra Serie A 9ª-14ª, le prime due di B e le vincitrici dei gironi); etichettato «Sedicesimi di finale - Andata/Ritorno» come turno che precede gli ottavi: nome da verificare.
 - 163 eventi senza minuto (quasi tutti cartellini); assist presenti su Transfermarkt (34 su 52 gol, esclusi rigori e autogol). Autogol: Castellini (Roma) e Falcone (Verona) per gli avversari; Baldini (Napoli) a favore del Bologna.
 - Allenatore Guidolin in tutte le partite. Piacentini (gol vittoria col Milan al 90+4) non aveva scheda: nata da Transfermarkt.
+
+## 1999/00 (Serie A, Coppa Italia e Coppa UEFA, 44 partite) — fonte Transfermarkt
+- Fonte unica Transfermarkt (`diretta` nullo). Numerazione 2963–3006 e città dal sito bolognafc.it. Allenatori: Sergio Buso fino a Bologna–Verona e alla Coppa Italia con la Sampdoria (26/10/1999), poi Guidolin dal 30/10 (Venezia–Bologna). La data di nascita di Buso (03/04/1950) viene da Transfermarkt.
+- **Sampdoria–Bologna (Coppa Italia, andata, 13/10/1999)**: non giocata, 0-2 a tavolino. Salvata come partita `seed` (solo risultato, senza formazioni né eventi), numero 2970 come sul sito del Bologna. Data 13/10 (Transfermarkt e sito); altre fonti indicano 11 o 12/10.
+- Date: seguito Transfermarkt dove il sito del Bologna differisce di un giorno: Bologna–Bari 15/01 (sito 16/01), Bologna–Milan 12/02 (sito 13/02), Bologna–Udinese 25/03 (sito 26/03), Juventus–Bologna 04/12 (sito 05/12), Bologna–Sampdoria 26/10 (sito 27/10).
+- Bologna–Inter (Coppa Italia, ottavi, ritorno, 15/12/1999): il sito indica «Milano», ma Transfermarkt la dà in casa (Dall'Ara): messa a Bologna.
+- Turni: Coppa Italia «2° turno» → Sedicesimi di finale (turno prima degli ottavi). Coppa UEFA: «2° turno» (Anderlecht) → Trentaduesimi, «3° turno» (Galatasaray) → Sedicesimi, come indica anche il sito; il «1° turno» (Zenit, 96 squadre) resta «Primo turno» perché non corrisponde a una frazione di tabellone.
+- **John Mensah** (id Transfermarkt 5917): Transfermarkt associa alla rosa 1999/00 un giocatore nato nel 1982 (Ghana). Preso com'è; nome e data sono da controllare.
+- Autogol: Ingesson (Parma, 83′), Dal Canto (Cagliari), Paganin (Juventus) per gli avversari; Savino, Bilica e Crasson a favore del Bologna. Verona–Bologna 05/03/2000: Transfermarkt non riporta la panchina, aggiunti solo i due subentrati.
+- Un solo rigore con assist indicato (Fontolan per Ingesson, Inter 15/12): scartato come per le altre stagioni. Gli eventi senza minuto (quasi tutti cartellini) restano a «Minuto non noto».
+- Ferrari A. (portiere nato nel 1977) ha slug `ferrari-andrea-1977` per distinguerlo da Ferrari A. (portiere, 1986) di 2000/01.
