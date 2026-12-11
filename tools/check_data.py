@@ -52,7 +52,8 @@ for m in matches:
     if not str(m.get('city') or '').strip(): errors.append(f'{mid}: city mancante')
     so = m.get('shootout')
     if so is not None or m['score'].get('pens'):
-        if not so: errors.append(f'{mid}: ci sono i rigori ma manca "shootout"')
+        if not so and m.get('shootout_unknown'): pass
+        elif not so: errors.append(f'{mid}: ci sono i rigori ma manca "shootout"')
         else:
             bh = m['home'].strip() == 'Bologna'
             nb = sum(1 for k in so if k['team'] == 'BOL' and k['scored']); no = sum(1 for k in so if k['team'] == 'OPP' and k['scored'])
@@ -76,6 +77,8 @@ for m in matches:
         elif m['mins'].get(p, 0) == 0: warns.append(f'{mid}: {p} in formazione/cambi ma 0 minuti in "mins"')
     # gol vs punteggio
     ev = m.get('events')
+    for e in (ev or []):
+        if e.get('min') is None and not (e['type'] == 'card' and e['card'] == 'yellow'): errors.append(f'{mid}: minuto mancante in evento {e["type"]} (ammesso solo per i gialli)')
     if ev is None:
         errors.append(f'{mid}: events mancante')
     else:

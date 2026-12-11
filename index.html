@@ -600,20 +600,20 @@ function viewPlayer(v){
   box.innerHTML=`<svg width="${W}" height="${H}" role="img" aria-label="Minuti per partita">${g}</svg>`;
   const EVN={G:'gol',A:'assist',Y:'giallo',R:'rosso',OG:'autogol'};
   box.style.cursor='pointer'; box.addEventListener('click',e=>{ const t=e.target.closest('[data-h]'); if(t) goToMatch(sm[+t.dataset.h].id); });
-  bind(box,i=>{const m=sm[i],mn=m.mins[p.id]||0,rows=[{v:mn?mn+'′':'—',l:mn?'minuti':'non ha giocato',c:cc(m.comp)}];for(const e of evsOf(m).filter(e=>e.p===p.id))rows.push({v:e.m+'′',l:EVN[e.t]});return{title:`${fd(m.date)} · ${m.venue==='C'?'vs':'@'} ${m.opp}`,rows:[{v:roundLabel(m),l:cs(m.comp)},...rows]};});
+  bind(box,i=>{const m=sm[i],mn=m.mins[p.id]||0,rows=[{v:mn?mn+'′':'—',l:mn?'minuti':'non ha giocato',c:cc(m.comp)}];for(const e of evsOf(m).filter(e=>e.p===p.id))rows.push({v:e.m==null?'n.d.':e.m+'′',l:EVN[e.t]});return{title:`${fd(m.date)} · ${m.venue==='C'?'vs':'@'} ${m.opp}`,rows:[{v:roundLabel(m),l:cs(m.comp)},...rows]};});
 }
 
 const plA=(id,txt)=>byId[id]?`<a class="pl" data-p="${esc(id)}">${esc(txt||byId[id].s)}</a>`:esc(txt||'?');
 function evHTML(e){
   const bol=e.team==='BOL', who=e.player&&byId[e.player]?byId[e.player].s:(e.player_name||'?'), whoH=bol&&e.player&&byId[e.player]?plA(e.player):esc(who), tm=e.team==='BOL'?'':' <span class="muted">(avv.)</span>';
-  const t=`<span class="muted">${e.min}${e.extra?'+'+e.extra:''}′</span>`;
+  const t=`<span class="muted">${e.min==null?'min. n.d.':e.min+(e.extra?'+'+e.extra:'')+'′'}</span>`;
   if(e.type==='goal'){ const own=e.kind==='own_goal', k=e.kind==='penalty'?' (rig.)':own?' (autogol)':''; const a=e.assist&&byId[e.assist]?` ${astI}${bol?plA(e.assist):esc(byId[e.assist].s)}`:''; return `${t} ${own?'<i class="ic og" title="autogol"></i> ':ballI}${whoH}${tm}${k}${a}`; }
   if(e.type==='card'){ const ic={yellow:'<i class="ic y"></i>',red:'<i class="ic r"></i>',second_yellow:'<i class="ic y"></i><i class="ic r"></i>'}[e.card]||''; return `${t} ${ic} ${whoH}${tm}`; }
   return `${t} ${esc(e.type)}`;
 }
 function evText(e){
   const who=e.player&&byId[e.player]?byId[e.player].s:(e.player_name||'?'), tm=e.team==='BOL'?'':' (avv.)';
-  const t=`${e.min}${e.extra?'+'+e.extra:''}′`;
+  const t=e.min==null?'min. n.d.':`${e.min}${e.extra?'+'+e.extra:''}′`;
   if(e.type==='goal'){ const k=e.kind==='penalty'?' (rig.)':e.kind==='own_goal'?' (autogol)':''; const a=e.assist&&byId[e.assist]?` ass. ${byId[e.assist].s}`:''; return `${t} gol ${who}${tm}${k}${a}`; }
   if(e.type==='card') return `${t} ${{yellow:'giallo',red:'rosso',second_yellow:'doppio giallo'}[e.card]} ${who}${tm}`;
   return `${t} ${e.type}`;

@@ -75,6 +75,8 @@ Nelle partite `seed` il campo `ft` è già compilato se la partita si è chiusa 
 
 ### Serie di rigori (`shootout`)
 
+Se i tiratori non sono noti (Coppa Italia 2007/08, Bologna–Triestina 3-4 d.c.r.) manca `shootout` e c'è `"shootout_unknown": true`; `score.pens` resta valido.
+
 ```json
 { "seq": 1, "n": 1, "team": "OPP", "player": null, "player_name": "Tavares N.", "scored": true }
 ```
@@ -106,6 +108,7 @@ Cartellini:
 
 - `card`: `yellow`, `red` (rosso diretto), `second_yellow` (doppia ammonizione).
 - `reason`: il motivo scritto da diretta.it, se presente.
+- `min` e `extra` possono essere `null` **solo per i gialli** (stagione 2007/08: la fonte, Transfermarkt, per la maggior parte delle ammonizioni non indica il minuto); in cronologia compare «min. n.d.». Gol, rossi e doppi gialli hanno sempre il minuto. Gli eventi con minuto ignoto stanno in fondo alla lista `events`.
 
 ## Minuti (convenzione diretta.it)
 
