@@ -1336,6 +1336,8 @@ function viewData(v){
 <p>La competizione (Serie A, Coppa Italia, …) e il turno (giornata, ottavi, quarti, andata/ritorno…) sono campi distinti. Nelle schede aggregate, come “Minuti per partita”, contano solo la competizione (stesso colore per ogni turno); il turno resta nei dati della singola partita.</p>
 <h3>Cartellini e gol</h3>
 <p>Una doppia ammonizione conta come rosso, non come due gialli. Un autogol non è un gol del giocatore. Gli assist sono quelli indicati da diretta.it.</p>
+<h3>Assist: stagioni senza dati certi</h3>
+<p>Per diretta.it gli assist non sono disponibili in Serie B; dove possibile sono stati integrati da Transfermarkt (2008/09 e 2014/15, esclusi rigori e autogol, per cui la fonte indica chi ha subito il fallo). Per le stagioni <b>2006/07 e 2007/08</b> Transfermarkt ne riporta solo 2 a stagione, quindi gli assist di queste due stagioni sono sostanzialmente <b>non rilevati</b> e le classifiche assist che le includono sono incomplete (per confronto, FBref ne attribuisce al Bologna 33 nel 2006/07 e 34 nel 2007/08, ma solo come totali per giocatore, non per partita). Anche nelle altre stagioni di Serie B le fonti possono essere incomplete.</p>
 <h3>Aggiornare i dati</h3>
 <p>Modifica i file in <code>data/</code>, poi esegui <code>python3 tools/check_data.py</code> (controlli) e <code>python3 tools/build_data.py</code> (rigenera <code>data/bfc-data.js</code>). Dettagli in <code>README.md</code> e <code>SCHEMA.md</code>.</p>`}));
 }
