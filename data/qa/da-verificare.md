@@ -45,3 +45,11 @@ Da segnalare:
 - Assist: solo 2 su TM (Mingazzini→Bellucci vs Lecce 31'; Costa→Marazzina vs Sampdoria 28').
 - Allenatori: Ulivieri fino a Genoa–Bologna (13/04/2007), poi Cecconi da Bologna–Pescara (17/04/2007).
 - Della Rocca: in 2006/07 è Luigi (1984); la presenza in Coppa 2007/08 contro la Triestina resta attribuita a Francesco, da verificare.
+
+## 2005/06 (Serie B + Coppa Italia, 44 partite) — fonte Transfermarkt
+- Fonte unica Transfermarkt (nessun dato su diretta → `diretta` nullo). Numerazione 3205–3248 e città dal sito bolognafc.it; città errate sul sito corrette per Verona (recupero 3ª giornata, 04/10/2005) e Arezzo (25/03/2006): il sito scriveva «Bologna». Crotone (11/02/2006) città non leggibile sul sito, assunta Crotone.
+- Coppa Italia: solo 2 turni (Ravenna–Bologna 0-1 il 07/08/2005; Cesena–Bologna 1-0 il 13/08/2005), come sul sito del Bologna. Turni etichettati come nel 2006/07 (64esimi, 32esimi).
+- Bologna–AlbinoLeffe 4-0: il sito del Bologna indica il 30/04/2006, Transfermarkt il 29/04/2006 (sabato): vale Transfermarkt.
+- Formazioni: i report Transfermarkt riportano i 7 in panchina solo in alcune gare; altrove la panchina contiene solo i subentrati.
+- Quasi tutti i gialli senza minuto (min. n.d.). Assist: nessuno su Transfermarkt per la stagione.
+- Allenatori: Ulivieri fino alla 14ª giornata, Mandorlini dalla 15ª (14/11/2005) alla 31ª, poi di nuovo Ulivieri dalla 32ª (11/03/2006).

@@ -1,13 +1,57 @@
 # Report controlli
 
-- partite: 863 (arricchite: 863, solo seed: 0)
+- partite: 907 (arricchite: 907, solo seed: 0)
 - errori: 0
-- avvisi: 45
+- avvisi: 89
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 2005-08-07-ravenna-coppa-italia: id diretta mancante
+- 2005-08-13-cesena-coppa-italia: id diretta mancante
+- 2005-08-29-triestina-serie-b: id diretta mancante
+- 2005-09-05-pescara-serie-b: id diretta mancante
+- 2005-09-10-modena-serie-b: id diretta mancante
+- 2005-09-17-brescia-serie-b: id diretta mancante
+- 2005-09-20-piacenza-serie-b: id diretta mancante
+- 2005-09-26-bari-serie-b: id diretta mancante
+- 2005-10-01-crotone-serie-b: id diretta mancante
+- 2005-10-04-verona-serie-b: id diretta mancante
+- 2005-10-09-torino-serie-b: id diretta mancante
+- 2005-10-15-vicenza-serie-b: id diretta mancante
+- 2005-10-21-catania-serie-b: id diretta mancante
+- 2005-10-25-atalanta-serie-b: id diretta mancante
+- 2005-10-29-arezzo-serie-b: id diretta mancante
+- 2005-11-05-cesena-serie-b: id diretta mancante
+- 2005-11-14-mantova-serie-b: id diretta mancante
+- 2005-11-19-ternana-serie-b: id diretta mancante
+- 2005-11-26-albinoleffe-serie-b: id diretta mancante
+- 2005-12-03-cremonese-serie-b: id diretta mancante
+- 2005-12-10-avellino-serie-b: id diretta mancante
+- 2005-12-17-rimini-serie-b: id diretta mancante
+- 2005-12-20-catanzaro-serie-b: id diretta mancante
+- 2006-01-06-triestina-serie-b: id diretta mancante
+- 2006-01-14-pescara-serie-b: id diretta mancante
+- 2006-01-17-verona-serie-b: id diretta mancante
+- 2006-01-21-modena-serie-b: id diretta mancante
+- 2006-01-28-brescia-serie-b: id diretta mancante
+- 2006-02-04-piacenza-serie-b: id diretta mancante
+- 2006-02-07-bari-serie-b: id diretta mancante
+- 2006-02-11-crotone-serie-b: id diretta mancante
+- 2006-02-24-torino-serie-b: id diretta mancante
+- 2006-03-04-vicenza-serie-b: id diretta mancante
+- 2006-03-11-catania-serie-b: id diretta mancante
+- 2006-03-20-atalanta-serie-b: id diretta mancante
+- 2006-03-25-arezzo-serie-b: id diretta mancante
+- 2006-04-01-cesena-serie-b: id diretta mancante
+- 2006-04-10-mantova-serie-b: id diretta mancante
+- 2006-04-23-ternana-serie-b: id diretta mancante
+- 2006-04-29-albinoleffe-serie-b: id diretta mancante
+- 2006-05-06-cremonese-serie-b: id diretta mancante
+- 2006-05-13-avellino-serie-b: id diretta mancante
+- 2006-05-21-rimini-serie-b: id diretta mancante
+- 2006-05-28-catanzaro-serie-b: id diretta mancante
 - 2006-08-19-cittadella-coppa-italia: id diretta mancante
 - 2006-08-23-cavese-coppa-italia: id diretta mancante
 - 2006-08-27-sampdoria-coppa-italia: id diretta mancante

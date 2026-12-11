@@ -97,7 +97,7 @@ Gol:
 - `team`: `BOL` o `OPP` = squadra **del giocatore che compie l'evento**. Per un autogol `team` è la squadra dell'autore e `kind` è `own_goal`: il gol conta per l'altra squadra.
 - `kind`: `open` (azione/gioco), `penalty`, `own_goal`. (Punizioni dirette ecc. restano `open` finché non serve distinguerle.)
 - `player`: id per i giocatori del Bologna; `null` per gli avversari, di cui si salva solo `player_name` come scritto su diretta.it.
-- `assist`: id del giocatore del Bologna che ha fatto l'assist, altrimenti null. Per gol avversari null. Stagioni 2006/07 e 2007/08: assist praticamente non rilevati (solo 2 a stagione, da Transfermarkt); non sono dati certi.
+- `assist`: id del giocatore del Bologna che ha fatto l'assist, altrimenti null. Per gol avversari null. Stagioni 2005/06, 2006/07 e 2007/08: assist praticamente non rilevati (nessuno nel 2005/06, solo 2 a stagione nelle altre due, da Transfermarkt); non sono dati certi.
 - `min` e `extra`: `90+3′` → `min: 90, extra: 3`. Nei supplementari `min` va da 91 a 120 (`105+1′` → `min: 105, extra: 1`). Gol con `min > 90` e senza recupero del 90′ sono dei supplementari.
 
 Cartellini:
