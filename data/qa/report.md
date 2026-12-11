@@ -1,13 +1,49 @@
 # Report controlli
 
-- partite: 1069 (arricchite: 1069, solo seed: 0)
+- partite: 1105 (arricchite: 1105, solo seed: 0)
 - errori: 0
-- avvisi: 251
+- avvisi: 287
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 2000-08-26-venezia-coppa-italia: id diretta mancante
+- 2000-09-06-venezia-coppa-italia: id diretta mancante
+- 2000-10-01-roma-serie-a: id diretta mancante
+- 2000-10-15-milan-serie-a: id diretta mancante
+- 2000-10-22-napoli-serie-a: id diretta mancante
+- 2000-11-01-reggina-serie-a: id diretta mancante
+- 2000-11-04-lazio-serie-a: id diretta mancante
+- 2000-11-12-fiorentina-serie-a: id diretta mancante
+- 2000-11-19-parma-serie-a: id diretta mancante
+- 2000-11-26-perugia-serie-a: id diretta mancante
+- 2000-12-03-vicenza-serie-a: id diretta mancante
+- 2000-12-10-bari-serie-a: id diretta mancante
+- 2000-12-17-atalanta-serie-a: id diretta mancante
+- 2000-12-23-udinese-serie-a: id diretta mancante
+- 2001-01-07-brescia-serie-a: id diretta mancante
+- 2001-01-14-juventus-serie-a: id diretta mancante
+- 2001-01-20-verona-serie-a: id diretta mancante
+- 2001-01-27-lecce-serie-a: id diretta mancante
+- 2001-02-04-inter-serie-a: id diretta mancante
+- 2001-02-11-roma-serie-a: id diretta mancante
+- 2001-02-17-milan-serie-a: id diretta mancante
+- 2001-02-25-napoli-serie-a: id diretta mancante
+- 2001-03-03-reggina-serie-a: id diretta mancante
+- 2001-03-11-lazio-serie-a: id diretta mancante
+- 2001-03-18-fiorentina-serie-a: id diretta mancante
+- 2001-04-01-parma-serie-a: id diretta mancante
+- 2001-04-08-perugia-serie-a: id diretta mancante
+- 2001-04-14-vicenza-serie-a: id diretta mancante
+- 2001-04-22-bari-serie-a: id diretta mancante
+- 2001-04-29-atalanta-serie-a: id diretta mancante
+- 2001-05-05-udinese-serie-a: id diretta mancante
+- 2001-05-12-brescia-serie-a: id diretta mancante
+- 2001-05-20-juventus-serie-a: id diretta mancante
+- 2001-05-27-verona-serie-a: id diretta mancante
+- 2001-06-10-lecce-serie-a: id diretta mancante
+- 2001-06-17-inter-serie-a: id diretta mancante
 - 2001-08-25-atalanta-serie-a: id diretta mancante
 - 2001-09-09-chievo-serie-a: id diretta mancante
 - 2001-09-16-parma-serie-a: id diretta mancante

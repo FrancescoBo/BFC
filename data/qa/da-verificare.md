@@ -82,3 +82,10 @@ Da segnalare:
 - Coppa Italia: doppia sfida con l'Empoli (4-1 fuori, 1-3 in casa) e ottavi con l'Atalanta (2-2 in casa, 0-0 a Bergamo): etichettati «Sedicesimi/Ottavi di finale - Andata/Ritorno» (Transfermarkt li chiama «1° turno» e «2° turno»).
 - 176 eventi senza minuto (quasi tutti cartellini); assist presenti su Transfermarkt (27 su 47 gol, esclusi rigori e autogol). Autogol: Tarantino (Bologna) con la Juventus; Petruzzi (Brescia) a favore del Bologna.
 - Allenatore Guidolin in tutte le partite. Il giocatore «Claiton» ha un solo nome (come Adailton).
+
+## 2000/01 (Serie A + Coppa Italia, 36 partite) — fonte Transfermarkt
+- Fonte unica Transfermarkt (`diretta` nullo). Numerazione 3007–3042 e città dal sito bolognafc.it.
+- Roma-Bologna (1ª giornata): il sito del Bologna indica «Bologna» come città, evidente errore: usato Roma. Inter-Bologna (34ª giornata, 17/06/2001): giocata a Bari su campo neutro, Inter squadra di casa.
+- Coppa Italia: doppia sfida con il Venezia (2-2 a Venezia, 0-1 a Bologna), eliminazione. È il «secondo turno» (8 incontri tra Serie A 9ª-14ª, le prime due di B e le vincitrici dei gironi); etichettato «Sedicesimi di finale - Andata/Ritorno» come turno che precede gli ottavi: nome da verificare.
+- 163 eventi senza minuto (quasi tutti cartellini); assist presenti su Transfermarkt (34 su 52 gol, esclusi rigori e autogol). Autogol: Castellini (Roma) e Falcone (Verona) per gli avversari; Baldini (Napoli) a favore del Bologna.
+- Allenatore Guidolin in tutte le partite. Piacentini (gol vittoria col Milan al 90+4) non aveva scheda: nata da Transfermarkt.
