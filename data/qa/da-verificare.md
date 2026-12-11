@@ -75,3 +75,10 @@ Da segnalare:
 - Coppa Italia: ottavi col Vicenza (1-1 a Vicenza, 0-2 a Bologna).
 - 122 eventi (quasi tutti cartellini) senza minuto (min. n.d.); assist presenti su Transfermarkt (esclusi rigori e autogol).
 - Allenatore Guidolin in tutte le partite. Giocatori nuovi anche Ardito, Cruz (Julio), Gohouri, Womé, Vanoli, Paramatti, Falcone, Salvetti, Goretti, Frara.
+
+## 2001/02 (Serie A + Coppa Italia, 38 partite) — fonte Transfermarkt
+- Fonte unica Transfermarkt (`diretta` nullo). Numerazione 3043–3080 e città dal sito bolognafc.it.
+- Juventus-Bologna (8ª giornata): Transfermarkt 20/10/2001, sito del Bologna 21/10/2001 → usato Transfermarkt. 6ª giornata con l'Udinese recuperata il 19/12/2001.
+- Coppa Italia: doppia sfida con l'Empoli (4-1 fuori, 1-3 in casa) e ottavi con l'Atalanta (2-2 in casa, 0-0 a Bergamo): etichettati «Sedicesimi/Ottavi di finale - Andata/Ritorno» (Transfermarkt li chiama «1° turno» e «2° turno»).
+- 176 eventi senza minuto (quasi tutti cartellini); assist presenti su Transfermarkt (27 su 47 gol, esclusi rigori e autogol). Autogol: Tarantino (Bologna) con la Juventus; Petruzzi (Brescia) a favore del Bologna.
+- Allenatore Guidolin in tutte le partite. Il giocatore «Claiton» ha un solo nome (come Adailton).

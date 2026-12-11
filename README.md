@@ -3,7 +3,7 @@
 Dashboard a schede sui giocatori del Bologna: presenze, minuti, titolare/subentrato, gol, assist e cartellini, per competizione e stagione.
 È una pagina statica (`index.html`) che legge `data/bfc-data.js`: nessun server, si pubblica con GitHub Pages.
 
-**Stato attuale:** stagioni 2002/03 (Serie A, con la Coppa Intertoto), 2003/04 (Serie A), 2004/05 (Serie A, con lo spareggio salvezza), 2005/06 (Serie B), 2006/07 (Serie B), 2007/08 (Serie B), 2008/09, 2009/10, 2010/11, 2011/12, 2012/13, 2013/14, 2014/15 (Serie B), 2015/16, 2016/17, 2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26 e 2026/27 fino alla 14ª giornata (1031 partite, 412 giocatori). I minuti e i risultati arrivano dal file Excel di partenza;
+**Stato attuale:** stagioni 2001/02 (Serie A), 2002/03 (Serie A, con la Coppa Intertoto), 2003/04 (Serie A), 2004/05 (Serie A, con lo spareggio salvezza), 2005/06 (Serie B), 2006/07 (Serie B), 2007/08 (Serie B), 2008/09, 2009/10, 2010/11, 2011/12, 2012/13, 2013/14, 2014/15 (Serie B), 2015/16, 2016/17, 2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26 e 2026/27 fino alla 14ª giornata (1069 partite, 420 giocatori). I minuti e i risultati arrivano dal file Excel di partenza;
 formazioni, cambi, gol e cartellini si raccolgono partita per partita da diretta.it (vedi `prompts/`).
 
 ## Struttura

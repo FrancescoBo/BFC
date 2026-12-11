@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 1031 (arricchite: 1031, solo seed: 0)
+- partite: 1069 (arricchite: 1069, solo seed: 0)
 - errori: 0
-- avvisi: 213
+- avvisi: 251
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 2001-08-25-atalanta-serie-a: id diretta mancante
+- 2001-09-09-chievo-serie-a: id diretta mancante
+- 2001-09-16-parma-serie-a: id diretta mancante
+- 2001-09-19-empoli-coppa-italia: id diretta mancante
+- 2001-09-23-venezia-serie-a: id diretta mancante
+- 2001-09-30-inter-serie-a: id diretta mancante
+- 2001-10-14-verona-serie-a: id diretta mancante
+- 2001-10-20-juventus-serie-a: id diretta mancante
+- 2001-10-24-empoli-coppa-italia: id diretta mancante
+- 2001-10-28-milan-serie-a: id diretta mancante
+- 2001-11-04-fiorentina-serie-a: id diretta mancante
+- 2001-11-10-atalanta-coppa-italia: id diretta mancante
+- 2001-11-18-lecce-serie-a: id diretta mancante
+- 2001-11-25-roma-serie-a: id diretta mancante
+- 2001-11-29-atalanta-coppa-italia: id diretta mancante
+- 2001-12-02-torino-serie-a: id diretta mancante
+- 2001-12-08-piacenza-serie-a: id diretta mancante
+- 2001-12-16-perugia-serie-a: id diretta mancante
+- 2001-12-19-udinese-serie-a: id diretta mancante
+- 2001-12-22-lazio-serie-a: id diretta mancante
+- 2002-01-06-brescia-serie-a: id diretta mancante
+- 2002-01-13-atalanta-serie-a: id diretta mancante
+- 2002-01-20-chievo-serie-a: id diretta mancante
+- 2002-01-26-parma-serie-a: id diretta mancante
+- 2002-02-03-venezia-serie-a: id diretta mancante
+- 2002-02-10-inter-serie-a: id diretta mancante
+- 2002-02-17-udinese-serie-a: id diretta mancante
+- 2002-02-24-verona-serie-a: id diretta mancante
+- 2002-03-03-juventus-serie-a: id diretta mancante
+- 2002-03-10-milan-serie-a: id diretta mancante
+- 2002-03-17-fiorentina-serie-a: id diretta mancante
+- 2002-03-24-lecce-serie-a: id diretta mancante
+- 2002-03-30-roma-serie-a: id diretta mancante
+- 2002-04-06-torino-serie-a: id diretta mancante
+- 2002-04-14-piacenza-serie-a: id diretta mancante
+- 2002-04-21-perugia-serie-a: id diretta mancante
+- 2002-04-28-lazio-serie-a: id diretta mancante
+- 2002-05-05-brescia-serie-a: id diretta mancante
 - 2002-07-20-bate-borisov-coppa-intertoto: id diretta mancante
 - 2002-07-27-bate-borisov-coppa-intertoto: id diretta mancante
 - 2002-07-31-teplice-coppa-intertoto: id diretta mancante
