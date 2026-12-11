@@ -172,11 +172,11 @@ const byId = {};
 (D.coaches||[]).forEach(c=>{ c.s=c.surname; c.n=c.name||''; c.nat=c.nationality||''; c.b=c.birth; });
 D.players.forEach(p => { p.s=p.surname; p.n=p.name||''; p.nat=p.nationality||''; p.b=p.birth; byId[p.id]=p; });
 const bd = {}; D.players.forEach(p => { if(p.b) bd[p.id]=new Date(p.b); });
-const COMP_ORDER = ['Serie A','Serie B','Coppa Italia','Champions League','Europa League','Conference League','Supercoppa italiana']; /* campionato, coppa nazionale, coppe europee, altre */
+const COMP_ORDER = ['Serie A','Serie B','Coppa Italia','Champions League','Europa League','Conference League','Coppa Intertoto','Supercoppa italiana']; /* campionato, coppa nazionale, coppe europee, altre */
 const COMPS = COMP_ORDER.filter(c => D.matches.some(m => m.competition===c)).concat([...new Set(D.matches.map(m=>m.competition))].filter(c=>!COMP_ORDER.includes(c)));
 const SEASONS = D.meta.seasons;
 const COMP_N = {}; COMPS.forEach((c,i)=>COMP_N[c]=({'Serie B':6})[c]||Math.min(i+1-(COMPS.includes('Serie B')&&i>COMPS.indexOf('Serie B')?1:0),5));
-const COMP_SHORT = {'Serie A':'Serie A','Serie B':'Serie B','Champions League':'Champions League','Coppa Italia':'Coppa Italia','Europa League':'Europa League','Supercoppa italiana':'Supercoppa'};
+const COMP_SHORT = {'Serie A':'Serie A','Serie B':'Serie B','Champions League':'Champions League','Coppa Italia':'Coppa Italia','Europa League':'Europa League','Coppa Intertoto':'Intertoto','Supercoppa italiana':'Supercoppa'};
 const cc = c => `var(--s${COMP_N[c]||5})`;
 const cs = c => COMP_SHORT[c]||c;
 
@@ -525,7 +525,7 @@ const ballSvg=(x,y,sz)=>`<svg x="${x}" y="${y}" width="${sz}" height="${sz}" vie
 const ballI='<svg class="ico" viewBox="0 0 16 16" width="14" height="14">'+BALL_INNER+'</svg>';
 const astI='<i class="ico-a">A</i>';
 const ICO={G:ballI,A:astI};
-const COMP_AB={'Serie A':'A','Serie B':'B','Coppa Italia':'CI','Champions League':'UCL','Europa League':'UEL','Conference League':'UECL','Supercoppa italiana':'SC'};
+const COMP_AB={'Serie A':'A','Serie B':'B','Coppa Italia':'CI','Champions League':'UCL','Europa League':'UEL','Conference League':'UECL','Coppa Intertoto':'INT','Supercoppa italiana':'SC'};
 const compsOfSeason=se=>COMPS.filter(c=>D.matches.some(m=>m.season===se&&m.comp===c));
 const compBadges=se=>compsOfSeason(se).map(c=>`<button type="button" class="cab${S.comps.has(c)?'':' off'}" data-ct="${esc(c)}" aria-pressed="${S.comps.has(c)}" title="${esc(c)}${S.comps.has(c)?' · clic per escluderla':' · esclusa dal filtro, clic per includerla'}"><i class="cd" style="background:${cc(c)};height:10px"></i>${COMP_AB[c]||esc(cs(c))}</button>`).join('');
 function groupRows(rows,mode,keys){
@@ -1337,7 +1337,7 @@ function viewData(v){
 <h3>Cartellini e gol</h3>
 <p>Una doppia ammonizione conta come rosso, non come due gialli. Un autogol non è un gol del giocatore. Gli assist sono quelli indicati da diretta.it.</p>
 <h3>Assist: stagioni senza dati certi</h3>
-<p>Per diretta.it gli assist non sono disponibili in Serie B; dove possibile sono stati integrati da Transfermarkt (2003/04, 2004/05, 2008/09 e 2014/15, esclusi rigori e autogol, per cui la fonte indica chi ha subito il fallo). Per le stagioni <b>2005/06, 2006/07 e 2007/08</b> Transfermarkt non ne riporta nessuno nel 2005/06 e solo 2 a stagione nelle altre due, quindi gli assist di queste tre stagioni sono sostanzialmente <b>non rilevati</b> e le classifiche assist che le includono sono incomplete (per confronto, FBref ne attribuisce al Bologna 33 nel 2006/07 e 34 nel 2007/08, ma solo come totali per giocatore, non per partita). Anche nelle altre stagioni di Serie B le fonti possono essere incomplete.</p>
+<p>Per diretta.it gli assist non sono disponibili in Serie B; dove possibile sono stati integrati da Transfermarkt (2002/03, 2003/04, 2004/05, 2008/09 e 2014/15, esclusi rigori e autogol, per cui la fonte indica chi ha subito il fallo). Per le stagioni <b>2005/06, 2006/07 e 2007/08</b> Transfermarkt non ne riporta nessuno nel 2005/06 e solo 2 a stagione nelle altre due, quindi gli assist di queste tre stagioni sono sostanzialmente <b>non rilevati</b> e le classifiche assist che le includono sono incomplete (per confronto, FBref ne attribuisce al Bologna 33 nel 2006/07 e 34 nel 2007/08, ma solo come totali per giocatore, non per partita). Anche nelle altre stagioni di Serie B le fonti possono essere incomplete.</p>
 <h3>Aggiornare i dati</h3>
 <p>Modifica i file in <code>data/</code>, poi esegui <code>python3 tools/check_data.py</code> (controlli) e <code>python3 tools/build_data.py</code> (rigenera <code>data/bfc-data.js</code>). Dettagli in <code>README.md</code> e <code>SCHEMA.md</code>.</p>`}));
 }

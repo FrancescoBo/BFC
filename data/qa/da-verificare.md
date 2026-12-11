@@ -67,3 +67,11 @@ Da segnalare:
 - 24ª giornata Bologna-Lazio recuperata il 25/03/2004 (numero 3152 sul sito, tra la 26ª e la 27ª).
 - Autogol: Rossini (Bologna, a Perugia 19/10), Dabo (Lazio) e Bilica (Ancona) a favore del Bologna. 17 eventi senza minuto (soprattutto gialli).
 - Assist presenti su Transfermarkt (32 su 48 gol, esclusi rigori e autogol). Allenatore: Mazzone.
+
+## 2002/03 (Serie A + Coppa Italia + Coppa Intertoto, 42 partite) — fonte Transfermarkt
+- Fonte unica Transfermarkt (`diretta` nullo). Numerazione 3081–3122 e città dal sito bolognafc.it; i numeri 3117 e 3118 (Modena, Chievo) compaiono nella pagina 2003/04 del sito.
+- Coppa Intertoto 2002 (nuova competizione nei dati, sigla INT): terzo turno con il BATE Borisov, semifinale con il Teplice, finale persa col Fulham (andata 2-2, ritorno 1-3 a Londra); turni a doppia gara.
+- 1ª giornata col Torino recuperata il 06/11/2002 (la squadra era impegnata in Intertoto). Udinese 8ª giornata: Transfermarkt 02/11/2002, sito del Bologna 03/11/2002 → usato Transfermarkt.
+- Coppa Italia: ottavi col Vicenza (1-1 a Vicenza, 0-2 a Bologna).
+- 122 eventi (quasi tutti cartellini) senza minuto (min. n.d.); assist presenti su Transfermarkt (esclusi rigori e autogol).
+- Allenatore Guidolin in tutte le partite. Giocatori nuovi anche Ardito, Cruz (Julio), Gohouri, Womé, Vanoli, Paramatti, Falcone, Salvetti, Goretti, Frara.
