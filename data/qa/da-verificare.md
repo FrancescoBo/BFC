@@ -35,3 +35,13 @@ Da segnalare:
 - 2007/08: giornata 15 (Bologna–Bari) recuperata il 01/12/2007; la 12ª (Ascoli, 04/12) e la 13ª (Modena, 03/11) sono fuori ordine cronologico nel calendario. Allenatore Arrigoni D. in tutte le partite.
 - 2007/08: nuovi giocatori senza pagina diretta.it (`diretta` nullo): anagrafica (nascita, nazionalità) da Wikidata, ruolo stimato; per Ferrari L. (Reggio Emilia, centrocampista, 1 ingresso all'89' contro la Triestina) nascita 30/05/1986 da calciozz, playmakerstats e carrierecalciatori; il sito del Bologna riporta invece il 30/05/1985 (da verificare). Colomba D. (Bologna–Mantova, 12/01/2008) confermato da statscrew.
 - 2007/08: Francesco Valiani compare tra gli avversari (gol per il Rimini il 26/01/2008) e poi nel Bologna da febbraio; Danilevičius T. tra gli avversari (Grosseto, 10/05/2008: prestito).
+
+## 2006/07 (Serie B + Coppa Italia, 45 partite) — fonte Transfermarkt
+- Fonte unica: Transfermarkt (la diretta non ha la stagione → `diretta` nullo, 45 avvisi in check_data). Numerazione 3249–3293 e città dal sito bolognafc.it; città errate sul sito corrette: Pescara, Frosinone, Arezzo (il sito scriveva «Bologna»).
+- Coppa Italia 1° turno Bologna–Cittadella 19/08/2006 (2-1 dts): Costa ha ammonizione e doppia ammonizione senza minuto (TM, Wikinews, RSSSF non lo riportano). Doppio giallo salvato con minuto n.d.; i suoi minuti restano fino a fine gara (120') — stima.
+- Molti gialli senza minuto (come 2007/08), mostrati «min. n.d.».
+- Panchina: nelle partite con report «solo titolari» la panchina contiene solo i subentrati; per le altre i 7 convocati da TM.
+- Rigori sbagliati/parati (compaiono su TM come finti cambi, ignorati): Bellucci a Triestina 16/12/2006 (71', Rossi G.), a Rimini 24/02/2007 (71', Handanovič), a Cesena 03/03/2007 (60', Sarti).
+- Assist: solo 2 su TM (Mingazzini→Bellucci vs Lecce 31'; Costa→Marazzina vs Sampdoria 28').
+- Allenatori: Ulivieri fino a Genoa–Bologna (13/04/2007), poi Cecconi da Bologna–Pescara (17/04/2007).
+- Della Rocca: in 2006/07 è Luigi (1984); la presenza in Coppa 2007/08 contro la Triestina resta attribuita a Francesco, da verificare.

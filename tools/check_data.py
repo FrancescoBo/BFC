@@ -35,7 +35,7 @@ def rebuild_minutes(m):
         out[s['out']] = s['min']
         inn[s['in']] = s['min']
     for e in m.get('events', []):
-        if e['type'] == 'card' and e['card'] in ('red', 'second_yellow') and e['team'] == 'BOL' and e.get('player'):
+        if e['type'] == 'card' and e['card'] in ('red', 'second_yellow') and e['team'] == 'BOL' and e.get('player') and e['min'] is not None:
             out.setdefault(e['player'], e['min'])
     res = {}
     for p, i in inn.items():
@@ -78,7 +78,7 @@ for m in matches:
     # gol vs punteggio
     ev = m.get('events')
     for e in (ev or []):
-        if e.get('min') is None and not (e['type'] == 'card' and e['card'] == 'yellow'): errors.append(f'{mid}: minuto mancante in evento {e["type"]} (ammesso solo per i gialli)')
+        if e.get('min') is None and not (e['type'] == 'card' and e['card'] in ('yellow', 'second_yellow')): errors.append(f'{mid}: minuto mancante in evento {e["type"]} (ammesso solo per i cartellini)')
     if ev is None:
         errors.append(f'{mid}: events mancante')
     else:
