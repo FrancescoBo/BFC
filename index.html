@@ -1293,7 +1293,7 @@ function viewCup(v,SUP){
   const key=((SUP?S.sup:S.cup)||'').replace('-','/'), cd=(SUP?SUPC:CUP)[key], CN=SUP?'Supercoppa Italiana':'Coppa Italia', CD=SUP?'Supercoppa italiana':'Coppa Italia';
   const back=seasonNav(key,CN);
   if(!cd){ v.append(back,h('div',{class:'card'},'Tabellone non disponibile.')); return; }
-  v.append(back); drawBracket(v,cd,SUP?{RO:['SF','F'],W7:1254,eu:true,flags:true,BW:172,note:'Da sinistra a destra, dalle semifinali alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori. Fonte: diretta.it'}:{RO:['64','32','16','8','QF','SF','F'],W7:1254});
+  v.append(back); drawBracket(v,cd,SUP?{RO:['SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:'https://upload.wikimedia.org/wikipedia/commons/b/b2/Supercoppaitaliana.png',iconSize:24,note:'Da sinistra a destra, dalle semifinali alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori. Fonte: diretta.it · Icona del vincitore: Napoletano, CC BY-SA 2.5, via Wikimedia Commons'}:{RO:['64','32','16','8','QF','SF','F'],W7:1254});
   const cm=D.matches.filter(m=>m.season===key&&m.comp===CD).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
   const mb=h('div',{class:'card',id:'smatches',style:'margin-top:16px'},h('h2',{},'Partite'),h('p',{class:'note'},CN+' '+key+'. Clic su una riga per il dettaglio; clic su una sfida del Bologna nel tabellone per aprirla qui.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(cm)))));
