@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 951 (arricchite: 951, solo seed: 0)
+- partite: 989 (arricchite: 989, solo seed: 0)
 - errori: 0
-- avvisi: 133
+- avvisi: 171
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 2003-08-31-parma-serie-a: id diretta mancante
+- 2003-09-13-milan-serie-a: id diretta mancante
+- 2003-09-21-udinese-serie-a: id diretta mancante
+- 2003-09-28-modena-serie-a: id diretta mancante
+- 2003-10-02-brindisi-coppa-italia: id diretta mancante
+- 2003-10-05-juventus-serie-a: id diretta mancante
+- 2003-10-19-perugia-serie-a: id diretta mancante
+- 2003-10-26-lazio-serie-a: id diretta mancante
+- 2003-10-29-brindisi-coppa-italia: id diretta mancante
+- 2003-11-02-sampdoria-serie-a: id diretta mancante
+- 2003-11-09-brescia-serie-a: id diretta mancante
+- 2003-11-23-roma-serie-a: id diretta mancante
+- 2003-11-30-reggina-serie-a: id diretta mancante
+- 2003-12-03-udinese-coppa-italia: id diretta mancante
+- 2003-12-07-ancona-serie-a: id diretta mancante
+- 2003-12-14-inter-serie-a: id diretta mancante
+- 2003-12-18-udinese-coppa-italia: id diretta mancante
+- 2003-12-21-siena-serie-a: id diretta mancante
+- 2004-01-06-empoli-serie-a: id diretta mancante
+- 2004-01-11-lecce-serie-a: id diretta mancante
+- 2004-01-18-chievo-serie-a: id diretta mancante
+- 2004-01-25-parma-serie-a: id diretta mancante
+- 2004-02-01-milan-serie-a: id diretta mancante
+- 2004-02-07-udinese-serie-a: id diretta mancante
+- 2004-02-15-modena-serie-a: id diretta mancante
+- 2004-02-22-juventus-serie-a: id diretta mancante
+- 2004-02-29-perugia-serie-a: id diretta mancante
+- 2004-03-13-sampdoria-serie-a: id diretta mancante
+- 2004-03-21-brescia-serie-a: id diretta mancante
+- 2004-03-25-lazio-serie-a: id diretta mancante
+- 2004-03-28-roma-serie-a: id diretta mancante
+- 2004-04-04-reggina-serie-a: id diretta mancante
+- 2004-04-10-ancona-serie-a: id diretta mancante
+- 2004-04-18-inter-serie-a: id diretta mancante
+- 2004-04-25-siena-serie-a: id diretta mancante
+- 2004-05-02-empoli-serie-a: id diretta mancante
+- 2004-05-09-lecce-serie-a: id diretta mancante
+- 2004-05-16-chievo-serie-a: id diretta mancante
 - 2004-09-12-cagliari-serie-a: id diretta mancante
 - 2004-09-15-ternana-coppa-italia: id diretta mancante
 - 2004-09-19-milan-serie-a: id diretta mancante

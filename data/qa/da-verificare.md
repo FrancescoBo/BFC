@@ -56,7 +56,14 @@ Da segnalare:
 
 ## 2004/05 (Serie A + Coppa Italia + spareggio salvezza, 44 partite) — fonte Transfermarkt
 - Fonte unica Transfermarkt (nessun dato su diretta → `diretta` nullo). Numerazione 3161–3204 e città dal sito bolognafc.it.
-- Coppa Italia: due turni a doppia gara (Ternana, poi ottavi con l'Inter), etichettati «Trentaduesimi/Ottavi di finale - Andata/Ritorno». Andata con la Ternana: Transfermarkt 15/09/2004 (mercoledì), sito del Bologna 14/09/2004: vale Transfermarkt.
+- Coppa Italia: due turni a doppia gara (Ternana, poi ottavi con l'Inter), etichettati «Sedicesimi/Ottavi di finale - Andata/Ritorno» (il turno con la Ternana precede direttamente gli ottavi; Transfermarkt lo chiama «2° turno», dal sito del Bologna «primo turno»: nome da verificare). Andata con la Ternana: Transfermarkt 15/09/2004 (mercoledì), sito del Bologna 14/09/2004: vale Transfermarkt.
 - Spareggio salvezza con il Parma (14/06 e 18/06/2005): competizione «Serie A», turno `po_rel` (andata/ritorno). Nelle schede aggregate Serie A queste due gare sono contate con le altre di Serie A (come i play-off di Serie B).
 - Assist: presenti su Transfermarkt per questa stagione (29 su 42 gol); esclusi quelli sui rigori (Transfermarkt vi indica chi ha subito il fallo). Molti gialli senza minuto (min. n.d.).
 - Allenatore: Mazzone in tutte le partite. Giocatori «Juarez» senza nome proprio (come Adaílton).
+
+## 2003/04 (Serie A a 34 giornate + Coppa Italia, 38 partite) — fonte Transfermarkt
+- Fonte unica Transfermarkt per formazioni, gol, cambi e cartellini (`diretta` nullo → 38 avvisi). Numerazione 3123–3160 e città dal sito bolognafc.it (che elenca la 16ª giornata prima della 15ª, ma la numerazione è cronologica).
+- Coppa Italia: Brindisi (andata 02/10 fuori, ritorno 29/10) e ottavi con l'Udinese (03/12 in casa, 18/12 a Udine), etichettati «Sedicesimi/Ottavi di finale - Andata/Ritorno» (il primo turno è chiamato «1° turno» dalle fonti: nome da verificare).
+- 24ª giornata Bologna-Lazio recuperata il 25/03/2004 (numero 3152 sul sito, tra la 26ª e la 27ª).
+- Autogol: Rossini (Bologna, a Perugia 19/10), Dabo (Lazio) e Bilica (Ancona) a favore del Bologna. 17 eventi senza minuto (soprattutto gialli).
+- Assist presenti su Transfermarkt (32 su 48 gol, esclusi rigori e autogol). Allenatore: Mazzone.
