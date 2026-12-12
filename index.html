@@ -196,6 +196,7 @@ for(const m of D.matches){
   else if(sc.aet && sc.ft && sc.ft[0]===sc.ft[1] && m.res!=='N'){ m.so=m.res; m.res='N'; } /* deciso ai supplementari: nelle statistiche è un pareggio */
   m.dec = !!(m.pens||m.so); /* deciso oltre i 90' */
   m.hasEv = Array.isArray(m.events);
+  m.awarded = m.id==='1999-10-13-sampdoria-coppa-italia'; /* 0-2 a tavolino */
   const ids=Object.keys(m.mins||{}).filter(k=>m.mins[k]>0);
   const d=new Date(m.date); let sw=0,sm=0;
   ids.forEach(k=>{ if(bd[k]){ sw+=(d-bd[k])/31557600000*m.mins[k]; sm+=m.mins[k]; } });
@@ -286,6 +287,7 @@ function bind(root,get){
 
 /* ---------- filtri e cornice ---------- */
 function bannerText(list){
+  list=list.filter(m=>!m.awarded); /* partite assegnate a tavolino: nessun dettaglio da raccogliere */
   const n=list.length, c=list.filter(m=>m.hasEv).length;
   if(!n) return '';
   if(c===0) return 'Per queste partite ci sono solo minuti e risultati (dal file Excel): gol, assist, cartellini e cambi non sono ancora stati raccolti.';
