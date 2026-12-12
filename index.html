@@ -40,6 +40,7 @@ h1{margin:0;font-family:'Roboto Condensed','Arial Narrow',sans-serif;font-weight
 .fgroup{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 #f-season{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;padding-bottom:5px;scrollbar-width:thin}
 #f-season .chip{flex:0 0 auto;white-space:nowrap}
+#f-season .chip.all{position:sticky;left:var(--lw,70px);z-index:1}
 #f-season .flabel{position:sticky;left:0;background:var(--surface);z-index:1;padding-right:4px;flex:0 0 auto}
 .flabel{font-size:12.3px;text-transform:uppercase;letter-spacing:.06em;color:var(--text2);margin-right:2px}
 .chip{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:4px 11px;cursor:pointer;font:inherit;font-size:14.3px;display:inline-flex;align-items:center;gap:6px}
@@ -298,12 +299,12 @@ function bannerText(list){
   return '';
 }
 function keepSeasonVisible(){ const fs=$('#f-season'); const a=fs&&fs.querySelector('.chip[aria-pressed="true"]:not(:first-of-type)'); if(a&&fs.scrollWidth>fs.clientWidth){ const keep=fs.dataset.sl; if(keep!==undefined&&!fs.dataset.init){ fs.scrollLeft=+keep; } else { fs.scrollLeft=Math.max(0,a.offsetLeft-fs.clientWidth/2+a.offsetWidth/2); } fs.dataset.init='1'; } }
-function buildFilters(){ const _f=$('#f-season'); if(_f) _f.dataset.sl=_f.scrollLeft; buildFilters0(); const f2=$('#f-season'); if(f2){ f2.scrollLeft=+(f2.dataset.sl||0); if(!f2.dataset.init){ f2.dataset.init='1'; keepSeasonVisible(); } } }
+function buildFilters(){ const _f=$('#f-season'); if(_f) _f.dataset.sl=_f.scrollLeft; buildFilters0(); const f2=$('#f-season'); if(f2){ { const lb=f2.querySelector('.flabel'); if(lb) f2.style.setProperty('--lw',(lb.offsetWidth+10)+'px'); } f2.scrollLeft=+(f2.dataset.sl||0); if(!f2.dataset.init){ f2.dataset.init='1'; keepSeasonVisible(); } } }
 function buildFilters0(){
   if(S.tab==='season'||S.tab==='cup'||S.tab==='eur'||S.tab==='ucl'||S.tab==='sup'){
     const pk=((S.tab==='season'?S.stag:S.tab==='eur'?S.eur:S.tab==='ucl'?S.ucl:S.tab==='sup'?S.sup:S.cup)||'').replace('-','/'), pc=S.tab==='season'?'Serie A':S.tab==='eur'?'Europa League':S.tab==='ucl'?'Champions League':S.tab==='sup'?'Supercoppa italiana':'Coppa Italia';
     const fs=$('#f-season'); fs.replaceChildren(h('span',{class:'flabel'},'Stagione'));
-    for(const s of ['all',...SEASONS]){ const ok=s!=='all'&&pageAvail(pc,s); fs.append(h('button',{class:'chip'+(ok||s===pk||s==='all'?'':' dis'),type:'button','aria-pressed':s===pk,onclick:s==='all'?()=>{S.tab='results';location.hash='results';render();scrollTo(0,0);}:ok&&s!==pk?()=>goComp(pc,s):null},s==='all'?'Tutte':s)); }
+    for(const s of ['all',...SEASONS]){ const ok=s!=='all'&&pageAvail(pc,s); fs.append(h('button',{class:(s==='all'?'all ':'')+'chip'+(ok||s===pk||s==='all'?'':' dis'),type:'button','aria-pressed':s===pk,onclick:s==='all'?()=>{S.tab='results';location.hash='results';render();scrollTo(0,0);}:ok&&s!==pk?()=>goComp(pc,s):null},s==='all'?'Tutte':s)); }
     const fc=$('#f-comp'); fc.replaceChildren(h('span',{class:'flabel'},'Competizione'));
     fc.append(h('button',{class:'chip dis',type:'button','aria-pressed':false},'Tutte'));
     for(const c of [...new Set(COMPS.map(gk))]){ const ok=pageAvail(c,pk); fc.append(h('button',{class:'chip comp'+(ok||c===pc?'':' dis'),type:'button','aria-pressed':c===pc,onclick:ok&&c!==pc?()=>goComp(c,pk):null},h('span',{class:'dot',style:`background:${cc(c)}`}),glab(c))); }
@@ -311,7 +312,7 @@ function buildFilters0(){
   }
   const fs=$('#f-season'); fs.replaceChildren(h('span',{class:'flabel'},'Stagione'));
   if(S.range&&S.season==='all') fs.append(h('button',{class:'chip',type:'button','aria-pressed':true,title:'Clic per tornare a tutte le stagioni',onclick:()=>{S.range=null;render();}},blockLabel([S.range[1],S.range[0]])+' ×'));
-  for(const s of ['all',...SEASONS]) fs.append(h('button',{class:'chip',type:'button','aria-pressed':S.season===s&&!S.range,onclick:()=>{S.season=s;S.range=null;render();}},s==='all'?'Tutte':s));
+  for(const s of ['all',...SEASONS]) fs.append(h('button',{class:s==='all'?'chip all':'chip',type:'button','aria-pressed':S.season===s&&!S.range,onclick:()=>{S.season=s;S.range=null;render();}},s==='all'?'Tutte':s));
   const fc=$('#f-comp'); fc.replaceChildren(h('span',{class:'flabel'},'Competizione'));
   fc.append(h('button',{class:'chip',type:'button','aria-pressed':S.comps.size===COMPS.length,onclick:()=>{S.comps=new Set(COMPS);render();}},'Tutte'));
   for(const g of [...new Set(COMPS.map(gk))]){ const ms=gmembers(g); const on=ms.every(c=>S.comps.has(c)); fc.append(h('button',{class:'chip comp',type:'button','aria-pressed':on,onclick:()=>{ if(on){ if([...S.comps].some(c=>!ms.includes(c))) ms.forEach(c=>S.comps.delete(c)); } else ms.forEach(c=>S.comps.add(c)); render();}},h('span',{class:'dot',style:`background:${cc(g)}`}),glab(g))); }
