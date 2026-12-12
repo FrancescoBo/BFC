@@ -1,13 +1,58 @@
 # Report controlli
 
-- partite: 1287 (arricchite: 1286, solo seed: 1)
+- partite: 1332 (arricchite: 1331, solo seed: 1)
 - errori: 0
-- avvisi: 468
+- avvisi: 513
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1995-08-20-verona-coppa-italia: id diretta mancante
+- 1995-08-27-fidelis-andria-serie-b: id diretta mancante
+- 1995-08-30-roma-coppa-italia: id diretta mancante
+- 1995-09-03-perugia-serie-b: id diretta mancante
+- 1995-09-10-salernitana-serie-b: id diretta mancante
+- 1995-09-17-reggina-serie-b: id diretta mancante
+- 1995-09-24-verona-serie-b: id diretta mancante
+- 1995-10-01-pescara-serie-b: id diretta mancante
+- 1995-10-08-pistoiese-serie-b: id diretta mancante
+- 1995-10-15-brescia-serie-b: id diretta mancante
+- 1995-10-22-avellino-serie-b: id diretta mancante
+- 1995-10-25-reggiana-coppa-italia: id diretta mancante
+- 1995-10-29-venezia-serie-b: id diretta mancante
+- 1995-11-05-foggia-serie-b: id diretta mancante
+- 1995-11-12-reggiana-serie-b: id diretta mancante
+- 1995-11-26-ancona-serie-b: id diretta mancante
+- 1995-11-28-milan-coppa-italia: id diretta mancante
+- 1995-12-03-genoa-serie-b: id diretta mancante
+- 1995-12-09-cesena-serie-b: id diretta mancante
+- 1995-12-13-milan-coppa-italia: id diretta mancante
+- 1995-12-17-lucchese-serie-b: id diretta mancante
+- 1995-12-23-palermo-serie-b: id diretta mancante
+- 1996-01-07-chievo-serie-b: id diretta mancante
+- 1996-01-14-cosenza-serie-b: id diretta mancante
+- 1996-01-21-fidelis-andria-serie-b: id diretta mancante
+- 1996-01-28-perugia-serie-b: id diretta mancante
+- 1996-02-04-salernitana-serie-b: id diretta mancante
+- 1996-02-14-atalanta-coppa-italia: id diretta mancante
+- 1996-02-18-reggina-serie-b: id diretta mancante
+- 1996-02-25-verona-serie-b: id diretta mancante
+- 1996-02-27-atalanta-coppa-italia: id diretta mancante
+- 1996-03-03-pescara-serie-b: id diretta mancante
+- 1996-03-10-pistoiese-serie-b: id diretta mancante
+- 1996-03-24-brescia-serie-b: id diretta mancante
+- 1996-03-31-avellino-serie-b: id diretta mancante
+- 1996-04-06-venezia-serie-b: id diretta mancante
+- 1996-04-14-foggia-serie-b: id diretta mancante
+- 1996-04-20-reggiana-serie-b: id diretta mancante
+- 1996-04-28-ancona-serie-b: id diretta mancante
+- 1996-05-05-genoa-serie-b: id diretta mancante
+- 1996-05-12-cesena-serie-b: id diretta mancante
+- 1996-05-19-lucchese-serie-b: id diretta mancante
+- 1996-05-26-palermo-serie-b: id diretta mancante
+- 1996-06-02-chievo-serie-b: id diretta mancante
+- 1996-06-09-cosenza-serie-b: id diretta mancante
 - 1996-08-28-torino-coppa-italia: id diretta mancante
 - 1996-09-07-lazio-serie-a: id diretta mancante
 - 1996-09-15-verona-serie-a: id diretta mancante

@@ -130,3 +130,13 @@ Da segnalare:
 - Autogol: Casazza (Torino), Fortunato (Atalanta), Pascolo (Cagliari) e Firicano (Fiorentina) a favore del Bologna; De Marchi (Fiorentina) e Torrisi (Atalanta) contro il Bologna. Rigori con assist indicato scartati.
 - 140 eventi senza minuto (quasi tutti cartellini) restano a «Minuto non noto».
 - Giocatori nuovi da Transfermarkt (13): tra cui De Marchi, Scapolo, Cardone, Tarozzi, Schenardi, Gnudi, Vaira.
+
+## 1995/96 (Serie B e Coppa Italia, 45 partite) — fonte Transfermarkt
+- Fonte unica Transfermarkt (`diretta` nullo). Numerazione 2780–2824 dal sito bolognafc.it. Allenatore Renzo Ulivieri in tutte le partite; Serie B: 16 V, 17 N, 5 P, 65 punti (2° posto su Transfermarkt).
+- Titolari dal «Modulo» di Transfermarkt; la panchina non è nota (restano solo i subentrati, presi dai cambi). I cartellini compaiono solo in alcune partite: i totali dei cartellini di questa stagione sono probabilmente incompleti. Assist: uno solo (Cesena–Bologna 2-3).
+- Coppa Italia: «1° turno» → Trentaduesimi di finale, «2° turno» → Sedicesimi di finale, poi Ottavi (tutti a gara unica); quarti (Milan) e semifinali (Atalanta) in andata e ritorno. Quarti di ritorno a Milano 1-1 dopo i supplementari, rigori 6-7 (Bologna qualificato): sequenza completa dei 16 rigori da Transfermarkt.
+- Date: Fidelis Andria–Bologna 27/08/1995 per Transfermarkt, 28/08 per il sito; Bologna–Cesena 09/12/1995 per Transfermarkt, 10/12 per il sito (tenute quelle di Transfermarkt). Le semifinali sono datate 1995 per errore sul sito (sono del febbraio 1996).
+- Quarti di ritorno (Milan–Bologna, 13/12/1995): sul Modulo di Transfermarkt titolari e panchina sono nello stesso elenco; titolari = i primi 11, controllati con i cambi.
+- Autogol a favore del Bologna: Lombardo (Perugia), Tentoni (Ancona), De Paola (Cosenza), Paganin (Atalanta), Baresi (Milan).
+- 15 eventi senza minuto (quasi tutti cartellini di Coppa Italia) restano a «Minuto non noto».
+- Giocatori nuovi da Transfermarkt (10): Marchioro, Lombardi, Valtolina, Cornacchini, Savi, Bosi, Morello, Pergolizzi, G. Bresciani, Doni.
