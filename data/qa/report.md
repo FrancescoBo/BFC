@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 1209 (arricchite: 1208, solo seed: 1)
+- partite: 1247 (arricchite: 1246, solo seed: 1)
 - errori: 0
-- avvisi: 390
+- avvisi: 428
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1997-08-31-atalanta-serie-a: id diretta mancante
+- 1997-09-03-ravenna-coppa-italia: id diretta mancante
+- 1997-09-14-inter-serie-a: id diretta mancante
+- 1997-09-21-bari-serie-a: id diretta mancante
+- 1997-09-24-ravenna-coppa-italia: id diretta mancante
+- 1997-09-28-roma-serie-a: id diretta mancante
+- 1997-10-05-piacenza-serie-a: id diretta mancante
+- 1997-10-15-atalanta-coppa-italia: id diretta mancante
+- 1997-10-19-parma-serie-a: id diretta mancante
+- 1997-11-02-napoli-serie-a: id diretta mancante
+- 1997-11-09-vicenza-serie-a: id diretta mancante
+- 1997-11-19-atalanta-coppa-italia: id diretta mancante
+- 1997-11-23-fiorentina-serie-a: id diretta mancante
+- 1997-11-30-sampdoria-serie-a: id diretta mancante
+- 1997-12-07-udinese-serie-a: id diretta mancante
+- 1997-12-14-lecce-serie-a: id diretta mancante
+- 1997-12-21-milan-serie-a: id diretta mancante
+- 1998-01-04-brescia-serie-a: id diretta mancante
+- 1998-01-11-empoli-serie-a: id diretta mancante
+- 1998-01-18-juventus-serie-a: id diretta mancante
+- 1998-01-25-lazio-serie-a: id diretta mancante
+- 1998-02-01-atalanta-serie-a: id diretta mancante
+- 1998-02-08-inter-serie-a: id diretta mancante
+- 1998-02-11-bari-serie-a: id diretta mancante
+- 1998-02-15-roma-serie-a: id diretta mancante
+- 1998-02-22-piacenza-serie-a: id diretta mancante
+- 1998-03-01-parma-serie-a: id diretta mancante
+- 1998-03-08-napoli-serie-a: id diretta mancante
+- 1998-03-14-vicenza-serie-a: id diretta mancante
+- 1998-03-22-fiorentina-serie-a: id diretta mancante
+- 1998-03-29-sampdoria-serie-a: id diretta mancante
+- 1998-04-05-udinese-serie-a: id diretta mancante
+- 1998-04-11-lecce-serie-a: id diretta mancante
+- 1998-04-19-milan-serie-a: id diretta mancante
+- 1998-04-26-brescia-serie-a: id diretta mancante
+- 1998-05-03-empoli-serie-a: id diretta mancante
+- 1998-05-10-juventus-serie-a: id diretta mancante
+- 1998-05-16-lazio-serie-a: id diretta mancante
 - 1998-07-18-national-bucarest-coppa-intertoto: id diretta mancante
 - 1998-07-25-national-bucarest-coppa-intertoto: id diretta mancante
 - 1998-07-29-sampdoria-coppa-intertoto: id diretta mancante

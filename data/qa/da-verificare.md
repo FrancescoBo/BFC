@@ -111,3 +111,12 @@ Da segnalare:
 - Panchina non riportata da Transfermarkt in Empoli–Bologna, Bologna–Slavia Praga, Bologna–Lione e Bologna–Sampdoria (16/05): aggiunti alla panchina solo i subentrati.
 - Autogol: Mangone (Piacenza), Paramatti (Salernitana) e Magoni (Milan) per gli avversari; Bergomi (Inter) a favore del Bologna. Un solo rigore con assist indicato (Signori per se stesso, Ruch Chorzów), scartato. 170 eventi senza minuto (quasi tutti cartellini) restano a «Minuto non noto».
 - Giocatori nuovi da Transfermarkt, tra cui Cappioli, Mangone, Magoni, Bettarini, Maini (Giampiero, da non confondere con Marco), Simutenkov e Foschini (Antonio, diverso da Marco).
+
+## 1997/98 (Serie A e Coppa Italia, 38 partite) — fonte Transfermarkt
+- Fonte unica Transfermarkt (`diretta` nullo). Numerazione 2865–2902 dal sito bolognafc.it. Allenatore Renzo Ulivieri in tutte le partite; Serie A: 12 V, 12 N, 10 P, 48 punti (8° posto, come su Transfermarkt).
+- **Bologna–Atalanta (Coppa Italia, ottavi, ritorno, 19/11/1997)**: 3-1 al 90′ e nei supplementari (andata persa 1-3 a Bergamo, 4-4 complessivo), poi rigori persi 1-3 (Sgrò e Torrisi sbagliano, Gallo, Baggio, Lucarelli, Dundjerski a segno, Paramatti e Kallon sbagliano): `ft` 3-1, `aet` 3-1, `pens` 1-3, serie completa in `shootout`. Transfermarkt riporta sul calendario il 4:4 complessivo.
+- Turni: «2° turno» di Transfermarkt (Ravenna) → Sedicesimi di finale; poi Ottavi (Atalanta). Il sito del Bologna li chiama «2° turno» e «3° turno».
+- Bologna–Inter (Serie A, 2ª giornata): data 14/09/1997 per Transfermarkt, 13/09 per il sito del Bologna (tenuta quella di Transfermarkt).
+- Panchina e formazioni complete per tutte le partite; 158 eventi senza minuto (quasi tutti cartellini) restano a «Minuto non noto».
+- Autogol: D'Aloisio (Ravenna) e Marocchi (Bologna, contro il Brescia) e Mangone (Bologna, contro il Bari); rigori senza assist.
+- Giocatori nuovi da Transfermarkt (16): tra cui Roberto Baggio, Kallon, Shalimov, Pavone, Bonomi, Martínez.
