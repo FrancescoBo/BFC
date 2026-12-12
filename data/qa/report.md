@@ -1,13 +1,48 @@
 # Report controlli
 
-- partite: 1332 (arricchite: 1331, solo seed: 1)
+- partite: 1373 (arricchite: 1366, solo seed: 7)
 - errori: 0
-- avvisi: 513
+- avvisi: 548
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1994-08-21-atalanta-coppa-italia: id diretta mancante
+- 1994-08-28-palazzolo-serie-c1: id diretta mancante
+- 1994-09-04-massese-serie-c1: id diretta mancante
+- 1994-09-11-carpi-serie-c1: id diretta mancante
+- 1994-09-18-monza-serie-c1: id diretta mancante
+- 1994-09-25-fiorenzuola-serie-c1: id diretta mancante
+- 1994-10-02-ospitaletto-serie-c1: id diretta mancante
+- 1994-10-09-carrarese-serie-c1: id diretta mancante
+- 1994-10-16-crevalcore-serie-c1: id diretta mancante
+- 1994-10-23-pistoiese-serie-c1: id diretta mancante
+- 1994-11-13-ravenna-serie-c1: id diretta mancante
+- 1994-11-20-spal-serie-c1: id diretta mancante
+- 1994-11-27-leffe-serie-c1: id diretta mancante
+- 1994-12-04-modena-serie-c1: id diretta mancante
+- 1994-12-11-prato-serie-c1: id diretta mancante
+- 1994-12-18-pro-sesto-serie-c1: id diretta mancante
+- 1994-12-31-spezia-serie-c1: id diretta mancante
+- 1995-01-08-palazzolo-serie-c1: id diretta mancante
+- 1995-01-14-alessandria-serie-c1: id diretta mancante
+- 1995-01-22-massese-serie-c1: id diretta mancante
+- 1995-01-29-carpi-serie-c1: id diretta mancante
+- 1995-02-19-monza-serie-c1: id diretta mancante
+- 1995-02-26-fiorenzuola-serie-c1: id diretta mancante
+- 1995-03-05-ospitaletto-serie-c1: id diretta mancante
+- 1995-03-12-carrarese-serie-c1: id diretta mancante
+- 1995-03-19-crevalcore-serie-c1: id diretta mancante
+- 1995-03-26-pistoiese-serie-c1: id diretta mancante
+- 1995-04-02-alessandria-serie-c1: id diretta mancante
+- 1995-04-09-ravenna-serie-c1: id diretta mancante
+- 1995-04-23-spal-serie-c1: id diretta mancante
+- 1995-04-30-leffe-serie-c1: id diretta mancante
+- 1995-05-07-modena-serie-c1: id diretta mancante
+- 1995-05-14-prato-serie-c1: id diretta mancante
+- 1995-05-21-pro-sesto-serie-c1: id diretta mancante
+- 1995-05-28-spezia-serie-c1: id diretta mancante
 - 1995-08-20-verona-coppa-italia: id diretta mancante
 - 1995-08-27-fidelis-andria-serie-b: id diretta mancante
 - 1995-08-30-roma-coppa-italia: id diretta mancante

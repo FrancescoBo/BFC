@@ -7,7 +7,7 @@
 <style>
 :root{
   --bg:#dfdfe3; --surface:#fff; --surface2:#eceef2; --text:#172a3c; --text2:#5b6879; --line:#d9dde4; --hover:#eef2f8;
-  --s1:#2f64b5; --s2:#e07a2f; --s3:#1f9d82; --s4:#e0a21a; --s5:#d46a9a; --s6:#7a5cc4; --s7:#8a5a44; --s8:#7d9a1f;
+  --s1:#2f64b5; --s2:#e07a2f; --s3:#1f9d82; --s4:#e0a21a; --s5:#d46a9a; --s6:#7a5cc4; --s7:#8a5a44; --s8:#7d9a1f; --s9:#5f7387; --s10:#0e8a9f;
   --good:#0a8a1c; --crit:#dc3c3d; --card-y:#e0a21a; --card-r:#a21c26;
   --brand-red:#8b2638; --brand-navy:#172a3c;
   --bar:#172a3c; --chip-on:#172a3c; --chip-on-text:#fff; --chip-comp-on:#172a3c; --bar-g:#172a3c;
@@ -16,12 +16,12 @@
 @media (prefers-color-scheme:dark){
   :root:where(:not([data-theme="light"])){
     --bg:#0a121e; --surface:#101d31; --surface2:#18293f; --text:#eceff4; --text2:#93a3b8; --line:#233650; --hover:#162842;
-    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --s7:#c48a6a; --s8:#a7c23f; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#172a3c; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
+    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --s7:#c48a6a; --s8:#a7c23f; --s9:#9fb0c4; --s10:#3fc1d6; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#172a3c; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#0a121e; --surface:#101d31; --surface2:#18293f; --text:#eceff4; --text2:#93a3b8; --line:#233650; --hover:#162842;
-    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --s7:#c48a6a; --s8:#a7c23f; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#172a3c; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
+    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --s7:#c48a6a; --s8:#a7c23f; --s9:#9fb0c4; --s10:#3fc1d6; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#172a3c; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:16.3px/1.45 "Roboto Condensed","Arial Narrow",system-ui,sans-serif}
@@ -176,11 +176,11 @@ const byId = {};
 (D.coaches||[]).forEach(c=>{ c.s=c.surname; c.n=c.name||''; c.nat=c.nationality||''; c.b=c.birth; });
 D.players.forEach(p => { p.s=p.surname; p.n=p.name||''; p.nat=p.nationality||''; p.b=p.birth; byId[p.id]=p; });
 const bd = {}; D.players.forEach(p => { if(p.b) bd[p.id]=new Date(p.b); });
-const COMP_ORDER = ['Serie A','Serie B','Coppa Italia','Champions League','Coppa UEFA','Europa League','Conference League','Coppa Intertoto','Supercoppa italiana']; /* campionato, coppa nazionale, coppe europee, altre */
+const COMP_ORDER = ['Serie A','Serie B','Serie C1','Coppa Italia','Coppa Italia Serie C','Champions League','Coppa UEFA','Europa League','Conference League','Coppa Intertoto','Supercoppa italiana']; /* campionato, coppa nazionale, coppe europee, altre */
 const COMPS = COMP_ORDER.filter(c => D.matches.some(m => m.competition===c)).concat([...new Set(D.matches.map(m=>m.competition))].filter(c=>!COMP_ORDER.includes(c)));
 const SEASONS = D.meta.seasons;
 /* un colore fisso per competizione; Coppa UEFA e Europa League sono la stessa competizione e condividono il colore */
-const COMP_N = {'Serie A':1,'Coppa Italia':2,'Champions League':3,'Coppa UEFA':4,'Europa League':4,'Conference League':5,'Serie B':6,'Coppa Intertoto':7,'Supercoppa italiana':8};
+const COMP_N = {'Serie A':1,'Coppa Italia':2,'Champions League':3,'Coppa UEFA':4,'Europa League':4,'Conference League':5,'Serie B':6,'Coppa Intertoto':7,'Supercoppa italiana':8,'Serie C1':9,'Coppa Italia Serie C':10};
 const GRP = {'Coppa UEFA':'Europa League'}; /* nella panoramica le due si sommano */
 const gk = c => GRP[c]||c;
 const gmembers = g => COMPS.filter(c=>gk(c)===g);
@@ -538,7 +538,7 @@ const ballSvg=(x,y,sz)=>`<svg x="${x}" y="${y}" width="${sz}" height="${sz}" vie
 const ballI='<svg class="ico" viewBox="0 0 16 16" width="14" height="14">'+BALL_INNER+'</svg>';
 const astI='<i class="ico-a">A</i>';
 const ICO={G:ballI,A:astI};
-const COMP_AB={'Serie A':'A','Serie B':'B','Coppa Italia':'CI','Champions League':'UCL','Europa League':'UEL','Coppa UEFA':'UEFA','Conference League':'UECL','Coppa Intertoto':'INT','Supercoppa italiana':'SC'};
+const COMP_AB={'Serie A':'A','Serie B':'B','Serie C1':'C1','Coppa Italia':'CI','Coppa Italia Serie C':'CIC','Champions League':'UCL','Europa League':'UEL','Coppa UEFA':'UEFA','Conference League':'UECL','Coppa Intertoto':'INT','Supercoppa italiana':'SC'};
 const compsOfSeason=se=>COMPS.filter(c=>D.matches.some(m=>m.season===se&&m.comp===c));
 const compBadges=se=>compsOfSeason(se).map(c=>`<button type="button" class="cab${S.comps.has(c)?'':' off'}" data-ct="${esc(c)}" aria-pressed="${S.comps.has(c)}" title="${esc(c)}${S.comps.has(c)?' · clic per escluderla':' · esclusa dal filtro, clic per includerla'}"><i class="cd" style="background:${cc(c)};height:10px"></i>${COMP_AB[c]||esc(cs(c))}</button>`).join('');
 function groupRows(rows,mode,keys){
@@ -1353,6 +1353,8 @@ function viewData(v){
 <p>Per diretta.it gli assist non sono disponibili in Serie B; dove possibile sono stati integrati da Transfermarkt (1995/96, 1996/97, 1997/98, 1998/99, 1999/00, 2000/01, 2001/02, 2002/03, 2003/04, 2004/05, 2008/09 e 2014/15, esclusi rigori e autogol, per cui la fonte indica chi ha subito il fallo). Per le stagioni <b>2005/06, 2006/07 e 2007/08</b> Transfermarkt non ne riporta nessuno nel 2005/06 e solo 2 a stagione nelle altre due, quindi gli assist di queste tre stagioni sono sostanzialmente <b>non rilevati</b> e le classifiche assist che le includono sono incomplete (per confronto, FBref ne attribuisce al Bologna 33 nel 2006/07 e 34 nel 2007/08, ma solo come totali per giocatore, non per partita). Anche nelle altre stagioni di Serie B le fonti possono essere incomplete.</p>
 <h3>Cartellini: stagioni con dati incompleti</h3>
 <p>Nel <b>1995/96</b> le fonti disponibili (Transfermarkt) riportano i cartellini solo in una parte delle partite; per 4 di esse sono stati integrati i nomi degli ammoniti dalle note de l'Unità (senza minuto). In <b>28 delle 45 partite</b> di quella stagione non risulta alcun cartellino: non significa che non ce ne siano stati, ma che non è stata trovata una fonte. I totali di gialli e rossi del 1995/96 sono quindi sottostimati.</p>
+<h3>1994/95: Serie C1 e Coppa Italia Serie C</h3>
+<p>Nel <b>1994/95</b> il Bologna giocava in Serie C1 (girone A). Le due competizioni, <i>Serie C1</i> e <i>Coppa Italia Serie C</i> (diversa dalla Coppa Italia), hanno un colore proprio. Le 6 partite di Coppa Italia Serie C hanno solo il punteggio, senza formazioni né gol: per questo i totali di gol e cartellini del 1994/95 sono parziali. Nelle partite di campionato i cartellini compaiono solo in 4 partite e gli assist in 2 (senza minuto per i cartellini).</p>
 <h3>Aggiornare i dati</h3>
 <p>Modifica i file in <code>data/</code>, poi esegui <code>python3 tools/check_data.py</code> (controlli) e <code>python3 tools/build_data.py</code> (rigenera <code>data/bfc-data.js</code>). Dettagli in <code>README.md</code> e <code>SCHEMA.md</code>.</p>`}));
 }

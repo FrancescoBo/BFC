@@ -29,7 +29,7 @@ Lista di allenatori con gli stessi campi di `players.json` (senza `role`): `id` 
 |---|---|---|
 | `id` | stringa | `AAAA-MM-GG-avversario-competizione`, univoco; non cambia mai |
 | `season` | stringa | `2025/26` |
-| `competition` | stringa | `Serie A`, `Coppa Italia`, `Supercoppa italiana`, `Champions League`, `Europa League`, `Coppa Intertoto` (1998/99, 2002/03), `Coppa UEFA` (1998/99, 1999/00) (altre da aggiungere) |
+| `competition` | stringa | `Serie A`, `Serie B`, `Serie C1` (1994/95, girone A), `Coppa Italia`, `Coppa Italia Serie C` (1994/95), `Supercoppa italiana`, `Champions League`, `Europa League`, `Coppa Intertoto` (1998/99, 2002/03), `Coppa UEFA` (1998/99, 1999/00) (altre da aggiungere) |
 | `round` | oggetto | il **turno**, vedi sotto |
 | `date` | `YYYY-MM-DD` | |
 | `home`, `away` | stringa | nomi come nel file Excel (`Bologna` per il Bologna) |

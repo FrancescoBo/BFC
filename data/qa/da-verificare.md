@@ -131,6 +131,15 @@ Da segnalare:
 - 140 eventi senza minuto (quasi tutti cartellini) restano a «Minuto non noto».
 - Giocatori nuovi da Transfermarkt (13): tra cui De Marchi, Scapolo, Cardone, Tarozzi, Schenardi, Gnudi, Vaira.
 
+## 1994/95 (Serie C1 girone A, Coppa Italia e Coppa Italia Serie C, 41 partite) — fonte Transfermarkt
+- Allenatore Renzo Ulivieri (subentrato a Edoardo Reja). Numerazione 2739–2779 dal sito bolognafc.it. Competizioni nuove: `Serie C1` (34 giornate) e `Coppa Italia Serie C` (terzo turno con l'Empoli, ottavi con il Livorno, quarti con il Casarano), che è un'altra competizione rispetto alla Coppa Italia.
+- 35 partite arricchite da Transfermarkt (titolari dal «Modulo», gol e cambi con minuto). Nessuna panchina: restano solo i subentrati. Le 6 partite di Coppa Italia Serie C non sono su Transfermarkt: restano `seed` (punteggio, senza formazioni né eventi); marcatori noti dal sito della società: Empoli 26/10 (Doni, Cecconi; Nicoletti), Empoli 08/12 (Cecconi), Livorno 18/01 (Sacchetti, Nervo; Rubinacci, Bagnoli su rigore), Casarano 22/03 (Francioso, Passoni).
+- Cartellini: Transfermarkt li riporta solo in 4 partite (Crevalcore 16/10 e 19/03, Alessandria 14/01 e 02/04), senza minuto; in tutte le altre non risultano, ma non significa che non ci siano stati. Assist: solo 3 gol (due partite con il Crevalcore).
+- Date: Alessandria–Bologna 14/01/1995 (rinviata dal 06/11/1994 per l'alluvione del Tanaro, come dice anche Wikipedia; il sito della società riporta ancora il 06/11); Spezia–Bologna 31/12/1994 per Transfermarkt (30/12 per il sito); Palazzolo–Bologna 08/01/1995 per Transfermarkt (15/01 per il sito). Tenute le date di Transfermarkt.
+- Dati scartati perché incoerenti: Bologna–Pro Sesto 18/12/1994, secondo cambio di Fasce al 76' (era già entrato al 16'); Spezia–Bologna 31/12/1994, cambio di Savi per il portiere Marchioro al 77'.
+- Giocatori nuovi da Transfermarkt (9): Marsan, Bucchioni, Presicci, Sacchetti, Troscè, Fasce, Palmieri, Cecconi, Cervellati.
+- Coppa Italia 21/08/1994: «1° turno» → trentaduesimi di finale, coerente con le stagioni successive.
+
 ## 1995/96 (Serie B e Coppa Italia, 45 partite) — fonte Transfermarkt
 - Fonte unica Transfermarkt (`diretta` nullo). Numerazione 2780–2824 dal sito bolognafc.it. Allenatore Renzo Ulivieri in tutte le partite; Serie B: 16 V, 17 N, 5 P, 65 punti (2° posto su Transfermarkt).
 - Titolari dal «Modulo» di Transfermarkt; la panchina non è nota (restano solo i subentrati, presi dai cambi). I cartellini compaiono solo in alcune partite: i totali dei cartellini di questa stagione sono probabilmente incompleti. Assist: uno solo (Cesena–Bologna 2-3).
