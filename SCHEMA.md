@@ -45,7 +45,7 @@ Lista di allenatori con gli stessi campi di `players.json` (senza `role`): `id` 
 | `subs` | lista | solo Bologna: `{ "min": 46, "extra": null, "in": id, "out": id }` |
 | `coach` | stringa | id dell'allenatore del Bologna (`data/coaches.json`); `coach_note` (facoltativo) segnala se su diretta.it in panchina risulta un altro (es. allenatore squalificato) |
 | `shootout` | lista | solo se ci sono stati i rigori: tutti i tiri della serie, vedi sotto. **Non** fa parte di `events`: non conta nei gol delle statistiche |
-| `events` | lista | gol e cartellini di entrambe le squadre, vedi sotto. Assente nelle partite `seed` |
+| `events` | lista | gol e cartellini di entrambe le squadre, vedi sotto. Assente nelle partite `seed`, tranne quelle del 1996/97 senza formazioni su Transfermarkt (`seed` con `events` e `subs` ma senza `lineups` né `mins`) |
 
 ### Turno (`round`)
 

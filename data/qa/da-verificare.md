@@ -120,3 +120,13 @@ Da segnalare:
 - Panchina e formazioni complete per tutte le partite; 158 eventi senza minuto (quasi tutti cartellini) restano a «Minuto non noto».
 - Autogol: D'Aloisio (Ravenna) e Marocchi (Bologna, contro il Brescia) e Mangone (Bologna, contro il Bari); rigori senza assist.
 - Giocatori nuovi da Transfermarkt (16): tra cui Roberto Baggio, Kallon, Shalimov, Pavone, Bonomi, Martínez.
+
+## 1996/97 (Serie A e Coppa Italia, 40 partite) — fonte Transfermarkt
+- Fonte unica Transfermarkt (`diretta` nullo). Numerazione 2825–2864 dal sito bolognafc.it. Allenatore Renzo Ulivieri in tutte le partite; Serie A: 13 V, 10 N, 11 P, 49 punti (7° posto, come su Transfermarkt).
+- **9 partite senza formazioni su Transfermarkt**: Coppa Italia (Torino, quarti con la Cremonese andata e ritorno) e Serie A (giornate 9 Reggiana, 26 Reggiana, 30 Cagliari, 31 Perugia, 32 Vicenza, 34 Inter). Sono salvate come `seed` ma con gol, cambi e cartellini (`events`, `subs`), senza `lineups` né `mins`: gol e cartellini sono contati, i minuti giocati di queste partite no, e i controlli automatici non le verificano.
+- Coppa Italia: turni a gara unica (Torino, Fiorentina) senza andata/ritorno; «2° turno» di Transfermarkt → Sedicesimi di finale, poi Ottavi; quarti e semifinale (persa col Vicenza, 0-1 e 1-1) in andata e ritorno. Il sito del Bologna li chiama «2° turno» e «3° turno».
+- Date: ritorno dei quarti con la Cremonese 27/11/1996 per Transfermarkt, 26/11 per il sito (tenuta quella di Transfermarkt).
+- Città: Atalanta–Bologna (13/04/1997) segnata dal sito come «Bologna», ma si è giocata a Bergamo (messa Bergamo).
+- Autogol: Casazza (Torino), Fortunato (Atalanta), Pascolo (Cagliari) e Firicano (Fiorentina) a favore del Bologna; De Marchi (Fiorentina) e Torrisi (Atalanta) contro il Bologna. Rigori con assist indicato scartati.
+- 140 eventi senza minuto (quasi tutti cartellini) restano a «Minuto non noto».
+- Giocatori nuovi da Transfermarkt (13): tra cui De Marchi, Scapolo, Cardone, Tarozzi, Schenardi, Gnudi, Vaira.

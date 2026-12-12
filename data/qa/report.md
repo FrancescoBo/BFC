@@ -1,13 +1,44 @@
 # Report controlli
 
-- partite: 1247 (arricchite: 1246, solo seed: 1)
+- partite: 1287 (arricchite: 1277, solo seed: 10)
 - errori: 0
-- avvisi: 428
+- avvisi: 459
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1996-09-07-lazio-serie-a: id diretta mancante
+- 1996-09-15-verona-serie-a: id diretta mancante
+- 1996-09-22-milan-serie-a: id diretta mancante
+- 1996-09-29-udinese-serie-a: id diretta mancante
+- 1996-10-13-sampdoria-serie-a: id diretta mancante
+- 1996-10-20-fiorentina-serie-a: id diretta mancante
+- 1996-10-23-fiorentina-coppa-italia: id diretta mancante
+- 1996-10-27-napoli-serie-a: id diretta mancante
+- 1996-11-03-roma-serie-a: id diretta mancante
+- 1996-11-24-atalanta-serie-a: id diretta mancante
+- 1996-12-01-juventus-serie-a: id diretta mancante
+- 1996-12-08-piacenza-serie-a: id diretta mancante
+- 1996-12-15-cagliari-serie-a: id diretta mancante
+- 1996-12-22-perugia-serie-a: id diretta mancante
+- 1997-01-05-vicenza-serie-a: id diretta mancante
+- 1997-01-12-parma-serie-a: id diretta mancante
+- 1997-01-19-inter-serie-a: id diretta mancante
+- 1997-01-26-lazio-serie-a: id diretta mancante
+- 1997-02-02-verona-serie-a: id diretta mancante
+- 1997-02-06-vicenza-coppa-italia: id diretta mancante
+- 1997-02-16-milan-serie-a: id diretta mancante
+- 1997-02-23-udinese-serie-a: id diretta mancante
+- 1997-02-25-vicenza-coppa-italia: id diretta mancante
+- 1997-03-02-sampdoria-serie-a: id diretta mancante
+- 1997-03-09-fiorentina-serie-a: id diretta mancante
+- 1997-03-16-napoli-serie-a: id diretta mancante
+- 1997-03-23-roma-serie-a: id diretta mancante
+- 1997-04-13-atalanta-serie-a: id diretta mancante
+- 1997-04-19-juventus-serie-a: id diretta mancante
+- 1997-05-04-piacenza-serie-a: id diretta mancante
+- 1997-05-25-parma-serie-a: id diretta mancante
 - 1997-08-31-atalanta-serie-a: id diretta mancante
 - 1997-09-03-ravenna-coppa-italia: id diretta mancante
 - 1997-09-14-inter-serie-a: id diretta mancante
