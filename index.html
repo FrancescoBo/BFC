@@ -1316,7 +1316,8 @@ function viewCup(v,SUP){
 const RES=[
     ['2026/27','Serie A - 8° posto _(in corso)_','Coppa Italia - Ottavi di finale _(in corso)_','',''],
     ['2025/26','Serie A - 8° posto','Coppa Italia - Quarti di finale','Europa League - Quarti di finale','Supercoppa italiana - Finale'],
-    ['2024/25','Serie A - 9° posto','Coppa Italia - **Vincitore**\nQualificato per Europa League 2025/26\nQualificato per Supercoppa italiana 2025/26','Champions League - 28° posto nella fase campionato','']
+    ['2024/25','Serie A - 9° posto','Coppa Italia - **Vincitore**\nQualificato per Europa League 2025/26\nQualificato per Supercoppa italiana 2025/26','Champions League - 28° posto nella fase campionato',''],
+    ['2023/24','Serie A - 5° posto\nQualificato per Champions League 2024/25','Coppa Italia - Quarti di finale','','']
 ];
 const pageAvail=(c,k)=>c==='Serie A'?!!STAND[k]:c==='Coppa Italia'?!!CUP[k]:c==='Europa League'?!!EUR[k]:c==='Champions League'?!!UCL[k]:/^Supercoppa italiana$/i.test(c)?!!SUPC[k]:false;
 function goComp(c,key){ const k=key.replace('/','-'); if(c==='Serie A'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else if(c==='Europa League'){S.eur=k;S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+k;} else if(/^Supercoppa italiana$/i.test(c)){S.sup=k;S.opp=null;S.open=null;S.tab='sup';location.hash='sup/'+k;} else if(c==='Champions League'){S.ucl=k;S.opp=null;S.open=null;S.tab='ucl';location.hash='ucl/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0); }
