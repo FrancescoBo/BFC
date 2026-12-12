@@ -140,3 +140,4 @@ Da segnalare:
 - Autogol a favore del Bologna: Lombardo (Perugia), Tentoni (Ancona), De Paola (Cosenza), Paganin (Atalanta), Baresi (Milan).
 - 15 eventi senza minuto (quasi tutti cartellini di Coppa Italia) restano a «Minuto non noto».
 - Giocatori nuovi da Transfermarkt (10): Marchioro, Lombardi, Valtolina, Cornacchini, Savi, Bosi, Morello, Pergolizzi, G. Bresciani, Doni.
+- Cartellini integrati dalle note de l'Unità (archivio.unita.news, edizioni del lunedì; OCR rumoroso, nomi senza minuto → «Minuto non noto»): Salernitana–Bologna 10/09/1995 (Torrisi, Scapolo; Breda, De Silvestro), Bologna–Reggina 17/09/1995 (Bosi, Valtolina; Ceramicola, Aglietti, Marin), Bologna–Pescara 01/10/1995 (Bresciani, De Marchi; Carnevale, Nobile, Praticò, Gelsi), Chievo–Bologna 07/01/1996 (Paramatti, Morello, Pergolizzi; Melosi, Carparelli). Le altre partite senza cartellini restano senza fonte: le pagine de l'Unità non sono indicizzate in modo da trovarle.
