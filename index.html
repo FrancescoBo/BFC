@@ -38,6 +38,9 @@ h1{margin:0;font-family:'Roboto Condensed','Arial Narrow',sans-serif;font-weight
 .filters{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 .filters .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding-top:10px;padding-bottom:10px}
 .fgroup{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#f-season{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;padding-bottom:5px;scrollbar-width:thin}
+#f-season .chip{flex:0 0 auto;white-space:nowrap}
+#f-season .flabel{position:sticky;left:0;background:var(--surface);z-index:1;padding-right:4px;flex:0 0 auto}
 .flabel{font-size:12.3px;text-transform:uppercase;letter-spacing:.06em;color:var(--text2);margin-right:2px}
 .chip{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:4px 11px;cursor:pointer;font:inherit;font-size:14.3px;display:inline-flex;align-items:center;gap:6px}
 .chip:hover{background:var(--hover)}
@@ -294,7 +297,9 @@ function bannerText(list){
   if(c<n) return `Gol, assist, cartellini e cambi raccolti per ${c} partite su ${n} nel filtro: i totali di queste schede sono parziali.`;
   return '';
 }
-function buildFilters(){
+function keepSeasonVisible(){ const fs=$('#f-season'); const a=fs&&fs.querySelector('.chip[aria-pressed="true"]:not(:first-of-type)'); if(a&&fs.scrollWidth>fs.clientWidth){ const keep=fs.dataset.sl; if(keep!==undefined&&!fs.dataset.init){ fs.scrollLeft=+keep; } else { fs.scrollLeft=Math.max(0,a.offsetLeft-fs.clientWidth/2+a.offsetWidth/2); } fs.dataset.init='1'; } }
+function buildFilters(){ const _f=$('#f-season'); if(_f) _f.dataset.sl=_f.scrollLeft; buildFilters0(); const f2=$('#f-season'); if(f2){ f2.scrollLeft=+(f2.dataset.sl||0); if(!f2.dataset.init){ f2.dataset.init='1'; keepSeasonVisible(); } } }
+function buildFilters0(){
   if(S.tab==='season'||S.tab==='cup'||S.tab==='eur'||S.tab==='ucl'||S.tab==='sup'){
     const pk=((S.tab==='season'?S.stag:S.tab==='eur'?S.eur:S.tab==='ucl'?S.ucl:S.tab==='sup'?S.sup:S.cup)||'').replace('-','/'), pc=S.tab==='season'?'Serie A':S.tab==='eur'?'Europa League':S.tab==='ucl'?'Champions League':S.tab==='sup'?'Supercoppa italiana':'Coppa Italia';
     const fs=$('#f-season'); fs.replaceChildren(h('span',{class:'flabel'},'Stagione'));
