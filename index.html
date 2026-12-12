@@ -299,7 +299,7 @@ function buildFilters(){
     for(const s of ['all',...SEASONS]){ const ok=s!=='all'&&pageAvail(pc,s); fs.append(h('button',{class:'chip'+(ok||s===pk||s==='all'?'':' dis'),type:'button','aria-pressed':s===pk,onclick:s==='all'?()=>{S.tab='results';location.hash='results';render();scrollTo(0,0);}:ok&&s!==pk?()=>goComp(pc,s):null},s==='all'?'Tutte':s)); }
     const fc=$('#f-comp'); fc.replaceChildren(h('span',{class:'flabel'},'Competizione'));
     fc.append(h('button',{class:'chip dis',type:'button','aria-pressed':false},'Tutte'));
-    for(const c of COMPS){ const ok=pageAvail(c,pk); fc.append(h('button',{class:'chip comp'+(ok||c===pc?'':' dis'),type:'button','aria-pressed':c===pc,onclick:ok&&c!==pc?()=>goComp(c,pk):null},h('span',{class:'dot',style:`background:${cc(c)}`}),cs(c))); }
+    for(const c of [...new Set(COMPS.map(gk))]){ const ok=pageAvail(c,pk); fc.append(h('button',{class:'chip comp'+(ok||c===pc?'':' dis'),type:'button','aria-pressed':c===pc,onclick:ok&&c!==pc?()=>goComp(c,pk):null},h('span',{class:'dot',style:`background:${cc(c)}`}),glab(c))); }
     buildRest(); return;
   }
   const fs=$('#f-season'); fs.replaceChildren(h('span',{class:'flabel'},'Stagione'));
@@ -307,7 +307,7 @@ function buildFilters(){
   for(const s of ['all',...SEASONS]) fs.append(h('button',{class:'chip',type:'button','aria-pressed':S.season===s&&!S.range,onclick:()=>{S.season=s;S.range=null;render();}},s==='all'?'Tutte':s));
   const fc=$('#f-comp'); fc.replaceChildren(h('span',{class:'flabel'},'Competizione'));
   fc.append(h('button',{class:'chip',type:'button','aria-pressed':S.comps.size===COMPS.length,onclick:()=>{S.comps=new Set(COMPS);render();}},'Tutte'));
-  for(const c of COMPS) fc.append(h('button',{class:'chip comp',type:'button','aria-pressed':S.comps.has(c),onclick:()=>{ if(S.comps.has(c)){ if(S.comps.size>1) S.comps.delete(c);} else S.comps.add(c); render();}},h('span',{class:'dot',style:`background:${cc(c)}`}),cs(c)));
+  for(const g of [...new Set(COMPS.map(gk))]){ const ms=gmembers(g); const on=ms.every(c=>S.comps.has(c)); fc.append(h('button',{class:'chip comp',type:'button','aria-pressed':on,onclick:()=>{ if(on){ if([...S.comps].some(c=>!ms.includes(c))) ms.forEach(c=>S.comps.delete(c)); } else ms.forEach(c=>S.comps.add(c)); render();}},h('span',{class:'dot',style:`background:${cc(g)}`}),glab(g))); }
   buildRest();
 }
 function buildRest(){
