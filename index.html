@@ -7,7 +7,7 @@
 <style>
 :root{
   --bg:#dfdfe3; --surface:#fff; --surface2:#eceef2; --text:#172a3c; --text2:#5b6879; --line:#d9dde4; --hover:#eef2f8;
-  --s1:#2f64b5; --s2:#e07a2f; --s3:#1f9d82; --s4:#e0a21a; --s5:#d46a9a; --s6:#7a5cc4;
+  --s1:#2f64b5; --s2:#e07a2f; --s3:#1f9d82; --s4:#e0a21a; --s5:#d46a9a; --s6:#7a5cc4; --s7:#8a5a44; --s8:#7d9a1f;
   --good:#0a8a1c; --crit:#dc3c3d; --card-y:#e0a21a; --card-r:#a21c26;
   --brand-red:#8b2638; --brand-navy:#172a3c;
   --bar:#172a3c; --chip-on:#172a3c; --chip-on-text:#fff; --chip-comp-on:#172a3c; --bar-g:#172a3c;
@@ -16,12 +16,12 @@
 @media (prefers-color-scheme:dark){
   :root:where(:not([data-theme="light"])){
     --bg:#0a121e; --surface:#101d31; --surface2:#18293f; --text:#eceff4; --text2:#93a3b8; --line:#233650; --hover:#162842;
-    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#172a3c; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
+    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --s7:#c48a6a; --s8:#a7c23f; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#172a3c; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#0a121e; --surface:#101d31; --surface2:#18293f; --text:#eceff4; --text2:#93a3b8; --line:#233650; --hover:#162842;
-    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#172a3c; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
+    --s1:#5b93e0; --s2:#ec8a45; --s3:#35b89a; --s4:#e8b43a; --s5:#e0709f; --s6:#9a82e0; --s7:#c48a6a; --s8:#a7c23f; --good:#2ec27e; --card-y:#e8b43a; --card-r:#e0505c; --brand-red:#d6404d; --brand-navy:#172a3c; --bar:#dfe3ea; --bar-g:#dfe3ea; --chip-on:#dfe3ea; --chip-on-text:#0f1d33; --chip-comp-on:#dfe3ea; color-scheme:dark;
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:16.3px/1.45 "Roboto Condensed","Arial Narrow",system-ui,sans-serif}
@@ -175,9 +175,14 @@ const bd = {}; D.players.forEach(p => { if(p.b) bd[p.id]=new Date(p.b); });
 const COMP_ORDER = ['Serie A','Serie B','Coppa Italia','Champions League','Coppa UEFA','Europa League','Conference League','Coppa Intertoto','Supercoppa italiana']; /* campionato, coppa nazionale, coppe europee, altre */
 const COMPS = COMP_ORDER.filter(c => D.matches.some(m => m.competition===c)).concat([...new Set(D.matches.map(m=>m.competition))].filter(c=>!COMP_ORDER.includes(c)));
 const SEASONS = D.meta.seasons;
-const COMP_N = {}; COMPS.forEach((c,i)=>COMP_N[c]=({'Serie B':6})[c]||Math.min(i+1-(COMPS.includes('Serie B')&&i>COMPS.indexOf('Serie B')?1:0),5));
+/* un colore fisso per competizione; Coppa UEFA e Europa League sono la stessa competizione e condividono il colore */
+const COMP_N = {'Serie A':1,'Coppa Italia':2,'Champions League':3,'Coppa UEFA':4,'Europa League':4,'Conference League':5,'Serie B':6,'Coppa Intertoto':7,'Supercoppa italiana':8};
+const GRP = {'Coppa UEFA':'Europa League'}; /* nella panoramica le due si sommano */
+const gk = c => GRP[c]||c;
+const gmembers = g => COMPS.filter(c=>gk(c)===g);
+const glab = g => g==='Europa League'&&COMPS.includes('Coppa UEFA')?'Europa League / Coppa UEFA':cs(g);
 const COMP_SHORT = {'Serie A':'Serie A','Serie B':'Serie B','Champions League':'Champions League','Coppa Italia':'Coppa Italia','Europa League':'Europa League','Coppa UEFA':'Coppa UEFA','Coppa Intertoto':'Intertoto','Supercoppa italiana':'Supercoppa'};
-const cc = c => `var(--s${COMP_N[c]||5})`;
+const cc = c => COMP_N[c]?`var(--s${COMP_N[c]})`:'var(--text2)';
 const cs = c => COMP_SHORT[c]||c;
 
 for(const m of D.matches){
@@ -232,10 +237,10 @@ const TABS = [['overview','Panoramica'],['results','Stagioni'],['season','Stagio
 if(!TABS.some(t=>t[0]===S.tab)) S.tab='overview';
 const matches = () => D.matches.filter(m => (S.season==='all'?(!S.range||(m.season>=S.range[0]&&m.season<=S.range[1])):m.season===S.season) && S.comps.has(m.comp));
 /* porta alla scheda Partite impostando i filtri (stagione e/o competizione; null = lascia com'è) */
-function goMatches(season,comp,range){
+function goMatches(season,comp,range,set){
   S.range=range||null;
   if(season) S.season=season; else if(range) S.season='all';
-  if(comp) S.comps=new Set([comp]);
+  if(set) S.comps=new Set(set); else if(comp) S.comps=new Set([comp]);
   S.tab='matches'; S.open=null; location.hash='matches'; render(); scrollTo(0,0);
 }
 function evsOf(m){
@@ -318,16 +323,16 @@ $('#theme').addEventListener('click',()=>{const r=document.documentElement;const
 let rt; addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(render,150);});
 
 /* ---------- grafici ---------- */
-function legend(comps){ return h('div',{class:'legend'},comps.map(c=>h('span',{html:`<i style="background:${cc(c)}"></i>${esc(cs(c))}`}))); }
+function legend(comps,lf){ lf=lf||cs; return h('div',{class:'legend'},comps.map(c=>h('span',{html:`<i style="background:${cc(c)}"></i>${esc(lf(c))}`}))); }
 
 function blockLabel(ss){ const a=ss[ss.length-1], b=ss[0]; /* ss in ordine decrescente */ return a===b?a:a.slice(0,4)+'-'+b.slice(5,7); }
 function chartCompBars(box){
-  const all = S.season==='all'; const comps=COMPS.filter(c=>S.comps.has(c));
+  const all = S.season==='all'; const comps=[...new Set(COMPS.filter(c=>S.comps.has(c)).map(gk))];
   /* con "Tutte" le stagioni sono sommate in blocchi di 5 (dalla più recente); con una stagione sola, una barra */
   const desc=SEASONS.slice().sort().reverse(); const groups=[];
   if(all) for(let i=0;i<desc.length;i+=5) groups.push(desc.slice(i,i+5)); else groups.push([S.season]);
   const ms0=matches();
-  const rows=groups.map(g=>{const o={};comps.forEach(c=>o[c]=0);ms0.filter(m=>g.includes(m.season)).forEach(m=>o[m.comp]++);return{s:blockLabel(g),g,lo:g[g.length-1],hi:g[0],o,tot:Object.values(o).reduce((a,b)=>a+b,0)};});
+  const rows=groups.map(g=>{const o={};comps.forEach(c=>o[c]=0);ms0.filter(m=>g.includes(m.season)).forEach(m=>o[gk(m.comp)]++);return{s:blockLabel(g),g,lo:g[g.length-1],hi:g[0],o,tot:Object.values(o).reduce((a,b)=>a+b,0)};});
   const W=box.clientWidth||520, lw=64, rh=38, H=rows.length*rh+8, mx=Math.max(1,...rows.map(r=>r.tot)), sc=(W-lw-40)/mx;
   let g='';
   rows.forEach((r,i)=>{ let x=lw; const y=i*rh+6;
@@ -337,9 +342,9 @@ function chartCompBars(box){
       if(w>22) g+=`<text x="${x+(w-2)/2}" y="${y+16}" text-anchor="middle" style="pointer-events:none;fill:#fff;font-weight:600;font-size:12.3px;paint-order:stroke;stroke:rgba(0,0,0,.35);stroke-width:2px">${n}</text>`;
       x+=w; }
     g+=`<text x="${x+4}" y="${y+16}" class="t" style="font-weight:600">${r.tot}</text>`; });
-  box.replaceChildren(legend(comps)); box.insertAdjacentHTML('beforeend',`<svg width="${W}" height="${H}" role="img" aria-label="Partite per competizione e periodo">${g}</svg>`);
-  bind(box,k=>{const[i,c]=k.split('|');return{title:`${rows[i].s} · ${c}`,rows:[{v:rows[i].o[c],l:'partite (clic per vederle)',c:cc(c)}]};});
-  box.addEventListener('click',e=>{ const t=e.target.closest('[data-b]'); if(!t) return; const r=rows[+t.dataset.b]; goMatches(all?null:r.lo, t.dataset.c||null, all?[r.lo,r.hi]:null); });
+  box.replaceChildren(legend(comps,glab)); box.insertAdjacentHTML('beforeend',`<svg width="${W}" height="${H}" role="img" aria-label="Partite per competizione e periodo">${g}</svg>`);
+  bind(box,k=>{const[i,c]=k.split('|');return{title:`${rows[i].s} · ${glab(c)}`,rows:[{v:rows[i].o[c],l:'partite (clic per vederle)',c:cc(c)}]};});
+  box.addEventListener('click',e=>{ const t=e.target.closest('[data-b]'); if(!t) return; const r=rows[+t.dataset.b]; goMatches(all?null:r.lo, null, all?[r.lo,r.hi]:null, t.dataset.c?gmembers(t.dataset.c):null); });
 }
 
 /* partite per il grafico dell'età: periodo scelto nel riquadro (la competizione segue sempre il filtro in alto) */
@@ -448,7 +453,7 @@ function viewOverview(v){
     h('p',{class:'note'},A.view==='season'?'Una scatola per stagione: trattino = media, scatola = dal 25° al 75° percentile, baffi = minimo e massimo delle età medie delle singole partite (pesate sui minuti giocati)':'Pesata sui minuti giocati'),
     ageControls(),h('div',{id:'ch2'}));
   const c3=h('div',{class:'card'},h('h2',{},'Presenze per minuti – top 10'),h('p',{class:'note'},'Primi 10 per minuti giocati nel filtro attuale'),h('div',{id:'ch3'}));
-  const rows=COMPS.filter(c=>S.comps.has(c)).map(c=>{const l=ms.filter(m=>m.comp===c);if(!l.length)return null;const r=l.filter(m=>m.gf!=null);const n={V:0,N:0,P:0};l.forEach(m=>{if(m.res)n[m.res]++;});return h('tr',{class:'clk',title:'Vedi le partite',onclick:()=>goMatches(null,c)},h('td',{html:`<i class="cd" style="background:${cc(c)};height:10px"></i>${esc(c)}`}),h('td',{},l.length),h('td',{},n.V),h('td',{},n.N),h('td',{},n.P),h('td',{},r.reduce((a,m)=>a+m.gf,0)+'–'+r.reduce((a,m)=>a+m.ga,0)),h('td',{},Object.keys(pstats(l)).length));}).filter(Boolean);
+  const rows=[...new Set(COMPS.filter(c=>S.comps.has(c)).map(gk))].map(c=>{const l=ms.filter(m=>gk(m.comp)===c);if(!l.length)return null;const r=l.filter(m=>m.gf!=null);const n={V:0,N:0,P:0};l.forEach(m=>{if(m.res)n[m.res]++;});return h('tr',{class:'clk',title:'Vedi le partite',onclick:()=>goMatches(null,null,null,gmembers(c))},h('td',{html:`<i class="cd" style="background:${cc(c)};height:10px"></i>${esc(glab(c))}`}),h('td',{},l.length),h('td',{},n.V),h('td',{},n.N),h('td',{},n.P),h('td',{},r.reduce((a,m)=>a+m.gf,0)+'–'+r.reduce((a,m)=>a+m.ga,0)),h('td',{},Object.keys(pstats(l)).length));}).filter(Boolean);
   const c4=h('div',{class:'card'},h('h2',{},'Per competizione'),h('p',{class:'note'},'Bilancio e giocatori utilizzati · clic su una riga per vedere le partite'),h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'Competizione'),h('th',{},'Part.'),h('th',{},'V'),h('th',{},'N'),h('th',{},'P'),h('th',{},'Gol'),h('th',{},'Giocatori'))),h('tbody',{},rows))));
   const c5=h('div',{class:'card'},h('h2',{},'Classifica presenze – top 10'),h('p',{class:'note'},'Primi 10 nel filtro attuale · clic per la scheda Giocatori ordinata per presenze'),h('div',{id:'ch5'}));
   const c6=h('div',{class:'card'},h('h2',{},'Classifica marcatori – top 10'),h('p',{class:'note'},'Primi 10 nel filtro attuale (rigori inclusi, autogol esclusi) · clic per la scheda Giocatori ordinata per gol'+(COV<ms.length?` · eventi raccolti per ${COV} partite su ${ms.length}`:'')),h('div',{id:'ch6'}));
