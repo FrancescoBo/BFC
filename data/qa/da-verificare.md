@@ -100,3 +100,14 @@ Da segnalare:
 - Autogol: Ingesson (Parma, 83′), Dal Canto (Cagliari), Paganin (Juventus) per gli avversari; Savino, Bilica e Crasson a favore del Bologna. Verona–Bologna 05/03/2000: Transfermarkt non riporta la panchina, aggiunti solo i due subentrati.
 - Un solo rigore con assist indicato (Fontolan per Ingesson, Inter 15/12): scartato come per le altre stagioni. Gli eventi senza minuto (quasi tutti cartellini) restano a «Minuto non noto».
 - Ferrari A. (portiere nato nel 1977) ha slug `ferrari-andrea-1977` per distinguerlo da Ferrari A. (portiere, 1986) di 2000/01.
+
+## 1998/99 (Serie A, Coppa Italia, Coppa UEFA, Coppa Intertoto e spareggio UEFA, 60 partite) — fonte Transfermarkt
+- Fonte unica Transfermarkt (`diretta` nullo). Numerazione 2903–2962 dal sito bolognafc.it. Allenatore Carlo Mazzone in tutte le partite.
+- Intertoto: vittoria finale sul Ruch Chorzów (terzo turno col National Bucarest, semifinale con la Sampdoria). Nomi squadre come sul sito del Bologna (National Bucarest, Ruch Chorzów).
+- Turni: Coppa Italia «2° turno» di Transfermarkt (Reggina) → Sedicesimi di finale, poi Ottavi (Sampdoria), Quarti (Juventus), Semifinale (Fiorentina); il sito del Bologna li chiama «1° turno» e «2° turno». Coppa UEFA: Trentaduesimi (Sporting), Sedicesimi (Slavia Praga), Ottavi (Betis), Quarti (Lione), Semifinale (Marsiglia), come sul sito.
+- **Fiorentina–Bologna (Coppa Italia, semifinale, ritorno, 10/03/1999)**: doppietta di Binotto (18′, 64′) per lo 0-2 al 90′, poi supplementari con i gol viola di Repka (98′) e Rui Costa (rigore, 118′): `ft` 0-2, `aet` 2-2, minuti calcolati fino al 120′. Il Bologna perde la semifinale (andata 0-2 in casa).
+- Spareggio UEFA con l'Inter: andata 27/05/1999 (Transfermarkt; il sito indica il 28/05), ritorno 30/05, entrambe vinte (2-1). Competizione «Serie A», turno `po_uefa`.
+- Città: il sito del Bologna riporta «Bergamo» per Sampdoria–Bologna (Coppa Italia, 28/10) e per Bologna–Sampdoria (11/11), e «Bologna» per Sampdoria–Bologna di campionato (10/01): errori evidenti, messe Genova, Bologna, Genova.
+- Panchina non riportata da Transfermarkt in Empoli–Bologna, Bologna–Slavia Praga, Bologna–Lione e Bologna–Sampdoria (16/05): aggiunti alla panchina solo i subentrati.
+- Autogol: Mangone (Piacenza), Paramatti (Salernitana) e Magoni (Milan) per gli avversari; Bergomi (Inter) a favore del Bologna. Un solo rigore con assist indicato (Signori per se stesso, Ruch Chorzów), scartato. 170 eventi senza minuto (quasi tutti cartellini) restano a «Minuto non noto».
+- Giocatori nuovi da Transfermarkt, tra cui Cappioli, Mangone, Magoni, Bettarini, Maini (Giampiero, da non confondere con Marco), Simutenkov e Foschini (Antonio, diverso da Marco).

@@ -1,13 +1,73 @@
 # Report controlli
 
-- partite: 1149 (arricchite: 1148, solo seed: 1)
+- partite: 1209 (arricchite: 1208, solo seed: 1)
 - errori: 0
-- avvisi: 330
+- avvisi: 390
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1998-07-18-national-bucarest-coppa-intertoto: id diretta mancante
+- 1998-07-25-national-bucarest-coppa-intertoto: id diretta mancante
+- 1998-07-29-sampdoria-coppa-intertoto: id diretta mancante
+- 1998-08-05-sampdoria-coppa-intertoto: id diretta mancante
+- 1998-08-11-ruch-chorz-w-coppa-intertoto: id diretta mancante
+- 1998-08-25-ruch-chorz-w-coppa-intertoto: id diretta mancante
+- 1998-09-09-reggina-coppa-italia: id diretta mancante
+- 1998-09-12-milan-serie-a: id diretta mancante
+- 1998-09-15-sporting-lisbona-coppa-uefa: id diretta mancante
+- 1998-09-20-udinese-serie-a: id diretta mancante
+- 1998-09-23-reggina-coppa-italia: id diretta mancante
+- 1998-09-26-bari-serie-a: id diretta mancante
+- 1998-09-29-sporting-lisbona-coppa-uefa: id diretta mancante
+- 1998-10-04-parma-serie-a: id diretta mancante
+- 1998-10-17-empoli-serie-a: id diretta mancante
+- 1998-10-20-slavia-praga-coppa-uefa: id diretta mancante
+- 1998-10-25-piacenza-serie-a: id diretta mancante
+- 1998-10-28-sampdoria-coppa-italia: id diretta mancante
+- 1998-10-31-venezia-serie-a: id diretta mancante
+- 1998-11-03-slavia-praga-coppa-uefa: id diretta mancante
+- 1998-11-08-roma-serie-a: id diretta mancante
+- 1998-11-11-sampdoria-coppa-italia: id diretta mancante
+- 1998-11-15-vicenza-serie-a: id diretta mancante
+- 1998-11-21-perugia-serie-a: id diretta mancante
+- 1998-11-24-betis-siviglia-coppa-uefa: id diretta mancante
+- 1998-11-29-juventus-serie-a: id diretta mancante
+- 1998-12-05-fiorentina-serie-a: id diretta mancante
+- 1998-12-08-betis-siviglia-coppa-uefa: id diretta mancante
+- 1998-12-13-salernitana-serie-a: id diretta mancante
+- 1998-12-20-cagliari-serie-a: id diretta mancante
+- 1999-01-06-lazio-serie-a: id diretta mancante
+- 1999-01-10-sampdoria-serie-a: id diretta mancante
+- 1999-01-13-juventus-coppa-italia: id diretta mancante
+- 1999-01-17-inter-serie-a: id diretta mancante
+- 1999-01-24-milan-serie-a: id diretta mancante
+- 1999-01-26-juventus-coppa-italia: id diretta mancante
+- 1999-01-31-udinese-serie-a: id diretta mancante
+- 1999-02-07-bari-serie-a: id diretta mancante
+- 1999-02-14-parma-serie-a: id diretta mancante
+- 1999-02-18-fiorentina-coppa-italia: id diretta mancante
+- 1999-02-21-empoli-serie-a: id diretta mancante
+- 1999-02-27-piacenza-serie-a: id diretta mancante
+- 1999-03-02-lione-coppa-uefa: id diretta mancante
+- 1999-03-07-venezia-serie-a: id diretta mancante
+- 1999-03-10-fiorentina-coppa-italia: id diretta mancante
+- 1999-03-13-roma-serie-a: id diretta mancante
+- 1999-03-16-lione-coppa-uefa: id diretta mancante
+- 1999-03-21-vicenza-serie-a: id diretta mancante
+- 1999-04-03-perugia-serie-a: id diretta mancante
+- 1999-04-06-marsiglia-coppa-uefa: id diretta mancante
+- 1999-04-11-juventus-serie-a: id diretta mancante
+- 1999-04-17-fiorentina-serie-a: id diretta mancante
+- 1999-04-20-marsiglia-coppa-uefa: id diretta mancante
+- 1999-04-25-salernitana-serie-a: id diretta mancante
+- 1999-05-02-cagliari-serie-a: id diretta mancante
+- 1999-05-09-lazio-serie-a: id diretta mancante
+- 1999-05-16-sampdoria-serie-a: id diretta mancante
+- 1999-05-23-inter-serie-a: id diretta mancante
+- 1999-05-27-inter-serie-a: id diretta mancante
+- 1999-05-30-inter-serie-a: id diretta mancante
 - 1999-08-28-torino-serie-a: id diretta mancante
 - 1999-09-12-parma-serie-a: id diretta mancante
 - 1999-09-16-zenit-san-pietroburgo-coppa-uefa: id diretta mancante
