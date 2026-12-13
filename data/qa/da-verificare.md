@@ -153,11 +153,12 @@ Da segnalare:
 
 - Nomi dei turni di Coppa Italia: uniformati a quelli di Wikipedia (it) per ogni stagione («Primo turno», «Secondo turno», … fino al «Quarto turno»; poi ottavi, quarti, ecc.). Le note sopra che parlano di «nome da verificare» o di «Sedicesimi/Sessantaquattresimi» si riferiscono alle vecchie etichette per frazione di tabellone, ora sostituite; lo `stage` nei dati non è cambiato.
 
-## 1993/94 (Coppa Italia, Serie C1 girone A e play-off, 37 partite) — fonte Transfermarkt
-- Allenatori Alberto Zaccheroni (Coppa Italia e giornate 1-12) ed Edoardo Reja (dalla 13ª e play-off). Numerazione 2702–2738 dedotta per continuità con il 1994/95 (che parte da 2739), non verificata sul sito bolognafc.it (non raggiungibile).
+## 1993/94 (Coppa Italia, Coppa Italia Serie C, Serie C1 girone A e play-off, 39 partite) — fonte Transfermarkt
+- Allenatori Alberto Zaccheroni (Coppa Italia e giornate 1-12) ed Edoardo Reja (dalla 13ª e play-off). Numerazione 2700–2738 dedotta per continuità con il 1994/95 (che parte da 2739), non verificata sul sito bolognafc.it (non raggiungibile).
 - Bologna 4° con 58 punti (17 V, 7 N, 10 P, 41-26): coincide con la classifica di Wikipedia. Semifinali play-off con la SPAL: 0-2 (05/06/1994) e 1-0 a Ferrara (12/06), SPAL passa; vince il Como.
 - Spal–Bologna 10/10/1993: formazione dalla pagina Transfermarkt (tabella letta a parte). Bologna–Empoli 30/10/1993: solo 10 titolari su Transfermarkt (11° non noto; eccezione nel controllo dei dati).
 - Cartellini: Transfermarkt li riporta solo in Spal–Bologna (5ª, senza minuto), Bologna–Fiorenzuola (12ª, senza minuto salvo il rosso a Lorusso all'86') e Fiorenzuola–Bologna (29ª, con minuto).
 - Risultati di altre squadre: 5 partite di Transfermarkt (giornate 1, 4, 14 ×3) differivano dalla matrice di Wikipedia; per la classifica e il grafico si usano i risultati di Wikipedia (i punti tornano con la classifica finale).
 - Coppa Italia 1993/94: date dei turni a due partite approssimate (Worldfootball: 06/10 e 27/10, 01/12 e 15/12, 05/01 e 26/01, 09/02 e 24/02, 06/04 e 20/04); primo turno tutto il 22/08/1993.
 - Play-off: ritorno Mantova–Como indicato da Wikipedia il 16/06/1994.
+- Coppa Italia Serie C 1993/94 (non su Transfermarkt; Wikipedia, pagina della competizione e della stagione): il Bologna, uscito al primo turno di Coppa Italia, entra ai sedicesimi con il Montevarchi: 24/11/1993 Bologna–Montevarchi 1-0 (Ermini 50'), 08/12/1993 Montevarchi–Bologna 1-0 dts (Scattini 84'), rigori 4-2 per il Montevarchi. Il tabellone della competizione dà «2-4 dcr» e il testo della stagione «4-2», mentre il riquadro della partita riporta «5-3»: tenuto 4-2. Partite `seed`, senza formazioni. Date delle altre sfide dei turni approssimate (intervalli ufficiali).

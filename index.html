@@ -4043,7 +4043,7 @@ function drawBracket(v,cd,o){
   const M=cd.rows.split('\n').map(l=>l.split('|')).map(a=>({r:a[0],h:a[1],a:a[2],sh:a[3]===''?null:+a[3],sa:a[4]===''?null:+a[4],ph:a[5]===''?null:+a[5],pa:a[6]===''?null:+a[6],d:a[7]})).sort((x,y)=>x.d<y.d?-1:x.d>y.d?1:0);
   const ties=[]; for(const m of M){ let T=ties.find(x=>x.r===m.r&&((x.A===m.h&&x.B===m.a)||(x.A===m.a&&x.B===m.h))); if(!T){T={r:m.r,A:m.h,B:m.a,ga:0,gb:0,pa:null,pb:null,legs:[]};ties.push(T);} const f=T.A===m.h; if(m.sh!=null){T.ga+=f?m.sh:m.sa; T.gb+=f?m.sa:m.sh;} else T.pend=true; if(m.ph!=null){T.pa=f?m.ph:m.pa;T.pb=f?m.pa:m.ph;} T.legs.push({a:f?m.sh:m.sa,b:f?m.sa:m.sh,d:m.d}); }
   const ri=r=>RO.indexOf(r);
-  for(const T of ties){ const nx=ties.filter(x=>ri(x.r)===ri(T.r)+1); T.win=T.r===LAST?(T.ga>T.gb?T.A:T.gb>T.ga?T.B:T.pa!=null?(T.pa>T.pb?T.A:T.B):(o.away&&T.legs.length===2&&T.legs[1].a!=null&&T.legs[1].b>T.legs[0].b?T.A:T.B)):[T.A,T.B].find(x=>nx.some(y=>y.A===x||y.B===x))||null; T.f=[T.A,T.B].map(x=>ties.find(y=>ri(y.r)===ri(T.r)-1&&(y.A===x||y.B===x))).filter(Boolean); }
+  for(const T of ties){ const nx=ties.filter(x=>ri(x.r)===ri(T.r)+1); T.win=T.r===LAST?(T.ga>T.gb?T.A:T.gb>T.ga?T.B:T.pa!=null?(T.pa>T.pb?T.A:T.B):(o.awayg&&T.legs.length===2?((T.legs[1].a>T.legs[0].b)?T.A:T.B):o.away&&T.legs.length===2&&T.legs[1].a!=null&&T.legs[1].b>T.legs[0].b?T.A:T.B)):[T.A,T.B].find(x=>nx.some(y=>y.A===x||y.B===x))||null; T.f=[T.A,T.B].map(x=>ties.find(y=>ri(y.r)===ri(T.r)-1&&(y.A===x||y.B===x))).filter(Boolean); }
   if(cd.live){
     const done=T=>!T.pend, dec=T=>done(T)?(T.ga>T.gb?T.A:T.gb>T.ga?T.B:(T.pa>T.pb?T.A:T.B)):null;
     ties.forEach(T=>{T.win=dec(T);});
@@ -4073,7 +4073,70 @@ function drawBracket(v,cd,o){
   if(o.icon||o.iconSVG||(!o.eu&&mm)) for(const cs of [...[...v.querySelectorAll('svg')].pop().querySelectorAll('text[data-champ]')]){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg',o.iconSVG?'svg':'image'); if(o.iconSVG){ im.setAttribute('viewBox','0 0 512 512'); im.innerHTML=o.iconSVG; } else im.setAttribute('href',o.icon||mm[1]); if(o.iconFilter) im.style.filter=o.iconFilter; im.setAttribute('x',bb.x+bb.width+5); { const k2=$('svg',v).getBoundingClientRect().width/W, base=+cs.getAttribute('y'); const isz=o.iconSize||16; im.setAttribute('y',(base-0.36*(12.8/k2)-isz/2).toFixed(1)); im.setAttribute('width',isz); im.setAttribute('height',isz); } cs.parentNode.appendChild(im); }
 }
 /* nomi dei turni di Coppa Italia come su Wikipedia: fino al 2020/21 «Primo…Quarto turno», dal 2021/22 «Turno preliminare», «Trentaduesimi», «Sedicesimi»; poi ottavi, quarti, semifinali, finale */
-const CIC={'1994/95':{name:'Coppa Italia Serie C 1994/95',src:'Wikipedia (it.wikipedia). Il Bologna, in Serie C1, entrava al terzo turno. Tutti i turni si giocavano con andata e ritorno (nel tabellone la prima gara è l\'andata e la seconda il ritorno, con la casa effettiva di ciascuna gara); la squadra che passa il turno è quella presente nel turno successivo. Date: certe solo quelle delle partite del Bologna e della finale, le altre sono indicative. Vinse il Varese sul Forlì · Icona del vincitore: Coccarda Coppa Italia LegaPro, via Wikipedia',rows:`R1|Alessandria|Aosta|0|0|||1994-08-28
+const CIC={
+ '1993/94':{name:'Coppa Italia Serie C 1993/94',src:'Wikipedia (it.wikipedia). Il Bologna, eliminato al primo turno della Coppa Italia, entrava ai sedicesimi di finale insieme alle altre nove squadre uscite al primo turno (la fase a gironi, 16 gruppi di cinque con gare uniche, non è rappresentata). Tutti i turni si giocavano con andata e ritorno (nel tabellone la prima gara è l\'andata e la seconda il ritorno, con la casa effettiva di ciascuna gara); a parità nel totale valeva la regola dei gol fuori casa, poi i rigori. Date: certe solo quelle delle partite del Bologna, le altre sono indicative (dentro gli intervalli ufficiali di ciascun turno). Vinse la Triestina sul Perugia (3-3 nel totale, per i gol fuori casa) · Icona del vincitore: Coccarda Coppa Italia LegaPro, via Wikipedia',rows:`16|Avellino|Avezzano|1|1|||1993-11-24
+16|Barletta|Sora|0|0|||1993-11-24
+16|Bologna|Montevarchi|1|0|||1993-11-24
+16|Carpi|Fiorenzuola|2|0|||1993-11-24
+16|Casarano|Fasano|0|0|||1993-11-24
+16|Chievo|Triestina|1|4|||1993-11-24
+16|Como|Solbiatese|0|0|||1993-11-24
+16|Empoli|Livorno|0|1|||1993-11-24
+16|Giarre|Leonzio|2|0|||1993-11-24
+16|Lecco|Leffe|1|1|||1993-11-24
+16|Licata|Reggina|1|0|||1993-11-24
+16|Mantova|Spal|0|0|||1993-11-24
+16|Perugia|Gualdo|0|0|||1993-11-24
+16|Prato|Pontedera|2|2|||1993-11-24
+16|Salernitana|Sangiuseppese|4|1|||1993-11-24
+16|Sambenedettese|Civitanovese|1|1|||1993-11-24
+16|Avezzano|Avellino|1|2|||1993-12-08
+16|Sora|Barletta|2|0|||1993-12-08
+16|Montevarchi|Bologna|1|0|4|2|1993-12-08
+16|Fiorenzuola|Carpi|2|0|3|1|1993-12-08
+16|Fasano|Casarano|0|0|4|5|1993-12-08
+16|Triestina|Chievo|0|2|||1993-12-08
+16|Solbiatese|Como|1|2|||1993-12-08
+16|Livorno|Empoli|2|1|||1993-12-08
+16|Leonzio|Giarre|1|0|||1993-12-08
+16|Leffe|Lecco|1|2|||1993-12-08
+16|Reggina|Licata|0|0|||1993-12-08
+16|Spal|Mantova|1|1|||1993-12-08
+16|Gualdo|Perugia|0|1|||1993-12-08
+16|Pontedera|Prato|5|2|||1993-12-08
+16|Sangiuseppese|Salernitana|0|1|||1993-12-08
+16|Civitanovese|Sambenedettese|0|2|||1993-12-08
+8|Avellino|Sora|2|0|||1994-01-09
+8|Casarano|Salernitana|1|4|||1994-01-09
+8|Giarre|Licata|3|1|||1994-01-09
+8|Lecco|Como|0|0|||1994-01-09
+8|Livorno|Pontedera|0|0|||1994-01-09
+8|Mantova|Triestina|2|2|||1994-01-09
+8|Montevarchi|Fiorenzuola|1|0|||1994-01-09
+8|Sambenedettese|Perugia|1|3|||1994-01-09
+8|Sora|Avellino|3|0|||1994-02-02
+8|Salernitana|Casarano|2|0|||1994-02-02
+8|Licata|Giarre|2|1|||1994-02-02
+8|Como|Lecco|2|1|||1994-02-02
+8|Pontedera|Livorno|1|1|||1994-02-02
+8|Triestina|Mantova|1|0|||1994-02-02
+8|Fiorenzuola|Montevarchi|2|1|||1994-02-02
+8|Perugia|Sambenedettese|1|0|||1994-02-02
+QF|Giarre|Salernitana|1|1|||1994-02-26
+QF|Livorno|Triestina|0|2|||1994-02-26
+QF|Montevarchi|Como|1|0|||1994-02-26
+QF|Sora|Perugia|1|2|||1994-02-26
+QF|Salernitana|Giarre|2|1|||1994-03-09
+QF|Triestina|Livorno|2|1|||1994-03-09
+QF|Como|Montevarchi|2|1|||1994-03-09
+QF|Perugia|Sora|1|1|||1994-03-09
+SF|Montevarchi|Triestina|0|0|||1994-03-31
+SF|Salernitana|Perugia|2|2|||1994-03-31
+SF|Triestina|Montevarchi|3|2|||1994-04-13
+SF|Perugia|Salernitana|0|0|||1994-04-13
+F|Triestina|Perugia|1|1|||1994-04-28
+F|Perugia|Triestina|2|2|||1994-05-12`},
+ '1994/95':{name:'Coppa Italia Serie C 1994/95',src:'Wikipedia (it.wikipedia). Il Bologna, in Serie C1, entrava al terzo turno. Tutti i turni si giocavano con andata e ritorno (nel tabellone la prima gara è l\'andata e la seconda il ritorno, con la casa effettiva di ciascuna gara); la squadra che passa il turno è quella presente nel turno successivo. Date: certe solo quelle delle partite del Bologna e della finale, le altre sono indicative. Vinse il Varese sul Forlì · Icona del vincitore: Coccarda Coppa Italia LegaPro, via Wikipedia',rows:`R1|Alessandria|Aosta|0|0|||1994-08-28
 R1|Aosta|Alessandria|2|3|||1994-09-04
 R1|Baracca Lugo|Prato|1|2|||1994-08-28
 R1|Prato|Baracca Lugo|1|1|||1994-09-04
@@ -4257,7 +4320,7 @@ function viewCup(v,KD){
   const key=((UFK?S.uefa:INTK?S.int:SUP?S.sup:CIK?S.cic:S.cup)||'').replace('-','/'), cd=(UFK?UEFA:INTK?INT:SUP?SUPC:CIK?CIC:CUP)[key], CN=UFK?'Coppa UEFA':INTK?'Coppa Intertoto':SUP?'Supercoppa italiana':CIK?'Coppa Italia Serie C':'Coppa Italia', CD=CN;
   const back=seasonNav(key,CN);
   if(!cd){ v.append(back,h('div',{class:'card'},'Tabellone non disponibile.')); return; }
-  v.append(back); drawBracket(v,cd,CIK?{RO:['R1','R2','R3','8','QF','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno','8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1500,BW:172,icon:'https://it.wikipedia.org/wiki/Special:FilePath/Coccarda_Coppa_Italia_LegaPro_color.svg',iconSize:24}:UFK?{RO:cd.ro||['R1','R2','R3','R4','QF','SF','F'],RN:cd.rn||{R1:'Primo turno',R2:'Secondo turno',R3:'Sedicesimi di finale',R4:'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:cd.w7||1320,eu:true,flags:true,BW:176,GX:12,fpx:11.5,iconSVG:ELICO,iconSize:22,note:cd.note}:INTK?{RO:['R1','R2','R3','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno',SF:'Semifinali',F:'Finali'},W7:1254,eu:true,flags:true,BW:176,GX:12,fpx:11.5,iconSVG:INTICO,iconSize:22,note:cd.note}:SUP?{RO:['SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:'https://upload.wikimedia.org/wikipedia/commons/b/b2/Supercoppaitaliana.png',iconSize:24,note:'Da sinistra a destra, dalle semifinali alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori. Fonte: diretta.it · Icona del vincitore: Napoletano, CC BY-SA 2.5, via Wikimedia Commons'}:(key==='1998/99'||key==='1997/98'||key==='1996/97'||key==='1995/96'||key==='1994/95'||key==='1993/94')?{RO:['32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key),away:key==='1998/99'}:(key==='2004/05'||key==='2003/04'||key==='2002/03'||key==='2001/02'||key==='2000/01'||key==='1999/00'||key==='1998/99'||key==='1997/98'||key==='1996/97')?{RO:['16','8','QF','SF','F'],W7:1254,RN:cupRN(key),away:key==='1998/99'}:/(^|\n)128\|/.test(cd.rows)?{RO:['128','64','32','16','8','QF','SF','F'],RN:cupRN(key)}:{RO:['64','32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key)});
+  v.append(back); drawBracket(v,cd,CIK&&key==='1993/94'?{RO:['16','8','QF','SF','F'],RN:{'16':'Sedicesimi di finale','8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1254,BW:172,awayg:true,icon:'https://it.wikipedia.org/wiki/Special:FilePath/Coccarda_Coppa_Italia_LegaPro_color.svg',iconSize:24}:CIK?{RO:['R1','R2','R3','8','QF','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno','8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1500,BW:172,icon:'https://it.wikipedia.org/wiki/Special:FilePath/Coccarda_Coppa_Italia_LegaPro_color.svg',iconSize:24}:UFK?{RO:cd.ro||['R1','R2','R3','R4','QF','SF','F'],RN:cd.rn||{R1:'Primo turno',R2:'Secondo turno',R3:'Sedicesimi di finale',R4:'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:cd.w7||1320,eu:true,flags:true,BW:176,GX:12,fpx:11.5,iconSVG:ELICO,iconSize:22,note:cd.note}:INTK?{RO:['R1','R2','R3','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno',SF:'Semifinali',F:'Finali'},W7:1254,eu:true,flags:true,BW:176,GX:12,fpx:11.5,iconSVG:INTICO,iconSize:22,note:cd.note}:SUP?{RO:['SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:'https://upload.wikimedia.org/wikipedia/commons/b/b2/Supercoppaitaliana.png',iconSize:24,note:'Da sinistra a destra, dalle semifinali alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori. Fonte: diretta.it · Icona del vincitore: Napoletano, CC BY-SA 2.5, via Wikimedia Commons'}:(key==='1998/99'||key==='1997/98'||key==='1996/97'||key==='1995/96'||key==='1994/95'||key==='1993/94')?{RO:['32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key),away:key==='1998/99'}:(key==='2004/05'||key==='2003/04'||key==='2002/03'||key==='2001/02'||key==='2000/01'||key==='1999/00'||key==='1998/99'||key==='1997/98'||key==='1996/97')?{RO:['16','8','QF','SF','F'],W7:1254,RN:cupRN(key),away:key==='1998/99'}:/(^|\n)128\|/.test(cd.rows)?{RO:['128','64','32','16','8','QF','SF','F'],RN:cupRN(key)}:{RO:['64','32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key)});
   if(cd.gir){ const first=cd.rows.split('\n')[0].split('|')[0], q=new Set(cd.rows.split('\n').map(l=>l.split('|')).filter(a=>a[0]===first).flatMap(a=>[a[1],a[2]])); v.append(h('div',{class:'card',style:'margin-top:16px'},h('h2',{},'Fase a gironi'),h('p',{class:'note'},cd.girnote||''),h('div',{style:'display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px 22px'},...cd.gir.split('\n').map((g,i)=>h('div',{},h('div',{class:'flabel',style:'margin:0 0 4px'},'Girone '+(i+1)),h('table',{style:'width:100%'},h('thead',{},h('tr',{},h('th',{class:'tl'},'Squadra'),...['Pt','G','V','N','P','GF','GS'].map(x=>h('th',{},x)))),h('tbody',{},...g.split(';').map(r=>{ const c=r.split(','); return h('tr',{style:q.has(c[0])?'font-weight:700':''},h('td',{class:'tl',html:esc(c[0])}),...c.slice(1).map(x=>h('td',{},x))); })))))))); }
   const cm=D.matches.filter(m=>m.season===key&&m.comp===CD).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
   const mb=h('div',{class:'card',id:'smatches',style:'margin-top:16px'},h('h2',{},'Partite'),h('p',{class:'note'},CN+' '+(INTK?key.slice(0,4):key)+'. Clic su una riga per il dettaglio; clic su una sfida del Bologna nel tabellone per aprirla qui.'),
@@ -4299,7 +4362,7 @@ const RES=[
     ['1996/97','Serie A - 7° posto','Coppa Italia - Semifinali','',''],
     ['1995/96','Serie B - 1° posto\nPromosso in Serie A','Coppa Italia - Semifinali','',''],
     ['1994/95','Serie C1 - 1° posto\nPromosso in Serie B','Coppa Italia - Primo turno eliminatorio\nCoppa Italia Serie C - Quarti di finale','',''],
-    ['1993/94','Serie C1 - 4° posto\nEliminato in semifinale ai play-off','Coppa Italia - Primo turno','','']
+    ['1993/94','Serie C1 - 4° posto\nEliminato in semifinale ai play-off','Coppa Italia - Primo turno\nCoppa Italia Serie C - Sedicesimi di finale','','']
 ];
 Object.assign(TEAMCC,{'AB Copenaghen': 'dk', 'AEK Atene': 'gr', 'Aalborg': 'dk', 'Ajax': 'nl', 'Amica Wronki': 'pl', 'Ankaragucu': 'tr', 'Anorthosis': 'cy', 'Aris': 'gr', 'Atl. Madrid': 'es', 'Leverkusen': 'de', 'Beira-Mar': 'pt', 'Brondby': 'dk', 'CSKA Sofia': 'bg', 'Debreceni': 'hu', 'Deportivo': 'es', 'Dinamo Bucarest': 'ro', 'Dukla B.B.': 'sk', 'Grasshoppers': 'ch', 'Grazer AK': 'at', 'HJK Helsinki': 'fi', 'Hajduk Spalato': 'hr', 'Hapoel Haifa': 'il', 'H. Tel Aviv': 'il', 'Helsingborg': 'se', 'IFK Goteborg': 'se', 'Inter Bratislava': 'sk', 'Ionikos': 'gr', 'Kaiserslautern': 'de', 'Karpaty Lviv': 'ua', 'Kilmarnock': 'gb-sct', 'Kryvbas': 'ua', 'LASK Linz': 'at', 'Lech Poznan': 'pl', 'Leeds': 'gb-eng', 'Legia Varsavia': 'pl', 'Lens': 'fr', 'Levski Sofia': 'bg', 'Lierse': 'be', 'Lokomotiv Mosca': 'ru', 'Lokomotivi Tb.': 'ge', 'Losanna': 'ch', 'Lyngby': 'dk', 'MTK Budapest': 'hu', 'Maiorca': 'es', 'Montpellier': 'fr', 'Nantes': 'fr', 'Newcastle': 'gb-eng', 'Olimpia Lubiana': 'si', 'Olympiakos': 'gr', 'Omonia': 'cy', 'Osijek': 'hr', 'Parma': 'it', 'Partizan': 'rs', 'Rapid Vienna': 'at', 'Roda Kerkrade': 'nl', 'Sachtar': 'ua', 'Skonto': 'lv', 'Spartak Mosca': 'ru', 'Spartak Trnava': 'sk', 'St Johnstone': 'gb-sct', 'Stabaek': 'no', 'Steaua Bucarest': 'ro', 'Teplice': 'cz', 'Torpedo Kutaisi': 'ge', 'Tottenham': 'gb-eng', 'Udinese': 'it', 'Viking': 'no', 'Vitesse': 'nl', 'Vitoria Setubal': 'pt', 'Vojvodina': 'rs', 'Werder Brema': 'de', 'West Ham': 'gb-eng', 'Widzew Lodz': 'pl', 'Wolfsburg': 'de', 'Zenit': 'ru', 'Zimbru': 'md', 'Zurigo': 'ch', 'M. Tel Aviv': 'il', 'Dortmund': 'de', 'Atletico Madrid': 'es'});
 Object.assign(TEAMCC,{'Fiorentina': 'it','Real Sociedad': 'es', 'Sparta Praga': 'cz', 'Blackburn': 'gb-eng', 'Dinamo Mosca': 'ru', 'Vitoria Setubal': 'pt', 'Feyenoord': 'nl', 'Arges Pitesti': 'ro', 'Silkeborg': 'dk', 'LKS Lodz': 'pl', 'Litex': 'bg', 'Grasshopper': 'ch', 'Stromsgodset': 'no', 'Schalke 04': 'de', 'Metz': 'fr', 'Kosice': 'sk', 'Maribor': 'si', 'Wisla Cracovia': 'pl', 'Vejle': 'dk', 'Bordeaux': 'fr', 'Obilic': 'rs', 'Beitar': 'il', 'Maritimo': 'pt', 'Valencia': 'es', 'Willem II': 'nl', 'Dinamo Tbilisi': 'ge', 'Ujpest': 'hu', 'Marsiglia': 'fr', 'Liverpool': 'gb-eng', 'Betis': 'es', 'Fenerbahce': 'tr'});
@@ -4340,7 +4403,7 @@ function viewData(v){
 <h3>Cartellini: stagioni con dati incompleti</h3>
 <p>Nel <b>1995/96</b> le fonti disponibili (Transfermarkt) riportano i cartellini solo in una parte delle partite; per 4 di esse sono stati integrati i nomi degli ammoniti dalle note de l'Unità (senza minuto). In <b>28 delle 45 partite</b> di quella stagione non risulta alcun cartellino: non significa che non ce ne siano stati, ma che non è stata trovata una fonte. I totali di gialli e rossi del 1995/96 sono quindi sottostimati.</p>
 <h3>1993/94: Serie C1 e Coppa Italia</h3>
-<p>Fonte unica Transfermarkt per le partite (37: Coppa Italia, 34 giornate del girone A di Serie C1, semifinali play-off con la SPAL). Titolari dal «Modulo», gol e cambi con minuto; nessuna panchina (restano solo i subentrati). Cartellini presenti solo in 3 partite (Spal–Bologna, Bologna–Fiorenzuola e Fiorenzuola–Bologna), quasi tutti senza minuto; assist quasi assenti. Nella gara con l'Empoli (30/10/1993) Transfermarkt riporta solo 10 titolari. Classifica, play-off e play-out da Wikipedia; il Bologna non ha giocato la Coppa Italia Serie C.</p>
+<p>Fonte unica Transfermarkt per le partite (39: Coppa Italia, Coppa Italia Serie C con il Montevarchi, 34 giornate del girone A di Serie C1, semifinali play-off con la SPAL). Titolari dal «Modulo», gol e cambi con minuto; nessuna panchina (restano solo i subentrati). Cartellini presenti solo in 3 partite (Spal–Bologna, Bologna–Fiorenzuola e Fiorenzuola–Bologna), quasi tutti senza minuto; assist quasi assenti. Nella gara con l'Empoli (30/10/1993) Transfermarkt riporta solo 10 titolari. Classifica, play-off e play-out da Wikipedia; in Coppa Italia Serie C (ammesso ai sedicesimi) le 2 partite con il Montevarchi hanno solo punteggio e marcatori, senza formazioni.</p>
 <h3>1994/95: Serie C1 e Coppa Italia Serie C</h3>
 <p>Nel <b>1994/95</b> il Bologna giocava in Serie C1 (girone A). Le due competizioni, <i>Serie C1</i> e <i>Coppa Italia Serie C</i> (diversa dalla Coppa Italia), hanno un colore proprio. Le 6 partite di Coppa Italia Serie C hanno solo il punteggio e i marcatori con il minuto, senza formazioni: i gol contano nelle statistiche, ma presenze, minuti e cartellini di quelle partite mancano. Nelle partite di campionato i cartellini compaiono solo in 4 partite e gli assist in 2 (senza minuto per i cartellini).</p>
 <h3>Aggiornare i dati</h3>

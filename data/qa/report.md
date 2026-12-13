@@ -1,6 +1,6 @@
 # Report controlli
 
-- partite: 1410 (arricchite: 1403, solo seed: 7)
+- partite: 1412 (arricchite: 1403, solo seed: 9)
 - errori: 0
 - avvisi: 586
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)

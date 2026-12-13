@@ -99,7 +99,7 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Bologna",
-   "num": 2702
+   "num": 2700
   },
   {
    "id": "1993-09-12-massese-serie-c1",
@@ -176,7 +176,7 @@
    "events": [],
    "coach": "zaccheroni-alberto",
    "city": "Massa",
-   "num": 2703
+   "num": 2701
   },
   {
    "id": "1993-09-19-palazzolo-serie-c1",
@@ -274,7 +274,7 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Bologna",
-   "num": 2704
+   "num": 2702
   },
   {
    "id": "1993-09-26-pro-sesto-serie-c1",
@@ -372,7 +372,7 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Sesto San Giovanni",
-   "num": 2705
+   "num": 2703
   },
   {
    "id": "1993-10-03-spezia-serie-c1",
@@ -480,7 +480,7 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Bologna",
-   "num": 2706
+   "num": 2704
   },
   {
    "id": "1993-10-10-spal-serie-c1",
@@ -618,7 +618,7 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Ferrara",
-   "num": 2707
+   "num": 2705
   },
   {
    "id": "1993-10-17-chievo-serie-c1",
@@ -728,7 +728,7 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Bologna",
-   "num": 2708
+   "num": 2706
   },
   {
    "id": "1993-10-24-alessandria-serie-c1",
@@ -816,7 +816,7 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Alessandria",
-   "num": 2709
+   "num": 2707
   },
   {
    "id": "1993-10-30-empoli-serie-c1",
@@ -902,7 +902,7 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Bologna",
-   "num": 2710
+   "num": 2708
   },
   {
    "id": "1993-11-07-como-serie-c1",
@@ -990,7 +990,7 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Como",
-   "num": 2711
+   "num": 2709
   },
   {
    "id": "1993-11-14-prato-serie-c1",
@@ -1118,7 +1118,7 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Bologna",
-   "num": 2712
+   "num": 2710
   },
   {
    "id": "1993-11-21-leffe-serie-c1",
@@ -1216,7 +1216,48 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Leffe",
-   "num": 2713
+   "num": 2711
+  },
+  {
+   "id": "1993-11-24-montevarchi-coppa-italia-serie-c",
+   "season": "1993/94",
+   "competition": "Coppa Italia Serie C",
+   "round": {
+    "label": "Sedicesimi di finale - Andata",
+    "stage": "r32",
+    "number": null,
+    "leg": 1
+   },
+   "date": "1993-11-24",
+   "home": "Bologna",
+   "away": "Montevarchi",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "seed",
+   "mins": {},
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "events": [
+    {
+     "type": "goal",
+     "min": 50,
+     "extra": null,
+     "team": "BOL",
+     "player": "ermini-franco",
+     "player_name": "Ermini F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "num": 2712
   },
   {
    "id": "1993-11-28-fiorenzuola-serie-c1",
@@ -1374,7 +1415,7 @@
    ],
    "coach": "zaccheroni-alberto",
    "city": "Bologna",
-   "num": 2714
+   "num": 2713
   },
   {
    "id": "1993-12-05-triestina-serie-c1",
@@ -1462,7 +1503,55 @@
    ],
    "coach": "reja-edoardo",
    "city": "Trieste",
-   "num": 2715
+   "num": 2714
+  },
+  {
+   "id": "1993-12-08-montevarchi-coppa-italia-serie-c",
+   "season": "1993/94",
+   "competition": "Coppa Italia Serie C",
+   "round": {
+    "label": "Sedicesimi di finale - Ritorno",
+    "stage": "r32",
+    "number": null,
+    "leg": 2
+   },
+   "date": "1993-12-08",
+   "home": "Montevarchi",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": [
+     1,
+     0
+    ],
+    "pens": [
+     4,
+     2
+    ]
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "seed",
+   "mins": {},
+   "coach": "reja-edoardo",
+   "city": "Montevarchi",
+   "events": [
+    {
+     "type": "goal",
+     "min": 84,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Scattini",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "num": 2715,
+   "shootout_unknown": true
   },
   {
    "id": "1993-12-12-mantova-serie-c1",
