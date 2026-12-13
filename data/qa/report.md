@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 1373 (arricchite: 1366, solo seed: 7)
+- partite: 1410 (arricchite: 1403, solo seed: 7)
 - errori: 0
-- avvisi: 548
+- avvisi: 586
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1993-08-22-padova-coppa-italia: id diretta mancante
+- 1993-09-12-massese-serie-c1: id diretta mancante
+- 1993-09-19-palazzolo-serie-c1: id diretta mancante
+- 1993-09-26-pro-sesto-serie-c1: id diretta mancante
+- 1993-10-03-spezia-serie-c1: id diretta mancante
+- 1993-10-10-spal-serie-c1: id diretta mancante
+- 1993-10-17-chievo-serie-c1: id diretta mancante
+- 1993-10-24-alessandria-serie-c1: id diretta mancante
+- 1993-10-30-empoli-serie-c1: id diretta mancante
+- 1993-10-30-empoli-serie-c1: titolari = 10 (11° non riportato da Transfermarkt, noto)
+- 1993-11-07-como-serie-c1: id diretta mancante
+- 1993-11-14-prato-serie-c1: id diretta mancante
+- 1993-11-21-leffe-serie-c1: id diretta mancante
+- 1993-11-28-fiorenzuola-serie-c1: id diretta mancante
+- 1993-12-05-triestina-serie-c1: id diretta mancante
+- 1993-12-12-mantova-serie-c1: id diretta mancante
+- 1993-12-19-pistoiese-serie-c1: id diretta mancante
+- 1993-12-24-carrarese-serie-c1: id diretta mancante
+- 1994-01-16-carpi-serie-c1: id diretta mancante
+- 1994-01-23-massese-serie-c1: id diretta mancante
+- 1994-01-30-palazzolo-serie-c1: id diretta mancante
+- 1994-02-06-pro-sesto-serie-c1: id diretta mancante
+- 1994-02-13-spezia-serie-c1: id diretta mancante
+- 1994-02-20-spal-serie-c1: id diretta mancante
+- 1994-03-06-chievo-serie-c1: id diretta mancante
+- 1994-03-13-alessandria-serie-c1: id diretta mancante
+- 1994-03-20-empoli-serie-c1: id diretta mancante
+- 1994-03-27-como-serie-c1: id diretta mancante
+- 1994-04-10-prato-serie-c1: id diretta mancante
+- 1994-04-17-leffe-serie-c1: id diretta mancante
+- 1994-04-24-fiorenzuola-serie-c1: id diretta mancante
+- 1994-05-01-triestina-serie-c1: id diretta mancante
+- 1994-05-08-mantova-serie-c1: id diretta mancante
+- 1994-05-15-pistoiese-serie-c1: id diretta mancante
+- 1994-05-22-carrarese-serie-c1: id diretta mancante
+- 1994-05-29-carpi-serie-c1: id diretta mancante
+- 1994-06-05-spal-serie-c1: id diretta mancante
+- 1994-06-12-spal-serie-c1: id diretta mancante
 - 1994-08-21-atalanta-coppa-italia: id diretta mancante
 - 1994-08-28-palazzolo-serie-c1: id diretta mancante
 - 1994-09-04-massese-serie-c1: id diretta mancante

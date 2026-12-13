@@ -1,0 +1,3701 @@
+{
+ "season": "1993/94",
+ "matches": [
+  {
+   "id": "1993-08-22-padova-coppa-italia",
+   "season": "1993/94",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Primo turno",
+    "stage": "r64",
+    "number": null,
+    "leg": null
+   },
+   "date": "1993-08-22",
+   "home": "Bologna",
+   "away": "Padova",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "pergolizzi-rosario": 90,
+    "traversa-martino": 90,
+    "tarozzi-andrea": 90,
+    "casabianca-giuseppe": 90,
+    "trosce-carlo": 90,
+    "evangelisti-luca": 90,
+    "anaclerio-giuseppe": 90,
+    "ermini-franco": 83,
+    "cecconi-luca": 90,
+    "pazzaglia-luca": 90,
+    "campione-giuseppe": 8
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "pergolizzi-rosario",
+     "traversa-martino",
+     "tarozzi-andrea",
+     "casabianca-giuseppe",
+     "trosce-carlo",
+     "evangelisti-luca",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "cecconi-luca",
+     "pazzaglia-luca"
+    ],
+    "bench": [
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 83,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "ermini-franco"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 31,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 44,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Simonetta R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 82,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Maniero F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Bologna",
+   "num": 2702
+  },
+  {
+   "id": "1993-09-12-massese-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "1",
+    "stage": "matchday",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1993-09-12",
+   "home": "Massese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "affuso-emilio": 90,
+    "traversa-martino": 90,
+    "casabianca-giuseppe": 90,
+    "evangelisti-luca": 90,
+    "trosce-carlo": 90,
+    "anaclerio-giuseppe": 90,
+    "ermini-franco": 84,
+    "cecconi-luca": 90,
+    "pazzaglia-luca": 63,
+    "campione-giuseppe": 28,
+    "porro-alessandro": 7
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "affuso-emilio",
+     "traversa-martino",
+     "casabianca-giuseppe",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "cecconi-luca",
+     "pazzaglia-luca"
+    ],
+    "bench": [
+     "campione-giuseppe",
+     "porro-alessandro"
+    ]
+   },
+   "subs": [
+    {
+     "min": 63,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "pazzaglia-luca"
+    },
+    {
+     "min": 84,
+     "extra": null,
+     "in": "porro-alessandro",
+     "out": "ermini-franco"
+    }
+   ],
+   "events": [],
+   "coach": "zaccheroni-alberto",
+   "city": "Massa",
+   "num": 2703
+  },
+  {
+   "id": "1993-09-19-palazzolo-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "2",
+    "stage": "matchday",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1993-09-19",
+   "home": "Bologna",
+   "away": "Palazzolo",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "traversa-martino": 90,
+    "casabianca-giuseppe": 90,
+    "evangelisti-luca": 90,
+    "trosce-carlo": 46,
+    "anaclerio-giuseppe": 90,
+    "zago-alvise": 79,
+    "cecconi-luca": 90,
+    "pazzaglia-luca": 90,
+    "ermini-franco": 45,
+    "campione-giuseppe": 12
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "traversa-martino",
+     "casabianca-giuseppe",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "anaclerio-giuseppe",
+     "zago-alvise",
+     "cecconi-luca",
+     "pazzaglia-luca"
+    ],
+    "bench": [
+     "ermini-franco",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "ermini-franco",
+     "out": "trosce-carlo"
+    },
+    {
+     "min": 79,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "zago-alvise"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 82,
+     "extra": null,
+     "team": "BOL",
+     "player": "ermini-franco",
+     "player_name": "Ermini F.",
+     "assist": "presicci-gian-luca",
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 87,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": "anaclerio-giuseppe",
+     "kind": "open"
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Bologna",
+   "num": 2704
+  },
+  {
+   "id": "1993-09-26-pro-sesto-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "3",
+    "stage": "matchday",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1993-09-26",
+   "home": "Pro Sesto",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "traversa-martino": 90,
+    "casabianca-giuseppe": 90,
+    "evangelisti-luca": 90,
+    "anaclerio-giuseppe": 90,
+    "ermini-franco": 90,
+    "zago-alvise": 66,
+    "cecconi-luca": 90,
+    "pazzaglia-luca": 46,
+    "campione-giuseppe": 45,
+    "trosce-carlo": 25
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "traversa-martino",
+     "casabianca-giuseppe",
+     "evangelisti-luca",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "zago-alvise",
+     "cecconi-luca",
+     "pazzaglia-luca"
+    ],
+    "bench": [
+     "campione-giuseppe",
+     "trosce-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "pazzaglia-luca"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "in": "trosce-carlo",
+     "out": "zago-alvise"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 30,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Cavicchia M.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 88,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Brevi E.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Sesto San Giovanni",
+   "num": 2705
+  },
+  {
+   "id": "1993-10-03-spezia-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "4",
+    "stage": "matchday",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1993-10-03",
+   "home": "Bologna",
+   "away": "Spezia",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 61,
+    "casabianca-giuseppe": 90,
+    "evangelisti-luca": 90,
+    "trosce-carlo": 57,
+    "anaclerio-giuseppe": 90,
+    "ermini-franco": 90,
+    "cecconi-luca": 90,
+    "pazzaglia-luca": 90,
+    "campione-giuseppe": 34,
+    "traversa-martino": 30
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "casabianca-giuseppe",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "cecconi-luca",
+     "pazzaglia-luca"
+    ],
+    "bench": [
+     "campione-giuseppe",
+     "traversa-martino"
+    ]
+   },
+   "subs": [
+    {
+     "min": 57,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "trosce-carlo"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "in": "traversa-martino",
+     "out": "tarozzi-andrea"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 59,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Troli C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "BOL",
+     "player": "campione-giuseppe",
+     "player_name": "Campione G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 89,
+     "extra": null,
+     "team": "BOL",
+     "player": "pergolizzi-rosario",
+     "player_name": "Pergolizzi R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Bologna",
+   "num": 2706
+  },
+  {
+   "id": "1993-10-10-spal-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "5",
+    "stage": "matchday",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1993-10-10",
+   "home": "Spal",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "casabianca-giuseppe": 90,
+    "evangelisti-luca": 90,
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 90,
+    "anaclerio-giuseppe": 90,
+    "ermini-franco": 90,
+    "zago-alvise": 61,
+    "cecconi-luca": 90,
+    "campione-giuseppe": 89,
+    "traversa-martino": 30,
+    "porro-alessandro": 2
+   },
+   "lineups": {
+    "starters": [
+     "casabianca-giuseppe",
+     "evangelisti-luca",
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "zago-alvise",
+     "cecconi-luca",
+     "campione-giuseppe"
+    ],
+    "bench": [
+     "traversa-martino",
+     "porro-alessandro"
+    ]
+   },
+   "subs": [
+    {
+     "min": 61,
+     "extra": null,
+     "in": "traversa-martino",
+     "out": "zago-alvise"
+    },
+    {
+     "min": 89,
+     "extra": null,
+     "in": "porro-alessandro",
+     "out": "campione-giuseppe"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bottazzi A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 56,
+     "extra": null,
+     "team": "BOL",
+     "player": "ermini-franco",
+     "player_name": "Ermini F.",
+     "assist": "cecconi-luca",
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "casabianca-giuseppe",
+     "player_name": "Casabianca G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "ermini-franco",
+     "player_name": "Ermini F.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Vanoli R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bizzarri G.",
+     "reason": null
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Ferrara",
+   "num": 2707
+  },
+  {
+   "id": "1993-10-17-chievo-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "6",
+    "stage": "matchday",
+    "number": 6,
+    "leg": null
+   },
+   "date": "1993-10-17",
+   "home": "Bologna",
+   "away": "Chievo",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 90,
+    "casabianca-giuseppe": 90,
+    "evangelisti-luca": 90,
+    "anaclerio-giuseppe": 85,
+    "ermini-franco": 90,
+    "zago-alvise": 90,
+    "cecconi-luca": 90,
+    "campione-giuseppe": 90,
+    "traversa-martino": 6
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "casabianca-giuseppe",
+     "evangelisti-luca",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "zago-alvise",
+     "cecconi-luca",
+     "campione-giuseppe"
+    ],
+    "bench": [
+     "traversa-martino"
+    ]
+   },
+   "subs": [
+    {
+     "min": 85,
+     "extra": null,
+     "in": "traversa-martino",
+     "out": "anaclerio-giuseppe"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 30,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 34,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Gori R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 63,
+     "extra": null,
+     "team": "BOL",
+     "player": "zago-alvise",
+     "player_name": "Zago A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 63,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Gori R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Bologna",
+   "num": 2708
+  },
+  {
+   "id": "1993-10-24-alessandria-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "7",
+    "stage": "matchday",
+    "number": 7,
+    "leg": null
+   },
+   "date": "1993-10-24",
+   "home": "Alessandria",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 46,
+    "casabianca-giuseppe": 90,
+    "evangelisti-luca": 90,
+    "sacchetti-paolo": 90,
+    "anaclerio-giuseppe": 90,
+    "ermini-franco": 63,
+    "cecconi-luca": 90,
+    "campione-giuseppe": 90,
+    "traversa-martino": 45,
+    "zago-alvise": 28
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "casabianca-giuseppe",
+     "evangelisti-luca",
+     "sacchetti-paolo",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "cecconi-luca",
+     "campione-giuseppe"
+    ],
+    "bench": [
+     "traversa-martino",
+     "zago-alvise"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "traversa-martino",
+     "out": "tarozzi-andrea"
+    },
+    {
+     "min": 63,
+     "extra": null,
+     "in": "zago-alvise",
+     "out": "ermini-franco"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 8,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Terzaroli P.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Alessandria",
+   "num": 2709
+  },
+  {
+   "id": "1993-10-30-empoli-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "8",
+    "stage": "matchday",
+    "number": 8,
+    "leg": null
+   },
+   "date": "1993-10-30",
+   "home": "Bologna",
+   "away": "Empoli",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "traversa-martino": 90,
+    "casabianca-giuseppe": 90,
+    "evangelisti-luca": 90,
+    "sacchetti-paolo": 90,
+    "ermini-franco": 46,
+    "cecconi-luca": 80,
+    "campione-giuseppe": 90,
+    "anaclerio-giuseppe": 45,
+    "porro-alessandro": 11
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "traversa-martino",
+     "casabianca-giuseppe",
+     "evangelisti-luca",
+     "sacchetti-paolo",
+     "ermini-franco",
+     "cecconi-luca",
+     "campione-giuseppe"
+    ],
+    "bench": [
+     "anaclerio-giuseppe",
+     "porro-alessandro"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "ermini-franco"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "in": "porro-alessandro",
+     "out": "cecconi-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 10,
+     "extra": null,
+     "team": "BOL",
+     "player": "campione-giuseppe",
+     "player_name": "Campione G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Bologna",
+   "num": 2710
+  },
+  {
+   "id": "1993-11-07-como-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "9",
+    "stage": "matchday",
+    "number": 9,
+    "leg": null
+   },
+   "date": "1993-11-07",
+   "home": "Como",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 90,
+    "evangelisti-luca": 90,
+    "sacchetti-paolo": 90,
+    "anaclerio-giuseppe": 90,
+    "zago-alvise": 75,
+    "campione-giuseppe": 90,
+    "pazzaglia-luca": 46,
+    "ermini-franco": 45,
+    "cecconi-luca": 16
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "evangelisti-luca",
+     "sacchetti-paolo",
+     "anaclerio-giuseppe",
+     "zago-alvise",
+     "campione-giuseppe",
+     "pazzaglia-luca"
+    ],
+    "bench": [
+     "ermini-franco",
+     "cecconi-luca"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "ermini-franco",
+     "out": "pazzaglia-luca"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "cecconi-luca",
+     "out": "zago-alvise"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 18,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Dionigi D.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Como",
+   "num": 2711
+  },
+  {
+   "id": "1993-11-14-prato-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "10",
+    "stage": "matchday",
+    "number": 10,
+    "leg": null
+   },
+   "date": "1993-11-14",
+   "home": "Bologna",
+   "away": "Prato",
+   "score": {
+    "ft": [
+     3,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "bini-christian": 90,
+    "de-marchi-marco": 90,
+    "pergolizzi-rosario": 90,
+    "casabianca-giuseppe": 90,
+    "sacchetti-paolo": 80,
+    "spigarelli-maurizio": 90,
+    "anaclerio-giuseppe": 90,
+    "ermini-franco": 90,
+    "porro-alessandro": 90,
+    "cecconi-luca": 90,
+    "campione-giuseppe": 78,
+    "tarozzi-andrea": 13,
+    "lorusso-graziano": 11
+   },
+   "lineups": {
+    "starters": [
+     "bini-christian",
+     "de-marchi-marco",
+     "pergolizzi-rosario",
+     "casabianca-giuseppe",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "porro-alessandro",
+     "cecconi-luca",
+     "campione-giuseppe"
+    ],
+    "bench": [
+     "tarozzi-andrea",
+     "lorusso-graziano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 78,
+     "extra": null,
+     "in": "tarozzi-andrea",
+     "out": "campione-giuseppe"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "in": "lorusso-graziano",
+     "out": "sacchetti-paolo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 34,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Ceccaroni M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 37,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Califano G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 40,
+     "extra": null,
+     "team": "BOL",
+     "player": "ermini-franco",
+     "player_name": "Ermini F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 51,
+     "extra": null,
+     "team": "BOL",
+     "player": "campione-giuseppe",
+     "player_name": "Campione G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 72,
+     "extra": null,
+     "team": "BOL",
+     "player": "ermini-franco",
+     "player_name": "Ermini F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Bologna",
+   "num": 2712
+  },
+  {
+   "id": "1993-11-21-leffe-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "11",
+    "stage": "matchday",
+    "number": 11,
+    "leg": null
+   },
+   "date": "1993-11-21",
+   "home": "Leffe",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "bini-christian": 90,
+    "de-marchi-marco": 90,
+    "pergolizzi-rosario": 90,
+    "casabianca-giuseppe": 90,
+    "sacchetti-paolo": 57,
+    "spigarelli-maurizio": 90,
+    "anaclerio-giuseppe": 90,
+    "ermini-franco": 80,
+    "porro-alessandro": 90,
+    "cecconi-luca": 90,
+    "campione-giuseppe": 90,
+    "negri-marco": 34,
+    "lorusso-graziano": 11
+   },
+   "lineups": {
+    "starters": [
+     "bini-christian",
+     "de-marchi-marco",
+     "pergolizzi-rosario",
+     "casabianca-giuseppe",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "porro-alessandro",
+     "cecconi-luca",
+     "campione-giuseppe"
+    ],
+    "bench": [
+     "negri-marco",
+     "lorusso-graziano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 57,
+     "extra": null,
+     "in": "negri-marco",
+     "out": "sacchetti-paolo"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "in": "lorusso-graziano",
+     "out": "ermini-franco"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 16,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Balesini C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 54,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Lomi L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Leffe",
+   "num": 2713
+  },
+  {
+   "id": "1993-11-28-fiorenzuola-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "12",
+    "stage": "matchday",
+    "number": 12,
+    "leg": null
+   },
+   "date": "1993-11-28",
+   "home": "Bologna",
+   "away": "Fiorenzuola",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "pergolizzi-rosario": 90,
+    "casabianca-giuseppe": 90,
+    "sacchetti-paolo": 90,
+    "spigarelli-maurizio": 15,
+    "anaclerio-giuseppe": 66,
+    "ermini-franco": 90,
+    "porro-alessandro": 90,
+    "campione-giuseppe": 90,
+    "negri-marco": 90,
+    "trosce-carlo": 76,
+    "lorusso-graziano": 21
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "pergolizzi-rosario",
+     "casabianca-giuseppe",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "porro-alessandro",
+     "campione-giuseppe",
+     "negri-marco"
+    ],
+    "bench": [
+     "trosce-carlo",
+     "lorusso-graziano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 15,
+     "extra": null,
+     "in": "trosce-carlo",
+     "out": "spigarelli-maurizio"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "in": "lorusso-graziano",
+     "out": "anaclerio-giuseppe"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 65,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Vecchi S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 79,
+     "extra": null,
+     "team": "BOL",
+     "player": "negri-marco",
+     "player_name": "Negri M.",
+     "assist": "sacchetti-paolo",
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 86,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorusso-graziano",
+     "player_name": "Lorusso G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Crippa R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Vecchi S.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "anaclerio-giuseppe",
+     "player_name": "Anaclerio G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "sacchetti-paolo",
+     "player_name": "Sacchetti P.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mazzaferro A.",
+     "reason": null
+    }
+   ],
+   "coach": "zaccheroni-alberto",
+   "city": "Bologna",
+   "num": 2714
+  },
+  {
+   "id": "1993-12-05-triestina-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "13",
+    "stage": "matchday",
+    "number": 13,
+    "leg": null
+   },
+   "date": "1993-12-05",
+   "home": "Triestina",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 90,
+    "casabianca-giuseppe": 90,
+    "trosce-carlo": 52,
+    "porro-alessandro": 90,
+    "zago-alvise": 90,
+    "cecconi-luca": 58,
+    "negri-marco": 90,
+    "traversa-martino": 39,
+    "campione-giuseppe": 33
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "casabianca-giuseppe",
+     "trosce-carlo",
+     "porro-alessandro",
+     "zago-alvise",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "traversa-martino",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 52,
+     "extra": null,
+     "in": "traversa-martino",
+     "out": "trosce-carlo"
+    },
+    {
+     "min": 58,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "cecconi-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 69,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Cerone E.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Trieste",
+   "num": 2715
+  },
+  {
+   "id": "1993-12-12-mantova-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "14",
+    "stage": "matchday",
+    "number": 14,
+    "leg": null
+   },
+   "date": "1993-12-12",
+   "home": "Mantova",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 90,
+    "trosce-carlo": 88,
+    "anaclerio-giuseppe": 90,
+    "ermini-franco": 28,
+    "porro-alessandro": 90,
+    "cecconi-luca": 90,
+    "negri-marco": 90,
+    "casabianca-giuseppe": 63,
+    "pazzaglia-luca": 3
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "trosce-carlo",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "porro-alessandro",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "casabianca-giuseppe",
+     "pazzaglia-luca"
+    ]
+   },
+   "subs": [
+    {
+     "min": 28,
+     "extra": null,
+     "in": "casabianca-giuseppe",
+     "out": "ermini-franco"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "in": "pazzaglia-luca",
+     "out": "trosce-carlo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 51,
+     "extra": null,
+     "team": "BOL",
+     "player": "negri-marco",
+     "player_name": "Negri M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Mantova",
+   "num": 2716
+  },
+  {
+   "id": "1993-12-19-pistoiese-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "15",
+    "stage": "matchday",
+    "number": 15,
+    "leg": null
+   },
+   "date": "1993-12-19",
+   "home": "Bologna",
+   "away": "Pistoiese",
+   "score": {
+    "ft": [
+     3,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "de-marchi-marco": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 90,
+    "trosce-carlo": 90,
+    "anaclerio-giuseppe": 46,
+    "porro-alessandro": 90,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 90,
+    "negri-marco": 90,
+    "pazzaglia-luca": 37,
+    "casabianca-giuseppe": 9
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "de-marchi-marco",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "trosce-carlo",
+     "anaclerio-giuseppe",
+     "porro-alessandro",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "pazzaglia-luca",
+     "casabianca-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "pazzaglia-luca",
+     "out": "anaclerio-giuseppe"
+    },
+    {
+     "min": 82,
+     "extra": null,
+     "in": "casabianca-giuseppe",
+     "out": "pazzaglia-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 65,
+     "extra": null,
+     "team": "BOL",
+     "player": "pergolizzi-rosario",
+     "player_name": "Pergolizzi R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 69,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Nardi A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 79,
+     "extra": null,
+     "team": "BOL",
+     "player": "negri-marco",
+     "player_name": "Negri M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2717
+  },
+  {
+   "id": "1993-12-24-carrarese-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "16",
+    "stage": "matchday",
+    "number": 16,
+    "leg": null
+   },
+   "date": "1993-12-24",
+   "home": "Carrarese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 90,
+    "casabianca-giuseppe": 90,
+    "trosce-carlo": 90,
+    "porro-alessandro": 90,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 90,
+    "negri-marco": 90,
+    "pazzaglia-luca": 1
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "casabianca-giuseppe",
+     "trosce-carlo",
+     "porro-alessandro",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "pazzaglia-luca"
+    ]
+   },
+   "subs": [
+    {
+     "min": 90,
+     "extra": null,
+     "in": "pazzaglia-luca",
+     "out": "negri-marco"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Carrara",
+   "num": 2718
+  },
+  {
+   "id": "1994-01-16-carpi-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "17",
+    "stage": "matchday",
+    "number": 17,
+    "leg": null
+   },
+   "date": "1994-01-16",
+   "home": "Bologna",
+   "away": "Carpi",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "bini-christian": 90,
+    "de-marchi-marco": 90,
+    "affuso-emilio": 90,
+    "pergolizzi-rosario": 90,
+    "casabianca-giuseppe": 90,
+    "sacchetti-paolo": 90,
+    "trosce-carlo": 90,
+    "ermini-franco": 90,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 78,
+    "negri-marco": 90,
+    "anaclerio-giuseppe": 13
+   },
+   "lineups": {
+    "starters": [
+     "bini-christian",
+     "de-marchi-marco",
+     "affuso-emilio",
+     "pergolizzi-rosario",
+     "casabianca-giuseppe",
+     "sacchetti-paolo",
+     "trosce-carlo",
+     "ermini-franco",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 78,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "cecconi-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 11,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2719
+  },
+  {
+   "id": "1994-01-23-massese-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "18",
+    "stage": "matchday",
+    "number": 18,
+    "leg": null
+   },
+   "date": "1994-01-23",
+   "home": "Bologna",
+   "away": "Massese",
+   "score": {
+    "ft": [
+     4,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "sacchetti-paolo": 90,
+    "spigarelli-maurizio": 76,
+    "trosce-carlo": 90,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 90,
+    "negri-marco": 69,
+    "ermini-franco": 22,
+    "anaclerio-giuseppe": 15
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "ermini-franco",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 69,
+     "extra": null,
+     "in": "ermini-franco",
+     "out": "negri-marco"
+    },
+    {
+     "min": 76,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "spigarelli-maurizio"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 2,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 28,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 84,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2720
+  },
+  {
+   "id": "1994-01-30-palazzolo-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "19",
+    "stage": "matchday",
+    "number": 19,
+    "leg": null
+   },
+   "date": "1994-01-30",
+   "home": "Palazzolo",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "sacchetti-paolo": 90,
+    "spigarelli-maurizio": 90,
+    "trosce-carlo": 90,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 58,
+    "negri-marco": 87,
+    "ermini-franco": 33,
+    "casabianca-giuseppe": 4
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "ermini-franco",
+     "casabianca-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 58,
+     "extra": null,
+     "in": "ermini-franco",
+     "out": "cecconi-luca"
+    },
+    {
+     "min": 87,
+     "extra": null,
+     "in": "casabianca-giuseppe",
+     "out": "negri-marco"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 15,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonetti-ivano",
+     "player_name": "Bonetti I.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Palazzolo sull'Oglio",
+   "num": 2721
+  },
+  {
+   "id": "1994-02-06-pro-sesto-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "20",
+    "stage": "matchday",
+    "number": 20,
+    "leg": null
+   },
+   "date": "1994-02-06",
+   "home": "Bologna",
+   "away": "Pro Sesto",
+   "score": {
+    "ft": [
+     5,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 79,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "casabianca-giuseppe": 67,
+    "sacchetti-paolo": 90,
+    "spigarelli-maurizio": 90,
+    "ermini-franco": 90,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 90,
+    "negri-marco": 90,
+    "anaclerio-giuseppe": 24,
+    "pazzaglia-luca": 12
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "casabianca-giuseppe",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "ermini-franco",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "anaclerio-giuseppe",
+     "pazzaglia-luca"
+    ]
+   },
+   "subs": [
+    {
+     "min": 67,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "casabianca-giuseppe"
+    },
+    {
+     "min": 79,
+     "extra": null,
+     "in": "pazzaglia-luca",
+     "out": "presicci-gian-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 25,
+     "extra": null,
+     "team": "BOL",
+     "player": "sacchetti-paolo",
+     "player_name": "Sacchetti P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 47,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Melosi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 48,
+     "extra": null,
+     "team": "BOL",
+     "player": "sacchetti-paolo",
+     "player_name": "Sacchetti P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 65,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "BOL",
+     "player": "spigarelli-maurizio",
+     "player_name": "Spigarelli M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 87,
+     "extra": null,
+     "team": "BOL",
+     "player": "negri-marco",
+     "player_name": "Negri M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2722
+  },
+  {
+   "id": "1994-02-13-spezia-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "21",
+    "stage": "matchday",
+    "number": 21,
+    "leg": null
+   },
+   "date": "1994-02-13",
+   "home": "Spezia",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 75,
+    "murelli-giacomo": 90,
+    "casabianca-giuseppe": 90,
+    "sacchetti-paolo": 88,
+    "spigarelli-maurizio": 90,
+    "ermini-franco": 90,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 90,
+    "negri-marco": 90,
+    "anaclerio-giuseppe": 16,
+    "pazzaglia-luca": 3
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "casabianca-giuseppe",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "ermini-franco",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "anaclerio-giuseppe",
+     "pazzaglia-luca"
+    ]
+   },
+   "subs": [
+    {
+     "min": 75,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "pergolizzi-rosario"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "in": "pazzaglia-luca",
+     "out": "sacchetti-paolo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 1,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Scazzola C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonetti-ivano",
+     "player_name": "Bonetti I.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mazzucato V.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "La Spezia",
+   "num": 2723
+  },
+  {
+   "id": "1994-02-20-spal-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "22",
+    "stage": "matchday",
+    "number": 22,
+    "leg": null
+   },
+   "date": "1994-02-20",
+   "home": "Bologna",
+   "away": "Spal",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "sacchetti-paolo": 88,
+    "spigarelli-maurizio": 90,
+    "trosce-carlo": 90,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 80,
+    "negri-marco": 90,
+    "ermini-franco": 11,
+    "anaclerio-giuseppe": 3
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "ermini-franco",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 80,
+     "extra": null,
+     "in": "ermini-franco",
+     "out": "cecconi-luca"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "sacchetti-paolo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 5,
+     "extra": null,
+     "team": "BOL",
+     "player": "pergolizzi-rosario",
+     "player_name": "Pergolizzi R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "BOL",
+     "player": "negri-marco",
+     "player_name": "Negri M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2724
+  },
+  {
+   "id": "1994-03-06-chievo-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "23",
+    "stage": "matchday",
+    "number": 23,
+    "leg": null
+   },
+   "date": "1994-03-06",
+   "home": "Chievo",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "sacchetti-paolo": 62,
+    "spigarelli-maurizio": 90,
+    "trosce-carlo": 76,
+    "anaclerio-giuseppe": 90,
+    "bonetti-ivano": 90,
+    "negri-marco": 90,
+    "pazzaglia-luca": 29,
+    "ermini-franco": 15
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "anaclerio-giuseppe",
+     "bonetti-ivano",
+     "negri-marco"
+    ],
+    "bench": [
+     "pazzaglia-luca",
+     "ermini-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 62,
+     "extra": null,
+     "in": "pazzaglia-luca",
+     "out": "sacchetti-paolo"
+    },
+    {
+     "min": 76,
+     "extra": null,
+     "in": "ermini-franco",
+     "out": "trosce-carlo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 53,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bracaloni R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Verona",
+   "num": 2725
+  },
+  {
+   "id": "1994-03-13-alessandria-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "24",
+    "stage": "matchday",
+    "number": 24,
+    "leg": null
+   },
+   "date": "1994-03-13",
+   "home": "Bologna",
+   "away": "Alessandria",
+   "score": {
+    "ft": [
+     3,
+     3
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "sacchetti-paolo": 90,
+    "anaclerio-giuseppe": 57,
+    "ermini-franco": 83,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 90,
+    "negri-marco": 90,
+    "trosce-carlo": 34,
+    "zago-alvise": 8
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "sacchetti-paolo",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "trosce-carlo",
+     "zago-alvise"
+    ]
+   },
+   "subs": [
+    {
+     "min": 57,
+     "extra": null,
+     "in": "trosce-carlo",
+     "out": "anaclerio-giuseppe"
+    },
+    {
+     "min": 83,
+     "extra": null,
+     "in": "zago-alvise",
+     "out": "ermini-franco"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 2,
+     "extra": null,
+     "team": "BOL",
+     "player": "negri-marco",
+     "player_name": "Negri M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 19,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Zanuttig A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 30,
+     "extra": null,
+     "team": "BOL",
+     "player": "ermini-franco",
+     "player_name": "Ermini F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Zaniolo I.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 86,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Siroti P.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2726
+  },
+  {
+   "id": "1994-03-20-empoli-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "25",
+    "stage": "matchday",
+    "number": 25,
+    "leg": null
+   },
+   "date": "1994-03-20",
+   "home": "Empoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "murelli-giacomo": 90,
+    "spigarelli-maurizio": 90,
+    "trosce-carlo": 90,
+    "anaclerio-giuseppe": 90,
+    "ermini-franco": 77,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 90,
+    "negri-marco": 90,
+    "sacchetti-paolo": 14
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "murelli-giacomo",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "sacchetti-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 77,
+     "extra": null,
+     "in": "sacchetti-paolo",
+     "out": "ermini-franco"
+    }
+   ],
+   "events": [],
+   "coach": "reja-edoardo",
+   "city": "Empoli",
+   "num": 2727
+  },
+  {
+   "id": "1994-03-27-como-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "26",
+    "stage": "matchday",
+    "number": 26,
+    "leg": null
+   },
+   "date": "1994-03-27",
+   "home": "Bologna",
+   "away": "Como",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "sacchetti-paolo": 90,
+    "spigarelli-maurizio": 90,
+    "trosce-carlo": 54,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 69,
+    "negri-marco": 90,
+    "campione-giuseppe": 37,
+    "anaclerio-giuseppe": 22
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "campione-giuseppe",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 54,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "trosce-carlo"
+    },
+    {
+     "min": 69,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "cecconi-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 33,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bressan M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2728
+  },
+  {
+   "id": "1994-04-10-prato-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "27",
+    "stage": "matchday",
+    "number": 27,
+    "leg": null
+   },
+   "date": "1994-04-10",
+   "home": "Prato",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 90,
+    "sacchetti-paolo": 90,
+    "spigarelli-maurizio": 90,
+    "trosce-carlo": 90,
+    "bonetti-ivano": 90,
+    "campione-giuseppe": 90,
+    "negri-marco": 90
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "bonetti-ivano",
+     "campione-giuseppe",
+     "negri-marco"
+    ],
+    "bench": []
+   },
+   "subs": [],
+   "events": [
+    {
+     "type": "goal",
+     "min": 59,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Ceccaroni M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "BOL",
+     "player": "trosce-carlo",
+     "player_name": "Troscè C.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Prato",
+   "num": 2729
+  },
+  {
+   "id": "1994-04-17-leffe-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "28",
+    "stage": "matchday",
+    "number": 28,
+    "leg": null
+   },
+   "date": "1994-04-17",
+   "home": "Bologna",
+   "away": "Leffe",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 46,
+    "sacchetti-paolo": 90,
+    "spigarelli-maurizio": 90,
+    "trosce-carlo": 90,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 52,
+    "negri-marco": 90,
+    "casabianca-giuseppe": 45,
+    "anaclerio-giuseppe": 39
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "casabianca-giuseppe",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "casabianca-giuseppe",
+     "out": "tarozzi-andrea"
+    },
+    {
+     "min": 52,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "cecconi-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 18,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2730
+  },
+  {
+   "id": "1994-04-24-fiorenzuola-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "29",
+    "stage": "matchday",
+    "number": 29,
+    "leg": null
+   },
+   "date": "1994-04-24",
+   "home": "Fiorenzuola",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "casabianca-giuseppe": 90,
+    "spigarelli-maurizio": 90,
+    "trosce-carlo": 90,
+    "ermini-franco": 90,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 76,
+    "negri-marco": 90,
+    "sacchetti-paolo": 15
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "casabianca-giuseppe",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "ermini-franco",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "sacchetti-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 76,
+     "extra": null,
+     "in": "sacchetti-paolo",
+     "out": "cecconi-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": 59,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Dondo L.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": 61,
+     "extra": null,
+     "team": "BOL",
+     "player": "casabianca-giuseppe",
+     "player_name": "Casabianca G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": 62,
+     "extra": null,
+     "team": "BOL",
+     "player": "pergolizzi-rosario",
+     "player_name": "Pergolizzi R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": 65,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Antonello W.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 74,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": "negri-marco",
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": 82,
+     "extra": null,
+     "team": "BOL",
+     "player": "sacchetti-paolo",
+     "player_name": "Sacchetti P.",
+     "reason": null
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Fiorenzuola d'Arda",
+   "num": 2731
+  },
+  {
+   "id": "1994-05-01-triestina-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "30",
+    "stage": "matchday",
+    "number": 30,
+    "leg": null
+   },
+   "date": "1994-05-01",
+   "home": "Bologna",
+   "away": "Triestina",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "spigarelli-maurizio": 46,
+    "trosce-carlo": 79,
+    "anaclerio-giuseppe": 90,
+    "ermini-franco": 90,
+    "cecconi-luca": 90,
+    "negri-marco": 90,
+    "casabianca-giuseppe": 45,
+    "zago-alvise": 12
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "anaclerio-giuseppe",
+     "ermini-franco",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "casabianca-giuseppe",
+     "zago-alvise"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "casabianca-giuseppe",
+     "out": "spigarelli-maurizio"
+    },
+    {
+     "min": 79,
+     "extra": null,
+     "in": "zago-alvise",
+     "out": "trosce-carlo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 8,
+     "extra": null,
+     "team": "BOL",
+     "player": "cecconi-luca",
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 51,
+     "extra": null,
+     "team": "BOL",
+     "player": "anaclerio-giuseppe",
+     "player_name": "Anaclerio G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2732
+  },
+  {
+   "id": "1994-05-08-mantova-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "31",
+    "stage": "matchday",
+    "number": 31,
+    "leg": null
+   },
+   "date": "1994-05-08",
+   "home": "Bologna",
+   "away": "Mantova",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "casabianca-giuseppe": 90,
+    "trosce-carlo": 84,
+    "anaclerio-giuseppe": 90,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 65,
+    "negri-marco": 90,
+    "spigarelli-maurizio": 26,
+    "sacchetti-paolo": 7
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "casabianca-giuseppe",
+     "trosce-carlo",
+     "anaclerio-giuseppe",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "spigarelli-maurizio",
+     "sacchetti-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 65,
+     "extra": null,
+     "in": "spigarelli-maurizio",
+     "out": "cecconi-luca"
+    },
+    {
+     "min": 84,
+     "extra": null,
+     "in": "sacchetti-paolo",
+     "out": "trosce-carlo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 47,
+     "extra": null,
+     "team": "BOL",
+     "player": "negri-marco",
+     "player_name": "Negri M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2733
+  },
+  {
+   "id": "1994-05-15-pistoiese-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "32",
+    "stage": "matchday",
+    "number": 32,
+    "leg": null
+   },
+   "date": "1994-05-15",
+   "home": "Pistoiese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "casabianca-giuseppe": 90,
+    "trosce-carlo": 90,
+    "ermini-franco": 28,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 90,
+    "negri-marco": 89,
+    "spigarelli-maurizio": 63,
+    "campione-giuseppe": 2
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "casabianca-giuseppe",
+     "trosce-carlo",
+     "ermini-franco",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "spigarelli-maurizio",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 28,
+     "extra": null,
+     "in": "spigarelli-maurizio",
+     "out": "ermini-franco"
+    },
+    {
+     "min": 89,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "negri-marco"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "BOL",
+     "player": "negri-marco",
+     "player_name": "Negri M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Pistoia",
+   "num": 2734
+  },
+  {
+   "id": "1994-05-22-carrarese-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "33",
+    "stage": "matchday",
+    "number": 33,
+    "leg": null
+   },
+   "date": "1994-05-22",
+   "home": "Bologna",
+   "away": "Carrarese",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 90,
+    "casabianca-giuseppe": 90,
+    "trosce-carlo": 70,
+    "ermini-franco": 54,
+    "bonetti-ivano": 90,
+    "cecconi-luca": 90,
+    "negri-marco": 90,
+    "spigarelli-maurizio": 37,
+    "campione-giuseppe": 21
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "casabianca-giuseppe",
+     "trosce-carlo",
+     "ermini-franco",
+     "bonetti-ivano",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "spigarelli-maurizio",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 54,
+     "extra": null,
+     "in": "spigarelli-maurizio",
+     "out": "ermini-franco"
+    },
+    {
+     "min": 70,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "trosce-carlo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 46,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Fermanelli F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2735
+  },
+  {
+   "id": "1994-05-29-carpi-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "34",
+    "stage": "matchday",
+    "number": 34,
+    "leg": null
+   },
+   "date": "1994-05-29",
+   "home": "Carpi",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "bini-christian": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "murelli-giacomo": 90,
+    "casabianca-giuseppe": 90,
+    "sacchetti-paolo": 63,
+    "spigarelli-maurizio": 90,
+    "trosce-carlo": 90,
+    "porro-alessandro": 90,
+    "cecconi-luca": 75,
+    "negri-marco": 90,
+    "ermini-franco": 28,
+    "campione-giuseppe": 16
+   },
+   "lineups": {
+    "starters": [
+     "bini-christian",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "murelli-giacomo",
+     "casabianca-giuseppe",
+     "sacchetti-paolo",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "porro-alessandro",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "ermini-franco",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 63,
+     "extra": null,
+     "in": "ermini-franco",
+     "out": "sacchetti-paolo"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "cecconi-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 53,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Nitti C.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Carpi",
+   "num": 2736
+  },
+  {
+   "id": "1994-06-05-spal-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "Semifinali play-off - Andata",
+    "stage": "po_sf",
+    "number": null,
+    "leg": 1
+   },
+   "date": "1994-06-05",
+   "home": "Bologna",
+   "away": "Spal",
+   "score": {
+    "ft": [
+     0,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "de-marchi-marco": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "casabianca-giuseppe": 90,
+    "spigarelli-maurizio": 90,
+    "trosce-carlo": 67,
+    "bonetti-ivano": 90,
+    "zago-alvise": 75,
+    "cecconi-luca": 90,
+    "negri-marco": 90,
+    "campione-giuseppe": 24,
+    "ermini-franco": 16
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "de-marchi-marco",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "casabianca-giuseppe",
+     "spigarelli-maurizio",
+     "trosce-carlo",
+     "bonetti-ivano",
+     "zago-alvise",
+     "cecconi-luca",
+     "negri-marco"
+    ],
+    "bench": [
+     "campione-giuseppe",
+     "ermini-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 67,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "trosce-carlo"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "ermini-franco",
+     "out": "zago-alvise"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 54,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Zamuner G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Olivares D.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Bologna",
+   "num": 2737
+  },
+  {
+   "id": "1994-06-12-spal-serie-c1",
+   "season": "1993/94",
+   "competition": "Serie C1",
+   "round": {
+    "label": "Semifinali play-off - Ritorno",
+    "stage": "po_sf",
+    "number": null,
+    "leg": 2
+   },
+   "date": "1994-06-12",
+   "home": "Spal",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "presicci-gian-luca": 90,
+    "pergolizzi-rosario": 90,
+    "tarozzi-andrea": 90,
+    "trosce-carlo": 90,
+    "ermini-franco": 90,
+    "bonetti-ivano": 90,
+    "zago-alvise": 58,
+    "campione-giuseppe": 90,
+    "negri-marco": 90,
+    "pazzaglia-luca": 71,
+    "porro-alessandro": 33,
+    "murelli-giacomo": 20
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "presicci-gian-luca",
+     "pergolizzi-rosario",
+     "tarozzi-andrea",
+     "trosce-carlo",
+     "ermini-franco",
+     "bonetti-ivano",
+     "zago-alvise",
+     "campione-giuseppe",
+     "negri-marco",
+     "pazzaglia-luca"
+    ],
+    "bench": [
+     "porro-alessandro",
+     "murelli-giacomo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 58,
+     "extra": null,
+     "in": "porro-alessandro",
+     "out": "zago-alvise"
+    },
+    {
+     "min": 71,
+     "extra": null,
+     "in": "murelli-giacomo",
+     "out": "pazzaglia-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 48,
+     "extra": null,
+     "team": "BOL",
+     "player": "pazzaglia-luca",
+     "player_name": "Pazzaglia L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "reja-edoardo",
+   "city": "Ferrara",
+   "num": 2738
+  }
+ ]
+}

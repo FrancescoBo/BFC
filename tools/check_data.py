@@ -17,6 +17,7 @@ matches = []
 for fn in sorted(glob.glob(os.path.join(root, 'data/seasons/*.json'))):
     matches += json.load(open(fn, encoding='utf-8'))['matches']
 coaches = {c['id']: c for c in json.load(open(os.path.join(root, 'data/coaches.json'), encoding='utf-8'))}
+TITOLARI_INCOMPLETI = {'1993-10-30-empoli-serie-c1'}
 errors, warns, diffs = [], [], []
 n_seed = n_enr = 0
 ids_seen = set()
@@ -68,7 +69,8 @@ for m in matches:
     if not sc.get('ft'): errors.append(f'{mid}: score.ft mancante')
     if not m.get('diretta'): warns.append(f'{mid}: id diretta mancante')
     lu = m.get('lineups') or {}
-    if len(lu.get('starters', [])) != 11: errors.append(f'{mid}: titolari = {len(lu.get("starters", []))} (attesi 11)')
+    if mid in TITOLARI_INCOMPLETI and len(lu.get('starters', [])) == 10: warns.append(f'{mid}: titolari = 10 (11° non riportato da Transfermarkt, noto)')
+    elif len(lu.get('starters', [])) != 11: errors.append(f'{mid}: titolari = {len(lu.get("starters", []))} (attesi 11)')
     known = set(lu.get('starters', [])) | {s['in'] for s in m.get('subs', [])}
     for p, v in m['mins'].items():
         if v > 0 and p not in known: errors.append(f'{mid}: {p} ha minuti ma non è né titolare né subentrato')

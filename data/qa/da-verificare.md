@@ -152,3 +152,12 @@ Da segnalare:
 - Cartellini integrati dalle note de l'Unità (archivio.unita.news, edizioni del lunedì; OCR rumoroso, nomi senza minuto → «Minuto non noto»): Salernitana–Bologna 10/09/1995 (Torrisi, Scapolo; Breda, De Silvestro), Bologna–Reggina 17/09/1995 (Bosi, Valtolina; Ceramicola, Aglietti, Marin), Bologna–Pescara 01/10/1995 (Bresciani, De Marchi; Carnevale, Nobile, Praticò, Gelsi), Chievo–Bologna 07/01/1996 (Paramatti, Morello, Pergolizzi; Melosi, Carparelli). Le altre 28 partite senza cartellini restano senza fonte (nota aggiunta in «Dati e convenzioni»; calcio-seriea.net ha i tabellini ma non è raggiungibile): le pagine de l'Unità non sono indicizzate in modo da trovarle.
 
 - Nomi dei turni di Coppa Italia: uniformati a quelli di Wikipedia (it) per ogni stagione («Primo turno», «Secondo turno», … fino al «Quarto turno»; poi ottavi, quarti, ecc.). Le note sopra che parlano di «nome da verificare» o di «Sedicesimi/Sessantaquattresimi» si riferiscono alle vecchie etichette per frazione di tabellone, ora sostituite; lo `stage` nei dati non è cambiato.
+
+## 1993/94 (Coppa Italia, Serie C1 girone A e play-off, 37 partite) — fonte Transfermarkt
+- Allenatori Alberto Zaccheroni (Coppa Italia e giornate 1-12) ed Edoardo Reja (dalla 13ª e play-off). Numerazione 2702–2738 dedotta per continuità con il 1994/95 (che parte da 2739), non verificata sul sito bolognafc.it (non raggiungibile).
+- Bologna 4° con 58 punti (17 V, 7 N, 10 P, 41-26): coincide con la classifica di Wikipedia. Semifinali play-off con la SPAL: 0-2 (05/06/1994) e 1-0 a Ferrara (12/06), SPAL passa; vince il Como.
+- Spal–Bologna 10/10/1993: formazione dalla pagina Transfermarkt (tabella letta a parte). Bologna–Empoli 30/10/1993: solo 10 titolari su Transfermarkt (11° non noto; eccezione nel controllo dei dati).
+- Cartellini: Transfermarkt li riporta solo in Spal–Bologna (5ª, senza minuto), Bologna–Fiorenzuola (12ª, senza minuto salvo il rosso a Lorusso all'86') e Fiorenzuola–Bologna (29ª, con minuto).
+- Risultati di altre squadre: 5 partite di Transfermarkt (giornate 1, 4, 14 ×3) differivano dalla matrice di Wikipedia; per la classifica e il grafico si usano i risultati di Wikipedia (i punti tornano con la classifica finale).
+- Coppa Italia 1993/94: date dei turni a due partite approssimate (Worldfootball: 06/10 e 27/10, 01/12 e 15/12, 05/01 e 26/01, 09/02 e 24/02, 06/04 e 20/04); primo turno tutto il 22/08/1993.
+- Play-off: ritorno Mantova–Como indicato da Wikipedia il 16/06/1994.
