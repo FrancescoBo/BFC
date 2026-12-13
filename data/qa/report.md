@@ -1,14 +1,16 @@
 # Report controlli
 
-- partite: 1539 (arricchite: 1517, solo seed: 22)
+- partite: 1539 (arricchite: 1530, solo seed: 9)
 - errori: 0
-- avvisi: 700
+- avvisi: 713
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1990-09-05-reggiana-coppa-italia: id diretta mancante
 - 1990-09-09-pisa-serie-a: id diretta mancante
+- 1990-09-12-reggiana-coppa-italia: id diretta mancante
 - 1990-09-16-inter-serie-a: id diretta mancante
 - 1990-09-19-zaglebie-lubin-coppa-uefa: id diretta mancante
 - 1990-09-23-sampdoria-serie-a: id diretta mancante
@@ -20,24 +22,35 @@
 - 1990-10-28-genoa-serie-a: id diretta mancante
 - 1990-11-07-hearts-coppa-uefa: id diretta mancante
 - 1990-11-11-juventus-serie-a: id diretta mancante
+- 1990-11-15-modena-coppa-italia: id diretta mancante
 - 1990-11-18-bari-serie-a: id diretta mancante
+- 1990-11-22-modena-coppa-italia: id diretta mancante
 - 1990-11-25-roma-serie-a: id diretta mancante
 - 1990-11-28-admira-wacker-coppa-uefa: id diretta mancante
 - 1990-12-02-atalanta-serie-a: id diretta mancante
+- 1990-12-09-parma-serie-a: id diretta mancante
+- 1990-12-12-admira-wacker-coppa-uefa: id diretta mancante
 - 1990-12-16-lecce-serie-a: id diretta mancante
 - 1990-12-30-fiorentina-serie-a: id diretta mancante
+- 1991-01-06-milan-serie-a: id diretta mancante
 - 1991-01-13-cagliari-serie-a: id diretta mancante
 - 1991-01-20-napoli-serie-a: id diretta mancante
 - 1991-01-27-pisa-serie-a: id diretta mancante
 - 1991-02-03-inter-serie-a: id diretta mancante
+- 1991-02-06-napoli-coppa-italia: id diretta mancante
+- 1991-02-10-sampdoria-serie-a: id diretta mancante
 - 1991-02-17-torino-serie-a: id diretta mancante
+- 1991-02-20-napoli-coppa-italia: id diretta mancante
 - 1991-02-24-lazio-serie-a: id diretta mancante
 - 1991-03-03-cesena-serie-a: id diretta mancante
+- 1991-03-06-sporting-lisbona-coppa-uefa: id diretta mancante
 - 1991-03-10-genoa-serie-a: id diretta mancante
 - 1991-03-17-juventus-serie-a: id diretta mancante
+- 1991-03-20-sporting-lisbona-coppa-uefa: id diretta mancante
 - 1991-03-24-bari-serie-a: id diretta mancante
 - 1991-03-30-roma-serie-a: id diretta mancante
 - 1991-04-07-atalanta-serie-a: id diretta mancante
+- 1991-04-14-parma-serie-a: id diretta mancante
 - 1991-04-21-lecce-serie-a: id diretta mancante
 - 1991-05-05-fiorentina-serie-a: id diretta mancante
 - 1991-05-12-milan-serie-a: id diretta mancante

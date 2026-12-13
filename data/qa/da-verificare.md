@@ -182,7 +182,7 @@ Da segnalare:
 ## 1990/91
 - Numerazione 2573–2620 verificata su bolognafc.it/storico-stagione/1990-91/ (stesse 48 partite). Differenza: ritorno di Coppa UEFA con l'Admira Wacker, rigori 6-2 sul sito, 6-5 su Transfermarkt e Wikipedia (registrato 6-5, dettaglio dei rigori sconosciuto).
 - Bologna 18º e retrocesso con 18 punti (4 V, 10 N, 20 P, 29-63): coincide con la classifica di Transfermarkt; tutti i 306 risultati delle giornate producono la stessa classifica.
-- 13 partite senza formazione completa (seed: solo gol, cartellini, allenatore): 6 di Coppa Italia, Parma-Bologna 9/12/1990, Bologna-Milan 6/1/1991, Bologna-Sampdoria 10/2/1991, Bologna-Parma 14/4/1991, Bologna-Admira (ritorno) e le due con lo Sporting; formazioni integrate da fbref (Sampdoria-Bologna, Admira-Bologna, Milan-Bologna).
+- Formazioni complete per tutte le partite; alcuni cartellini senza minuto.
 - Cartellini parziali, molti senza minuto.
 - Autogol di avversari registrati come gol del Bologna e corretti: Presicci (Modena) in Coppa Italia 15/11/1990, Aleynikov, Nobile e Firicano in campionato.
 - Coppa Italia (RSSSF e en.wikipedia) e Coppa UEFA (en.wikipedia): date approssimate per le gare non del Bologna; semifinali di Coppa Italia con date stimate.
