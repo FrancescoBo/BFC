@@ -2036,7 +2036,42 @@ QF|Inter|Torino|2|1|||2026-02-04
 64|Audace Cerignola|Avellino|1|0|||2025-08-10
 64|Pescara|Rimini|1|0|||2025-08-10
 64|Padova|L.R. Vicenza|0|2|||2025-08-10
-64|Entella|Ternana|4|0|||2025-08-09`},'1989/90':{name:'Coppa Italia 1989/90',src:"Wikipedia (en.wikipedia e RSSSF) per i risultati e Transfermarkt per le partite del Bologna. Due turni a eliminazione diretta in gara unica (23 e 30 agosto 1989), poi quattro gironi da tre squadre (gennaio 1990) con le vincitrici in semifinale e semifinali e finale in andata e ritorno. Il Bologna eliminò la Triestina (2-0) e la Lazio (2-1 ai tempi supplementari) e nel girone 2 fu secondo dietro al Napoli (3-2 alla Fiorentina, 0-2 a Napoli). Nel tabellone sono mostrate semifinali e finale; la fase a gironi è sotto il tabellone. Date delle gare non del Bologna approssimate alla data del turno (possono differire di qualche giorno). Vinse la Juventus sul Milan (1-0 nel totale)",gir:`Roma,2,2,1,0,1,4,3;Inter,2,2,1,0,1,4,3;Ascoli,2,2,1,0,1,2,4
+64|Entella|Ternana|4|0|||2025-08-09`},'1989/90':{ko:`64|Inter|Spezia|1|0|||1989-08-23
+64|Cosenza|Reggiana|2|2|6|5|1989-08-23
+64|Lazio|Ancona|2|0|||1989-08-23
+64|Bologna|Triestina|2|0|||1989-08-23
+64|Roma|Modena|3|0|||1989-08-23
+64|Pisa|Palermo|1|1|4|6|1989-08-23
+64|Prato|Sampdoria|0|2|||1989-08-23
+64|Genoa|Padova|3|0|||1989-08-23
+64|Pescara|Sambenedettese|2|1|||1989-08-23
+64|Lecce|Brindisi|2|0|||1989-08-23
+64|Cagliari|Juventus|0|1|||1989-08-23
+64|Taranto|Udinese|0|0|4|3|1989-08-23
+64|Parma|Milan|0|0|6|7|1989-08-23
+64|Brescia|Cremonese|1|3|||1989-08-23
+64|Avellino|Cesena|1|2|||1989-08-23
+64|Messina|Torino|2|1|||1989-08-23
+64|Atalanta|Torres|4|0|||1989-08-23
+64|Bari|Piacenza|3|1|||1989-08-23
+64|Licata|Fiorentina|1|3|||1989-08-23
+64|Como|Empoli|2|1|||1989-08-23
+64|Ascoli|Catanzaro|1|1|11|10|1989-08-23
+64|Barletta|Verona|1|0|||1989-08-23
+64|Napoli|Monza|1|1|10|9|1989-08-23
+64|Foggia|Reggina|0|1|||1989-08-23
+32|Cosenza|Inter|0|2|||1989-08-30
+32|Lazio|Bologna|1|2|||1989-08-30
+32|Roma|Palermo|4|0|||1989-08-30
+32|Genoa|Sampdoria|0|1|||1989-08-30
+32|Pescara|Lecce|1|1|5|2|1989-08-30
+32|Juventus|Taranto|2|1|||1989-08-30
+32|Cremonese|Milan|0|1|||1989-08-30
+32|Cesena|Messina|1|4|||1989-08-30
+32|Atalanta|Bari|1|0|||1989-08-30
+32|Fiorentina|Como|1|1|9|8|1989-08-30
+32|Ascoli|Barletta|4|0|||1989-08-30
+32|Napoli|Reggina|2|0|||1989-08-30`,name:'Coppa Italia 1989/90',src:"Wikipedia (en.wikipedia e RSSSF) per i risultati e Transfermarkt per le partite del Bologna. Due turni a eliminazione diretta in gara unica (23 e 30 agosto 1989), poi quattro gironi da tre squadre (gennaio 1990) con le vincitrici in semifinale e semifinali e finale in andata e ritorno. Il Bologna eliminò la Triestina (2-0) e la Lazio (2-1 ai tempi supplementari) e nel girone 2 fu secondo dietro al Napoli (3-2 alla Fiorentina, 0-2 a Napoli). Nel tabellone sono mostrate semifinali e finale; la fase a gironi è sotto il tabellone. Date delle gare non del Bologna approssimate alla data del turno (possono differire di qualche giorno). Vinse la Juventus sul Milan (1-0 nel totale)",gir:`Roma,2,2,1,0,1,4,3;Inter,2,2,1,0,1,4,3;Ascoli,2,2,1,0,1,2,4
 Napoli,3,2,1,1,0,3,1;Bologna,2,2,1,0,1,3,4;Fiorentina,1,2,0,1,1,3,4
 Milan,3,2,1,1,0,7,1;Atalanta,2,2,0,2,0,1,1;Messina,1,2,0,1,1,0,6
 Juventus,4,2,2,0,0,3,1;Sampdoria,2,2,1,0,1,3,3;Pescara,0,2,0,0,2,1,3`,girnote:"Quattro gironi da tre squadre, con partite di sola andata (una gara a testa contro ciascuna avversaria); la prima di ogni girone passa alle semifinali (in grassetto). Nel girone 1 la Roma ha superato Inter e Ascoli a pari punti per sorteggio.",rows:`SF|Juventus|Roma|2|0|||1990-01-31
@@ -4728,11 +4763,12 @@ function viewCup(v,KD){
   if(!cd){ v.append(back,h('div',{class:'card'},'Tabellone non disponibile.')); return; }
   v.append(back); drawBracket(v,cd,CIK&&key==='1993/94'?{RO:['16','8','QF','SF','F'],RN:{'16':'Sedicesimi di finale','8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1254,BW:172,awayg:true,icon:'https://it.wikipedia.org/wiki/Special:FilePath/Coccarda_Coppa_Italia_LegaPro_color.svg',iconSize:24}:CIK?{RO:['R1','R2','R3','8','QF','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno','8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1500,BW:172,icon:'https://it.wikipedia.org/wiki/Special:FilePath/Coccarda_Coppa_Italia_LegaPro_color.svg',iconSize:24}:UFK?{RO:cd.ro||['R1','R2','R3','R4','QF','SF','F'],RN:cd.rn||{R1:'Primo turno',R2:'Secondo turno',R3:'Sedicesimi di finale',R4:'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:key==='1990/91'?1254:cd.w7||1320,eu:true,flags:true,BW:key==='1990/91'?158:176,GX:key==='1990/91'?22:12,fpx:key==='1990/91'?12.8:11.5,iconSVG:ELICO,iconSize:22,note:cd.note}:INTK?{RO:['R1','R2','R3','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno',SF:'Semifinali',F:'Finali'},W7:1254,eu:true,flags:true,BW:176,GX:12,fpx:11.5,iconSVG:INTICO,iconSize:22,note:cd.note}:SUP?{RO:['SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:'https://upload.wikimedia.org/wikipedia/commons/b/b2/Supercoppaitaliana.png',iconSize:24,note:'Da sinistra a destra, dalle semifinali alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori. Fonte: diretta.it · Icona del vincitore: Napoletano, CC BY-SA 2.5, via Wikimedia Commons'}:key==='1989/90'?{RO:['SF','F'],RN:{SF:'Semifinali',F:'Finale'},W7:700}:(key==='1998/99'||key==='1997/98'||key==='1996/97'||key==='1995/96'||key==='1994/95'||key==='1993/94'||key==='1992/93'||key==='1991/92'||key==='1990/91')?{RO:['32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key),away:key==='1998/99',awayg:key==='1992/93'}:(key==='2004/05'||key==='2003/04'||key==='2002/03'||key==='2001/02'||key==='2000/01'||key==='1999/00'||key==='1998/99'||key==='1997/98'||key==='1996/97')?{RO:['16','8','QF','SF','F'],W7:1254,RN:cupRN(key),away:key==='1998/99'}:/(^|\n)128\|/.test(cd.rows)?{RO:['128','64','32','16','8','QF','SF','F'],RN:cupRN(key)}:{RO:['64','32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key)});
   if(cd.gir){ const first=cd.rows.split('\n')[0].split('|')[0], q=new Set(cd.rows.split('\n').map(l=>l.split('|')).filter(a=>a[0]===first).flatMap(a=>[a[1],a[2]])); v.append(h('div',{class:'card',style:'margin-top:16px'},h('h2',{},'Fase a gironi'),h('p',{class:'note'},cd.girnote||''),h('div',{style:'display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px 22px'},...cd.gir.split('\n').map((g,i)=>h('div',{},h('div',{class:'flabel',style:'margin:0 0 4px'},'Girone '+(i+1)),h('table',{style:'width:100%'},h('thead',{},h('tr',{},h('th',{class:'tl'},'Squadra'),...['Pt','G','V','N','P','GF','GS'].map(x=>h('th',{},x)))),h('tbody',{},...g.split(';').map(r=>{ const c=r.split(','); return h('tr',{class:c[0]==='Bologna'?'bfcrow':'',style:q.has(c[0])?'font-weight:700':''},h('td',{class:'tl',html:esc(c[0])}),...c.slice(1).map(x=>h('td',{},x))); })))))))); }
+  if(cd.ko) drawBracket(v,{rows:cd.ko,src:cd.src},{RO:['64','32'],RN:{'64':'Primo turno eliminatorio','32':'Secondo turno eliminatorio'},W7:700,title:'Turni eliminatori',note:'Da sinistra a destra, dal primo turno al secondo turno eliminatorio (gara unica, 23 e 30 agosto 1989); le dodici vincitrici passavano alla fase a gironi. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; i risultati includono i tempi supplementari (Cosenza-Inter, Cagliari-Juventus, Lazio-Bologna, Atalanta-Bari). Fonte: Wikipedia (en.wikipedia)'});
   const cm=D.matches.filter(m=>m.season===key&&m.comp===CD).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
   const mb=h('div',{class:'card',id:'smatches',style:'margin-top:16px'},h('h2',{},'Partite'),h('p',{class:'note'},CN+' '+(INTK?key.slice(0,4):key)+'. Clic su una riga per il dettaglio; clic su una sfida del Bologna nel tabellone per aprirla qui.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(cm)))));
   if(CIK) v.append(mb,h('div',{class:'card',style:'margin-top:16px'},h('h2',{},'Giocatori'),h('p',{class:'note'},'Per le partite di Coppa Italia Serie C sono disponibili solo i punteggi e i marcatori (con il minuto), senza le formazioni: presenze, minuti e cartellini non sono rilevati. I gol contano comunque nelle statistiche dei giocatori.')));else v.append(mb,playersCard(cm,CN+' '+(INTK?key.slice(0,4):key)));
-  $('svg',v).addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=cm.find(x=>x.opp.trim()===gg.dataset.opp||x.opp.trim().startsWith(gg.dataset.opp+' ')); if(!m) return; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); });
+  v.addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=cm.find(x=>x.opp.trim()===gg.dataset.opp||x.opp.trim().startsWith(gg.dataset.opp+' ')); if(!m) return; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); });
 }
 Object.assign(TEAMCC,{'Magdeburgo': 'de', 'RoPS': 'fi', 'Banik Ostrava': 'cz', 'Bayer Leverkusen': 'de', 'Chemnitzer': 'de', 'Eintracht Francoforte': 'de', 'Derry City': 'ie', 'Avenir Beggen': 'lu', 'Chornomorets Odessa': 'ua', 'Rosenborg': 'no', 'Dnipro': 'ua', 'Hearts': 'gb-sct', 'Torpedo Mosca': 'ru', 'GAIS': 'se', 'Politehnica Timisoara': 'ro', 'Vitoria Guimaraes': 'pt', 'Dundee United': 'gb-sct', 'Katowice': 'pl', 'Glenavon': 'gb-nir', 'Hibernians': 'mt', 'Norrkoping': 'se', 'Colonia': 'de', 'Partizani': 'al', 'Craiova': 'ro', 'MTK': 'hu', 'Lucerna': 'ch', 'Slavia Sofia': 'bg', 'Anversa': 'be', 'Petrolul': 'ro', 'Roda': 'nl', 'Siviglia': 'es', 'Malines': 'be', 'Admira Wacker': 'at', 'Zaglebie Lubin': 'pl'});
 const RES=[
