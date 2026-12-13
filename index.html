@@ -2713,7 +2713,7 @@ function drawBracket(v,cd,o){
   v.append(h('div',{class:'card'},h('h2',{},o.title||(cd.name+' - tabellone')),h('p',{class:'note'},(o.note||'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nelle semifinali sono indicati i due risultati (andata · ritorno). Fonte: '+(cd.src||'diretta.it'))),
     h('div',{style:'overflow:visible'},h('div',{html:`<svg viewBox="0 0 ${W} ${H}" width="${(o.W7?W/o.W7*100:100).toFixed(2)}%" style="display:block;height:auto;margin:0 auto" role="img" aria-label="Tabellone">${g}</svg>`}))));
   { const sv=[...v.querySelectorAll('svg')].pop(); const k=sv.getBoundingClientRect().width/W; sv.style.setProperty('--fs',((o.fpx||12.8)/k).toFixed(2)+'px'); }
-  const cs=$('text[data-champ]',v), mm=COCC.match(/src="([^"]+)"/);
+  const cs=$('text[data-champ]',[...v.querySelectorAll('svg')].pop()), mm=COCC.match(/src="([^"]+)"/);
   if(cs&&(o.icon||(!o.eu&&mm))){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',o.icon||mm[1]); if(o.iconFilter) im.style.filter=o.iconFilter; im.setAttribute('x',bb.x+bb.width+5); { const k2=$('svg',v).getBoundingClientRect().width/W, base=+cs.getAttribute('y'); const isz=o.iconSize||16; im.setAttribute('y',(base-0.36*(12.8/k2)-isz/2).toFixed(1)); im.setAttribute('width',isz); im.setAttribute('height',isz); } cs.parentNode.appendChild(im); }
 }
 /* nomi dei turni di Coppa Italia come su Wikipedia: fino al 2020/21 «Primo…Quarto turno», dal 2021/22 «Turno preliminare», «Trentaduesimi», «Sedicesimi»; poi ottavi, quarti, semifinali, finale */
