@@ -52,6 +52,7 @@ Lista di allenatori con gli stessi campi di `players.json` (senza `role`): `id` 
 `{ "label": "Quarti di finale - Ritorno", "stage": "qf", "number": null, "leg": 2 }`
 
 - `label`: testo mostrato.
+- `label` dei turni di Coppa Italia: nome usato da Wikipedia (it) per quella stagione («Primo turno», «Secondo turno», «Terzo turno», «Quarto turno», «Primo turno eliminatorio» nel 2004/05; «Sedicesimi di finale» nel 1997/98 e 1998/99; «Trentaduesimi di finale», «Sedicesimi di finale» dal 2021/22; poi ottavi, quarti, semifinale, finale). Lo `stage` resta quello di tabellone (`r128`, `r64`, `r32`, `r16`…) e non cambia.
 - `stage`: `matchday` (giornata di campionato), `league_phase` (fase campionato di Champions/Europa League), `r1` (primo turno Coppa UEFA), `r64` (trentaduesimi), `r3` (terzo turno Intertoto), `r32` (sedicesimi), `r16` (ottavi), `qf`, `sf`, `final`. Spareggi: `po_sf`, `po_f` (play-off Serie B), `po_uefa` (spareggio UEFA 1998/99 con l'Inter, andata e ritorno), `po_rel` (spareggio salvezza Serie A 2004/05, andata e ritorno con il Parma).
 - `number`: numero di giornata per `matchday` e `league_phase`, altrimenti null.
 - `leg`: 1 andata, 2 ritorno, null se gara unica.

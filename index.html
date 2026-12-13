@@ -2004,11 +2004,13 @@ function drawBracket(v,cd,o){
   const cs=$('text[data-champ]',v), mm=COCC.match(/src="([^"]+)"/);
   if(cs&&(o.icon||(!o.eu&&mm))){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',o.icon||mm[1]); if(o.iconFilter) im.style.filter=o.iconFilter; im.setAttribute('x',bb.x+bb.width+5); { const k2=$('svg',v).getBoundingClientRect().width/W, base=+cs.getAttribute('y'); const isz=o.iconSize||16; im.setAttribute('y',(base-0.36*(12.8/k2)-isz/2).toFixed(1)); im.setAttribute('width',isz); im.setAttribute('height',isz); } cs.parentNode.appendChild(im); }
 }
+/* nomi dei turni di Coppa Italia come su Wikipedia: fino al 2020/21 «Primo…Quarto turno», dal 2021/22 «Turno preliminare», «Trentaduesimi», «Sedicesimi»; poi ottavi, quarti, semifinali, finale */
+const cupRN=key=>Object.assign(key>='2021/22'?{'64':'Turno preliminare','32':'Trentaduesimi di finale','16':'Sedicesimi di finale'}:{'128':'Primo turno','64':'Secondo turno','32':'Terzo turno','16':'Quarto turno'},{'8':'Ottavi di finale','QF':'Quarti di finale','SF':'Semifinali','F':'Finale'});
 function viewCup(v,SUP){
   const key=((SUP?S.sup:S.cup)||'').replace('-','/'), cd=(SUP?SUPC:CUP)[key], CN=SUP?'Supercoppa italiana':'Coppa Italia', CD=SUP?'Supercoppa italiana':'Coppa Italia';
   const back=seasonNav(key,CN);
   if(!cd){ v.append(back,h('div',{class:'card'},'Tabellone non disponibile.')); return; }
-  v.append(back); drawBracket(v,cd,SUP?{RO:['SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:'https://upload.wikimedia.org/wikipedia/commons/b/b2/Supercoppaitaliana.png',iconSize:24,note:'Da sinistra a destra, dalle semifinali alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori. Fonte: diretta.it · Icona del vincitore: Napoletano, CC BY-SA 2.5, via Wikimedia Commons'}:/(^|\n)128\|/.test(cd.rows)?{RO:['128','64','32','16','8','QF','SF','F']}:{RO:['64','32','16','8','QF','SF','F'],W7:1254});
+  v.append(back); drawBracket(v,cd,SUP?{RO:['SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:'https://upload.wikimedia.org/wikipedia/commons/b/b2/Supercoppaitaliana.png',iconSize:24,note:'Da sinistra a destra, dalle semifinali alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori. Fonte: diretta.it · Icona del vincitore: Napoletano, CC BY-SA 2.5, via Wikimedia Commons'}:/(^|\n)128\|/.test(cd.rows)?{RO:['128','64','32','16','8','QF','SF','F'],RN:cupRN(key)}:{RO:['64','32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key)});
   const cm=D.matches.filter(m=>m.season===key&&m.comp===CD).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
   const mb=h('div',{class:'card',id:'smatches',style:'margin-top:16px'},h('h2',{},'Partite'),h('p',{class:'note'},CN+' '+key+'. Clic su una riga per il dettaglio; clic su una sfida del Bologna nel tabellone per aprirla qui.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(cm)))));
@@ -2022,13 +2024,13 @@ const RES=[
     ['2023/24','Serie A - 5° posto\nQualificato per Champions League 2024/25','Coppa Italia - Quarti di finale','',''],
     ['2022/23','Serie A - 9° posto','Coppa Italia - Ottavi di finale','',''],
     ['2021/22','Serie A - 13° posto','Coppa Italia - Trentaduesimi di finale','',''],
-    ['2020/21','Serie A - 12° posto','Coppa Italia - Sedicesimi di finale','',''],
-    ['2019/20','Serie A - 12° posto','Coppa Italia - Sedicesimi di finale','',''],
+    ['2020/21','Serie A - 12° posto','Coppa Italia - Quarto turno','',''],
+    ['2019/20','Serie A - 12° posto','Coppa Italia - Quarto turno','',''],
     ['2018/19','Serie A - 10° posto','Coppa Italia - Ottavi di finale','',''],
-    ['2017/18','Serie A - 15° posto','Coppa Italia - Trentaduesimi di finale','',''],
+    ['2017/18','Serie A - 15° posto','Coppa Italia - Terzo turno','',''],
     ['2016/17','Serie A - 15° posto','Coppa Italia - Ottavi di finale','',''],
-    ['2015/16','Serie A - 14° posto','Coppa Italia - Trentaduesimi di finale','',''],
-    ['2014/15','Serie B - 4° posto\nPromosso in Serie A (play-off)','Coppa Italia - Sessantaquattresimi di finale','','']
+    ['2015/16','Serie A - 14° posto','Coppa Italia - Terzo turno','',''],
+    ['2014/15','Serie B - 4° posto\nPromosso in Serie A (play-off)','Coppa Italia - Secondo turno','','']
 ];
 const pageAvail=(c,k)=>c==='Serie A'||c==='Serie B'?!!STAND[k]&&((STAND[k].comp||'Serie A')===c):c==='Coppa Italia'?!!CUP[k]:c==='Europa League'?!!EUR[k]:c==='Champions League'?!!UCL[k]:/^Supercoppa italiana$/i.test(c)?!!SUPC[k]:false;
 function goComp(c,key){ const k=key.replace('/','-'); if(c==='Serie A'||c==='Serie B'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else if(c==='Europa League'){S.eur=k;S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+k;} else if(/^Supercoppa italiana$/i.test(c)){S.sup=k;S.opp=null;S.open=null;S.tab='sup';location.hash='sup/'+k;} else if(c==='Champions League'){S.ucl=k;S.opp=null;S.open=null;S.tab='ucl';location.hash='ucl/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0); }
@@ -2058,7 +2060,7 @@ function viewData(v){
 <h3>Risultato</h3>
 <p>Si salvano separatamente il punteggio dei 90′, quello dopo i supplementari (cumulativo) e i rigori (solo la serie dal dischetto). Per le statistiche una partita decisa ai supplementari o ai rigori è un <b>pareggio</b> (V/N/P); i gol fatti e subiti includono i supplementari ed escludono i rigori. Nella scheda Partite queste gare sono segnate comunque in verde/rosso con l'asterisco (V*, P*).</p>
 <h3>Competizione e turno</h3>
-<p>La competizione (Serie A, Coppa Italia, …) e il turno (giornata, ottavi, quarti, andata/ritorno…) sono campi distinti. Nelle schede aggregate, come “Minuti per partita”, contano solo la competizione (stesso colore per ogni turno); il turno resta nei dati della singola partita.</p>
+<p>La competizione (Serie A, Coppa Italia, …) e il turno (giornata, ottavi, quarti, andata/ritorno…) sono campi distinti. Nelle schede aggregate, come “Minuti per partita”, contano solo la competizione (stesso colore per ogni turno); il turno resta nei dati della singola partita. <b>Coppa Italia</b>: i turni hanno il nome usato da Wikipedia. Prima degli ottavi sono numerati («Primo turno», «Secondo turno», «Terzo turno», «Quarto turno»; nel 2004/05 «Primo turno eliminatorio»), con una numerazione che cambia da stagione a stagione perché cambia il numero di turni; nel 1997/98 e 1998/99 Wikipedia usa «Sedicesimi di finale», dal 2021/22 «Turno preliminare», «Trentaduesimi di finale», «Sedicesimi di finale». Da ottavi, quarti, semifinale e finale i nomi sono quelli consueti.</p>
 <h3>Cartellini e gol</h3>
 <p>Una doppia ammonizione conta come rosso, non come due gialli. Un autogol non è un gol del giocatore. Gli assist sono quelli indicati da diretta.it.</p>
 <h3>Assist: stagioni senza dati certi</h3>
