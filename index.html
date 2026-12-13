@@ -791,8 +791,8 @@ function viewEvents(v){
   chartHBars($('#e3',v),bins.map(b=>({l:b.l,v:b.v})),{tipf:it=>({title:it.l,rows:[{v:it.v,l:'gol'}]})});
 }
 
-const PROG={'2019/20':'1,11;4,6;7,2;7,5;8,8;8,13;9,11;9,13;12,10;12,11;12,13;12,15;13,15;16,12;16,13;19,13;22,9;23,10;23,13;24,12;27,11;30,11;33,7;33,10;34,10;34,10;34,11;37,11;38,12;41,9;41,10;42,10;43,10;43,10;43,12;46,10;46,12;47,12','2020/21':'0,16;3,8;3,12;3,16;3,17;6,13;6,14;9,12;12,10;12,10;12,12;13,13;14,14;15,13;16,12;17,12;17,13;20,12;20,13;20,15;23,13;24,12;25,12;28,11;28,12;28,12;31,12;34,11;34,11;34,11;37,11;38,11;38,12;39,12;40,12;40,11;41,11;41,12','2021/22':'3,5;4,7;7,6;7,9;8,8;8,11;11,9;12,8;12,9;12,12;15,10;18,9;18,10;21,9;24,8;24,9;24,10;24,12;27,10;27,13;27,13;27,13;28,13;28,13;31,12;32,12;33,12;33,12;33,12;34,12;37,12;38,13;39,13;42,11;43,13;43,13;43,13;46,13','2022/23':'0,12;1,12;1,16;2,16;3,16;6,12;6,16;6,17;7,17;7,17;10,13;13,12;16,12;16,13;19,11;19,11;19,11;22,11;23,12;26,9;29,9;29,11;32,8;35,8;35,8;36,9;37,10;40,8;43,8;44,8;44,8;45,8;45,10;46,10;47,11;50,9;51,11;54,9','2023/24':'0,16;1,14;4,9;5,11;6,11;7,13;10,8;11,11;14,8;15,8;18,6;18,8;21,6;22,7;25,5;28,4;31,4;31,5;32,5;32,7;35,8;36,8;39,6;42,5;45,5;48,4;51,4;51,4;54,4;57,4;58,4;59,4;62,4;63,4;64,4;67,3;68,3;68,5','2024/25':'1,9;1,19;2,18;3,17;6,13;7,13;8,13;9,12;12,10;12,11;15,9;18,8;18,8;21,8;22,8;25,7;28,7;28,7;28,7;29,8;33,7;34,8;37,7;38,8;41,8;41,8;47,6;50,6;53,4;56,4;57,4;57,5;60,4;61,5;62,7;62,7;62,8;62,9','2026/27':'0,14;0,15;1,15;1,16;2,18;5,14;5,15;8,13;11,11;14,9;17,8;18,9;19,9;22,8','2025/26':'0,16;3,10;3,13;6,11;7,9;10,7;13,5;14,5;15,6;18,5;21,5;24,5;24,6;25,5;25,6;25,6;26,7;26,7;26,8;27,9;30,8;30,8;30,10;30,10;33,8;36,8;39,8;39,8;42,8;42,9;45,8;48,8;48,8;48,9;49,9;52,8;55,8;56,8'}; /* Bologna: punti,posizione dopo ogni giornata (da diretta.it: partite rinviate contate al recupero; spareggio per differenza reti e gol fatti) */
-const ZONES={'EL 2025/26':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di finale)']],'CL 2024/25':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di finale)']],'2019/20':[[1,4,'Champions League'],[5,6,'Europa League'],[18,20,'Retrocessione']],'2020/21':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2021/22':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2022/23':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2025/26':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],
+const PROG={'2018/19':'0,16;1,14;1,17;1,18;4,18;4,18;7,15;7,16;8,17;9,17;9,17;10,16;11,18;11,18;11,18;12,18;13,18;13,18;13,18;14,18;14,18;17,18;18,17;18,18;18,18;18,18;21,18;24,18;27,17;27,18;30,17;31,17;34,16;37,14;37,15;40,13;41,12;44,10','2019/20':'1,11;4,6;7,2;7,5;8,8;8,13;9,11;9,13;12,10;12,11;12,13;12,15;13,15;16,12;16,13;19,13;22,9;23,10;23,13;24,12;27,11;30,11;33,7;33,10;34,10;34,10;34,11;37,11;38,12;41,9;41,10;42,10;43,10;43,10;43,12;46,10;46,12;47,12','2020/21':'0,16;3,8;3,12;3,16;3,17;6,13;6,14;9,12;12,10;12,10;12,12;13,13;14,14;15,13;16,12;17,12;17,13;20,12;20,13;20,15;23,13;24,12;25,12;28,11;28,12;28,12;31,12;34,11;34,11;34,11;37,11;38,11;38,12;39,12;40,12;40,11;41,11;41,12','2021/22':'3,5;4,7;7,6;7,9;8,8;8,11;11,9;12,8;12,9;12,12;15,10;18,9;18,10;21,9;24,8;24,9;24,10;24,12;27,10;27,13;27,13;27,13;28,13;28,13;31,12;32,12;33,12;33,12;33,12;34,12;37,12;38,13;39,13;42,11;43,13;43,13;43,13;46,13','2022/23':'0,12;1,12;1,16;2,16;3,16;6,12;6,16;6,17;7,17;7,17;10,13;13,12;16,12;16,13;19,11;19,11;19,11;22,11;23,12;26,9;29,9;29,11;32,8;35,8;35,8;36,9;37,10;40,8;43,8;44,8;44,8;45,8;45,10;46,10;47,11;50,9;51,11;54,9','2023/24':'0,16;1,14;4,9;5,11;6,11;7,13;10,8;11,11;14,8;15,8;18,6;18,8;21,6;22,7;25,5;28,4;31,4;31,5;32,5;32,7;35,8;36,8;39,6;42,5;45,5;48,4;51,4;51,4;54,4;57,4;58,4;59,4;62,4;63,4;64,4;67,3;68,3;68,5','2024/25':'1,9;1,19;2,18;3,17;6,13;7,13;8,13;9,12;12,10;12,11;15,9;18,8;18,8;21,8;22,8;25,7;28,7;28,7;28,7;29,8;33,7;34,8;37,7;38,8;41,8;41,8;47,6;50,6;53,4;56,4;57,4;57,5;60,4;61,5;62,7;62,7;62,8;62,9','2026/27':'0,14;0,15;1,15;1,16;2,18;5,14;5,15;8,13;11,11;14,9;17,8;18,9;19,9;22,8','2025/26':'0,16;3,10;3,13;6,11;7,9;10,7;13,5;14,5;15,6;18,5;21,5;24,5;24,6;25,5;25,6;25,6;26,7;26,7;26,8;27,9;30,8;30,8;30,10;30,10;33,8;36,8;39,8;39,8;42,8;42,9;45,8;48,8;48,8;48,9;49,9;52,8;55,8;56,8'}; /* Bologna: punti,posizione dopo ogni giornata (da diretta.it: partite rinviate contate al recupero; spareggio per differenza reti e gol fatti) */
+const ZONES={'EL 2025/26':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di finale)']],'CL 2024/25':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di finale)']],'2018/19':[[1,4,'Champions League'],[5,7,'Europa League'],[18,20,'Retrocessione']],'2019/20':[[1,4,'Champions League'],[5,6,'Europa League'],[18,20,'Retrocessione']],'2020/21':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2021/22':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2022/23':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2025/26':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],
  '2024/25':[[1,4,'Champions League'],[5,5,'Europa League'],[6,6,'Conference League'],[18,20,'Retrocessione']],
  '2026/27':[[1,4,'Champions League'],[5,5,'Europa League'],[6,6,'Conference League'],[18,20,'Retrocessione']],
  '2023/24':[[1,5,'Champions League'],[6,7,'Europa League'],[8,8,'Conference League'],[18,20,'Retrocessione']]};
@@ -802,6 +802,7 @@ const STAND={
  '2026/27':{live:'dopo 14 giornate',rows:'1,Lazio,11,3,0,32,12,36;2,Roma,10,3,1,40,12,33;3,Inter,10,3,1,40,21,33;4,Milan,10,3,1,30,14,33;5,Como,9,2,3,23,12,29;6,Frosinone,7,3,4,32,24,24;7,Juventus,7,3,4,23,15,24;8,Bologna,6,4,4,18,15,22;9,Napoli,5,4,5,19,15,19;10,Atalanta,5,4,5,25,27,19;11,Genoa,5,2,7,15,22,17;12,Cagliari,5,1,8,11,21,16;13,Torino,4,3,7,18,22,15;14,Monza,4,1,9,22,29,13;15,Lecce,4,1,9,14,27,13;16,Fiorentina,3,3,8,20,30,12;17,Venezia,3,1,10,10,26,10;18,Sassuolo,2,3,9,17,33,9;19,Udinese,2,3,9,14,30,9;20,Parma,2,2,10,10,26,8'},
  '2025/26':{rows:'1,Inter,27,6,5,89,35,87;2,Napoli,23,7,8,58,36,76;3,Roma,23,4,11,59,31,73;4,Como,20,11,7,65,29,71;5,Milan,20,10,8,53,35,70;6,Juventus,19,12,7,61,34,69;7,Atalanta,15,14,9,51,36,59;8,Bologna,16,8,14,49,46,56;9,Lazio,14,12,12,41,40,54;10,Udinese,14,8,16,45,48,50;11,Sassuolo,14,7,17,46,50,49;12,Torino,12,9,17,44,63,45;13,Parma,11,12,15,28,46,45;14,Cagliari,11,10,17,40,53,43;15,Fiorentina,9,15,14,41,50,42;16,Genoa,10,11,17,41,51,41;17,Lecce,10,8,20,28,50,38;18,Cremonese,8,10,20,32,57,34;19,Verona,3,12,23,25,61,21;20,Pisa,2,12,24,26,71,18'},
  '2024/25':{rows:'1,Napoli,24,10,4,59,27,82;2,Inter,24,9,5,79,35,81;3,Atalanta,22,8,8,78,37,74;4,Juventus,18,16,4,58,35,70;5,Roma,20,9,9,56,35,69;6,Fiorentina,19,8,11,60,41,65;7,Lazio,18,11,9,61,49,65;8,Milan,18,9,11,61,43,63;9,Bologna,16,14,8,57,47,62;10,Como,13,10,15,49,52,49;11,Torino,10,14,14,39,45,44;12,Udinese,12,8,18,41,56,44;13,Genoa,10,13,15,37,49,43;14,Verona,10,7,21,34,66,37;15,Cagliari,9,9,20,40,56,36;16,Parma,7,15,16,44,58,36;17,Lecce,8,10,20,27,58,34;18,Empoli,6,13,19,33,59,31;19,Venezia,5,14,19,32,56,29;20,Monza,3,9,26,28,69,18'},
+ '2018/19':{note:'Milan (5°) escluso dall\'Europa League 2019/20 per violazione delle norme sul fair play finanziario: la Roma (6ª) è entrata direttamente nei gironi e il Torino (7°) al secondo turno di qualificazione. Chievo: 3 punti di penalizzazione.',src:'Wikipedia (classifica finale, con 3 punti di penalizzazione al Chievo, e posizione del Bologna giornata per giornata)',rows:'1,Juventus,28,6,4,70,30,90;2,Napoli,24,7,7,74,36,79;3,Atalanta,20,9,9,77,46,69;4,Inter,20,9,9,57,33,69;5,Milan,19,11,8,55,36,68;6,Roma,18,12,8,66,48,66;7,Torino,16,15,7,52,37,63;8,Lazio,17,8,13,56,46,59;9,Sampdoria,15,8,15,60,51,53;10,Bologna,11,11,16,48,56,44;11,Sassuolo,9,16,13,53,60,43;12,Udinese,11,10,17,39,53,43;13,Spal,11,9,18,44,56,42;14,Parma,10,11,17,41,61,41;15,Cagliari,10,11,17,36,54,41;16,Fiorentina,8,17,13,47,45,41;17,Genoa,8,14,16,39,57,38;18,Empoli,10,8,20,51,70,38;19,Frosinone,5,10,23,29,69,25;20,Chievo,2,14,22,25,75,17'},
  '2019/20':{src:'Wikipedia (classifica finale e posizione del Bologna giornata per giornata)',rows:'1,Juventus,26,5,7,76,43,83;2,Inter,24,10,4,81,36,82;3,Atalanta,23,9,6,98,48,78;4,Lazio,24,6,8,79,42,78;5,Roma,21,7,10,77,51,70;6,Milan,19,9,10,63,46,66;7,Napoli,18,8,12,61,50,62;8,Sassuolo,14,9,15,69,63,51;9,Verona,12,13,13,47,51,49;10,Fiorentina,12,13,13,51,48,49;11,Parma,14,7,17,56,57,49;12,Bologna,12,11,15,52,65,47;13,Udinese,12,9,17,37,51,45;14,Cagliari,11,12,15,52,56,45;15,Sampdoria,12,6,20,48,65,42;16,Torino,11,7,20,46,68,40;17,Genoa,10,9,19,47,73,39;18,Lecce,9,8,21,52,85,35;19,Brescia,6,7,25,35,79,25;20,Spal,5,5,28,27,77,20'},
  '2020/21':{src:'Wikipedia (classifica finale e posizione del Bologna giornata per giornata)',rows:'1,Inter,28,7,3,89,35,91;2,Milan,24,7,7,74,41,79;3,Atalanta,23,9,6,90,47,78;4,Juventus,23,9,6,77,38,78;5,Napoli,24,5,9,86,41,77;6,Lazio,21,5,12,61,55,68;7,Roma,18,8,12,68,58,62;8,Sassuolo,17,11,10,64,56,62;9,Sampdoria,15,7,16,52,54,52;10,Verona,11,12,15,46,48,45;11,Genoa,10,12,16,47,58,42;12,Bologna,10,11,17,51,65,41;13,Fiorentina,9,13,16,47,59,40;14,Udinese,10,10,18,42,58,40;15,Spezia,9,12,17,52,72,39;16,Cagliari,9,10,19,43,59,37;17,Torino,7,16,15,50,69,37;18,Benevento,7,12,19,40,75,33;19,Crotone,6,5,27,45,92,23;20,Parma,3,11,24,39,83,20'},
  '2021/22':{src:'Wikipedia (classifica finale e posizione del Bologna giornata per giornata)',rows:'1,Milan,26,8,4,69,31,86;2,Inter,25,9,4,84,32,84;3,Napoli,24,7,7,74,31,79;4,Juventus,20,10,8,57,37,70;5,Lazio,18,10,10,77,58,64;6,Roma,18,9,11,59,43,63;7,Fiorentina,19,5,14,59,51,62;8,Atalanta,16,11,11,65,48,59;9,Verona,14,11,13,65,59,53;10,Torino,13,11,14,46,41,50;11,Sassuolo,13,11,14,64,66,50;12,Udinese,11,14,13,61,58,47;13,Bologna,12,10,16,44,55,46;14,Empoli,10,11,17,50,70,41;15,Sampdoria,10,6,22,46,63,36;16,Spezia,10,6,22,41,71,36;17,Salernitana,7,10,21,33,78,31;18,Cagliari,6,12,20,34,68,30;19,Genoa,4,16,18,27,60,28;20,Venezia,6,9,23,34,69,27'},
@@ -1274,7 +1275,85 @@ QF|Inter|Torino|2|1|||2026-02-04
 64|Audace Cerignola|Avellino|1|0|||2025-08-10
 64|Pescara|Rimini|1|0|||2025-08-10
 64|Padova|L.R. Vicenza|0|2|||2025-08-10
-64|Entella|Ternana|4|0|||2025-08-09`},'2019/20':{name:'Coppa Italia 2019/20',src:'Wikipedia',rows:`8|Napoli|Perugia|2|0|||2020-01-14
+64|Entella|Ternana|4|0|||2025-08-09`},'2018/19':{name:'Coppa Italia 2018/19',src:'Wikipedia',rows:`8|Lazio|Novara|4|1|||2019-01-12
+8|Sampdoria|Milan|0|2|||2019-01-12
+8|Bologna|Juventus|0|2|||2019-01-12
+8|Torino|Fiorentina|0|2|||2019-01-13
+8|Inter|Benevento|6|2|||2019-01-13
+8|Napoli|Sassuolo|2|0|||2019-01-13
+8|Cagliari|Atalanta|0|2|||2019-01-14
+8|Roma|Entella|4|0|||2019-01-14
+QF|Milan|Napoli|2|0|||2019-01-29
+QF|Fiorentina|Roma|7|1|||2019-01-30
+QF|Atalanta|Juventus|3|0|||2019-01-30
+QF|Inter|Lazio|1|1|3|4|2019-01-31
+SF|Lazio|Milan|0|0|||2019-02-26
+SF|Fiorentina|Atalanta|3|3|||2019-02-27
+SF|Milan|Lazio|0|1|||2019-04-24
+SF|Atalanta|Fiorentina|2|1|||2019-04-25
+F|Atalanta|Lazio|0|2|||2019-05-15
+128|Viterbese Castrense|Rende|1|0|||2018-07-29
+128|Sambenedettese|Unione Sanremo|1|0|||2018-07-29
+128|Ternana|Pontedera|1|1|4|2|2018-07-29
+128|Catania|Como|3|0|||2018-07-29
+128|Juve Stabia|Pistoiese|1|0|||2018-07-29
+128|Pisa|Triestina|2|2|5|3|2018-07-29
+128|Monopoli|Piacenza|1|1|5|3|2018-07-29
+128|Carrarese|Imolese|0|1|||2018-07-29
+128|Trapani|Campodarsego|1|0|||2018-07-29
+128|Südtirol|Albalonga|2|1|||2018-07-29
+128|Feralpisalò|Virtus Francavilla|2|0|||2018-07-29
+128|Siena|Sicula Leonzio|2|0|||2018-07-29
+128|Renate|Rezzato|0|2|||2018-07-29
+128|Monza|Matelica|1|0|||2018-07-29
+128|Casertana|AZ Picerno|2|0|||2018-07-28
+128|Alessandria|Giana Erminio|0|1|||2018-07-29
+128|AlbinoLeffe|Pordenone|0|1|||2018-07-29
+128|Vicenza|Chieri|2|1|||2018-07-29
+64|Ascoli|Viterbese Castrense|0|4|||2018-08-04
+64|Spezia|Sambenedettese|2|1|||2018-08-04
+64|Carpi|Ternana|0|2|||2018-08-04
+64|Foggia|Catania|1|3|||2018-08-05
+64|Verona|Juve Stabia|4|1|||2018-08-05
+64|Cremonese|Pisa|3|3|2|4|2018-08-05
+64|Brescia|Pro Vercelli|1|1|4|1|2018-08-05
+64|Perugia|Novara|1|3|||2018-08-05
+64|Cittadella|Monopoli|1|0|||2018-08-05
+64|Benevento|Imolese|3|1|||2018-08-05
+64|Trapani|Cosenza|1|2|||2018-08-04
+64|Venezia|Südtirol|0|1|||2018-08-05
+64|Lecce|Feralpisalò|1|0|||2018-08-07
+64|Entella|Siena|3|0|||2018-08-05
+64|Salernitana|Rezzato|6|1|||2018-08-05
+64|Padova|Monza|1|0|||2018-08-05
+64|Livorno|Casertana|1|1|7|6|2018-08-05
+64|Crotone|Giana Erminio|4|0|||2018-08-05
+64|Pescara|Pordenone|2|2|4|3|2018-08-05
+64|Palermo|Vicenza|2|2|6|5|2018-08-05
+32|Sampdoria|Viterbese Castrense|1|0|||2018-08-12
+32|Spezia|Spal|0|1|||2018-08-12
+32|Sassuolo|Ternana|5|1|||2018-08-12
+32|Catania|Verona|2|0|||2018-08-12
+32|Parma|Pisa|0|1|||2018-08-12
+32|Brescia|Novara|2|2|4|5|2018-08-12
+32|Empoli|Cittadella|0|3|||2018-08-12
+32|Udinese|Benevento|1|2|||2018-08-11
+32|Torino|Cosenza|4|0|||2018-08-12
+32|Frosinone|Südtirol|0|2|||2018-08-12
+32|Genoa|Lecce|4|0|||2018-08-11
+32|Entella|Salernitana|2|0|||2018-08-12
+32|Bologna|Padova|2|0|||2018-08-12
+32|Livorno|Crotone|0|1|||2018-08-12
+32|Chievo|Pescara|1|0|||2018-08-12
+32|Cagliari|Palermo|2|1|||2018-08-12
+16|Sampdoria|Spal|2|1|||2018-12-04
+16|Sassuolo|Catania|2|1|||2018-12-05
+16|Novara|Pisa|3|2|||2018-12-05
+16|Benevento|Cittadella|1|0|||2018-12-04
+16|Torino|Südtirol|2|0|||2018-12-06
+16|Genoa|Entella|3|3|6|7|2018-12-06
+16|Bologna|Crotone|3|0|||2018-12-04
+16|Chievo|Cagliari|1|2|||2018-12-05`},'2019/20':{name:'Coppa Italia 2019/20',src:'Wikipedia',rows:`8|Napoli|Perugia|2|0|||2020-01-14
 8|Lazio|Cremonese|4|0|||2020-01-14
 8|Inter|Cagliari|4|1|||2020-01-14
 8|Fiorentina|Atalanta|2|1|||2020-01-15
@@ -1616,7 +1695,8 @@ const RES=[
     ['2022/23','Serie A - 9° posto','Coppa Italia - Ottavi di finale','',''],
     ['2021/22','Serie A - 13° posto','Coppa Italia - Trentaduesimi di finale','',''],
     ['2020/21','Serie A - 12° posto','Coppa Italia - Sedicesimi di finale','',''],
-    ['2019/20','Serie A - 12° posto','Coppa Italia - Sedicesimi di finale','','']
+    ['2019/20','Serie A - 12° posto','Coppa Italia - Sedicesimi di finale','',''],
+    ['2018/19','Serie A - 10° posto','Coppa Italia - Ottavi di finale','','']
 ];
 const pageAvail=(c,k)=>c==='Serie A'?!!STAND[k]:c==='Coppa Italia'?!!CUP[k]:c==='Europa League'?!!EUR[k]:c==='Champions League'?!!UCL[k]:/^Supercoppa italiana$/i.test(c)?!!SUPC[k]:false;
 function goComp(c,key){ const k=key.replace('/','-'); if(c==='Serie A'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else if(c==='Europa League'){S.eur=k;S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+k;} else if(/^Supercoppa italiana$/i.test(c)){S.sup=k;S.opp=null;S.open=null;S.tab='sup';location.hash='sup/'+k;} else if(c==='Champions League'){S.ucl=k;S.opp=null;S.open=null;S.tab='ucl';location.hash='ucl/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0); }
