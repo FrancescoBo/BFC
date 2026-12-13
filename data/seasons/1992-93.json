@@ -1,4318 +1,4318 @@
 {
- "season": "1992/93",
- "matches": [
-  {
-   "id": "1992-08-23-monza-coppa-italia",
-   "season": "1992/93",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Primo turno",
-    "stage": "r64",
-    "number": null,
-    "leg": null
-   },
-   "date": "1992-08-23",
-   "home": "Monza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": [
-     1,
-     0
-    ],
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 120,
-    "bucaro-giovanni": 120,
-    "iuliano-mark": 120,
-    "list-paolo": 120,
-    "tarozzi-andrea": 120,
-    "albasini-gabriele": 120,
-    "bellotti-fabio": 46,
-    "stringara-paolo": 120,
-    "porro-alessandro": 120,
-    "catanese-tarcisio": 120,
-    "turkyilmaz-kubilay": 120,
-    "trosce-carlo": 75
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "list-paolo",
-     "tarozzi-andrea",
-     "albasini-gabriele",
-     "bellotti-fabio",
-     "stringara-paolo",
-     "porro-alessandro",
-     "catanese-tarcisio",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "trosce-carlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "trosce-carlo",
-     "out": "bellotti-fabio"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 99,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Piano A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Monza",
-   "num": 2661
-  },
-  {
-   "id": "1992-09-06-venezia-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "1",
-    "stage": "matchday",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1992-09-06",
-   "home": "Bologna",
-   "away": "Venezia",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "iuliano-mark": 90,
-    "bucaro-giovanni": 90,
-    "sottili-stefano": 90,
-    "tarozzi-andrea": 90,
-    "bellotti-fabio": 78,
-    "albasini-gabriele": 90,
-    "stringara-paolo": 90,
-    "catanese-tarcisio": 66,
-    "turkyilmaz-kubilay": 90,
-    "incocciati-giuseppe": 90,
-    "anaclerio-giuseppe": 25,
-    "pessotto-gianluca": 13
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "iuliano-mark",
-     "bucaro-giovanni",
-     "sottili-stefano",
-     "tarozzi-andrea",
-     "bellotti-fabio",
-     "albasini-gabriele",
-     "stringara-paolo",
-     "catanese-tarcisio",
-     "turkyilmaz-kubilay",
-     "incocciati-giuseppe"
-    ],
-    "bench": [
-     "anaclerio-giuseppe",
-     "pessotto-gianluca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 66,
-     "extra": null,
-     "in": "anaclerio-giuseppe",
-     "out": "catanese-tarcisio"
-    },
-    {
-     "min": 78,
-     "extra": null,
-     "in": "pessotto-gianluca",
-     "out": "bellotti-fabio"
-    }
-   ],
-   "events": [],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2662
-  },
-  {
-   "id": "1992-09-13-lucchese-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "2",
-    "stage": "matchday",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1992-09-13",
-   "home": "Lucchese",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 90,
-    "sottili-stefano": 90,
-    "tarozzi-andrea": 90,
-    "anaclerio-giuseppe": 90,
-    "stringara-paolo": 90,
-    "porro-alessandro": 90,
-    "catanese-tarcisio": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 73,
-    "albasini-gabriele": 18,
-    "pessotto-gianluca": 1
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "sottili-stefano",
-     "tarozzi-andrea",
-     "anaclerio-giuseppe",
-     "stringara-paolo",
-     "porro-alessandro",
-     "catanese-tarcisio",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "albasini-gabriele",
-     "pessotto-gianluca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 73,
-     "extra": null,
-     "in": "albasini-gabriele",
-     "out": "turkyilmaz-kubilay"
-    },
-    {
-     "min": 90,
-     "extra": null,
-     "in": "pessotto-gianluca",
-     "out": "albasini-gabriele"
-    }
-   ],
-   "events": [],
-   "coach": "bersellini-eugenio",
-   "city": "Lucca",
-   "num": 2663
-  },
-  {
-   "id": "1992-09-20-ternana-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "3",
-    "stage": "matchday",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1992-09-20",
-   "home": "Ternana",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 90,
-    "baroni-marco": 90,
-    "tarozzi-andrea": 90,
-    "bellotti-fabio": 62,
-    "evangelisti-luca": 79,
-    "stringara-paolo": 90,
-    "catanese-tarcisio": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "trosce-carlo": 29,
-    "anaclerio-giuseppe": 12
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "baroni-marco",
-     "tarozzi-andrea",
-     "bellotti-fabio",
-     "evangelisti-luca",
-     "stringara-paolo",
-     "catanese-tarcisio",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "trosce-carlo",
-     "anaclerio-giuseppe"
-    ]
-   },
-   "subs": [
-    {
-     "min": 62,
-     "extra": null,
-     "in": "trosce-carlo",
-     "out": "bellotti-fabio"
-    },
-    {
-     "min": 79,
-     "extra": null,
-     "in": "anaclerio-giuseppe",
-     "out": "evangelisti-luca"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 7,
-     "extra": null,
-     "team": "BOL",
-     "player": "incocciati-giuseppe",
-     "player_name": "Incocciati G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 83,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "D'Ermilio R.",
-     "reason": null
-    },
-    {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "BOL",
-     "player": "incocciati-giuseppe",
-     "player_name": "Incocciati G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Terni",
-   "num": 2664
-  },
-  {
-   "id": "1992-09-27-ascoli-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "4",
-    "stage": "matchday",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1992-09-27",
-   "home": "Bologna",
-   "away": "Ascoli",
-   "score": {
-    "ft": [
-     0,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 90,
-    "tarozzi-andrea": 43,
-    "bellotti-fabio": 21,
-    "evangelisti-luca": 90,
-    "anaclerio-giuseppe": 90,
-    "catanese-tarcisio": 54,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 70,
-    "trosce-carlo": 70,
-    "campione-giuseppe": 37
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "tarozzi-andrea",
-     "bellotti-fabio",
-     "evangelisti-luca",
-     "anaclerio-giuseppe",
-     "catanese-tarcisio",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "trosce-carlo",
-     "campione-giuseppe"
-    ]
-   },
-   "subs": [
-    {
-     "min": 21,
-     "extra": null,
-     "in": "trosce-carlo",
-     "out": "bellotti-fabio"
-    },
-    {
-     "min": 54,
-     "extra": null,
-     "in": "campione-giuseppe",
-     "out": "catanese-tarcisio"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 12,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Carbone B.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 32,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Benetti P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 43,
-     "extra": null,
-     "team": "BOL",
-     "player": "tarozzi-andrea",
-     "player_name": "Tarozzi A.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 70,
-     "extra": null,
-     "team": "BOL",
-     "player": "turkyilmaz-kubilay",
-     "player_name": "Türkyilmaz K.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bierhoff O.",
-     "reason": null
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2665
-  },
-  {
-   "id": "1992-10-04-reggiana-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "5",
-    "stage": "matchday",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1992-10-04",
-   "home": "Reggiana",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     4,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 90,
-    "sottili-stefano": 90,
-    "bellotti-fabio": 90,
-    "evangelisti-luca": 90,
-    "trosce-carlo": 74,
-    "stringara-paolo": 90,
-    "catanese-tarcisio": 90,
-    "incocciati-giuseppe": 90,
-    "campione-giuseppe": 17
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "sottili-stefano",
-     "bellotti-fabio",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "stringara-paolo",
-     "catanese-tarcisio",
-     "incocciati-giuseppe"
-    ],
-    "bench": [
-     "campione-giuseppe"
-    ]
-   },
-   "subs": [
-    {
-     "min": 74,
-     "extra": null,
-     "in": "campione-giuseppe",
-     "out": "trosce-carlo"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 16,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Scienza G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 88,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Scienza G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 89,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Falco F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Falco F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "iuliano-mark",
-     "player_name": "Iuliano M.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "baroni-marco",
-     "player_name": "Baroni M.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "catanese-tarcisio",
-     "player_name": "Catanese T.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "bellotti-fabio",
-     "player_name": "Bellotti F.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "second_yellow",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Morello D.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Corrado M.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Zanutta M.",
-     "reason": null
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Reggio Emilia",
-   "num": 2666
-  },
-  {
-   "id": "1992-10-11-fidelis-andria-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "6",
-    "stage": "matchday",
-    "number": 6,
-    "leg": null
-   },
-   "date": "1992-10-11",
-   "home": "Bologna",
-   "away": "Fidelis Andria",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 90,
-    "sottili-stefano": 90,
-    "pessotto-gianluca": 90,
-    "evangelisti-luca": 90,
-    "trosce-carlo": 80,
-    "stringara-paolo": 90,
-    "catanese-tarcisio": 85,
-    "incocciati-giuseppe": 90,
-    "campione-giuseppe": 11,
-    "list-paolo": 6
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "sottili-stefano",
-     "pessotto-gianluca",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "stringara-paolo",
-     "catanese-tarcisio",
-     "incocciati-giuseppe"
-    ],
-    "bench": [
-     "campione-giuseppe",
-     "list-paolo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 80,
-     "extra": null,
-     "in": "campione-giuseppe",
-     "out": "trosce-carlo"
-    },
-    {
-     "min": 85,
-     "extra": null,
-     "in": "list-paolo",
-     "out": "catanese-tarcisio"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 39,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Mazzoli M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "BOL",
-     "player": "trosce-carlo",
-     "player_name": "Troscè C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2667
-  },
-  {
-   "id": "1992-10-18-padova-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "7",
-    "stage": "matchday",
-    "number": 7,
-    "leg": null
-   },
-   "date": "1992-10-18",
-   "home": "Padova",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     4
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "pessotto-gianluca": 90,
-    "list-paolo": 39,
-    "tarozzi-andrea": 90,
-    "evangelisti-luca": 90,
-    "trosce-carlo": 90,
-    "stringara-paolo": 90,
-    "catanese-tarcisio": 48,
-    "incocciati-giuseppe": 90,
-    "anaclerio-giuseppe": 52,
-    "turkyilmaz-kubilay": 43
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "pessotto-gianluca",
-     "list-paolo",
-     "tarozzi-andrea",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "stringara-paolo",
-     "catanese-tarcisio",
-     "incocciati-giuseppe"
-    ],
-    "bench": [
-     "anaclerio-giuseppe",
-     "turkyilmaz-kubilay"
-    ]
-   },
-   "subs": [
-    {
-     "min": 39,
-     "extra": null,
-     "in": "anaclerio-giuseppe",
-     "out": "list-paolo"
-    },
-    {
-     "min": 48,
-     "extra": null,
-     "in": "turkyilmaz-kubilay",
-     "out": "catanese-tarcisio"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 21,
-     "extra": null,
-     "team": "BOL",
-     "player": "trosce-carlo",
-     "player_name": "Troscè C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 31,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Galderisi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Galderisi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 63,
-     "extra": null,
-     "team": "BOL",
-     "player": "incocciati-giuseppe",
-     "player_name": "Incocciati G.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 68,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Fontana G.",
-     "reason": null
-    },
-    {
-     "type": "goal",
-     "min": 70,
-     "extra": null,
-     "team": "BOL",
-     "player": "trosce-carlo",
-     "player_name": "Troscè C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 82,
-     "extra": null,
-     "team": "BOL",
-     "player": "trosce-carlo",
-     "player_name": "Troscè C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Padova",
-   "num": 2668
-  },
-  {
-   "id": "1992-10-25-spal-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "8",
-    "stage": "matchday",
-    "number": 8,
-    "leg": null
-   },
-   "date": "1992-10-25",
-   "home": "Bologna",
-   "away": "Spal",
-   "score": {
-    "ft": [
-     1,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 90,
-    "pessotto-gianluca": 90,
-    "evangelisti-luca": 65,
-    "trosce-carlo": 73,
-    "anaclerio-giuseppe": 90,
-    "stringara-paolo": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "campione-giuseppe": 26,
-    "bellotti-fabio": 18
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "pessotto-gianluca",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "anaclerio-giuseppe",
-     "stringara-paolo",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "campione-giuseppe",
-     "bellotti-fabio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 65,
-     "extra": null,
-     "in": "campione-giuseppe",
-     "out": "evangelisti-luca"
-    },
-    {
-     "min": 73,
-     "extra": null,
-     "in": "bellotti-fabio",
-     "out": "trosce-carlo"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 35,
-     "extra": null,
-     "team": "BOL",
-     "player": "turkyilmaz-kubilay",
-     "player_name": "Türkyilmaz K.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Soda A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 59,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Nappi M.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2669
-  },
-  {
-   "id": "1992-11-01-pisa-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "9",
-    "stage": "matchday",
-    "number": 9,
-    "leg": null
-   },
-   "date": "1992-11-01",
-   "home": "Pisa",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "pessotto-gianluca": 90,
-    "tarozzi-andrea": 90,
-    "bellotti-fabio": 90,
-    "evangelisti-luca": 90,
-    "stringara-paolo": 90,
-    "porro-alessandro": 76,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "iuliano-mark": 15,
-    "sottili-stefano": 1
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "pessotto-gianluca",
-     "tarozzi-andrea",
-     "bellotti-fabio",
-     "evangelisti-luca",
-     "stringara-paolo",
-     "porro-alessandro",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "iuliano-mark",
-     "sottili-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 76,
-     "extra": null,
-     "in": "iuliano-mark",
-     "out": "porro-alessandro"
-    },
-    {
-     "min": 90,
-     "extra": null,
-     "in": "sottili-stefano",
-     "out": "turkyilmaz-kubilay"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 80,
-     "extra": null,
-     "team": "BOL",
-     "player": "turkyilmaz-kubilay",
-     "player_name": "Türkyilmaz K.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Pisa",
-   "num": 2670
-  },
-  {
-   "id": "1992-11-08-cesena-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "10",
-    "stage": "matchday",
-    "number": 10,
-    "leg": null
-   },
-   "date": "1992-11-08",
-   "home": "Bologna",
-   "away": "Cesena",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "iuliano-mark": 90,
-    "pessotto-gianluca": 90,
-    "tarozzi-andrea": 90,
-    "bellotti-fabio": 90,
-    "evangelisti-luca": 90,
-    "stringara-paolo": 90,
-    "porro-alessandro": 68,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 82,
-    "anaclerio-giuseppe": 23,
-    "trosce-carlo": 9
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "iuliano-mark",
-     "pessotto-gianluca",
-     "tarozzi-andrea",
-     "bellotti-fabio",
-     "evangelisti-luca",
-     "stringara-paolo",
-     "porro-alessandro",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "anaclerio-giuseppe",
-     "trosce-carlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 68,
-     "extra": null,
-     "in": "anaclerio-giuseppe",
-     "out": "porro-alessandro"
-    },
-    {
-     "min": 82,
-     "extra": null,
-     "in": "trosce-carlo",
-     "out": "turkyilmaz-kubilay"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 3,
-     "extra": null,
-     "team": "BOL",
-     "player": "incocciati-giuseppe",
-     "player_name": "Incocciati G.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 32,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Destro F.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 59,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Marin M.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 79,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Teodorani A.",
-     "reason": null
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2671
-  },
-  {
-   "id": "1992-11-15-bari-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "11",
-    "stage": "matchday",
-    "number": 11,
-    "leg": null
-   },
-   "date": "1992-11-15",
-   "home": "Bari",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 46,
-    "pessotto-gianluca": 90,
-    "tarozzi-andrea": 90,
-    "evangelisti-luca": 90,
-    "trosce-carlo": 90,
-    "stringara-paolo": 90,
-    "porro-alessandro": 60,
-    "turkyilmaz-kubilay": 90,
-    "anaclerio-giuseppe": 45,
-    "casale-stefano": 31
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "pessotto-gianluca",
-     "tarozzi-andrea",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "stringara-paolo",
-     "porro-alessandro",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "anaclerio-giuseppe",
-     "casale-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "anaclerio-giuseppe",
-     "out": "iuliano-mark"
-    },
-    {
-     "min": 60,
-     "extra": null,
-     "in": "casale-stefano",
-     "out": "porro-alessandro"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 30,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Capocchiano B.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 32,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Capocchiano B.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "second_yellow",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Progna D.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Laureri M.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "stringara-paolo",
-     "player_name": "Stringara P.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "bucaro-giovanni",
-     "player_name": "Bucaro G.",
-     "reason": null
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bari",
-   "num": 2672
-  },
-  {
-   "id": "1992-11-22-piacenza-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "12",
-    "stage": "matchday",
-    "number": 12,
-    "leg": null
-   },
-   "date": "1992-11-22",
-   "home": "Bologna",
-   "away": "Piacenza",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "padalino-pasquale": 90,
-    "pessotto-gianluca": 90,
-    "tarozzi-andrea": 90,
-    "bellotti-fabio": 90,
-    "evangelisti-luca": 67,
-    "porro-alessandro": 51,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "casale-stefano": 40,
-    "anaclerio-giuseppe": 24
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "padalino-pasquale",
-     "pessotto-gianluca",
-     "tarozzi-andrea",
-     "bellotti-fabio",
-     "evangelisti-luca",
-     "porro-alessandro",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "casale-stefano",
-     "anaclerio-giuseppe"
-    ]
-   },
-   "subs": [
-    {
-     "min": 51,
-     "extra": null,
-     "in": "casale-stefano",
-     "out": "porro-alessandro"
-    },
-    {
-     "min": 67,
-     "extra": null,
-     "in": "anaclerio-giuseppe",
-     "out": "evangelisti-luca"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Piovani G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2673
-  },
-  {
-   "id": "1992-11-29-taranto-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "13",
-    "stage": "matchday",
-    "number": 13,
-    "leg": null
-   },
-   "date": "1992-11-29",
-   "home": "Bologna",
-   "away": "Taranto",
-   "score": {
-    "ft": [
-     3,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "padalino-pasquale": 90,
-    "pessotto-gianluca": 86,
-    "tarozzi-andrea": 90,
-    "bellotti-fabio": 46,
-    "evangelisti-luca": 90,
-    "anaclerio-giuseppe": 90,
-    "casale-stefano": 90,
-    "incocciati-giuseppe": 90,
-    "list-paolo": 45,
-    "sottili-stefano": 5
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "padalino-pasquale",
-     "pessotto-gianluca",
-     "tarozzi-andrea",
-     "bellotti-fabio",
-     "evangelisti-luca",
-     "anaclerio-giuseppe",
-     "casale-stefano",
-     "incocciati-giuseppe"
-    ],
-    "bench": [
-     "list-paolo",
-     "sottili-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "list-paolo",
-     "out": "bellotti-fabio"
-    },
-    {
-     "min": 86,
-     "extra": null,
-     "in": "sottili-stefano",
-     "out": "pessotto-gianluca"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 27,
-     "extra": null,
-     "team": "BOL",
-     "player": "incocciati-giuseppe",
-     "player_name": "Incocciati G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 84,
-     "extra": null,
-     "team": "BOL",
-     "player": "pessotto-gianluca",
-     "player_name": "Pessotto G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 89,
-     "extra": null,
-     "team": "BOL",
-     "player": "incocciati-giuseppe",
-     "player_name": "Incocciati G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2674
-  },
-  {
-   "id": "1992-12-06-verona-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "14",
-    "stage": "matchday",
-    "number": 14,
-    "leg": null
-   },
-   "date": "1992-12-06",
-   "home": "Verona",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "padalino-pasquale": 90,
-    "pessotto-gianluca": 71,
-    "tarozzi-andrea": 51,
-    "bellotti-fabio": 90,
-    "evangelisti-luca": 90,
-    "anaclerio-giuseppe": 87,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "casale-stefano": 40,
-    "sottili-stefano": 20
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "padalino-pasquale",
-     "pessotto-gianluca",
-     "tarozzi-andrea",
-     "bellotti-fabio",
-     "evangelisti-luca",
-     "anaclerio-giuseppe",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "casale-stefano",
-     "sottili-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 51,
-     "extra": null,
-     "in": "casale-stefano",
-     "out": "tarozzi-andrea"
-    },
-    {
-     "min": 71,
-     "extra": null,
-     "in": "sottili-stefano",
-     "out": "pessotto-gianluca"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 21,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Prytz R.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 87,
-     "extra": null,
-     "team": "BOL",
-     "player": "anaclerio-giuseppe",
-     "player_name": "Anaclerio G.",
-     "reason": null
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Verona",
-   "num": 2675
-  },
-  {
-   "id": "1992-12-13-cremonese-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "15",
-    "stage": "matchday",
-    "number": 15,
-    "leg": null
-   },
-   "date": "1992-12-13",
-   "home": "Bologna",
-   "away": "Cremonese",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "bucaro-giovanni": 67,
-    "padalino-pasquale": 90,
-    "sottili-stefano": 90,
-    "pessotto-gianluca": 90,
-    "bellotti-fabio": 46,
-    "anaclerio-giuseppe": 90,
-    "stringara-paolo": 90,
-    "casale-stefano": 67,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "gerolin-manuel": 45,
-    "sermenghi-stefano": 24
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "bucaro-giovanni",
-     "padalino-pasquale",
-     "sottili-stefano",
-     "pessotto-gianluca",
-     "bellotti-fabio",
-     "anaclerio-giuseppe",
-     "stringara-paolo",
-     "casale-stefano",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "gerolin-manuel",
-     "sermenghi-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "gerolin-manuel",
-     "out": "bellotti-fabio"
-    },
-    {
-     "min": 67,
-     "extra": null,
-     "in": "sermenghi-stefano",
-     "out": "casale-stefano"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 7,
-     "extra": null,
-     "team": "BOL",
-     "player": "incocciati-giuseppe",
-     "player_name": "Incocciati G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 28,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Tentoni A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 49,
-     "extra": null,
-     "team": "BOL",
-     "player": "gualco-luigi",
-     "player_name": "Gualco L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 67,
-     "extra": null,
-     "team": "BOL",
-     "player": "bucaro-giovanni",
-     "player_name": "Bucaro G.",
-     "reason": null
-    },
-    {
-     "type": "goal",
-     "min": 75,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Castagna R.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2676
-  },
-  {
-   "id": "1992-12-20-modena-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "16",
-    "stage": "matchday",
-    "number": 16,
-    "leg": null
-   },
-   "date": "1992-12-20",
-   "home": "Modena",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "padalino-pasquale": 90,
-    "sottili-stefano": 90,
-    "tarozzi-andrea": 90,
-    "evangelisti-luca": 70,
-    "sermenghi-stefano": 90,
-    "anaclerio-giuseppe": 90,
-    "stringara-paolo": 90,
-    "casale-stefano": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "gerolin-manuel": 21
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "padalino-pasquale",
-     "sottili-stefano",
-     "tarozzi-andrea",
-     "evangelisti-luca",
-     "sermenghi-stefano",
-     "anaclerio-giuseppe",
-     "stringara-paolo",
-     "casale-stefano",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "gerolin-manuel"
-    ]
-   },
-   "subs": [
-    {
-     "min": 70,
-     "extra": null,
-     "in": "gerolin-manuel",
-     "out": "evangelisti-luca"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 39,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Provitali F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Modena",
-   "num": 2677
-  },
-  {
-   "id": "1993-01-03-cosenza-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "17",
-    "stage": "matchday",
-    "number": 17,
-    "leg": null
-   },
-   "date": "1993-01-03",
-   "home": "Bologna",
-   "away": "Cosenza",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "padalino-pasquale": 90,
-    "tarozzi-andrea": 90,
-    "bellotti-fabio": 90,
-    "trosce-carlo": 63,
-    "anaclerio-giuseppe": 89,
-    "stringara-paolo": 90,
-    "casale-stefano": 90,
-    "incocciati-giuseppe": 85,
-    "turkyilmaz-kubilay": 28,
-    "sottili-stefano": 2
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "padalino-pasquale",
-     "tarozzi-andrea",
-     "bellotti-fabio",
-     "trosce-carlo",
-     "anaclerio-giuseppe",
-     "stringara-paolo",
-     "casale-stefano",
-     "incocciati-giuseppe"
-    ],
-    "bench": [
-     "turkyilmaz-kubilay",
-     "sottili-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 63,
-     "extra": null,
-     "in": "turkyilmaz-kubilay",
-     "out": "trosce-carlo"
-    },
-    {
-     "min": 89,
-     "extra": null,
-     "in": "sottili-stefano",
-     "out": "anaclerio-giuseppe"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 26,
-     "extra": null,
-     "team": "BOL",
-     "player": "bellotti-fabio",
-     "player_name": "Bellotti F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 84,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Statuto F.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 85,
-     "extra": null,
-     "team": "BOL",
-     "player": "incocciati-giuseppe",
-     "player_name": "Incocciati G.",
-     "reason": null
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2678
-  },
-  {
-   "id": "1993-01-10-lecce-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "18",
-    "stage": "matchday",
-    "number": 18,
-    "leg": null
-   },
-   "date": "1993-01-10",
-   "home": "Lecce",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 73,
-    "padalino-pasquale": 90,
-    "tarozzi-andrea": 90,
-    "bellotti-fabio": 90,
-    "trosce-carlo": 90,
-    "anaclerio-giuseppe": 51,
-    "stringara-paolo": 90,
-    "casale-stefano": 90,
-    "turkyilmaz-kubilay": 90,
-    "evangelisti-luca": 40,
-    "porro-alessandro": 18
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "padalino-pasquale",
-     "tarozzi-andrea",
-     "bellotti-fabio",
-     "trosce-carlo",
-     "anaclerio-giuseppe",
-     "stringara-paolo",
-     "casale-stefano",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "evangelisti-luca",
-     "porro-alessandro"
-    ]
-   },
-   "subs": [
-    {
-     "min": 51,
-     "extra": null,
-     "in": "evangelisti-luca",
-     "out": "anaclerio-giuseppe"
-    },
-    {
-     "min": 73,
-     "extra": null,
-     "in": "porro-alessandro",
-     "out": "bucaro-giovanni"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 13,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rizzolo A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 14,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Olive R.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 80,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Maini G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Lecce",
-   "num": 2679
-  },
-  {
-   "id": "1993-01-17-monza-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "19",
-    "stage": "matchday",
-    "number": 19,
-    "leg": null
-   },
-   "date": "1993-01-17",
-   "home": "Bologna",
-   "away": "Monza",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "padalino-pasquale": 90,
-    "bellotti-fabio": 90,
-    "evangelisti-luca": 90,
-    "anaclerio-giuseppe": 68,
-    "stringara-paolo": 90,
-    "casale-stefano": 60,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "trosce-carlo": 31,
-    "iuliano-mark": 23
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "padalino-pasquale",
-     "bellotti-fabio",
-     "evangelisti-luca",
-     "anaclerio-giuseppe",
-     "stringara-paolo",
-     "casale-stefano",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "trosce-carlo",
-     "iuliano-mark"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "trosce-carlo",
-     "out": "casale-stefano"
-    },
-    {
-     "min": 68,
-     "extra": null,
-     "in": "iuliano-mark",
-     "out": "anaclerio-giuseppe"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "BOL",
-     "player": "turkyilmaz-kubilay",
-     "player_name": "Türkyilmaz K.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 65,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Robbiati A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2680
-  },
-  {
-   "id": "1993-01-24-venezia-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "20",
-    "stage": "matchday",
-    "number": 20,
-    "leg": null
-   },
-   "date": "1993-01-24",
-   "home": "Venezia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "padalino-pasquale": 90,
-    "tarozzi-andrea": 90,
-    "bellotti-fabio": 43,
-    "evangelisti-luca": 63,
-    "anaclerio-giuseppe": 90,
-    "bonini-massimo": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "list-paolo": 48,
-    "porro-alessandro": 28
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "padalino-pasquale",
-     "tarozzi-andrea",
-     "bellotti-fabio",
-     "evangelisti-luca",
-     "anaclerio-giuseppe",
-     "bonini-massimo",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "list-paolo",
-     "porro-alessandro"
-    ]
-   },
-   "subs": [
-    {
-     "min": 43,
-     "extra": null,
-     "in": "list-paolo",
-     "out": "bellotti-fabio"
-    },
-    {
-     "min": 63,
-     "extra": null,
-     "in": "porro-alessandro",
-     "out": "evangelisti-luca"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 75,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bonaldi E.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Venezia",
-   "num": 2681
-  },
-  {
-   "id": "1993-01-31-lucchese-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "21",
-    "stage": "matchday",
-    "number": 21,
-    "leg": null
-   },
-   "date": "1993-01-31",
-   "home": "Bologna",
-   "away": "Lucchese",
-   "score": {
-    "ft": [
-     1,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "sottili-stefano": 58,
-    "tarozzi-andrea": 55,
-    "evangelisti-luca": 90,
-    "anaclerio-giuseppe": 80,
-    "bonini-massimo": 90,
-    "casale-stefano": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "trosce-carlo": 36
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "sottili-stefano",
-     "tarozzi-andrea",
-     "evangelisti-luca",
-     "anaclerio-giuseppe",
-     "bonini-massimo",
-     "casale-stefano",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "trosce-carlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 55,
-     "extra": null,
-     "in": "trosce-carlo",
-     "out": "tarozzi-andrea"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rastelli M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 52,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Paci R.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 58,
-     "extra": null,
-     "team": "BOL",
-     "player": "sottili-stefano",
-     "player_name": "Sottili S.",
-     "reason": null
-    },
-    {
-     "type": "goal",
-     "min": 60,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Dolcetti A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 80,
-     "extra": null,
-     "team": "BOL",
-     "player": "anaclerio-giuseppe",
-     "player_name": "Anaclerio G.",
-     "reason": null
-    },
-    {
-     "type": "goal",
-     "min": 85,
-     "extra": null,
-     "team": "BOL",
-     "player": "casale-stefano",
-     "player_name": "Casale S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2682
-  },
-  {
-   "id": "1993-02-07-ternana-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "22",
-    "stage": "matchday",
-    "number": 22,
-    "leg": null
-   },
-   "date": "1993-02-07",
-   "home": "Bologna",
-   "away": "Ternana",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "iuliano-mark": 90,
-    "padalino-pasquale": 90,
-    "list-paolo": 90,
-    "evangelisti-luca": 90,
-    "bonini-massimo": 90,
-    "gerolin-manuel": 89,
-    "porro-alessandro": 50,
-    "casale-stefano": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "trosce-carlo": 41,
-    "sermenghi-stefano": 2
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "iuliano-mark",
-     "padalino-pasquale",
-     "list-paolo",
-     "evangelisti-luca",
-     "bonini-massimo",
-     "gerolin-manuel",
-     "porro-alessandro",
-     "casale-stefano",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "trosce-carlo",
-     "sermenghi-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 50,
-     "extra": null,
-     "in": "trosce-carlo",
-     "out": "porro-alessandro"
-    },
-    {
-     "min": 89,
-     "extra": null,
-     "in": "sermenghi-stefano",
-     "out": "gerolin-manuel"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 67,
-     "extra": null,
-     "team": "BOL",
-     "player": "turkyilmaz-kubilay",
-     "player_name": "Türkyilmaz K.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Bologna",
-   "num": 2683
-  },
-  {
-   "id": "1993-02-21-ascoli-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "23",
-    "stage": "matchday",
-    "number": 23,
-    "leg": null
-   },
-   "date": "1993-02-21",
-   "home": "Ascoli",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     5,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "iuliano-mark": 90,
-    "padalino-pasquale": 90,
-    "list-paolo": 90,
-    "tarozzi-andrea": 90,
-    "evangelisti-luca": 90,
-    "trosce-carlo": 46,
-    "anaclerio-giuseppe": 90,
-    "bonini-massimo": 53,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "sottili-stefano": 45,
-    "casale-stefano": 38
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "iuliano-mark",
-     "padalino-pasquale",
-     "list-paolo",
-     "tarozzi-andrea",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "anaclerio-giuseppe",
-     "bonini-massimo",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "sottili-stefano",
-     "casale-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "sottili-stefano",
-     "out": "trosce-carlo"
-    },
-    {
-     "min": 53,
-     "extra": null,
-     "in": "casale-stefano",
-     "out": "bonini-massimo"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 18,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Zanoncelli F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 44,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Cavaliere G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Cavaliere G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 73,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Zaini P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 82,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bierhoff O.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "bersellini-eugenio",
-   "city": "Ascoli Piceno",
-   "num": 2684
-  },
-  {
-   "id": "1993-02-28-reggiana-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "24",
-    "stage": "matchday",
-    "number": 24,
-    "leg": null
-   },
-   "date": "1993-02-28",
-   "home": "Bologna",
-   "away": "Reggiana",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 90,
-    "sottili-stefano": 90,
-    "list-paolo": 90,
-    "evangelisti-luca": 90,
-    "trosce-carlo": 59,
-    "anaclerio-giuseppe": 90,
-    "porro-alessandro": 90,
-    "casale-stefano": 90,
-    "turkyilmaz-kubilay": 90,
-    "borghi-pier-maurizio": 32
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "sottili-stefano",
-     "list-paolo",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "anaclerio-giuseppe",
-     "porro-alessandro",
-     "casale-stefano",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "borghi-pier-maurizio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 59,
-     "extra": null,
-     "in": "borghi-pier-maurizio",
-     "out": "trosce-carlo"
-    }
-   ],
-   "events": [
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "turkyilmaz-kubilay",
-     "player_name": "Türkyilmaz K.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "sottili-stefano",
-     "player_name": "Sottili S.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "casale-stefano",
-     "player_name": "Casale S.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Francesconi G.",
-     "reason": null
-    }
-   ],
-   "coach": "cerantola-aldo",
-   "city": "Bologna",
-   "num": 2685
-  },
-  {
-   "id": "1993-03-07-fidelis-andria-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "25",
-    "stage": "matchday",
-    "number": 25,
-    "leg": null
-   },
-   "date": "1993-03-07",
-   "home": "Fidelis Andria",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 90,
-    "padalino-pasquale": 46,
-    "list-paolo": 90,
-    "evangelisti-luca": 90,
-    "trosce-carlo": 90,
-    "anaclerio-giuseppe": 90,
-    "porro-alessandro": 90,
-    "casale-stefano": 90,
-    "turkyilmaz-kubilay": 90,
-    "sottili-stefano": 45,
-    "bellotti-fabio": 1
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "padalino-pasquale",
-     "list-paolo",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "anaclerio-giuseppe",
-     "porro-alessandro",
-     "casale-stefano",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "sottili-stefano",
-     "bellotti-fabio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "sottili-stefano",
-     "out": "padalino-pasquale"
-    },
-    {
-     "min": 90,
-     "extra": null,
-     "in": "bellotti-fabio",
-     "out": "porro-alessandro"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 50,
-     "extra": null,
-     "team": "BOL",
-     "player": "turkyilmaz-kubilay",
-     "player_name": "Türkyilmaz K.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 63,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Luceri G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "cerantola-aldo",
-   "city": "Andria",
-   "num": 2686
-  },
-  {
-   "id": "1993-03-14-padova-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "26",
-    "stage": "matchday",
-    "number": 26,
-    "leg": null
-   },
-   "date": "1993-03-14",
-   "home": "Bologna",
-   "away": "Padova",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "bucaro-giovanni": 90,
-    "padalino-pasquale": 32,
-    "sottili-stefano": 90,
-    "list-paolo": 90,
-    "bellotti-fabio": 90,
-    "evangelisti-luca": 90,
-    "trosce-carlo": 69,
-    "porro-alessandro": 90,
-    "casale-stefano": 90,
-    "turkyilmaz-kubilay": 90,
-    "sermenghi-stefano": 59,
-    "neri-danilo": 22
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "bucaro-giovanni",
-     "padalino-pasquale",
-     "sottili-stefano",
-     "list-paolo",
-     "bellotti-fabio",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "porro-alessandro",
-     "casale-stefano",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "sermenghi-stefano",
-     "neri-danilo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 32,
-     "extra": null,
-     "in": "sermenghi-stefano",
-     "out": "padalino-pasquale"
-    },
-    {
-     "min": 69,
-     "extra": null,
-     "in": "neri-danilo",
-     "out": "trosce-carlo"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 34,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Longhi D.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "cerantola-aldo",
-   "city": "Bologna",
-   "num": 2687
-  },
-  {
-   "id": "1993-03-21-spal-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "27",
-    "stage": "matchday",
-    "number": 27,
-    "leg": null
-   },
-   "date": "1993-03-21",
-   "home": "Spal",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "iuliano-mark": 90,
-    "sottili-stefano": 90,
-    "list-paolo": 90,
-    "tarozzi-andrea": 90,
-    "evangelisti-luca": 77,
-    "anaclerio-giuseppe": 62,
-    "porro-alessandro": 90,
-    "casale-stefano": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "trosce-carlo": 29,
-    "bellotti-fabio": 14
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "iuliano-mark",
-     "sottili-stefano",
-     "list-paolo",
-     "tarozzi-andrea",
-     "evangelisti-luca",
-     "anaclerio-giuseppe",
-     "porro-alessandro",
-     "casale-stefano",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "trosce-carlo",
-     "bellotti-fabio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 62,
-     "extra": null,
-     "in": "trosce-carlo",
-     "out": "anaclerio-giuseppe"
-    },
-    {
-     "min": 77,
-     "extra": null,
-     "in": "bellotti-fabio",
-     "out": "evangelisti-luca"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Dall'Igna G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 83,
-     "extra": null,
-     "team": "BOL",
-     "player": "incocciati-giuseppe",
-     "player_name": "Incocciati G.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "coach": "cerantola-aldo",
-   "city": "Ferrara",
-   "num": 2688
-  },
-  {
-   "id": "1993-04-04-pisa-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "28",
-    "stage": "matchday",
-    "number": 28,
-    "leg": null
-   },
-   "date": "1993-04-04",
-   "home": "Bologna",
-   "away": "Pisa",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "iuliano-mark": 90,
-    "sottili-stefano": 90,
-    "list-paolo": 90,
-    "tarozzi-andrea": 90,
-    "albasini-gabriele": 90,
-    "evangelisti-luca": 89,
-    "trosce-carlo": 90,
-    "casale-stefano": 88,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "porro-alessandro": 3,
-    "bellotti-fabio": 2
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "iuliano-mark",
-     "sottili-stefano",
-     "list-paolo",
-     "tarozzi-andrea",
-     "albasini-gabriele",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "casale-stefano",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "porro-alessandro",
-     "bellotti-fabio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 88,
-     "extra": null,
-     "in": "porro-alessandro",
-     "out": "casale-stefano"
-    },
-    {
-     "min": 89,
-     "extra": null,
-     "in": "bellotti-fabio",
-     "out": "evangelisti-luca"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 13,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Scarafoni L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 77,
-     "extra": null,
-     "team": "BOL",
-     "player": "trosce-carlo",
-     "player_name": "Troscè C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "cerantola-aldo",
-   "city": "Bologna",
-   "num": 2689
-  },
-  {
-   "id": "1993-04-10-cesena-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "29",
-    "stage": "matchday",
-    "number": 29,
-    "leg": null
-   },
-   "date": "1993-04-10",
-   "home": "Cesena",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 90,
-    "padalino-pasquale": 90,
-    "list-paolo": 90,
-    "tarozzi-andrea": 63,
-    "evangelisti-luca": 90,
-    "anaclerio-giuseppe": 90,
-    "casale-stefano": 90,
-    "incocciati-giuseppe": 72,
-    "turkyilmaz-kubilay": 90,
-    "trosce-carlo": 28,
-    "pessotto-gianluca": 19
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "padalino-pasquale",
-     "list-paolo",
-     "tarozzi-andrea",
-     "evangelisti-luca",
-     "anaclerio-giuseppe",
-     "casale-stefano",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "trosce-carlo",
-     "pessotto-gianluca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 63,
-     "extra": null,
-     "in": "trosce-carlo",
-     "out": "tarozzi-andrea"
-    },
-    {
-     "min": 72,
-     "extra": null,
-     "in": "pessotto-gianluca",
-     "out": "incocciati-giuseppe"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 2,
-     "extra": null,
-     "team": "BOL",
-     "player": "bucaro-giovanni",
-     "player_name": "Bucaro G.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "coach": "cerantola-aldo",
-   "city": "Cesena",
-   "num": 2690
-  },
-  {
-   "id": "1993-04-18-bari-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "30",
-    "stage": "matchday",
-    "number": 30,
-    "leg": null
-   },
-   "date": "1993-04-18",
-   "home": "Bologna",
-   "away": "Bari",
-   "score": {
-    "ft": [
-     2,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "cervellati-riccardo": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 90,
-    "padalino-pasquale": 90,
-    "list-paolo": 90,
-    "evangelisti-luca": 90,
-    "trosce-carlo": 90,
-    "anaclerio-giuseppe": 90,
-    "porro-alessandro": 46,
-    "casale-stefano": 59,
-    "incocciati-giuseppe": 90,
-    "stringara-paolo": 45,
-    "tarozzi-andrea": 32
-   },
-   "lineups": {
-    "starters": [
-     "cervellati-riccardo",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "padalino-pasquale",
-     "list-paolo",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "anaclerio-giuseppe",
-     "porro-alessandro",
-     "casale-stefano",
-     "incocciati-giuseppe"
-    ],
-    "bench": [
-     "stringara-paolo",
-     "tarozzi-andrea"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "stringara-paolo",
-     "out": "porro-alessandro"
-    },
-    {
-     "min": 59,
-     "extra": null,
-     "in": "tarozzi-andrea",
-     "out": "casale-stefano"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 43,
-     "extra": null,
-     "team": "BOL",
-     "player": "list-paolo",
-     "player_name": "List P.",
-     "assist": "anaclerio-giuseppe",
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 44,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Protti I.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 55,
-     "extra": null,
-     "team": "BOL",
-     "player": "trosce-carlo",
-     "player_name": "Troscè C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 75,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Protti I.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 89,
-     "extra": null,
-     "team": "BOL",
-     "player": "pilato-marco",
-     "player_name": "Pilato M.",
-     "reason": null
-    },
-    {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Protti I.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "second_yellow",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Muri A.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "second_yellow",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Montanari M.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "second_yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "stringara-paolo",
-     "player_name": "Stringara P.",
-     "reason": null
-    }
-   ],
-   "coach": "cerantola-aldo",
-   "city": "Bologna",
-   "num": 2691
-  },
-  {
-   "id": "1993-04-25-piacenza-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "31",
-    "stage": "matchday",
-    "number": 31,
-    "leg": null
-   },
-   "date": "1993-04-25",
-   "home": "Piacenza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pilato-marco": 90,
-    "bucaro-giovanni": 90,
-    "iuliano-mark": 69,
-    "padalino-pasquale": 72,
-    "pessotto-gianluca": 90,
-    "list-paolo": 90,
-    "tarozzi-andrea": 90,
-    "evangelisti-luca": 90,
-    "anaclerio-giuseppe": 90,
-    "casale-stefano": 90,
-    "turkyilmaz-kubilay": 90,
-    "trosce-carlo": 22,
-    "sottili-stefano": 19
-   },
-   "lineups": {
-    "starters": [
-     "pilato-marco",
-     "bucaro-giovanni",
-     "iuliano-mark",
-     "padalino-pasquale",
-     "pessotto-gianluca",
-     "list-paolo",
-     "tarozzi-andrea",
-     "evangelisti-luca",
-     "anaclerio-giuseppe",
-     "casale-stefano",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "trosce-carlo",
-     "sottili-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 69,
-     "extra": null,
-     "in": "trosce-carlo",
-     "out": "iuliano-mark"
-    },
-    {
-     "min": 72,
-     "extra": null,
-     "in": "sottili-stefano",
-     "out": "padalino-pasquale"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 12,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Vitis A.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 34,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Vitis A.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 36,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Vitis A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 81,
-     "extra": null,
-     "team": "BOL",
-     "player": "evangelisti-luca",
-     "player_name": "Evangelisti L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "cerantola-aldo",
-   "city": "Piacenza",
-   "num": 2692
-  },
-  {
-   "id": "1993-05-02-taranto-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "32",
-    "stage": "matchday",
-    "number": 32,
-    "leg": null
-   },
-   "date": "1993-05-02",
-   "home": "Taranto",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pilato-marco": 90,
-    "baroni-marco": 90,
-    "sottili-stefano": 90,
-    "pessotto-gianluca": 76,
-    "list-paolo": 90,
-    "tarozzi-andrea": 85,
-    "evangelisti-luca": 90,
-    "trosce-carlo": 46,
-    "anaclerio-giuseppe": 90,
-    "porro-alessandro": 90,
-    "casale-stefano": 90,
-    "turkyilmaz-kubilay": 45,
-    "barbieri-luca": 15
-   },
-   "lineups": {
-    "starters": [
-     "pilato-marco",
-     "baroni-marco",
-     "sottili-stefano",
-     "pessotto-gianluca",
-     "list-paolo",
-     "tarozzi-andrea",
-     "evangelisti-luca",
-     "trosce-carlo",
-     "anaclerio-giuseppe",
-     "porro-alessandro",
-     "casale-stefano"
-    ],
-    "bench": [
-     "turkyilmaz-kubilay",
-     "barbieri-luca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "turkyilmaz-kubilay",
-     "out": "trosce-carlo"
-    },
-    {
-     "min": 76,
-     "extra": null,
-     "in": "barbieri-luca",
-     "out": "pessotto-gianluca"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 9,
-     "extra": null,
-     "team": "BOL",
-     "player": "baroni-marco",
-     "player_name": "Baroni M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 36,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Soncin G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 74,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Muro C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 81,
-     "extra": null,
-     "team": "BOL",
-     "player": "barbieri-luca",
-     "player_name": "Barbieri L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 85,
-     "extra": null,
-     "team": "BOL",
-     "player": "tarozzi-andrea",
-     "player_name": "Tarozzi A.",
-     "reason": null
-    },
-    {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Prete P.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "cerantola-aldo",
-   "city": "Taranto",
-   "num": 2693
-  },
-  {
-   "id": "1993-05-09-verona-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "33",
-    "stage": "matchday",
-    "number": 33,
-    "leg": null
-   },
-   "date": "1993-05-09",
-   "home": "Bologna",
-   "away": "Verona",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "sottili-stefano": 90,
-    "pessotto-gianluca": 90,
-    "evangelisti-luca": 29,
-    "anaclerio-giuseppe": 90,
-    "stringara-paolo": 65,
-    "gerolin-manuel": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "bellotti-fabio": 62,
-    "barbieri-luca": 26
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "sottili-stefano",
-     "pessotto-gianluca",
-     "evangelisti-luca",
-     "anaclerio-giuseppe",
-     "stringara-paolo",
-     "gerolin-manuel",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "bellotti-fabio",
-     "barbieri-luca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 29,
-     "extra": null,
-     "in": "bellotti-fabio",
-     "out": "evangelisti-luca"
-    },
-    {
-     "min": 65,
-     "extra": null,
-     "in": "barbieri-luca",
-     "out": "stringara-paolo"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 37,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Lunini C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 72,
-     "extra": null,
-     "team": "BOL",
-     "player": "bucaro-giovanni",
-     "player_name": "Bucaro G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "fogli-romano",
-   "city": "Bologna",
-   "num": 2694
-  },
-  {
-   "id": "1993-05-16-cremonese-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "34",
-    "stage": "matchday",
-    "number": 34,
-    "leg": null
-   },
-   "date": "1993-05-16",
-   "home": "Cremonese",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "sottili-stefano": 90,
-    "pessotto-gianluca": 90,
-    "list-paolo": 90,
-    "bellotti-fabio": 90,
-    "anaclerio-giuseppe": 90,
-    "gerolin-manuel": 71,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "iuliano-mark": 20,
-    "barbieri-luca": 1
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "sottili-stefano",
-     "pessotto-gianluca",
-     "list-paolo",
-     "bellotti-fabio",
-     "anaclerio-giuseppe",
-     "gerolin-manuel",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "iuliano-mark",
-     "barbieri-luca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 71,
-     "extra": null,
-     "in": "iuliano-mark",
-     "out": "gerolin-manuel"
-    },
-    {
-     "min": 90,
-     "extra": null,
-     "in": "barbieri-luca",
-     "out": "turkyilmaz-kubilay"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 8,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Giandebiaggi M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 30,
-     "extra": null,
-     "team": "BOL",
-     "player": "list-paolo",
-     "player_name": "List P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 41,
-     "extra": null,
-     "team": "BOL",
-     "player": "bellotti-fabio",
-     "player_name": "Bellotti F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 65,
-     "extra": null,
-     "team": "BOL",
-     "player": "gualco-luigi",
-     "player_name": "Gualco L.",
-     "assist": null,
-     "kind": "own_goal"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Maspero R.",
-     "reason": null
-    }
-   ],
-   "coach": "fogli-romano",
-   "city": "Cremona",
-   "num": 2695
-  },
-  {
-   "id": "1993-05-23-modena-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "35",
-    "stage": "matchday",
-    "number": 35,
-    "leg": null
-   },
-   "date": "1993-05-23",
-   "home": "Bologna",
-   "away": "Modena",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "iuliano-mark": 90,
-    "sottili-stefano": 90,
-    "pessotto-gianluca": 90,
-    "list-paolo": 54,
-    "bellotti-fabio": 90,
-    "anaclerio-giuseppe": 32,
-    "gerolin-manuel": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 76,
-    "tarozzi-andrea": 37,
-    "trosce-carlo": 13
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "iuliano-mark",
-     "sottili-stefano",
-     "pessotto-gianluca",
-     "list-paolo",
-     "bellotti-fabio",
-     "anaclerio-giuseppe",
-     "gerolin-manuel",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "tarozzi-andrea",
-     "trosce-carlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 54,
-     "extra": null,
-     "in": "tarozzi-andrea",
-     "out": "list-paolo"
-    },
-    {
-     "min": 76,
-     "extra": null,
-     "in": "trosce-carlo",
-     "out": "turkyilmaz-kubilay"
-    }
-   ],
-   "events": [
-    {
-     "type": "card",
-     "card": "red",
-     "min": 32,
-     "extra": null,
-     "team": "BOL",
-     "player": "anaclerio-giuseppe",
-     "player_name": "Anaclerio G.",
-     "reason": null
-    },
-    {
-     "type": "goal",
-     "min": 36,
-     "extra": null,
-     "team": "BOL",
-     "player": "gerolin-manuel",
-     "player_name": "Gerolin M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 78,
-     "extra": null,
-     "team": "BOL",
-     "player": "gerolin-manuel",
-     "player_name": "Gerolin M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 80,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Consonni G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 88,
-     "extra": null,
-     "team": "BOL",
-     "player": "trosce-carlo",
-     "player_name": "Troscè C.",
-     "reason": null
-    }
-   ],
-   "coach": "fogli-romano",
-   "city": "Bologna",
-   "num": 2696
-  },
-  {
-   "id": "1993-05-30-cosenza-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "36",
-    "stage": "matchday",
-    "number": 36,
-    "leg": null
-   },
-   "date": "1993-05-30",
-   "home": "Cosenza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 90,
-    "sottili-stefano": 90,
-    "pessotto-gianluca": 90,
-    "list-paolo": 90,
-    "bellotti-fabio": 71,
-    "anaclerio-giuseppe": 90,
-    "gerolin-manuel": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 88,
-    "iuliano-mark": 20,
-    "bonini-massimo": 3
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "sottili-stefano",
-     "pessotto-gianluca",
-     "list-paolo",
-     "bellotti-fabio",
-     "anaclerio-giuseppe",
-     "gerolin-manuel",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "iuliano-mark",
-     "bonini-massimo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 71,
-     "extra": null,
-     "in": "iuliano-mark",
-     "out": "bellotti-fabio"
-    },
-    {
-     "min": 88,
-     "extra": null,
-     "in": "bonini-massimo",
-     "out": "turkyilmaz-kubilay"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 5,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Negri M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 48,
-     "extra": null,
-     "team": "BOL",
-     "player": "list-paolo",
-     "player_name": "List P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 54,
-     "extra": null,
-     "team": "BOL",
-     "player": "baroni-marco",
-     "player_name": "Baroni M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 59,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Marulla L.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "coach": "fogli-romano",
-   "city": "Cosenza",
-   "num": 2697
-  },
-  {
-   "id": "1993-06-06-lecce-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "37",
-    "stage": "matchday",
-    "number": 37,
-    "leg": null
-   },
-   "date": "1993-06-06",
-   "home": "Bologna",
-   "away": "Lecce",
-   "score": {
-    "ft": [
-     2,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "bucaro-giovanni": 63,
-    "padalino-pasquale": 79,
-    "sottili-stefano": 90,
-    "pessotto-gianluca": 90,
-    "list-paolo": 90,
-    "anaclerio-giuseppe": 90,
-    "bonini-massimo": 90,
-    "incocciati-giuseppe": 90,
-    "turkyilmaz-kubilay": 90,
-    "tarozzi-andrea": 28,
-    "barbieri-luca": 12
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "bucaro-giovanni",
-     "padalino-pasquale",
-     "sottili-stefano",
-     "pessotto-gianluca",
-     "list-paolo",
-     "anaclerio-giuseppe",
-     "bonini-massimo",
-     "incocciati-giuseppe",
-     "turkyilmaz-kubilay"
-    ],
-    "bench": [
-     "tarozzi-andrea",
-     "barbieri-luca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 63,
-     "extra": null,
-     "in": "tarozzi-andrea",
-     "out": "bucaro-giovanni"
-    },
-    {
-     "min": 79,
-     "extra": null,
-     "in": "barbieri-luca",
-     "out": "padalino-pasquale"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 26,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Orlandini P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "BOL",
-     "player": "incocciati-giuseppe",
-     "player_name": "Incocciati G.",
-     "assist": "turkyilmaz-kubilay",
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 55,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Scarchilli A.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 84,
-     "extra": null,
-     "team": "BOL",
-     "player": "incocciati-giuseppe",
-     "player_name": "Incocciati G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Morello A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "fogli-romano",
-   "city": "Bologna",
-   "num": 2698
-  },
-  {
-   "id": "1993-06-13-monza-serie-b",
-   "season": "1992/93",
-   "competition": "Serie B",
-   "round": {
-    "label": "38",
-    "stage": "matchday",
-    "number": 38,
-    "leg": null
-   },
-   "date": "1993-06-13",
-   "home": "Monza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "mins": {
-    "pazzagli-andrea": 90,
-    "baroni-marco": 90,
-    "iuliano-mark": 90,
-    "padalino-pasquale": 90,
-    "sottili-stefano": 75,
-    "pessotto-gianluca": 90,
-    "list-paolo": 90,
-    "bellotti-fabio": 85,
-    "gerolin-manuel": 90,
-    "barbieri-luca": 90,
-    "incocciati-giuseppe": 90,
-    "albasini-gabriele": 16,
-    "tarozzi-andrea": 6
-   },
-   "lineups": {
-    "starters": [
-     "pazzagli-andrea",
-     "baroni-marco",
-     "iuliano-mark",
-     "padalino-pasquale",
-     "sottili-stefano",
-     "pessotto-gianluca",
-     "list-paolo",
-     "bellotti-fabio",
-     "gerolin-manuel",
-     "barbieri-luca",
-     "incocciati-giuseppe"
-    ],
-    "bench": [
-     "albasini-gabriele",
-     "tarozzi-andrea"
-    ]
-   },
-   "subs": [
-    {
-     "min": 75,
-     "extra": null,
-     "in": "albasini-gabriele",
-     "out": "sottili-stefano"
-    },
-    {
-     "min": 85,
-     "extra": null,
-     "in": "tarozzi-andrea",
-     "out": "bellotti-fabio"
-    }
-   ],
-   "events": [
-    {
-     "type": "goal",
-     "min": 48,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Artistico E.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 64,
-     "extra": null,
-     "team": "BOL",
-     "player": "bellotti-fabio",
-     "player_name": "Bellotti F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 80,
-     "extra": null,
-     "team": "BOL",
-     "player": "iuliano-mark",
-     "player_name": "Iuliano M.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "coach": "fogli-romano",
-   "city": "Monza",
-   "num": 2699
-  }
- ]
+  "season": "1992/93",
+  "matches": [
+    {
+      "id": "1992-08-23-monza-coppa-italia",
+      "season": "1992/93",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Primo turno",
+        "stage": "r64",
+        "number": null,
+        "leg": null
+      },
+      "date": "1992-08-23",
+      "home": "Monza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": [
+          1,
+          0
+        ],
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 120,
+        "bucaro-giovanni": 120,
+        "iuliano-mark": 120,
+        "list-paolo": 120,
+        "tarozzi-andrea": 120,
+        "albasini-gabriele": 120,
+        "bellotti-fabio": 46,
+        "stringara-paolo": 120,
+        "porro-alessandro": 120,
+        "catanese-tarcisio": 120,
+        "turkyilmaz-kubilay": 120,
+        "trosce-carlo": 75
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "list-paolo",
+          "tarozzi-andrea",
+          "albasini-gabriele",
+          "bellotti-fabio",
+          "stringara-paolo",
+          "porro-alessandro",
+          "catanese-tarcisio",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "trosce-carlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "trosce-carlo",
+          "out": "bellotti-fabio"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 99,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Piano A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Monza",
+      "num": 2661
+    },
+    {
+      "id": "1992-09-06-venezia-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1992-09-06",
+      "home": "Bologna",
+      "away": "Venezia",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "iuliano-mark": 90,
+        "bucaro-giovanni": 90,
+        "sottili-stefano": 90,
+        "tarozzi-andrea": 90,
+        "bellotti-fabio": 78,
+        "albasini-gabriele": 90,
+        "stringara-paolo": 90,
+        "catanese-tarcisio": 66,
+        "turkyilmaz-kubilay": 90,
+        "incocciati-giuseppe": 90,
+        "anaclerio-giuseppe": 25,
+        "pessotto-gianluca": 13
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "iuliano-mark",
+          "bucaro-giovanni",
+          "sottili-stefano",
+          "tarozzi-andrea",
+          "bellotti-fabio",
+          "albasini-gabriele",
+          "stringara-paolo",
+          "catanese-tarcisio",
+          "turkyilmaz-kubilay",
+          "incocciati-giuseppe"
+        ],
+        "bench": [
+          "anaclerio-giuseppe",
+          "pessotto-gianluca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 66,
+          "extra": null,
+          "in": "anaclerio-giuseppe",
+          "out": "catanese-tarcisio"
+        },
+        {
+          "min": 78,
+          "extra": null,
+          "in": "pessotto-gianluca",
+          "out": "bellotti-fabio"
+        }
+      ],
+      "events": [],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2662
+    },
+    {
+      "id": "1992-09-13-lucchese-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1992-09-13",
+      "home": "Lucchese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 90,
+        "sottili-stefano": 90,
+        "tarozzi-andrea": 90,
+        "anaclerio-giuseppe": 90,
+        "stringara-paolo": 90,
+        "porro-alessandro": 90,
+        "catanese-tarcisio": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 73,
+        "albasini-gabriele": 18,
+        "pessotto-gianluca": 1
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "sottili-stefano",
+          "tarozzi-andrea",
+          "anaclerio-giuseppe",
+          "stringara-paolo",
+          "porro-alessandro",
+          "catanese-tarcisio",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "albasini-gabriele",
+          "pessotto-gianluca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 73,
+          "extra": null,
+          "in": "albasini-gabriele",
+          "out": "turkyilmaz-kubilay"
+        },
+        {
+          "min": 90,
+          "extra": null,
+          "in": "pessotto-gianluca",
+          "out": "albasini-gabriele"
+        }
+      ],
+      "events": [],
+      "coach": "bersellini-eugenio",
+      "city": "Lucca",
+      "num": 2663
+    },
+    {
+      "id": "1992-09-20-ternana-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1992-09-20",
+      "home": "Ternana",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 90,
+        "baroni-marco": 90,
+        "tarozzi-andrea": 90,
+        "bellotti-fabio": 62,
+        "evangelisti-luca": 79,
+        "stringara-paolo": 90,
+        "catanese-tarcisio": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "trosce-carlo": 29,
+        "anaclerio-giuseppe": 12
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "baroni-marco",
+          "tarozzi-andrea",
+          "bellotti-fabio",
+          "evangelisti-luca",
+          "stringara-paolo",
+          "catanese-tarcisio",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "trosce-carlo",
+          "anaclerio-giuseppe"
+        ]
+      },
+      "subs": [
+        {
+          "min": 62,
+          "extra": null,
+          "in": "trosce-carlo",
+          "out": "bellotti-fabio"
+        },
+        {
+          "min": 79,
+          "extra": null,
+          "in": "anaclerio-giuseppe",
+          "out": "evangelisti-luca"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "incocciati-giuseppe",
+          "player_name": "Incocciati G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "D'Ermilio R.",
+          "reason": null
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "incocciati-giuseppe",
+          "player_name": "Incocciati G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Terni",
+      "num": 2664
+    },
+    {
+      "id": "1992-09-27-ascoli-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1992-09-27",
+      "home": "Bologna",
+      "away": "Ascoli",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 90,
+        "tarozzi-andrea": 43,
+        "bellotti-fabio": 21,
+        "evangelisti-luca": 90,
+        "anaclerio-giuseppe": 90,
+        "catanese-tarcisio": 54,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 70,
+        "trosce-carlo": 70,
+        "campione-giuseppe": 37
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "tarozzi-andrea",
+          "bellotti-fabio",
+          "evangelisti-luca",
+          "anaclerio-giuseppe",
+          "catanese-tarcisio",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "trosce-carlo",
+          "campione-giuseppe"
+        ]
+      },
+      "subs": [
+        {
+          "min": 21,
+          "extra": null,
+          "in": "trosce-carlo",
+          "out": "bellotti-fabio"
+        },
+        {
+          "min": 54,
+          "extra": null,
+          "in": "campione-giuseppe",
+          "out": "catanese-tarcisio"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Carbone B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Benetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "tarozzi-andrea",
+          "player_name": "Tarozzi A.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "turkyilmaz-kubilay",
+          "player_name": "Türkyilmaz K.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bierhoff O.",
+          "reason": null
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2665
+    },
+    {
+      "id": "1992-10-04-reggiana-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1992-10-04",
+      "home": "Reggiana",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 90,
+        "sottili-stefano": 90,
+        "bellotti-fabio": 90,
+        "evangelisti-luca": 90,
+        "trosce-carlo": 74,
+        "stringara-paolo": 90,
+        "catanese-tarcisio": 90,
+        "incocciati-giuseppe": 90,
+        "campione-giuseppe": 17
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "sottili-stefano",
+          "bellotti-fabio",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "stringara-paolo",
+          "catanese-tarcisio",
+          "incocciati-giuseppe"
+        ],
+        "bench": [
+          "campione-giuseppe"
+        ]
+      },
+      "subs": [
+        {
+          "min": 74,
+          "extra": null,
+          "in": "campione-giuseppe",
+          "out": "trosce-carlo"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Scienza G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Scienza G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Falco F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Falco F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "iuliano-mark",
+          "player_name": "Iuliano M.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "baroni-marco",
+          "player_name": "Baroni M.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "catanese-tarcisio",
+          "player_name": "Catanese T.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "bellotti-fabio",
+          "player_name": "Bellotti F.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "second_yellow",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morello D.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corrado M.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zanutta M.",
+          "reason": null
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Reggio Emilia",
+      "num": 2666
+    },
+    {
+      "id": "1992-10-11-fidelis-andria-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1992-10-11",
+      "home": "Bologna",
+      "away": "Fidelis Andria",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 90,
+        "sottili-stefano": 90,
+        "pessotto-gianluca": 90,
+        "evangelisti-luca": 90,
+        "trosce-carlo": 80,
+        "stringara-paolo": 90,
+        "catanese-tarcisio": 85,
+        "incocciati-giuseppe": 90,
+        "campione-giuseppe": 11,
+        "list-paolo": 6
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "sottili-stefano",
+          "pessotto-gianluca",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "stringara-paolo",
+          "catanese-tarcisio",
+          "incocciati-giuseppe"
+        ],
+        "bench": [
+          "campione-giuseppe",
+          "list-paolo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 80,
+          "extra": null,
+          "in": "campione-giuseppe",
+          "out": "trosce-carlo"
+        },
+        {
+          "min": 85,
+          "extra": null,
+          "in": "list-paolo",
+          "out": "catanese-tarcisio"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzoli M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "trosce-carlo",
+          "player_name": "Troscè C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2667
+    },
+    {
+      "id": "1992-10-18-padova-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1992-10-18",
+      "home": "Padova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "pessotto-gianluca": 90,
+        "list-paolo": 39,
+        "tarozzi-andrea": 90,
+        "evangelisti-luca": 90,
+        "trosce-carlo": 90,
+        "stringara-paolo": 90,
+        "catanese-tarcisio": 48,
+        "incocciati-giuseppe": 90,
+        "anaclerio-giuseppe": 52,
+        "turkyilmaz-kubilay": 43
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "pessotto-gianluca",
+          "list-paolo",
+          "tarozzi-andrea",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "stringara-paolo",
+          "catanese-tarcisio",
+          "incocciati-giuseppe"
+        ],
+        "bench": [
+          "anaclerio-giuseppe",
+          "turkyilmaz-kubilay"
+        ]
+      },
+      "subs": [
+        {
+          "min": 39,
+          "extra": null,
+          "in": "anaclerio-giuseppe",
+          "out": "list-paolo"
+        },
+        {
+          "min": 48,
+          "extra": null,
+          "in": "turkyilmaz-kubilay",
+          "out": "catanese-tarcisio"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "trosce-carlo",
+          "player_name": "Troscè C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galderisi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galderisi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "incocciati-giuseppe",
+          "player_name": "Incocciati G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fontana G.",
+          "reason": null
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "trosce-carlo",
+          "player_name": "Troscè C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "trosce-carlo",
+          "player_name": "Troscè C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Padova",
+      "num": 2668
+    },
+    {
+      "id": "1992-10-25-spal-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1992-10-25",
+      "home": "Bologna",
+      "away": "Spal",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 90,
+        "pessotto-gianluca": 90,
+        "evangelisti-luca": 65,
+        "trosce-carlo": 73,
+        "anaclerio-giuseppe": 90,
+        "stringara-paolo": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "campione-giuseppe": 26,
+        "bellotti-fabio": 18
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "pessotto-gianluca",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "anaclerio-giuseppe",
+          "stringara-paolo",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "campione-giuseppe",
+          "bellotti-fabio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 65,
+          "extra": null,
+          "in": "campione-giuseppe",
+          "out": "evangelisti-luca"
+        },
+        {
+          "min": 73,
+          "extra": null,
+          "in": "bellotti-fabio",
+          "out": "trosce-carlo"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "turkyilmaz-kubilay",
+          "player_name": "Türkyilmaz K.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Soda A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nappi M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2669
+    },
+    {
+      "id": "1992-11-01-pisa-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1992-11-01",
+      "home": "Pisa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "pessotto-gianluca": 90,
+        "tarozzi-andrea": 90,
+        "bellotti-fabio": 90,
+        "evangelisti-luca": 90,
+        "stringara-paolo": 90,
+        "porro-alessandro": 76,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "iuliano-mark": 15,
+        "sottili-stefano": 1
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "pessotto-gianluca",
+          "tarozzi-andrea",
+          "bellotti-fabio",
+          "evangelisti-luca",
+          "stringara-paolo",
+          "porro-alessandro",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "iuliano-mark",
+          "sottili-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 76,
+          "extra": null,
+          "in": "iuliano-mark",
+          "out": "porro-alessandro"
+        },
+        {
+          "min": 90,
+          "extra": null,
+          "in": "sottili-stefano",
+          "out": "turkyilmaz-kubilay"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "turkyilmaz-kubilay",
+          "player_name": "Türkyilmaz K.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Pisa",
+      "num": 2670
+    },
+    {
+      "id": "1992-11-08-cesena-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1992-11-08",
+      "home": "Bologna",
+      "away": "Cesena",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "iuliano-mark": 90,
+        "pessotto-gianluca": 90,
+        "tarozzi-andrea": 90,
+        "bellotti-fabio": 90,
+        "evangelisti-luca": 90,
+        "stringara-paolo": 90,
+        "porro-alessandro": 68,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 82,
+        "anaclerio-giuseppe": 23,
+        "trosce-carlo": 9
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "iuliano-mark",
+          "pessotto-gianluca",
+          "tarozzi-andrea",
+          "bellotti-fabio",
+          "evangelisti-luca",
+          "stringara-paolo",
+          "porro-alessandro",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "anaclerio-giuseppe",
+          "trosce-carlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 68,
+          "extra": null,
+          "in": "anaclerio-giuseppe",
+          "out": "porro-alessandro"
+        },
+        {
+          "min": 82,
+          "extra": null,
+          "in": "trosce-carlo",
+          "out": "turkyilmaz-kubilay"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "incocciati-giuseppe",
+          "player_name": "Incocciati G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Destro F.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marin M.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Teodorani A.",
+          "reason": null
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2671
+    },
+    {
+      "id": "1992-11-15-bari-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1992-11-15",
+      "home": "Bari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 46,
+        "pessotto-gianluca": 90,
+        "tarozzi-andrea": 90,
+        "evangelisti-luca": 90,
+        "trosce-carlo": 90,
+        "stringara-paolo": 90,
+        "porro-alessandro": 60,
+        "turkyilmaz-kubilay": 90,
+        "anaclerio-giuseppe": 45,
+        "casale-stefano": 31
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "pessotto-gianluca",
+          "tarozzi-andrea",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "stringara-paolo",
+          "porro-alessandro",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "anaclerio-giuseppe",
+          "casale-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "anaclerio-giuseppe",
+          "out": "iuliano-mark"
+        },
+        {
+          "min": 60,
+          "extra": null,
+          "in": "casale-stefano",
+          "out": "porro-alessandro"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Capocchiano B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Capocchiano B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "second_yellow",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Progna D.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Laureri M.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "stringara-paolo",
+          "player_name": "Stringara P.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "bucaro-giovanni",
+          "player_name": "Bucaro G.",
+          "reason": null
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bari",
+      "num": 2672
+    },
+    {
+      "id": "1992-11-22-piacenza-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1992-11-22",
+      "home": "Bologna",
+      "away": "Piacenza",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "padalino-pasquale": 90,
+        "pessotto-gianluca": 90,
+        "tarozzi-andrea": 90,
+        "bellotti-fabio": 90,
+        "evangelisti-luca": 67,
+        "porro-alessandro": 51,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "casale-stefano": 40,
+        "anaclerio-giuseppe": 24
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "padalino-pasquale",
+          "pessotto-gianluca",
+          "tarozzi-andrea",
+          "bellotti-fabio",
+          "evangelisti-luca",
+          "porro-alessandro",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "casale-stefano",
+          "anaclerio-giuseppe"
+        ]
+      },
+      "subs": [
+        {
+          "min": 51,
+          "extra": null,
+          "in": "casale-stefano",
+          "out": "porro-alessandro"
+        },
+        {
+          "min": 67,
+          "extra": null,
+          "in": "anaclerio-giuseppe",
+          "out": "evangelisti-luca"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Piovani G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2673
+    },
+    {
+      "id": "1992-11-29-taranto-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1992-11-29",
+      "home": "Bologna",
+      "away": "Taranto",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "padalino-pasquale": 90,
+        "pessotto-gianluca": 86,
+        "tarozzi-andrea": 90,
+        "bellotti-fabio": 46,
+        "evangelisti-luca": 90,
+        "anaclerio-giuseppe": 90,
+        "casale-stefano": 90,
+        "incocciati-giuseppe": 90,
+        "list-paolo": 45,
+        "sottili-stefano": 5
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "padalino-pasquale",
+          "pessotto-gianluca",
+          "tarozzi-andrea",
+          "bellotti-fabio",
+          "evangelisti-luca",
+          "anaclerio-giuseppe",
+          "casale-stefano",
+          "incocciati-giuseppe"
+        ],
+        "bench": [
+          "list-paolo",
+          "sottili-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "list-paolo",
+          "out": "bellotti-fabio"
+        },
+        {
+          "min": 86,
+          "extra": null,
+          "in": "sottili-stefano",
+          "out": "pessotto-gianluca"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "incocciati-giuseppe",
+          "player_name": "Incocciati G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "pessotto-gianluca",
+          "player_name": "Pessotto G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "incocciati-giuseppe",
+          "player_name": "Incocciati G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2674
+    },
+    {
+      "id": "1992-12-06-verona-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1992-12-06",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "padalino-pasquale": 90,
+        "pessotto-gianluca": 71,
+        "tarozzi-andrea": 51,
+        "bellotti-fabio": 90,
+        "evangelisti-luca": 90,
+        "anaclerio-giuseppe": 87,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "casale-stefano": 40,
+        "sottili-stefano": 20
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "padalino-pasquale",
+          "pessotto-gianluca",
+          "tarozzi-andrea",
+          "bellotti-fabio",
+          "evangelisti-luca",
+          "anaclerio-giuseppe",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "casale-stefano",
+          "sottili-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 51,
+          "extra": null,
+          "in": "casale-stefano",
+          "out": "tarozzi-andrea"
+        },
+        {
+          "min": 71,
+          "extra": null,
+          "in": "sottili-stefano",
+          "out": "pessotto-gianluca"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prytz R.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "anaclerio-giuseppe",
+          "player_name": "Anaclerio G.",
+          "reason": null
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Verona",
+      "num": 2675
+    },
+    {
+      "id": "1992-12-13-cremonese-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1992-12-13",
+      "home": "Bologna",
+      "away": "Cremonese",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "bucaro-giovanni": 67,
+        "padalino-pasquale": 90,
+        "sottili-stefano": 90,
+        "pessotto-gianluca": 90,
+        "bellotti-fabio": 46,
+        "anaclerio-giuseppe": 90,
+        "stringara-paolo": 90,
+        "casale-stefano": 67,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "gerolin-manuel": 45,
+        "sermenghi-stefano": 24
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "bucaro-giovanni",
+          "padalino-pasquale",
+          "sottili-stefano",
+          "pessotto-gianluca",
+          "bellotti-fabio",
+          "anaclerio-giuseppe",
+          "stringara-paolo",
+          "casale-stefano",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "gerolin-manuel",
+          "sermenghi-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "gerolin-manuel",
+          "out": "bellotti-fabio"
+        },
+        {
+          "min": 67,
+          "extra": null,
+          "in": "sermenghi-stefano",
+          "out": "casale-stefano"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "incocciati-giuseppe",
+          "player_name": "Incocciati G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tentoni A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "gualco-luigi",
+          "player_name": "Gualco L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "bucaro-giovanni",
+          "player_name": "Bucaro G.",
+          "reason": null
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Castagna R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2676
+    },
+    {
+      "id": "1992-12-20-modena-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1992-12-20",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "padalino-pasquale": 90,
+        "sottili-stefano": 90,
+        "tarozzi-andrea": 90,
+        "evangelisti-luca": 70,
+        "sermenghi-stefano": 90,
+        "anaclerio-giuseppe": 90,
+        "stringara-paolo": 90,
+        "casale-stefano": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "gerolin-manuel": 21
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "padalino-pasquale",
+          "sottili-stefano",
+          "tarozzi-andrea",
+          "evangelisti-luca",
+          "sermenghi-stefano",
+          "anaclerio-giuseppe",
+          "stringara-paolo",
+          "casale-stefano",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "gerolin-manuel"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "gerolin-manuel",
+          "out": "evangelisti-luca"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Provitali F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Modena",
+      "num": 2677
+    },
+    {
+      "id": "1993-01-03-cosenza-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1993-01-03",
+      "home": "Bologna",
+      "away": "Cosenza",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "padalino-pasquale": 90,
+        "tarozzi-andrea": 90,
+        "bellotti-fabio": 90,
+        "trosce-carlo": 63,
+        "anaclerio-giuseppe": 89,
+        "stringara-paolo": 90,
+        "casale-stefano": 90,
+        "incocciati-giuseppe": 85,
+        "turkyilmaz-kubilay": 28,
+        "sottili-stefano": 2
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "padalino-pasquale",
+          "tarozzi-andrea",
+          "bellotti-fabio",
+          "trosce-carlo",
+          "anaclerio-giuseppe",
+          "stringara-paolo",
+          "casale-stefano",
+          "incocciati-giuseppe"
+        ],
+        "bench": [
+          "turkyilmaz-kubilay",
+          "sottili-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 63,
+          "extra": null,
+          "in": "turkyilmaz-kubilay",
+          "out": "trosce-carlo"
+        },
+        {
+          "min": 89,
+          "extra": null,
+          "in": "sottili-stefano",
+          "out": "anaclerio-giuseppe"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "bellotti-fabio",
+          "player_name": "Bellotti F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Statuto F.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "incocciati-giuseppe",
+          "player_name": "Incocciati G.",
+          "reason": null
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2678
+    },
+    {
+      "id": "1993-01-10-lecce-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1993-01-10",
+      "home": "Lecce",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 73,
+        "padalino-pasquale": 90,
+        "tarozzi-andrea": 90,
+        "bellotti-fabio": 90,
+        "trosce-carlo": 90,
+        "anaclerio-giuseppe": 51,
+        "stringara-paolo": 90,
+        "casale-stefano": 90,
+        "turkyilmaz-kubilay": 90,
+        "evangelisti-luca": 40,
+        "porro-alessandro": 18
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "padalino-pasquale",
+          "tarozzi-andrea",
+          "bellotti-fabio",
+          "trosce-carlo",
+          "anaclerio-giuseppe",
+          "stringara-paolo",
+          "casale-stefano",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "evangelisti-luca",
+          "porro-alessandro"
+        ]
+      },
+      "subs": [
+        {
+          "min": 51,
+          "extra": null,
+          "in": "evangelisti-luca",
+          "out": "anaclerio-giuseppe"
+        },
+        {
+          "min": 73,
+          "extra": null,
+          "in": "porro-alessandro",
+          "out": "bucaro-giovanni"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rizzolo A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Olive R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maini G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Lecce",
+      "num": 2679
+    },
+    {
+      "id": "1993-01-17-monza-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1993-01-17",
+      "home": "Bologna",
+      "away": "Monza",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "padalino-pasquale": 90,
+        "bellotti-fabio": 90,
+        "evangelisti-luca": 90,
+        "anaclerio-giuseppe": 68,
+        "stringara-paolo": 90,
+        "casale-stefano": 60,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "trosce-carlo": 31,
+        "iuliano-mark": 23
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "padalino-pasquale",
+          "bellotti-fabio",
+          "evangelisti-luca",
+          "anaclerio-giuseppe",
+          "stringara-paolo",
+          "casale-stefano",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "trosce-carlo",
+          "iuliano-mark"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "trosce-carlo",
+          "out": "casale-stefano"
+        },
+        {
+          "min": 68,
+          "extra": null,
+          "in": "iuliano-mark",
+          "out": "anaclerio-giuseppe"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "turkyilmaz-kubilay",
+          "player_name": "Türkyilmaz K.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Robbiati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2680
+    },
+    {
+      "id": "1993-01-24-venezia-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1993-01-24",
+      "home": "Venezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "padalino-pasquale": 90,
+        "tarozzi-andrea": 90,
+        "bellotti-fabio": 43,
+        "evangelisti-luca": 63,
+        "anaclerio-giuseppe": 90,
+        "bonini-massimo": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "list-paolo": 48,
+        "porro-alessandro": 28
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "padalino-pasquale",
+          "tarozzi-andrea",
+          "bellotti-fabio",
+          "evangelisti-luca",
+          "anaclerio-giuseppe",
+          "bonini-massimo",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "list-paolo",
+          "porro-alessandro"
+        ]
+      },
+      "subs": [
+        {
+          "min": 43,
+          "extra": null,
+          "in": "list-paolo",
+          "out": "bellotti-fabio"
+        },
+        {
+          "min": 63,
+          "extra": null,
+          "in": "porro-alessandro",
+          "out": "evangelisti-luca"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bonaldi E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Venezia",
+      "num": 2681
+    },
+    {
+      "id": "1993-01-31-lucchese-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1993-01-31",
+      "home": "Bologna",
+      "away": "Lucchese",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "sottili-stefano": 58,
+        "tarozzi-andrea": 55,
+        "evangelisti-luca": 90,
+        "anaclerio-giuseppe": 80,
+        "bonini-massimo": 90,
+        "casale-stefano": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "trosce-carlo": 36
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "sottili-stefano",
+          "tarozzi-andrea",
+          "evangelisti-luca",
+          "anaclerio-giuseppe",
+          "bonini-massimo",
+          "casale-stefano",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "trosce-carlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 55,
+          "extra": null,
+          "in": "trosce-carlo",
+          "out": "tarozzi-andrea"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rastelli M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Paci R.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "sottili-stefano",
+          "player_name": "Sottili S.",
+          "reason": null
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dolcetti A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "anaclerio-giuseppe",
+          "player_name": "Anaclerio G.",
+          "reason": null
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "casale-stefano",
+          "player_name": "Casale S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2682
+    },
+    {
+      "id": "1993-02-07-ternana-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1993-02-07",
+      "home": "Bologna",
+      "away": "Ternana",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "iuliano-mark": 90,
+        "padalino-pasquale": 90,
+        "list-paolo": 90,
+        "evangelisti-luca": 90,
+        "bonini-massimo": 90,
+        "gerolin-manuel": 89,
+        "porro-alessandro": 50,
+        "casale-stefano": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "trosce-carlo": 41,
+        "sermenghi-stefano": 2
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "iuliano-mark",
+          "padalino-pasquale",
+          "list-paolo",
+          "evangelisti-luca",
+          "bonini-massimo",
+          "gerolin-manuel",
+          "porro-alessandro",
+          "casale-stefano",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "trosce-carlo",
+          "sermenghi-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 50,
+          "extra": null,
+          "in": "trosce-carlo",
+          "out": "porro-alessandro"
+        },
+        {
+          "min": 89,
+          "extra": null,
+          "in": "sermenghi-stefano",
+          "out": "gerolin-manuel"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "turkyilmaz-kubilay",
+          "player_name": "Türkyilmaz K.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Bologna",
+      "num": 2683
+    },
+    {
+      "id": "1993-02-21-ascoli-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1993-02-21",
+      "home": "Ascoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "iuliano-mark": 90,
+        "padalino-pasquale": 90,
+        "list-paolo": 90,
+        "tarozzi-andrea": 90,
+        "evangelisti-luca": 90,
+        "trosce-carlo": 46,
+        "anaclerio-giuseppe": 90,
+        "bonini-massimo": 53,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "sottili-stefano": 45,
+        "casale-stefano": 38
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "iuliano-mark",
+          "padalino-pasquale",
+          "list-paolo",
+          "tarozzi-andrea",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "anaclerio-giuseppe",
+          "bonini-massimo",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "sottili-stefano",
+          "casale-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "sottili-stefano",
+          "out": "trosce-carlo"
+        },
+        {
+          "min": 53,
+          "extra": null,
+          "in": "casale-stefano",
+          "out": "bonini-massimo"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zanoncelli F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cavaliere G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cavaliere G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zaini P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bierhoff O.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "bersellini-eugenio",
+      "city": "Ascoli Piceno",
+      "num": 2684
+    },
+    {
+      "id": "1993-02-28-reggiana-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1993-02-28",
+      "home": "Bologna",
+      "away": "Reggiana",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 90,
+        "sottili-stefano": 90,
+        "list-paolo": 90,
+        "evangelisti-luca": 90,
+        "trosce-carlo": 59,
+        "anaclerio-giuseppe": 90,
+        "porro-alessandro": 90,
+        "casale-stefano": 90,
+        "turkyilmaz-kubilay": 90,
+        "borghi-pier-maurizio": 32
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "sottili-stefano",
+          "list-paolo",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "anaclerio-giuseppe",
+          "porro-alessandro",
+          "casale-stefano",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "borghi-pier-maurizio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 59,
+          "extra": null,
+          "in": "borghi-pier-maurizio",
+          "out": "trosce-carlo"
+        }
+      ],
+      "events": [
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "turkyilmaz-kubilay",
+          "player_name": "Türkyilmaz K.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "sottili-stefano",
+          "player_name": "Sottili S.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "casale-stefano",
+          "player_name": "Casale S.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Francesconi G.",
+          "reason": null
+        }
+      ],
+      "coach": "cerantola-aldo",
+      "city": "Bologna",
+      "num": 2685
+    },
+    {
+      "id": "1993-03-07-fidelis-andria-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1993-03-07",
+      "home": "Fidelis Andria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 90,
+        "padalino-pasquale": 46,
+        "list-paolo": 90,
+        "evangelisti-luca": 90,
+        "trosce-carlo": 90,
+        "anaclerio-giuseppe": 90,
+        "porro-alessandro": 90,
+        "casale-stefano": 90,
+        "turkyilmaz-kubilay": 90,
+        "sottili-stefano": 45,
+        "bellotti-fabio": 1
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "padalino-pasquale",
+          "list-paolo",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "anaclerio-giuseppe",
+          "porro-alessandro",
+          "casale-stefano",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "sottili-stefano",
+          "bellotti-fabio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "sottili-stefano",
+          "out": "padalino-pasquale"
+        },
+        {
+          "min": 90,
+          "extra": null,
+          "in": "bellotti-fabio",
+          "out": "porro-alessandro"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "turkyilmaz-kubilay",
+          "player_name": "Türkyilmaz K.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Luceri G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "cerantola-aldo",
+      "city": "Andria",
+      "num": 2687
+    },
+    {
+      "id": "1993-03-14-padova-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1993-03-14",
+      "home": "Bologna",
+      "away": "Padova",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "bucaro-giovanni": 90,
+        "padalino-pasquale": 32,
+        "sottili-stefano": 90,
+        "list-paolo": 90,
+        "bellotti-fabio": 90,
+        "evangelisti-luca": 90,
+        "trosce-carlo": 69,
+        "porro-alessandro": 90,
+        "casale-stefano": 90,
+        "turkyilmaz-kubilay": 90,
+        "sermenghi-stefano": 59,
+        "neri-danilo": 22
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "bucaro-giovanni",
+          "padalino-pasquale",
+          "sottili-stefano",
+          "list-paolo",
+          "bellotti-fabio",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "porro-alessandro",
+          "casale-stefano",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "sermenghi-stefano",
+          "neri-danilo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 32,
+          "extra": null,
+          "in": "sermenghi-stefano",
+          "out": "padalino-pasquale"
+        },
+        {
+          "min": 69,
+          "extra": null,
+          "in": "neri-danilo",
+          "out": "trosce-carlo"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Longhi D.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "cerantola-aldo",
+      "city": "Bologna",
+      "num": 2686
+    },
+    {
+      "id": "1993-03-21-spal-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1993-03-21",
+      "home": "Spal",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "iuliano-mark": 90,
+        "sottili-stefano": 90,
+        "list-paolo": 90,
+        "tarozzi-andrea": 90,
+        "evangelisti-luca": 77,
+        "anaclerio-giuseppe": 62,
+        "porro-alessandro": 90,
+        "casale-stefano": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "trosce-carlo": 29,
+        "bellotti-fabio": 14
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "iuliano-mark",
+          "sottili-stefano",
+          "list-paolo",
+          "tarozzi-andrea",
+          "evangelisti-luca",
+          "anaclerio-giuseppe",
+          "porro-alessandro",
+          "casale-stefano",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "trosce-carlo",
+          "bellotti-fabio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 62,
+          "extra": null,
+          "in": "trosce-carlo",
+          "out": "anaclerio-giuseppe"
+        },
+        {
+          "min": 77,
+          "extra": null,
+          "in": "bellotti-fabio",
+          "out": "evangelisti-luca"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dall'Igna G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "incocciati-giuseppe",
+          "player_name": "Incocciati G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "coach": "cerantola-aldo",
+      "city": "Ferrara",
+      "num": 2688
+    },
+    {
+      "id": "1993-04-04-pisa-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1993-04-04",
+      "home": "Bologna",
+      "away": "Pisa",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "iuliano-mark": 90,
+        "sottili-stefano": 90,
+        "list-paolo": 90,
+        "tarozzi-andrea": 90,
+        "albasini-gabriele": 90,
+        "evangelisti-luca": 89,
+        "trosce-carlo": 90,
+        "casale-stefano": 88,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "porro-alessandro": 3,
+        "bellotti-fabio": 2
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "iuliano-mark",
+          "sottili-stefano",
+          "list-paolo",
+          "tarozzi-andrea",
+          "albasini-gabriele",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "casale-stefano",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "porro-alessandro",
+          "bellotti-fabio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 88,
+          "extra": null,
+          "in": "porro-alessandro",
+          "out": "casale-stefano"
+        },
+        {
+          "min": 89,
+          "extra": null,
+          "in": "bellotti-fabio",
+          "out": "evangelisti-luca"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Scarafoni L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "trosce-carlo",
+          "player_name": "Troscè C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "cerantola-aldo",
+      "city": "Bologna",
+      "num": 2689
+    },
+    {
+      "id": "1993-04-10-cesena-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1993-04-10",
+      "home": "Cesena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 90,
+        "padalino-pasquale": 90,
+        "list-paolo": 90,
+        "tarozzi-andrea": 63,
+        "evangelisti-luca": 90,
+        "anaclerio-giuseppe": 90,
+        "casale-stefano": 90,
+        "incocciati-giuseppe": 72,
+        "turkyilmaz-kubilay": 90,
+        "trosce-carlo": 28,
+        "pessotto-gianluca": 19
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "padalino-pasquale",
+          "list-paolo",
+          "tarozzi-andrea",
+          "evangelisti-luca",
+          "anaclerio-giuseppe",
+          "casale-stefano",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "trosce-carlo",
+          "pessotto-gianluca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 63,
+          "extra": null,
+          "in": "trosce-carlo",
+          "out": "tarozzi-andrea"
+        },
+        {
+          "min": 72,
+          "extra": null,
+          "in": "pessotto-gianluca",
+          "out": "incocciati-giuseppe"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "bucaro-giovanni",
+          "player_name": "Bucaro G.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "coach": "cerantola-aldo",
+      "city": "Cesena",
+      "num": 2690
+    },
+    {
+      "id": "1993-04-18-bari-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1993-04-18",
+      "home": "Bologna",
+      "away": "Bari",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "cervellati-riccardo": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 90,
+        "padalino-pasquale": 90,
+        "list-paolo": 90,
+        "evangelisti-luca": 90,
+        "trosce-carlo": 90,
+        "anaclerio-giuseppe": 90,
+        "porro-alessandro": 46,
+        "casale-stefano": 59,
+        "incocciati-giuseppe": 90,
+        "stringara-paolo": 45,
+        "tarozzi-andrea": 32
+      },
+      "lineups": {
+        "starters": [
+          "cervellati-riccardo",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "padalino-pasquale",
+          "list-paolo",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "anaclerio-giuseppe",
+          "porro-alessandro",
+          "casale-stefano",
+          "incocciati-giuseppe"
+        ],
+        "bench": [
+          "stringara-paolo",
+          "tarozzi-andrea"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "stringara-paolo",
+          "out": "porro-alessandro"
+        },
+        {
+          "min": 59,
+          "extra": null,
+          "in": "tarozzi-andrea",
+          "out": "casale-stefano"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "list-paolo",
+          "player_name": "List P.",
+          "assist": "anaclerio-giuseppe",
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Protti I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "trosce-carlo",
+          "player_name": "Troscè C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Protti I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "pilato-marco",
+          "player_name": "Pilato M.",
+          "reason": null
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Protti I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "second_yellow",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muri A.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "second_yellow",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Montanari M.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "second_yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "stringara-paolo",
+          "player_name": "Stringara P.",
+          "reason": null
+        }
+      ],
+      "coach": "cerantola-aldo",
+      "city": "Bologna",
+      "num": 2691
+    },
+    {
+      "id": "1993-04-25-piacenza-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1993-04-25",
+      "home": "Piacenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pilato-marco": 90,
+        "bucaro-giovanni": 90,
+        "iuliano-mark": 69,
+        "padalino-pasquale": 72,
+        "pessotto-gianluca": 90,
+        "list-paolo": 90,
+        "tarozzi-andrea": 90,
+        "evangelisti-luca": 90,
+        "anaclerio-giuseppe": 90,
+        "casale-stefano": 90,
+        "turkyilmaz-kubilay": 90,
+        "trosce-carlo": 22,
+        "sottili-stefano": 19
+      },
+      "lineups": {
+        "starters": [
+          "pilato-marco",
+          "bucaro-giovanni",
+          "iuliano-mark",
+          "padalino-pasquale",
+          "pessotto-gianluca",
+          "list-paolo",
+          "tarozzi-andrea",
+          "evangelisti-luca",
+          "anaclerio-giuseppe",
+          "casale-stefano",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "trosce-carlo",
+          "sottili-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 69,
+          "extra": null,
+          "in": "trosce-carlo",
+          "out": "iuliano-mark"
+        },
+        {
+          "min": 72,
+          "extra": null,
+          "in": "sottili-stefano",
+          "out": "padalino-pasquale"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vitis A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vitis A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vitis A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "evangelisti-luca",
+          "player_name": "Evangelisti L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "cerantola-aldo",
+      "city": "Piacenza",
+      "num": 2692
+    },
+    {
+      "id": "1993-05-02-taranto-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1993-05-02",
+      "home": "Taranto",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pilato-marco": 90,
+        "baroni-marco": 90,
+        "sottili-stefano": 90,
+        "pessotto-gianluca": 76,
+        "list-paolo": 90,
+        "tarozzi-andrea": 85,
+        "evangelisti-luca": 90,
+        "trosce-carlo": 46,
+        "anaclerio-giuseppe": 90,
+        "porro-alessandro": 90,
+        "casale-stefano": 90,
+        "turkyilmaz-kubilay": 45,
+        "barbieri-luca": 15
+      },
+      "lineups": {
+        "starters": [
+          "pilato-marco",
+          "baroni-marco",
+          "sottili-stefano",
+          "pessotto-gianluca",
+          "list-paolo",
+          "tarozzi-andrea",
+          "evangelisti-luca",
+          "trosce-carlo",
+          "anaclerio-giuseppe",
+          "porro-alessandro",
+          "casale-stefano"
+        ],
+        "bench": [
+          "turkyilmaz-kubilay",
+          "barbieri-luca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "turkyilmaz-kubilay",
+          "out": "trosce-carlo"
+        },
+        {
+          "min": 76,
+          "extra": null,
+          "in": "barbieri-luca",
+          "out": "pessotto-gianluca"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "baroni-marco",
+          "player_name": "Baroni M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Soncin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muro C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "barbieri-luca",
+          "player_name": "Barbieri L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "tarozzi-andrea",
+          "player_name": "Tarozzi A.",
+          "reason": null
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prete P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "cerantola-aldo",
+      "city": "Taranto",
+      "num": 2693
+    },
+    {
+      "id": "1993-05-09-verona-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1993-05-09",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "sottili-stefano": 90,
+        "pessotto-gianluca": 90,
+        "evangelisti-luca": 29,
+        "anaclerio-giuseppe": 90,
+        "stringara-paolo": 65,
+        "gerolin-manuel": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "bellotti-fabio": 62,
+        "barbieri-luca": 26
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "sottili-stefano",
+          "pessotto-gianluca",
+          "evangelisti-luca",
+          "anaclerio-giuseppe",
+          "stringara-paolo",
+          "gerolin-manuel",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "bellotti-fabio",
+          "barbieri-luca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 29,
+          "extra": null,
+          "in": "bellotti-fabio",
+          "out": "evangelisti-luca"
+        },
+        {
+          "min": 65,
+          "extra": null,
+          "in": "barbieri-luca",
+          "out": "stringara-paolo"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lunini C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "bucaro-giovanni",
+          "player_name": "Bucaro G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "fogli-romano",
+      "city": "Bologna",
+      "num": 2694
+    },
+    {
+      "id": "1993-05-16-cremonese-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1993-05-16",
+      "home": "Cremonese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "sottili-stefano": 90,
+        "pessotto-gianluca": 90,
+        "list-paolo": 90,
+        "bellotti-fabio": 90,
+        "anaclerio-giuseppe": 90,
+        "gerolin-manuel": 71,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "iuliano-mark": 20,
+        "barbieri-luca": 1
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "sottili-stefano",
+          "pessotto-gianluca",
+          "list-paolo",
+          "bellotti-fabio",
+          "anaclerio-giuseppe",
+          "gerolin-manuel",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "iuliano-mark",
+          "barbieri-luca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 71,
+          "extra": null,
+          "in": "iuliano-mark",
+          "out": "gerolin-manuel"
+        },
+        {
+          "min": 90,
+          "extra": null,
+          "in": "barbieri-luca",
+          "out": "turkyilmaz-kubilay"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Giandebiaggi M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "list-paolo",
+          "player_name": "List P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "bellotti-fabio",
+          "player_name": "Bellotti F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "gualco-luigi",
+          "player_name": "Gualco L.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maspero R.",
+          "reason": null
+        }
+      ],
+      "coach": "fogli-romano",
+      "city": "Cremona",
+      "num": 2695
+    },
+    {
+      "id": "1993-05-23-modena-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "35",
+        "stage": "matchday",
+        "number": 35,
+        "leg": null
+      },
+      "date": "1993-05-23",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "iuliano-mark": 90,
+        "sottili-stefano": 90,
+        "pessotto-gianluca": 90,
+        "list-paolo": 54,
+        "bellotti-fabio": 90,
+        "anaclerio-giuseppe": 32,
+        "gerolin-manuel": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 76,
+        "tarozzi-andrea": 37,
+        "trosce-carlo": 13
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "iuliano-mark",
+          "sottili-stefano",
+          "pessotto-gianluca",
+          "list-paolo",
+          "bellotti-fabio",
+          "anaclerio-giuseppe",
+          "gerolin-manuel",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "tarozzi-andrea",
+          "trosce-carlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 54,
+          "extra": null,
+          "in": "tarozzi-andrea",
+          "out": "list-paolo"
+        },
+        {
+          "min": 76,
+          "extra": null,
+          "in": "trosce-carlo",
+          "out": "turkyilmaz-kubilay"
+        }
+      ],
+      "events": [
+        {
+          "type": "card",
+          "card": "red",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "anaclerio-giuseppe",
+          "player_name": "Anaclerio G.",
+          "reason": null
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "gerolin-manuel",
+          "player_name": "Gerolin M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "gerolin-manuel",
+          "player_name": "Gerolin M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Consonni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "trosce-carlo",
+          "player_name": "Troscè C.",
+          "reason": null
+        }
+      ],
+      "coach": "fogli-romano",
+      "city": "Bologna",
+      "num": 2696
+    },
+    {
+      "id": "1993-05-30-cosenza-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "36",
+        "stage": "matchday",
+        "number": 36,
+        "leg": null
+      },
+      "date": "1993-05-30",
+      "home": "Cosenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 90,
+        "sottili-stefano": 90,
+        "pessotto-gianluca": 90,
+        "list-paolo": 90,
+        "bellotti-fabio": 71,
+        "anaclerio-giuseppe": 90,
+        "gerolin-manuel": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 88,
+        "iuliano-mark": 20,
+        "bonini-massimo": 3
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "sottili-stefano",
+          "pessotto-gianluca",
+          "list-paolo",
+          "bellotti-fabio",
+          "anaclerio-giuseppe",
+          "gerolin-manuel",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "iuliano-mark",
+          "bonini-massimo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 71,
+          "extra": null,
+          "in": "iuliano-mark",
+          "out": "bellotti-fabio"
+        },
+        {
+          "min": 88,
+          "extra": null,
+          "in": "bonini-massimo",
+          "out": "turkyilmaz-kubilay"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Negri M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "list-paolo",
+          "player_name": "List P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "baroni-marco",
+          "player_name": "Baroni M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marulla L.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "coach": "fogli-romano",
+      "city": "Cosenza",
+      "num": 2697
+    },
+    {
+      "id": "1993-06-06-lecce-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "37",
+        "stage": "matchday",
+        "number": 37,
+        "leg": null
+      },
+      "date": "1993-06-06",
+      "home": "Bologna",
+      "away": "Lecce",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "bucaro-giovanni": 63,
+        "padalino-pasquale": 79,
+        "sottili-stefano": 90,
+        "pessotto-gianluca": 90,
+        "list-paolo": 90,
+        "anaclerio-giuseppe": 90,
+        "bonini-massimo": 90,
+        "incocciati-giuseppe": 90,
+        "turkyilmaz-kubilay": 90,
+        "tarozzi-andrea": 28,
+        "barbieri-luca": 12
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "bucaro-giovanni",
+          "padalino-pasquale",
+          "sottili-stefano",
+          "pessotto-gianluca",
+          "list-paolo",
+          "anaclerio-giuseppe",
+          "bonini-massimo",
+          "incocciati-giuseppe",
+          "turkyilmaz-kubilay"
+        ],
+        "bench": [
+          "tarozzi-andrea",
+          "barbieri-luca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 63,
+          "extra": null,
+          "in": "tarozzi-andrea",
+          "out": "bucaro-giovanni"
+        },
+        {
+          "min": 79,
+          "extra": null,
+          "in": "barbieri-luca",
+          "out": "padalino-pasquale"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Orlandini P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "incocciati-giuseppe",
+          "player_name": "Incocciati G.",
+          "assist": "turkyilmaz-kubilay",
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Scarchilli A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "incocciati-giuseppe",
+          "player_name": "Incocciati G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morello A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "fogli-romano",
+      "city": "Bologna",
+      "num": 2698
+    },
+    {
+      "id": "1993-06-13-monza-serie-b",
+      "season": "1992/93",
+      "competition": "Serie B",
+      "round": {
+        "label": "38",
+        "stage": "matchday",
+        "number": 38,
+        "leg": null
+      },
+      "date": "1993-06-13",
+      "home": "Monza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "mins": {
+        "pazzagli-andrea": 90,
+        "baroni-marco": 90,
+        "iuliano-mark": 90,
+        "padalino-pasquale": 90,
+        "sottili-stefano": 75,
+        "pessotto-gianluca": 90,
+        "list-paolo": 90,
+        "bellotti-fabio": 85,
+        "gerolin-manuel": 90,
+        "barbieri-luca": 90,
+        "incocciati-giuseppe": 90,
+        "albasini-gabriele": 16,
+        "tarozzi-andrea": 6
+      },
+      "lineups": {
+        "starters": [
+          "pazzagli-andrea",
+          "baroni-marco",
+          "iuliano-mark",
+          "padalino-pasquale",
+          "sottili-stefano",
+          "pessotto-gianluca",
+          "list-paolo",
+          "bellotti-fabio",
+          "gerolin-manuel",
+          "barbieri-luca",
+          "incocciati-giuseppe"
+        ],
+        "bench": [
+          "albasini-gabriele",
+          "tarozzi-andrea"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "albasini-gabriele",
+          "out": "sottili-stefano"
+        },
+        {
+          "min": 85,
+          "extra": null,
+          "in": "tarozzi-andrea",
+          "out": "bellotti-fabio"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Artistico E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "bellotti-fabio",
+          "player_name": "Bellotti F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "iuliano-mark",
+          "player_name": "Iuliano M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "coach": "fogli-romano",
+      "city": "Monza",
+      "num": 2699
+    }
+  ]
 }
