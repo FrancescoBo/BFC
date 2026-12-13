@@ -465,11 +465,24 @@
    },
    "excel_score": null,
    "diretta": null,
-   "status": "seed",
+   "status": "enriched",
    "coach": "scoglio-francesco",
    "city": "Genova",
    "num": 2578,
-   "mins": {},
+   "mins": {
+    "cusin-nello": 90,
+    "cabrini-antonio": 90,
+    "verga-rufo-emiliano": 90,
+    "mariani-pietro": 90,
+    "tricella-roberto": 90,
+    "villa-renato": 90,
+    "bonini-massimo": 90,
+    "detari-lajos": 90,
+    "iliev-nikolay": 77,
+    "poli-fabio": 14,
+    "lorenzo-giuseppe": 90,
+    "waas-herbert": 90
+   },
    "events": [
     {
      "type": "goal",
@@ -520,6 +533,32 @@
      "player": null,
      "player_name": "Katanec S.",
      "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "cabrini-antonio",
+     "verga-rufo-emiliano",
+     "mariani-pietro",
+     "tricella-roberto",
+     "villa-renato",
+     "bonini-massimo",
+     "detari-lajos",
+     "iliev-nikolay",
+     "lorenzo-giuseppe",
+     "waas-herbert"
+    ],
+    "bench": [
+     "poli-fabio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 77,
+     "extra": null,
+     "in": "poli-fabio",
+     "out": "iliev-nikolay"
     }
    ]
   },
@@ -1915,12 +1954,26 @@
    },
    "excel_score": null,
    "diretta": null,
-   "status": "seed",
+   "status": "enriched",
    "coach": "radice-luigi",
    "city": "Mödling",
    "num": 2591,
    "country": "Austria",
-   "mins": {},
+   "mins": {
+    "cusin-nello": 90,
+    "biondo-rosario": 90,
+    "cabrini-antonio": 90,
+    "verga-rufo-emiliano": 90,
+    "mariani-pietro": 90,
+    "bonini-massimo": 90,
+    "detari-lajos": 90,
+    "poli-fabio": 90,
+    "tricella-roberto": 90,
+    "negro-paolo": 46,
+    "waas-herbert": 66,
+    "di-gia-pierluigi": 45,
+    "lorenzo-giuseppe": 25
+   },
    "events": [
     {
      "type": "card",
@@ -1971,6 +2024,39 @@
      "player_name": "Gretschnig A.",
      "assist": null,
      "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "biondo-rosario",
+     "cabrini-antonio",
+     "verga-rufo-emiliano",
+     "tricella-roberto",
+     "mariani-pietro",
+     "bonini-massimo",
+     "detari-lajos",
+     "poli-fabio",
+     "negro-paolo",
+     "waas-herbert"
+    ],
+    "bench": [
+     "di-gia-pierluigi",
+     "lorenzo-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "di-gia-pierluigi",
+     "out": "negro-paolo"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "waas-herbert"
     }
    ]
   },
@@ -4914,11 +5000,25 @@
    },
    "excel_score": null,
    "diretta": null,
-   "status": "seed",
+   "status": "enriched",
    "coach": "radice-luigi",
    "city": "Milano",
    "num": 2618,
-   "mins": {},
+   "mins": {
+    "pilato-marco": 90,
+    "biondo-rosario": 90,
+    "cabrini-antonio": 90,
+    "detari-lajos": 90,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "negro-paolo": 90,
+    "turkyilmaz-kubilay": 90,
+    "villa-renato": 90,
+    "waas-herbert": 46,
+    "galvani-romano": 59,
+    "poli-fabio": 45,
+    "anaclerio-giuseppe": 32
+   },
    "events": [
     {
      "type": "goal",
@@ -5019,6 +5119,39 @@
      "player": "anaclerio-giuseppe",
      "player_name": "Anaclerio G.",
      "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "pilato-marco",
+     "biondo-rosario",
+     "cabrini-antonio",
+     "detari-lajos",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "negro-paolo",
+     "turkyilmaz-kubilay",
+     "villa-renato",
+     "waas-herbert",
+     "galvani-romano"
+    ],
+    "bench": [
+     "poli-fabio",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "poli-fabio",
+     "out": "waas-herbert"
+    },
+    {
+     "min": 59,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "galvani-romano"
     }
    ]
   },

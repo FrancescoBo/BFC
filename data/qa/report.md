@@ -1,8 +1,8 @@
 # Report controlli
 
-- partite: 1539 (arricchite: 1514, solo seed: 25)
+- partite: 1539 (arricchite: 1517, solo seed: 22)
 - errori: 0
-- avvisi: 697
+- avvisi: 700
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
@@ -11,6 +11,7 @@
 - 1990-09-09-pisa-serie-a: id diretta mancante
 - 1990-09-16-inter-serie-a: id diretta mancante
 - 1990-09-19-zaglebie-lubin-coppa-uefa: id diretta mancante
+- 1990-09-23-sampdoria-serie-a: id diretta mancante
 - 1990-09-30-torino-serie-a: id diretta mancante
 - 1990-10-03-zaglebie-lubin-coppa-uefa: id diretta mancante
 - 1990-10-07-lazio-serie-a: id diretta mancante
@@ -21,6 +22,7 @@
 - 1990-11-11-juventus-serie-a: id diretta mancante
 - 1990-11-18-bari-serie-a: id diretta mancante
 - 1990-11-25-roma-serie-a: id diretta mancante
+- 1990-11-28-admira-wacker-coppa-uefa: id diretta mancante
 - 1990-12-02-atalanta-serie-a: id diretta mancante
 - 1990-12-16-lecce-serie-a: id diretta mancante
 - 1990-12-30-fiorentina-serie-a: id diretta mancante
@@ -38,6 +40,7 @@
 - 1991-04-07-atalanta-serie-a: id diretta mancante
 - 1991-04-21-lecce-serie-a: id diretta mancante
 - 1991-05-05-fiorentina-serie-a: id diretta mancante
+- 1991-05-12-milan-serie-a: id diretta mancante
 - 1991-05-19-cagliari-serie-a: id diretta mancante
 - 1991-05-26-napoli-serie-a: id diretta mancante
 - 1991-08-21-fidelis-andria-coppa-italia: id diretta mancante
