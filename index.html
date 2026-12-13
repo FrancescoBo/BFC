@@ -802,7 +802,8 @@ const STAND={
  '2026/27':{live:'dopo 14 giornate',rows:'1,Lazio,11,3,0,32,12,36;2,Roma,10,3,1,40,12,33;3,Inter,10,3,1,40,21,33;4,Milan,10,3,1,30,14,33;5,Como,9,2,3,23,12,29;6,Frosinone,7,3,4,32,24,24;7,Juventus,7,3,4,23,15,24;8,Bologna,6,4,4,18,15,22;9,Napoli,5,4,5,19,15,19;10,Atalanta,5,4,5,25,27,19;11,Genoa,5,2,7,15,22,17;12,Cagliari,5,1,8,11,21,16;13,Torino,4,3,7,18,22,15;14,Monza,4,1,9,22,29,13;15,Lecce,4,1,9,14,27,13;16,Fiorentina,3,3,8,20,30,12;17,Venezia,3,1,10,10,26,10;18,Sassuolo,2,3,9,17,33,9;19,Udinese,2,3,9,14,30,9;20,Parma,2,2,10,10,26,8'},
  '2025/26':{rows:'1,Inter,27,6,5,89,35,87;2,Napoli,23,7,8,58,36,76;3,Roma,23,4,11,59,31,73;4,Como,20,11,7,65,29,71;5,Milan,20,10,8,53,35,70;6,Juventus,19,12,7,61,34,69;7,Atalanta,15,14,9,51,36,59;8,Bologna,16,8,14,49,46,56;9,Lazio,14,12,12,41,40,54;10,Udinese,14,8,16,45,48,50;11,Sassuolo,14,7,17,46,50,49;12,Torino,12,9,17,44,63,45;13,Parma,11,12,15,28,46,45;14,Cagliari,11,10,17,40,53,43;15,Fiorentina,9,15,14,41,50,42;16,Genoa,10,11,17,41,51,41;17,Lecce,10,8,20,28,50,38;18,Cremonese,8,10,20,32,57,34;19,Verona,3,12,23,25,61,21;20,Pisa,2,12,24,26,71,18'},
  '2024/25':{rows:'1,Napoli,24,10,4,59,27,82;2,Inter,24,9,5,79,35,81;3,Atalanta,22,8,8,78,37,74;4,Juventus,18,16,4,58,35,70;5,Roma,20,9,9,56,35,69;6,Fiorentina,19,8,11,60,41,65;7,Lazio,18,11,9,61,49,65;8,Milan,18,9,11,61,43,63;9,Bologna,16,14,8,57,47,62;10,Como,13,10,15,49,52,49;11,Torino,10,14,14,39,45,44;12,Udinese,12,8,18,41,56,44;13,Genoa,10,13,15,37,49,43;14,Verona,10,7,21,34,66,37;15,Cagliari,9,9,20,40,56,36;16,Parma,7,15,16,44,58,36;17,Lecce,8,10,20,27,58,34;18,Empoli,6,13,19,33,59,31;19,Venezia,5,14,19,32,56,29;20,Monza,3,9,26,28,69,18'},
- '2014/15':{comp:'Serie B',tz:[[1,2,'Promozione'],[3,8,'Play-off'],[17,18,'Play-out'],[19,22,'Retrocessione']],note:"Classifica finale: il Catania (49 punti sul campo) è stato declassato all'ultimo posto e retrocesso per il calcioscommesse; Brescia (-6) e Varese (-4) hanno scontato penalizzazioni. Modena (17°) e Virtus Entella (18°) hanno disputato il play-out (2-2 e 1-1), poi annullato dalle sentenze estive. Playoff: in caso di parità nel totale passa la squadra meglio piazzata in campionato (Bologna sia in semifinale sia in finale).",src:'Wikipedia (classifica finale e posizione del Bologna giornata per giornata)',po:`PR|Perugia|Pescara|1|2|||2015-05-26
+ '2014/15':{comp:'Serie B',tz:[[1,2,'Promozione'],[3,8,'Play-off'],[17,18,'Play-out'],[19,22,'Retrocessione']],note:"Classifica finale: il Catania (49 punti sul campo) è stato declassato all'ultimo posto e retrocesso per il calcioscommesse; Brescia (-6) e Varese (-4) hanno scontato penalizzazioni. Modena (17°) e Virtus Entella (18°) hanno disputato il play-out (2-2 e 1-1), poi annullato dalle sentenze estive. Playoff: in caso di parità nel totale passa la squadra meglio piazzata in campionato (Bologna sia in semifinale sia in finale).",src:'Wikipedia (classifica finale e posizione del Bologna giornata per giornata)',pout:`P|Virtus Entella|Modena|2|2|||2015-05-30
+P|Modena|Virtus Entella|1|1|||2015-06-06`,po:`PR|Perugia|Pescara|1|2|||2015-05-26
 PR|Spezia|Avellino|1|2|||2015-05-26
 SF|Pescara|Vicenza|1|0|||2015-05-29
 SF|Avellino|Bologna|0|1|||2015-05-29
@@ -874,7 +875,8 @@ function seasonView(v,KIND){
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(shown)))));
   const pbox=playersCard(shown,comp+' '+key+(S.opp?' contro '+S.opp:''));
   v.append(back);
-  if(d.po){ drawBracket(v,{rows:d.po,src:'Wikipedia'},{RO:['PR','SF','F'],RN:{PR:'Turno preliminare',SF:'Semifinali',F:'Finale'},W7:1254,eu:true,flags:false,BW:172,title:'Serie B '+key+' - play-off promozione',note:'Da sinistra a destra, dal turno preliminare alla finale. Il vincitore di ogni sfida è in grassetto; semifinali e finale in due partite (andata · ritorno); a parità nel totale passa la squadra meglio piazzata in campionato. Fonte: Wikipedia'}); $('svg',v).addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=smAll.find(x=>x.opp.trim()===gg.dataset.opp&&/^po/.test((x.round||{}).stage||'')); if(!m) return; S.opp=null; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); }); }
+  if(d.po){ drawBracket(v,{rows:d.po,src:'Wikipedia'},{RO:['PR','SF','F'],RN:{PR:'Turno preliminare',SF:'Semifinali',F:'Finale'},W7:640,eu:true,flags:false,BW:172,title:'Serie B '+key+' - play-off promozione',note:'Da sinistra a destra, dal turno preliminare alla finale. Il vincitore di ogni sfida è in grassetto; semifinali e finale in due partite (andata · ritorno); a parità nel totale passa la squadra meglio piazzata in campionato. Fonte: Wikipedia'}); $('svg',v).addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=smAll.find(x=>x.opp.trim()===gg.dataset.opp&&/^po/.test((x.round||{}).stage||'')); if(!m) return; S.opp=null; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); }); }
+  if(d.pout) drawBracket(v,{rows:d.pout,src:'Wikipedia'},{RO:['P'],RN:{P:'Play-out'},W7:640,eu:true,flags:false,BW:172,title:'Serie B '+key+' - play-out',note:'Andata · ritorno; pareggio nel totale (3-3): resta in Serie B il Modena, meglio piazzato in campionato. Gli esiti sono stati poi annullati dalle sentenze estive sul calcioscommesse (il Catania è retrocesso al posto loro). Fonte: Wikipedia'});
   if(EU){ const cd=DS[key]; drawBracket(v,cd,{RO:['16','8','QF','SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:KIND==='eur'?'https://cdn-icons-png.flaticon.com/256/1200/1200778.png':'https://static.thenounproject.com/png/uefa-champions-league-cup-icon-135817-512.png',iconSize:KIND==='ucl'?22:16,iconFilter:KIND==='ucl'?'brightness(0) invert(.62) drop-shadow(0 0 .7px rgba(0,0,0,.75))':null,title:comp+' '+key+' - fase a eliminazione diretta (Play Off)',note:'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nei turni a due partite sono indicati i due risultati (andata · ritorno). Fonte: diretta.it'+(KIND==='eur'?' · Icona del vincitore: Pixel perfect da Flaticon':' · Icona del vincitore: Jaime Carrion da The Noun Project')});
     $('svg',v).addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=smAll.find(x=>x.opp.trim()===gg.dataset.opp&&(x.round||{}).stage!=='league_phase'); if(!m) return; S.opp=null; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); }); }
   const rt=h('div',{style:'display:flex;flex-direction:column;gap:16px'},ch), qh=EU?h('div',{style:'margin-top:16px'}):null;
@@ -1287,7 +1289,85 @@ QF|Inter|Torino|2|1|||2026-02-04
 64|Audace Cerignola|Avellino|1|0|||2025-08-10
 64|Pescara|Rimini|1|0|||2025-08-10
 64|Padova|L.R. Vicenza|0|2|||2025-08-10
-64|Entella|Ternana|4|0|||2025-08-09`},'2015/16':{name:'Coppa Italia 2015/16',src:'Wikipedia',rows:`8|Genoa|Alessandria|1|2|||2015-12-15
+64|Entella|Ternana|4|0|||2025-08-09`},'2014/15':{name:'Coppa Italia 2014/15',src:'Wikipedia',rows:`128|AlbinoLeffe|Renate|0|1|||2014-08-10
+128|Pontedera|Messina|3|1|||2014-08-10
+128|Vicenza|Bassano Virtus|1|2|||2014-08-10
+128|Juve Stabia|Prato|1|0|||2014-08-10
+128|Benevento|Correggese|2|0|||2014-08-10
+128|Como|Matelica|5|0|||2014-08-10
+128|Catanzaro|Akragas|2|0|||2014-08-10
+128|Reggina|Casertana|0|1|||2014-08-10
+128|Alessandria|Salernitana|1|0|||2014-08-10
+128|L’Aquila|AltoVicentino|2|1|||2014-08-10
+128|Pisa|RapalloBogliasco|4|0|||2014-08-10
+128|Savona|Terracina|6|0|||2014-08-10
+128|Venezia|Taranto|5|1|||2014-08-10
+128|Cremonese|Cosenza|3|2|||2014-08-10
+128|Feralpisalò|Santarcangelo|1|0|||2014-08-10
+128|Lecce|Foligno|5|0|||2014-08-10
+128|Südtirol|Teramo|3|2|||2014-08-10
+128|Monza|Olginatese|2|1|||2014-08-10
+64|Pescara|Renate|1|1|5|4|2014-08-17
+64|Cittadella|Pontedera|2|1|||2014-08-16
+64|Livorno|Bassano Virtus|2|4|||2014-08-17
+64|Varese|Juve Stabia|3|2|||2014-08-17
+64|Entella|Benevento|2|2|5|4|2014-08-16
+64|Frosinone|Como|0|0|1|3|2014-08-17
+64|Brescia|Pro Vercelli|2|1|||2014-08-17
+64|Latina|Novara|1|1|4|3|2014-08-17
+64|Ternana|Catanzaro|2|1|||2014-08-17
+64|Crotone|Casertana|0|0|3|4|2014-08-17
+64|Virtus Lanciano|Alessandria|1|0|||2014-08-17
+64|Bologna|L’Aquila|1|2|||2014-08-17
+64|Pisa|Carpi|2|1|||2014-08-17
+64|Bari|Savona|2|1|||2014-08-17
+64|Avellino|Venezia|2|0|||2014-08-17
+64|Trapani|Cremonese|1|2|||2014-08-17
+64|Perugia|Feralpisalò|2|0|||2014-08-17
+64|Spezia|Lecce|1|0|||2014-08-16
+64|Catania|Südtirol|1|0|||2014-08-17
+64|Modena|Monza|0|0|3|2|2014-08-16
+32|Pescara|Chievo|1|0|||2014-08-22
+32|Sassuolo|Cittadella|4|1|||2014-08-21
+32|Lazio|Bassano Virtus|7|0|||2014-08-24
+32|Varese|Entella|1|0|||2014-08-23
+32|Sampdoria|Como|4|1|||2014-08-24
+32|Brescia|Latina|1|0|||2014-08-24
+32|Udinese|Ternana|5|1|||2014-08-24
+32|Cesena|Casertana|1|0|||2014-08-24
+32|Virtus Lanciano|Genoa|0|1|||2014-08-24
+32|Empoli|L’Aquila|3|0|||2014-08-24
+32|Atalanta|Pisa|2|0|||2014-08-23
+32|Bari|Avellino|1|2|||2014-08-23
+32|Verona|Cremonese|3|0|||2014-08-24
+32|Perugia|Spezia|2|1|||2014-08-23
+32|Cagliari|Catania|2|0|||2014-08-23
+32|Palermo|Modena|0|3|||2014-08-23
+16|Sassuolo|Pescara|1|0|||2014-12-02
+16|Lazio|Varese|3|0|||2014-12-02
+16|Sampdoria|Brescia|2|0|||2014-12-04
+16|Udinese|Cesena|4|2|||2014-12-03
+16|Empoli|Genoa|2|0|||2014-12-03
+16|Atalanta|Avellino|2|0|||2014-12-03
+16|Verona|Perugia|1|0|||2014-12-02
+16|Cagliari|Modena|4|4|5|4|2014-12-04
+8|Milan|Sassuolo|2|1|||2015-01-13
+8|Torino|Lazio|1|3|||2015-01-14
+8|Inter|Sampdoria|2|0|||2015-01-21
+8|Napoli|Udinese|2|2|5|4|2015-01-22
+8|Roma|Empoli|2|1|||2015-01-20
+8|Fiorentina|Atalanta|3|1|||2015-01-21
+8|Juventus|Verona|6|1|||2015-01-15
+8|Parma|Cagliari|2|1|||2015-01-14
+QF|Milan|Lazio|0|1|||2015-01-27
+QF|Parma|Juventus|0|1|||2015-01-28
+QF|Roma|Fiorentina|0|2|||2015-02-03
+QF|Napoli|Inter|1|0|||2015-02-04
+SF|Lazio|Napoli|1|1|||2015-03-04
+SF|Napoli|Lazio|0|1|||2015-04-08
+SF|Juventus|Fiorentina|1|2|||2015-03-05
+SF|Fiorentina|Juventus|0|3|||2015-04-07
+F|Juventus|Lazio|2|1|||2015-05-20`},'2015/16':{name:'Coppa Italia 2015/16',src:'Wikipedia',rows:`8|Genoa|Alessandria|1|2|||2015-12-15
 8|Inter|Cagliari|3|0|||2015-12-15
 8|Roma|Spezia|0|0|2|4|2015-12-16
 8|Fiorentina|Carpi|0|1|||2015-12-16
@@ -1918,7 +1998,7 @@ function drawBracket(v,cd,o){
     g+=`<line x1="${x}" x2="${x+BW}" y1="${y+BH/2}" y2="${y+BH/2}" stroke="var(--line)" stroke-width="0.6"/></g>`; }
   v.append(h('div',{class:'card'},h('h2',{},o.title||(cd.name+' - tabellone')),h('p',{class:'note'},(o.note||'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nelle semifinali sono indicati i due risultati (andata · ritorno). Fonte: '+(cd.src||'diretta.it'))),
     h('div',{style:'overflow:visible'},h('div',{html:`<svg viewBox="0 0 ${W} ${H}" width="${(o.W7?W/o.W7*100:100).toFixed(2)}%" style="display:block;height:auto;margin:0 auto" role="img" aria-label="Tabellone">${g}</svg>`}))));
-  { const sv=$('svg',v); const k=sv.getBoundingClientRect().width/W; sv.style.setProperty('--fs',((o.fpx||12.8)/k).toFixed(2)+'px'); }
+  { const sv=[...v.querySelectorAll('svg')].pop(); const k=sv.getBoundingClientRect().width/W; sv.style.setProperty('--fs',((o.fpx||12.8)/k).toFixed(2)+'px'); }
   const cs=$('text[data-champ]',v), mm=COCC.match(/src="([^"]+)"/);
   if(cs&&(o.icon||(!o.eu&&mm))){ const bb=cs.getBBox(), im=document.createElementNS('http://www.w3.org/2000/svg','image'); im.setAttribute('href',o.icon||mm[1]); if(o.iconFilter) im.style.filter=o.iconFilter; im.setAttribute('x',bb.x+bb.width+5); { const k2=$('svg',v).getBoundingClientRect().width/W, base=+cs.getAttribute('y'); const isz=o.iconSize||16; im.setAttribute('y',(base-0.36*(12.8/k2)-isz/2).toFixed(1)); im.setAttribute('width',isz); im.setAttribute('height',isz); } cs.parentNode.appendChild(im); }
 }
