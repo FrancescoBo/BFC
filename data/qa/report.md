@@ -1,13 +1,45 @@
 # Report controlli
 
-- partite: 1491 (arricchite: 1482, solo seed: 9)
+- partite: 1539 (arricchite: 1514, solo seed: 25)
 - errori: 0
-- avvisi: 665
+- avvisi: 697
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1990-09-09-pisa-serie-a: id diretta mancante
+- 1990-09-16-inter-serie-a: id diretta mancante
+- 1990-09-19-zaglebie-lubin-coppa-uefa: id diretta mancante
+- 1990-09-30-torino-serie-a: id diretta mancante
+- 1990-10-03-zaglebie-lubin-coppa-uefa: id diretta mancante
+- 1990-10-07-lazio-serie-a: id diretta mancante
+- 1990-10-21-cesena-serie-a: id diretta mancante
+- 1990-10-24-hearts-coppa-uefa: id diretta mancante
+- 1990-10-28-genoa-serie-a: id diretta mancante
+- 1990-11-07-hearts-coppa-uefa: id diretta mancante
+- 1990-11-11-juventus-serie-a: id diretta mancante
+- 1990-11-18-bari-serie-a: id diretta mancante
+- 1990-11-25-roma-serie-a: id diretta mancante
+- 1990-12-02-atalanta-serie-a: id diretta mancante
+- 1990-12-16-lecce-serie-a: id diretta mancante
+- 1990-12-30-fiorentina-serie-a: id diretta mancante
+- 1991-01-13-cagliari-serie-a: id diretta mancante
+- 1991-01-20-napoli-serie-a: id diretta mancante
+- 1991-01-27-pisa-serie-a: id diretta mancante
+- 1991-02-03-inter-serie-a: id diretta mancante
+- 1991-02-17-torino-serie-a: id diretta mancante
+- 1991-02-24-lazio-serie-a: id diretta mancante
+- 1991-03-03-cesena-serie-a: id diretta mancante
+- 1991-03-10-genoa-serie-a: id diretta mancante
+- 1991-03-17-juventus-serie-a: id diretta mancante
+- 1991-03-24-bari-serie-a: id diretta mancante
+- 1991-03-30-roma-serie-a: id diretta mancante
+- 1991-04-07-atalanta-serie-a: id diretta mancante
+- 1991-04-21-lecce-serie-a: id diretta mancante
+- 1991-05-05-fiorentina-serie-a: id diretta mancante
+- 1991-05-19-cagliari-serie-a: id diretta mancante
+- 1991-05-26-napoli-serie-a: id diretta mancante
 - 1991-08-21-fidelis-andria-coppa-italia: id diretta mancante
 - 1991-08-24-fidelis-andria-coppa-italia: id diretta mancante
 - 1991-09-01-cosenza-serie-b: id diretta mancante

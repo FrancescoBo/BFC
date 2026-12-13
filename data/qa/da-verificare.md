@@ -178,3 +178,11 @@ Da segnalare:
 - Coppa Italia: tabellone da Wikipedia in inglese (le date non vi sono): date approssimate per i turni, esatte solo per le gare del Parma (worldfootball.net). Le gare ai supplementari riportano il risultato finale.
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
+
+## 1990/91
+- Numerazione 2573–2620 verificata su bolognafc.it/storico-stagione/1990-91/ (stesse 48 partite). Differenza: ritorno di Coppa UEFA con l'Admira Wacker, rigori 6-2 sul sito, 6-5 su Transfermarkt e Wikipedia (registrato 6-5, dettaglio dei rigori sconosciuto).
+- Bologna 18º e retrocesso con 18 punti (4 V, 10 N, 20 P, 29-63): coincide con la classifica di Transfermarkt; tutti i 306 risultati delle giornate producono la stessa classifica.
+- 16 partite con formazione incompleta su Transfermarkt, registrate come «seed» (solo gol, cartellini, allenatore): da integrare con altra fonte.
+- Cartellini parziali, molti senza minuto.
+- Autogol di avversari registrati come gol del Bologna e corretti: Presicci (Modena) in Coppa Italia 15/11/1990, Aleynikov, Nobile e Firicano in campionato.
+- Coppa Italia (RSSSF e en.wikipedia) e Coppa UEFA (en.wikipedia): date approssimate per le gare non del Bologna; semifinali di Coppa Italia con date stimate.
