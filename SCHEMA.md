@@ -109,7 +109,7 @@ Cartellini:
 
 - `card`: `yellow`, `red` (rosso diretto), `second_yellow` (doppia ammonizione).
 - `reason`: il motivo scritto da diretta.it, se presente.
-- `min` e `extra` possono essere `null` **solo per i cartellini (gialli e, in un caso, un doppio giallo)** (stagione 2007/08: la fonte, Transfermarkt, per la maggior parte delle ammonizioni non indica il minuto); in cronologia compare «min. n.d.». Gol e rossi diretti hanno sempre il minuto. Un doppio giallo senza minuto (Costa, Bologna–Cittadella 19/08/2006) non toglie il giocatore dai minuti giocati, che restano fino a fine gara. Gli eventi con minuto ignoto stanno in fondo alla lista `events`.
+- `min` e `extra` possono essere `null` **solo per i cartellini (gialli e, in un caso, un doppio giallo)** (stagione 2007/08: la fonte, Transfermarkt, per la maggior parte delle ammonizioni non indica il minuto); in cronologia compare «min. n.d.». Gol e rossi diretti hanno sempre il minuto, con l'eccezione di un rosso diretto a un giocatore avversario senza minuto in Transfermarkt (Cremonese–Bologna 16/05/1993, 1992/93). Un doppio giallo senza minuto (Costa, Bologna–Cittadella 19/08/2006) non toglie il giocatore dai minuti giocati, che restano fino a fine gara. Gli eventi con minuto ignoto stanno in fondo alla lista `events`.
 
 ## Minuti (convenzione diretta.it)
 

@@ -162,3 +162,11 @@ Da segnalare:
 - Coppa Italia 1993/94: date dei turni a due partite approssimate (Worldfootball: 06/10 e 27/10, 01/12 e 15/12, 05/01 e 26/01, 09/02 e 24/02, 06/04 e 20/04); primo turno tutto il 22/08/1993.
 - Play-off: ritorno Mantova–Como indicato da Wikipedia il 16/06/1994.
 - Coppa Italia Serie C 1993/94 (non su Transfermarkt; Wikipedia, pagina della competizione e della stagione): il Bologna, uscito al primo turno di Coppa Italia, entra ai sedicesimi con il Montevarchi: 24/11/1993 Bologna–Montevarchi 1-0 (Ermini 50'), 08/12/1993 Montevarchi–Bologna 1-0 dts (Scattini 84'), rigori 4-2 per il Montevarchi. Il tabellone della competizione dà «2-4 dcr» e il testo della stagione «4-2», mentre il riquadro della partita riporta «5-3»: tenuto 4-2. Partite `seed`, senza formazioni. Date delle altre sfide dei turni approssimate (intervalli ufficiali).
+
+## 1992/93 (Serie B e Coppa Italia, 39 partite) — fonte Transfermarkt
+- Allenatori Eugenio Bersellini (Coppa Italia e fino alla 22ª giornata circa), Aldo Cerantola e Romano Fogli (ultime giornate): presi dal campo «allenatore» di Transfermarkt per ogni partita. Numerazione 2661–2699 dedotta per continuità con il 1993/94 (parte da 2700); non verificata sul sito bolognafc.it (non raggiungibile).
+- Bologna 18° con 30 punti (9 V, 12 N, 17 P, 38-55), retrocesso in C1: coincide con la classifica di Wikipedia; tutti i 380 risultati del campionato di Transfermarkt coincidono con la tabella dei risultati di Wikipedia. In Serie B la vittoria valeva 2 punti.
+- Coppa Italia 21/08/1992: Monza–Bologna 0-0 dopo 90', 1-0 ai supplementari (gol di Del Piano al 99'), come da Wikipedia. Date degli altri incontri dei turni approssimate; Messina–Cesena (1° turno) e Atalanta–Venezia (andata del 2° turno) assegnate a tavolino 0-2.
+- Autogol: Bucaro (Cesena–Bologna 1-0, 2') e Gualco (Cremonese–Bologna 2-2, 65') a favore dell'avversario. Cremonese–Bologna: rosso a Maspero senza minuto (unico rosso senza minuto: ammesso nel controllo dati).
+- Bologna–Bari 2-3 (28ª): Transfermarkt dà un rosso all'89' a Pilato, portiere non in campo (né titolare né subentrato): tenuto così, da verificare.
+- Cartellini: molti senza minuto (nel campionato 1992/93 Transfermarkt non lo indica per quasi tutti i gialli).

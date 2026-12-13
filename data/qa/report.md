@@ -1,13 +1,52 @@
 # Report controlli
 
-- partite: 1412 (arricchite: 1403, solo seed: 9)
+- partite: 1451 (arricchite: 1442, solo seed: 9)
 - errori: 0
-- avvisi: 586
+- avvisi: 625
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1992-08-23-monza-coppa-italia: id diretta mancante
+- 1992-09-06-venezia-serie-b: id diretta mancante
+- 1992-09-13-lucchese-serie-b: id diretta mancante
+- 1992-09-20-ternana-serie-b: id diretta mancante
+- 1992-09-27-ascoli-serie-b: id diretta mancante
+- 1992-10-04-reggiana-serie-b: id diretta mancante
+- 1992-10-11-fidelis-andria-serie-b: id diretta mancante
+- 1992-10-18-padova-serie-b: id diretta mancante
+- 1992-10-25-spal-serie-b: id diretta mancante
+- 1992-11-01-pisa-serie-b: id diretta mancante
+- 1992-11-08-cesena-serie-b: id diretta mancante
+- 1992-11-15-bari-serie-b: id diretta mancante
+- 1992-11-22-piacenza-serie-b: id diretta mancante
+- 1992-11-29-taranto-serie-b: id diretta mancante
+- 1992-12-06-verona-serie-b: id diretta mancante
+- 1992-12-13-cremonese-serie-b: id diretta mancante
+- 1992-12-20-modena-serie-b: id diretta mancante
+- 1993-01-03-cosenza-serie-b: id diretta mancante
+- 1993-01-10-lecce-serie-b: id diretta mancante
+- 1993-01-17-monza-serie-b: id diretta mancante
+- 1993-01-24-venezia-serie-b: id diretta mancante
+- 1993-01-31-lucchese-serie-b: id diretta mancante
+- 1993-02-07-ternana-serie-b: id diretta mancante
+- 1993-02-21-ascoli-serie-b: id diretta mancante
+- 1993-02-28-reggiana-serie-b: id diretta mancante
+- 1993-03-07-fidelis-andria-serie-b: id diretta mancante
+- 1993-03-14-padova-serie-b: id diretta mancante
+- 1993-03-21-spal-serie-b: id diretta mancante
+- 1993-04-04-pisa-serie-b: id diretta mancante
+- 1993-04-10-cesena-serie-b: id diretta mancante
+- 1993-04-18-bari-serie-b: id diretta mancante
+- 1993-04-25-piacenza-serie-b: id diretta mancante
+- 1993-05-02-taranto-serie-b: id diretta mancante
+- 1993-05-09-verona-serie-b: id diretta mancante
+- 1993-05-16-cremonese-serie-b: id diretta mancante
+- 1993-05-23-modena-serie-b: id diretta mancante
+- 1993-05-30-cosenza-serie-b: id diretta mancante
+- 1993-06-06-lecce-serie-b: id diretta mancante
+- 1993-06-13-monza-serie-b: id diretta mancante
 - 1993-08-22-padova-coppa-italia: id diretta mancante
 - 1993-09-12-massese-serie-c1: id diretta mancante
 - 1993-09-19-palazzolo-serie-c1: id diretta mancante
