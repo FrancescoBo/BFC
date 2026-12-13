@@ -791,8 +791,8 @@ function viewEvents(v){
   chartHBars($('#e3',v),bins.map(b=>({l:b.l,v:b.v})),{tipf:it=>({title:it.l,rows:[{v:it.v,l:'gol'}]})});
 }
 
-const PROG={'2014/15':'0,17;1,17;4,9;4,15;7,9;10,3;11,6;14,3;17,2;18,3;21,2;21,3;22,5;22,6;23,6;26,3;27,3;28,5;28,7;31,3;34,3;37,2;40,2;41,2;44,2;45,2;48,2;48,2;49,2;52,2;53,2;54,2;57,2;57,2;58,2;59,3;60,4;63,3;63,4;64,4;65,4;68,4','2015/16':'0,12;0,16;0,19;3,17;3,18;3,19;3,20;3,20;6,18;6,18;9,18;12,16;13,17;13,18;16,15;19,13;19,15;22,15;22,15;23,15;26,12;29,10;29,10;30,11;33,10;34,9;35,9;36,9;36,9;36,10;36,12;37,13;37,13;37,16;40,15;41,13;41,14;42,14','2016/17':'3,7;3,14;6,7;6,13;9,7;10,8;10,11;11,12;12,13;13,13;13,15;13,15;16,13;16,14;16,16;17,16;20,14;20,15;23,15;26,10;27,13;27,14;27,15;27,14;27,15;28,15;28,16;31,14;34,13;34,14;34,14;35,14;35,15;38,15;38,15;41,15;41,15;41,15','2017/18':'1,8;4,8;4,9;4,13;5,13;8,11;11,10;14,7;14,8;14,11;14,12;14,12;17,10;20,8;21,9;21,11;21,12;24,12;24,12;24,12;27,12;27,12;27,12;27,12;30,12;33,12;33,12;33,12;34,11;35,11;35,11;38,11;38,11;39,12;39,12;39,13;39,13;39,15','2018/19':'0,16;1,14;1,17;1,18;4,18;4,18;7,15;7,16;8,17;9,17;9,17;10,16;11,18;11,18;11,18;12,18;13,18;13,18;13,18;14,18;14,18;17,18;18,17;18,18;18,18;18,18;21,18;24,18;27,17;27,18;30,17;31,17;34,16;37,14;37,15;40,13;41,12;44,10','2019/20':'1,11;4,6;7,2;7,5;8,8;8,13;9,11;9,13;12,10;12,11;12,13;12,15;13,15;16,12;16,13;19,13;22,9;23,10;23,13;24,12;27,11;30,11;33,7;33,10;34,10;34,10;34,11;37,11;38,12;41,9;41,10;42,10;43,10;43,10;43,12;46,10;46,12;47,12','2020/21':'0,16;3,8;3,12;3,16;3,17;6,13;6,14;9,12;12,10;12,10;12,12;13,13;14,14;15,13;16,12;17,12;17,13;20,12;20,13;20,15;23,13;24,12;25,12;28,11;28,12;28,12;31,12;34,11;34,11;34,11;37,11;38,11;38,12;39,12;40,12;40,11;41,11;41,12','2021/22':'3,5;4,7;7,6;7,9;8,8;8,11;11,9;12,8;12,9;12,12;15,10;18,9;18,10;21,9;24,8;24,9;24,10;24,12;27,10;27,13;27,13;27,13;28,13;28,13;31,12;32,12;33,12;33,12;33,12;34,12;37,12;38,13;39,13;42,11;43,13;43,13;43,13;46,13','2022/23':'0,12;1,12;1,16;2,16;3,16;6,12;6,16;6,17;7,17;7,17;10,13;13,12;16,12;16,13;19,11;19,11;19,11;22,11;23,12;26,9;29,9;29,11;32,8;35,8;35,8;36,9;37,10;40,8;43,8;44,8;44,8;45,8;45,10;46,10;47,11;50,9;51,11;54,9','2023/24':'0,16;1,14;4,9;5,11;6,11;7,13;10,8;11,11;14,8;15,8;18,6;18,8;21,6;22,7;25,5;28,4;31,4;31,5;32,5;32,7;35,8;36,8;39,6;42,5;45,5;48,4;51,4;51,4;54,4;57,4;58,4;59,4;62,4;63,4;64,4;67,3;68,3;68,5','2024/25':'1,9;1,19;2,18;3,17;6,13;7,13;8,13;9,12;12,10;12,11;15,9;18,8;18,8;21,8;22,8;25,7;28,7;28,7;28,7;29,8;33,7;34,8;37,7;38,8;41,8;41,8;47,6;50,6;53,4;56,4;57,4;57,5;60,4;61,5;62,7;62,7;62,8;62,9','2026/27':'0,14;0,15;1,15;1,16;2,18;5,14;5,15;8,13;11,11;14,9;17,8;18,9;19,9;22,8','2025/26':'0,16;3,10;3,13;6,11;7,9;10,7;13,5;14,5;15,6;18,5;21,5;24,5;24,6;25,5;25,6;25,6;26,7;26,7;26,8;27,9;30,8;30,8;30,10;30,10;33,8;36,8;39,8;39,8;42,8;42,9;45,8;48,8;48,8;48,9;49,9;52,8;55,8;56,8'}; /* Bologna: punti,posizione dopo ogni giornata (da diretta.it: partite rinviate contate al recupero; spareggio per differenza reti e gol fatti) */
-const ZONES={'EL 2025/26':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di finale)']],'CL 2024/25':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di finale)']],'2014/15':[[1,2,'Promozione'],[3,8,'Play-off'],[18,19,'Play-out'],[20,22,'Retrocessione']],'2015/16':[[1,3,'Champions League'],[4,6,'Europa League'],[18,20,'Retrocessione']],'2016/17':[[1,3,'Champions League'],[4,6,'Europa League'],[18,20,'Retrocessione']],'2017/18':[[1,4,'Champions League'],[5,7,'Europa League'],[18,20,'Retrocessione']],'2018/19':[[1,4,'Champions League'],[5,6,'Europa League'],[18,20,'Retrocessione']],'2019/20':[[1,4,'Champions League'],[5,6,'Europa League'],[18,20,'Retrocessione']],'2020/21':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2021/22':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2022/23':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2025/26':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],
+const PROG={'2013/14':'0,20;1,17;2,15;2,16;3,16;3,18;3,19;3,20;6,18;9,17;10,16;10,16;11,17;12,17;12,19;12,19;15,17;15,17;16,18;17,17;18,17;18,17;21,16;21,16;21,17;22,17;23,17;23,18;26,16;26,17;26,17;27,17;28,17;28,17;28,18;29,18;29,19;29,19','2014/15':'0,17;1,17;4,9;4,15;7,9;10,3;11,6;14,3;17,2;18,3;21,2;21,3;22,5;22,6;23,6;26,3;27,3;28,5;28,7;31,3;34,3;37,2;40,2;41,2;44,2;45,2;48,2;48,2;49,2;52,2;53,2;54,2;57,2;57,2;58,2;59,3;60,4;63,3;63,4;64,4;65,4;68,4','2015/16':'0,12;0,16;0,19;3,17;3,18;3,19;3,20;3,20;6,18;6,18;9,18;12,16;13,17;13,18;16,15;19,13;19,15;22,15;22,15;23,15;26,12;29,10;29,10;30,11;33,10;34,9;35,9;36,9;36,9;36,10;36,12;37,13;37,13;37,16;40,15;41,13;41,14;42,14','2016/17':'3,7;3,14;6,7;6,13;9,7;10,8;10,11;11,12;12,13;13,13;13,15;13,15;16,13;16,14;16,16;17,16;20,14;20,15;23,15;26,10;27,13;27,14;27,15;27,14;27,15;28,15;28,16;31,14;34,13;34,14;34,14;35,14;35,15;38,15;38,15;41,15;41,15;41,15','2017/18':'1,8;4,8;4,9;4,13;5,13;8,11;11,10;14,7;14,8;14,11;14,12;14,12;17,10;20,8;21,9;21,11;21,12;24,12;24,12;24,12;27,12;27,12;27,12;27,12;30,12;33,12;33,12;33,12;34,11;35,11;35,11;38,11;38,11;39,12;39,12;39,13;39,13;39,15','2018/19':'0,16;1,14;1,17;1,18;4,18;4,18;7,15;7,16;8,17;9,17;9,17;10,16;11,18;11,18;11,18;12,18;13,18;13,18;13,18;14,18;14,18;17,18;18,17;18,18;18,18;18,18;21,18;24,18;27,17;27,18;30,17;31,17;34,16;37,14;37,15;40,13;41,12;44,10','2019/20':'1,11;4,6;7,2;7,5;8,8;8,13;9,11;9,13;12,10;12,11;12,13;12,15;13,15;16,12;16,13;19,13;22,9;23,10;23,13;24,12;27,11;30,11;33,7;33,10;34,10;34,10;34,11;37,11;38,12;41,9;41,10;42,10;43,10;43,10;43,12;46,10;46,12;47,12','2020/21':'0,16;3,8;3,12;3,16;3,17;6,13;6,14;9,12;12,10;12,10;12,12;13,13;14,14;15,13;16,12;17,12;17,13;20,12;20,13;20,15;23,13;24,12;25,12;28,11;28,12;28,12;31,12;34,11;34,11;34,11;37,11;38,11;38,12;39,12;40,12;40,11;41,11;41,12','2021/22':'3,5;4,7;7,6;7,9;8,8;8,11;11,9;12,8;12,9;12,12;15,10;18,9;18,10;21,9;24,8;24,9;24,10;24,12;27,10;27,13;27,13;27,13;28,13;28,13;31,12;32,12;33,12;33,12;33,12;34,12;37,12;38,13;39,13;42,11;43,13;43,13;43,13;46,13','2022/23':'0,12;1,12;1,16;2,16;3,16;6,12;6,16;6,17;7,17;7,17;10,13;13,12;16,12;16,13;19,11;19,11;19,11;22,11;23,12;26,9;29,9;29,11;32,8;35,8;35,8;36,9;37,10;40,8;43,8;44,8;44,8;45,8;45,10;46,10;47,11;50,9;51,11;54,9','2023/24':'0,16;1,14;4,9;5,11;6,11;7,13;10,8;11,11;14,8;15,8;18,6;18,8;21,6;22,7;25,5;28,4;31,4;31,5;32,5;32,7;35,8;36,8;39,6;42,5;45,5;48,4;51,4;51,4;54,4;57,4;58,4;59,4;62,4;63,4;64,4;67,3;68,3;68,5','2024/25':'1,9;1,19;2,18;3,17;6,13;7,13;8,13;9,12;12,10;12,11;15,9;18,8;18,8;21,8;22,8;25,7;28,7;28,7;28,7;29,8;33,7;34,8;37,7;38,8;41,8;41,8;47,6;50,6;53,4;56,4;57,4;57,5;60,4;61,5;62,7;62,7;62,8;62,9','2026/27':'0,14;0,15;1,15;1,16;2,18;5,14;5,15;8,13;11,11;14,9;17,8;18,9;19,9;22,8','2025/26':'0,16;3,10;3,13;6,11;7,9;10,7;13,5;14,5;15,6;18,5;21,5;24,5;24,6;25,5;25,6;25,6;26,7;26,7;26,8;27,9;30,8;30,8;30,10;30,10;33,8;36,8;39,8;39,8;42,8;42,9;45,8;48,8;48,8;48,9;49,9;52,8;55,8;56,8'}; /* Bologna: punti,posizione dopo ogni giornata (da diretta.it: partite rinviate contate al recupero; spareggio per differenza reti e gol fatti) */
+const ZONES={'EL 2025/26':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di finale)']],'CL 2024/25':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di finale)']],'2013/14':[[1,3,'Champions League'],[4,6,'Europa League'],[18,20,'Retrocessione']],'2014/15':[[1,2,'Promozione'],[3,8,'Play-off'],[18,19,'Play-out'],[20,22,'Retrocessione']],'2015/16':[[1,3,'Champions League'],[4,6,'Europa League'],[18,20,'Retrocessione']],'2016/17':[[1,3,'Champions League'],[4,6,'Europa League'],[18,20,'Retrocessione']],'2017/18':[[1,4,'Champions League'],[5,7,'Europa League'],[18,20,'Retrocessione']],'2018/19':[[1,4,'Champions League'],[5,6,'Europa League'],[18,20,'Retrocessione']],'2019/20':[[1,4,'Champions League'],[5,6,'Europa League'],[18,20,'Retrocessione']],'2020/21':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2021/22':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2022/23':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],'2025/26':[[1,4,'Champions League'],[5,6,'Europa League'],[7,7,'Conference League'],[18,20,'Retrocessione']],
  '2024/25':[[1,4,'Champions League'],[5,5,'Europa League'],[6,6,'Conference League'],[18,20,'Retrocessione']],
  '2026/27':[[1,4,'Champions League'],[5,5,'Europa League'],[6,6,'Conference League'],[18,20,'Retrocessione']],
  '2023/24':[[1,5,'Champions League'],[6,7,'Europa League'],[8,8,'Conference League'],[18,20,'Retrocessione']]};
@@ -803,6 +803,7 @@ const STAND={
  '2026/27':{live:'dopo 14 giornate',rows:'1,Lazio,11,3,0,32,12,36;2,Roma,10,3,1,40,12,33;3,Inter,10,3,1,40,21,33;4,Milan,10,3,1,30,14,33;5,Como,9,2,3,23,12,29;6,Frosinone,7,3,4,32,24,24;7,Juventus,7,3,4,23,15,24;8,Bologna,6,4,4,18,15,22;9,Napoli,5,4,5,19,15,19;10,Atalanta,5,4,5,25,27,19;11,Genoa,5,2,7,15,22,17;12,Cagliari,5,1,8,11,21,16;13,Torino,4,3,7,18,22,15;14,Monza,4,1,9,22,29,13;15,Lecce,4,1,9,14,27,13;16,Fiorentina,3,3,8,20,30,12;17,Venezia,3,1,10,10,26,10;18,Sassuolo,2,3,9,17,33,9;19,Udinese,2,3,9,14,30,9;20,Parma,2,2,10,10,26,8'},
  '2025/26':{rows:'1,Inter,27,6,5,89,35,87;2,Napoli,23,7,8,58,36,76;3,Roma,23,4,11,59,31,73;4,Como,20,11,7,65,29,71;5,Milan,20,10,8,53,35,70;6,Juventus,19,12,7,61,34,69;7,Atalanta,15,14,9,51,36,59;8,Bologna,16,8,14,49,46,56;9,Lazio,14,12,12,41,40,54;10,Udinese,14,8,16,45,48,50;11,Sassuolo,14,7,17,46,50,49;12,Torino,12,9,17,44,63,45;13,Parma,11,12,15,28,46,45;14,Cagliari,11,10,17,40,53,43;15,Fiorentina,9,15,14,41,50,42;16,Genoa,10,11,17,41,51,41;17,Lecce,10,8,20,28,50,38;18,Cremonese,8,10,20,32,57,34;19,Verona,3,12,23,25,61,21;20,Pisa,2,12,24,26,71,18'},
  '2024/25':{rows:'1,Napoli,24,10,4,59,27,82;2,Inter,24,9,5,79,35,81;3,Atalanta,22,8,8,78,37,74;4,Juventus,18,16,4,58,35,70;5,Roma,20,9,9,56,35,69;6,Fiorentina,19,8,11,60,41,65;7,Lazio,18,11,9,61,49,65;8,Milan,18,9,11,61,43,63;9,Bologna,16,14,8,57,47,62;10,Como,13,10,15,49,52,49;11,Torino,10,14,14,39,45,44;12,Udinese,12,8,18,41,56,44;13,Genoa,10,13,15,37,49,43;14,Verona,10,7,21,34,66,37;15,Cagliari,9,9,20,40,56,36;16,Parma,7,15,16,44,58,36;17,Lecce,8,10,20,27,58,34;18,Empoli,6,13,19,33,59,31;19,Venezia,5,14,19,32,56,29;20,Monza,3,9,26,28,69,18'},
+ '2013/14':{tz:[[1,3,'Champions League'],[4,5,'Europa League'],[7,7,'Europa League'],[18,20,'Retrocessione']],note:'Parma (6°) escluso dalle coppe europee per il mancato ottenimento della licenza UEFA: il posto in Europa League è andato al Torino (7°).',src:'Wikipedia (classifica finale e posizione del Bologna giornata per giornata)',rows:'1,Juventus,33,3,2,80,23,102;2,Roma,26,7,5,72,25,85;3,Napoli,23,9,6,77,39,78;4,Fiorentina,19,8,11,65,44,65;5,Inter,15,15,8,62,39,60;6,Parma,15,13,10,58,46,58;7,Torino,15,12,11,58,48,57;8,Milan,16,9,13,57,49,57;9,Lazio,15,11,12,54,54,56;10,Verona,16,6,16,62,68,54;11,Atalanta,15,5,18,43,51,50;12,Sampdoria,12,9,17,48,62,45;13,Udinese,12,8,18,46,57,44;14,Genoa,11,11,16,41,50,44;15,Cagliari,9,12,17,34,53,39;16,Chievo,10,6,22,34,54,36;17,Sassuolo,9,7,22,43,72,34;18,Catania,8,8,22,34,66,32;19,Bologna,5,14,19,28,58,29;20,Livorno,6,7,25,39,77,25'},
  '2014/15':{comp:'Serie B',tz:[[1,2,'Promozione'],[3,8,'Play-off'],[17,18,'Play-out'],[19,22,'Retrocessione']],note:"Classifica finale: il Catania (49 punti sul campo) è stato declassato all'ultimo posto e retrocesso per il calcioscommesse; Brescia (-6) e Varese (-4) hanno scontato penalizzazioni. Modena (17°) e Virtus Entella (18°) hanno disputato il play-out (2-2 e 1-1), poi annullato dalle sentenze estive. Playoff: in caso di parità nel totale passa la squadra meglio piazzata in campionato (Bologna sia in semifinale sia in finale).",src:'Wikipedia (classifica finale e posizione del Bologna giornata per giornata)',pout:`P|Virtus Entella|Modena|2|2|||2015-05-30
 P|Modena|Virtus Entella|1|1|||2015-06-06`,po:`PR|Perugia|Pescara|1|2|||2015-05-26
 PR|Spezia|Avellino|1|2|||2015-05-26
@@ -829,7 +830,7 @@ function zoneLegend(key){
 function posHTML(n,key,d){
   const z=((d&&d.tz)||ZONES[key]||[]).find(([a,b])=>n>=a&&n<=b), col=z?zoneCol(z[2]):null;
   const box=col?`<span class="posb" style="background:${col};color:${z[2]==='Europa League'||z[2]==='Play-off (1/16 di finale)'?'#222':'#fff'}" title="${z[2]}">${n}</span>`:`<span class="posb" style="font-weight:400">${n}</span>`;
-  const showAr=d&&!d.live&&!d.noscud&&z&&key>='2014/15'; const ar=showAr?(z[2]==='Promozione'&&n<=2?ARUP:z[2]==='Retrocessione'&&!(d.comp==='Serie B'&&n===19&&0)?ARDN:''):'';
+  const showAr=d&&!d.live&&!d.noscud&&z&&key>='2013/14'; const ar=showAr?(z[2]==='Promozione'&&n<=2?ARUP:z[2]==='Retrocessione'&&!(d.comp==='Serie B'&&n===19&&0)?ARDN:''):'';
   return `<span style="display:inline-flex;align-items:center">${box}${n===1&&!d.live&&!d.noscud&&!d.comp?SCUD:''}${ar}</span>`;
 }
 function playersCard(list,label){
@@ -866,7 +867,7 @@ function seasonView(v,KIND){
       h('tbody',{},rs.map(r=>h('tr',rowClick(r),...r.map((c,i)=>i===0?h('td',{html:posHTML(+c,zk,d)}):h('td',{class:i===1?'tl':''},c)))))));
   const tab=h('div',{class:'card'},h('h2',{},comp+' '+key+(EU?' - classifica della fase campionato':' - classifica')+(d.live?' ('+d.live+')':'')),h('p',{class:'note'},'Fonte: '+(d.src||'diretta.it')),
     EU?h('div',{style:'display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:start'},h('div',{style:'padding-right:14px'},mk(rows.slice(0,18))),h('div',{style:'padding-left:14px;border-left:1px solid var(--line)'},mk(rows.slice(18)))):mk(rows));
-  tab.append(h('div',{class:'note',style:'margin-top:8px',html:zoneLegend(zk)+((!EU&&!d.live&&key>='2014/15')?(((ZONES[zk]||[]).some(z=>z[2]==='Promozione')?'<span style="white-space:nowrap">'+ARUP.replace('margin-left:5px','margin:0 3px 0 10px;vertical-align:-3px')+'promossa</span> ':'')+'<span style="white-space:nowrap">'+ARDN.replace('margin-left:5px','margin:0 3px 0 10px;vertical-align:-3px')+'retrocessa</span>'):'')}));
+  tab.append(h('div',{class:'note',style:'margin-top:8px',html:zoneLegend(zk)+((!EU&&!d.live&&key>='2013/14')?(((ZONES[zk]||[]).some(z=>z[2]==='Promozione')?'<span style="white-space:nowrap">'+ARUP.replace('margin-left:5px','margin:0 3px 0 10px;vertical-align:-3px')+'promossa</span> ':'')+'<span style="white-space:nowrap">'+ARDN.replace('margin-left:5px','margin:0 3px 0 10px;vertical-align:-3px')+'retrocessa</span>'):'')}));
   if(d.note) tab.append(h('div',{class:'note',style:'margin-top:4px'},d.note));
   const ch=h('div',{class:'card'},h('h2',{},'Bologna - punti e posizione giornata per giornata'),h('p',{class:'note'},'Punti (asse sinistro, linea continua) e posizione in classifica (asse destro, tratteggiata) al termine di ogni giornata; le partite rinviate contano dal giorno del recupero'),h('div',{id:'sprog'}),h('div',{id:'sleg',class:'note',style:'margin-top:8px'}));
   const sm=smAll;
@@ -878,7 +879,7 @@ function seasonView(v,KIND){
   const pbox=playersCard(shown,comp+' '+key+(S.opp?' contro '+S.opp:''));
   v.append(back);
   if(d.po){ drawBracket(v,{rows:d.po,src:'Wikipedia'},{icon:ARUP_URI,iconSize:15,RO:['PR','SF','F'],RN:{PR:'Turno preliminare',SF:'Semifinali',F:'Finale'},W7:640,eu:true,flags:false,BW:172,title:'Serie B '+key+' - play-off promozione',note:'Da sinistra a destra, dal turno preliminare alla finale. Il vincitore di ogni sfida è in grassetto; semifinali e finale in due partite (andata · ritorno); a parità nel totale passa la squadra meglio piazzata in campionato. Fonte: Wikipedia'}); $('svg',v).addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=smAll.find(x=>x.opp.trim()===gg.dataset.opp&&/^po/.test((x.round||{}).stage||'')); if(!m) return; S.opp=null; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); }); }
-  if(d.pout) drawBracket(v,{rows:d.pout,src:'Wikipedia'},{RO:['P'],RN:{P:'Play-out'},W7:640,eu:true,flags:false,BW:172,title:'Serie B '+key+' - play-out',note:'Andata · ritorno; a parità nel totale (3-3) si salva la squadra meglio piazzata in campionato, il Modena. Fonte: Wikipedia'}); v.lastElementChild.append(h('p',{class:'note',style:'margin-top:8px'},'Questo spareggio non ha decretato nessuna retrocessione: dopo le sentenze estive sul calcioscommesse è retrocesso il Catania, declassato all\'ultimo posto, e sia il Modena sia la Virtus Entella sono rimaste in Serie B.'));
+  if(d.pout){ drawBracket(v,{rows:d.pout,src:'Wikipedia'},{RO:['P'],RN:{P:'Play-out'},W7:640,eu:true,flags:false,BW:172,title:'Serie B '+key+' - play-out',note:'Andata · ritorno; a parità nel totale (3-3) si salva la squadra meglio piazzata in campionato, il Modena. Fonte: Wikipedia'}); v.lastElementChild.append(h('p',{class:'note',style:'margin-top:8px'},'Questo spareggio non ha decretato nessuna retrocessione: dopo le sentenze estive sul calcioscommesse è retrocesso il Catania, declassato all\'ultimo posto, e sia il Modena sia la Virtus Entella sono rimaste in Serie B.')); }
   if(EU){ const cd=DS[key]; drawBracket(v,cd,{RO:['16','8','QF','SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:KIND==='eur'?'https://cdn-icons-png.flaticon.com/256/1200/1200778.png':'https://static.thenounproject.com/png/uefa-champions-league-cup-icon-135817-512.png',iconSize:KIND==='ucl'?22:16,iconFilter:KIND==='ucl'?'brightness(0) invert(.62) drop-shadow(0 0 .7px rgba(0,0,0,.75))':null,title:comp+' '+key+' - fase a eliminazione diretta (Play Off)',note:'Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nei turni a due partite sono indicati i due risultati (andata · ritorno). Fonte: diretta.it'+(KIND==='eur'?' · Icona del vincitore: Pixel perfect da Flaticon':' · Icona del vincitore: Jaime Carrion da The Noun Project')});
     $('svg',v).addEventListener('click',e=>{ const gg=e.target.closest('g[data-opp]'); if(!gg) return; const m=smAll.find(x=>x.opp.trim()===gg.dataset.opp&&(x.round||{}).stage!=='league_phase'); if(!m) return; S.opp=null; S.open=m.id; render(); const r=document.querySelector('#smatches [data-mid="'+m.id+'"]'); if(r) r.scrollIntoView({block:'center'}); }); }
   const rt=h('div',{style:'display:flex;flex-direction:column;gap:16px'},ch), qh=EU?h('div',{style:'margin-top:16px'}):null;
@@ -1291,7 +1292,85 @@ QF|Inter|Torino|2|1|||2026-02-04
 64|Audace Cerignola|Avellino|1|0|||2025-08-10
 64|Pescara|Rimini|1|0|||2025-08-10
 64|Padova|L.R. Vicenza|0|2|||2025-08-10
-64|Entella|Ternana|4|0|||2025-08-09`},'2014/15':{name:'Coppa Italia 2014/15',src:'Wikipedia',rows:`128|AlbinoLeffe|Renate|0|1|||2014-08-10
+64|Entella|Ternana|4|0|||2025-08-09`},'2013/14':{name:'Coppa Italia 2013/14',src:'Wikipedia',rows:`128|Nocerina|Pordenone|0|2|||2013-08-04
+128|Paganese|Pro Patria|0|0|3|4|2013-08-03
+128|Perugia|Savona|0|1|||2013-08-04
+128|AlbinoLeffe|Turris Neapolis|4|1|||2013-08-04
+128|Entella|Gualdo Casacastalda|5|2|||2013-08-04
+128|Südtirol|Matera|2|0|||2013-08-04
+128|Salernitana|Teramo|0|3|||2013-08-04
+128|Pisa|Termoli|1|0|||2013-08-04
+128|Benevento|Pontedera|4|0|||2013-08-04
+128|Cremonese|Viareggio|3|0|||2013-08-04
+128|Frosinone|L’Aquila|1|0|||2013-08-04
+128|Pro Vercelli|Monza|0|1|||2013-08-04
+128|Pontisola|Ascoli|2|0|||2013-08-04
+128|Lecce|Santhià|3|0|||2013-08-04
+128|Gubbio|Savoia|3|0|||2013-08-06
+128|Vicenza|Feralpisalò|3|1|||2013-08-04
+128|Lumezzane|Massese|3|0|||2013-08-04
+128|Grosseto|Venezia|2|2|6|5|2013-08-03
+64|Pescara|Pordenone|1|0|||2013-08-11
+64|Spezia|Pro Patria|4|2|||2013-08-10
+64|Cittadella|Savona|1|0|||2013-08-11
+64|Trapani|AlbinoLeffe|3|0|||2013-08-11
+64|Padova|Entella|2|1|||2013-08-11
+64|Empoli|Südtirol|5|1|||2013-08-11
+64|Reggina|Carpi|1|0|||2013-08-11
+64|Crotone|Latina|2|0|||2013-08-11
+64|Brescia|Teramo|3|1|||2013-08-11
+64|Siena|Pisa|4|1|||2013-08-11
+64|Virtus Lanciano|Benevento|0|2|||2013-08-11
+64|Palermo|Cremonese|2|1|||2013-08-11
+64|Modena|Frosinone|0|1|||2013-08-11
+64|Avellino|Monza|1|0|||2013-08-11
+64|Cesena|Pontisola|4|1|||2013-08-10
+64|Ternana|Lecce|2|4|||2013-08-11
+64|Juve Stabia|Gubbio|3|0|||2013-08-11
+64|Varese|Vicenza|1|0|||2013-08-11
+64|Bari|Lumezzane|1|1|4|3|2013-08-11
+64|Novara|Grosseto|3|0|||2013-08-11
+32|Torino|Pescara|1|2|||2013-08-17
+32|Spezia|Genoa|2|2|3|2|2013-08-17
+32|Inter|Cittadella|4|0|||2013-08-18
+32|Trapani|Padova|1|0|||2013-08-17
+32|Chievo|Empoli|2|0|||2013-08-17
+32|Reggina|Crotone|1|0|||2013-08-17
+32|Bologna|Brescia|1|0|||2013-08-17
+32|Livorno|Siena|0|1|||2013-08-17
+32|Sampdoria|Benevento|2|0|||2013-08-17
+32|Palermo|Verona|0|1|||2013-08-17
+32|Cagliari|Frosinone|1|2|||2013-08-17
+32|Avellino|Cesena|1|0|||2013-08-17
+32|Parma|Lecce|4|0|||2013-08-17
+32|Juve Stabia|Varese|1|1|3|4|2013-08-17
+32|Atalanta|Bari|3|0|||2013-08-18
+32|Novara|Sassuolo|1|3|||2013-08-17
+16|Spezia|Pescara|3|0|||2013-12-03
+16|Inter|Trapani|3|2|||2013-12-04
+16|Chievo|Reggina|4|1|||2013-12-04
+16|Bologna|Siena|1|2|||2013-12-03
+16|Sampdoria|Verona|4|1|||2013-12-05
+16|Avellino|Frosinone|2|1|||2013-12-03
+16|Parma|Varese|4|1|||2013-12-03
+16|Atalanta|Sassuolo|2|0|||2013-12-04
+8|Milan|Spezia|3|1|||2014-01-15
+8|Udinese|Inter|1|0|||2014-01-09
+8|Fiorentina|Chievo|2|0|||2014-01-08
+8|Catania|Siena|1|4|||2014-01-15
+8|Roma|Sampdoria|1|0|||2014-01-09
+8|Juventus|Avellino|3|0|||2013-12-18
+8|Lazio|Parma|2|1|||2014-01-14
+8|Napoli|Atalanta|3|1|||2014-01-15
+QF|Roma|Juventus|1|0|||2014-01-21
+QF|Milan|Udinese|1|2|||2014-01-22
+QF|Fiorentina|Siena|2|1|||2014-01-23
+QF|Napoli|Lazio|1|0|||2014-01-29
+SF|Udinese|Fiorentina|2|1|||2014-02-04
+SF|Roma|Napoli|3|2|||2014-02-05
+SF|Fiorentina|Udinese|2|0|||2014-02-11
+SF|Napoli|Roma|3|0|||2014-02-12
+F|Napoli|Fiorentina|3|1|||2014-05-03`},'2014/15':{name:'Coppa Italia 2014/15',src:'Wikipedia',rows:`128|AlbinoLeffe|Renate|0|1|||2014-08-10
 128|Pontedera|Messina|3|1|||2014-08-10
 128|Vicenza|Bassano Virtus|1|2|||2014-08-10
 128|Juve Stabia|Prato|1|0|||2014-08-10
@@ -2030,7 +2109,8 @@ const RES=[
     ['2017/18','Serie A - 15° posto','Coppa Italia - Terzo turno','',''],
     ['2016/17','Serie A - 15° posto','Coppa Italia - Ottavi di finale','',''],
     ['2015/16','Serie A - 14° posto','Coppa Italia - Terzo turno','',''],
-    ['2014/15','Serie B - 4° posto\nPromosso in Serie A (play-off)','Coppa Italia - Secondo turno','','']
+    ['2014/15','Serie B - 4° posto\nPromosso in Serie A (play-off)','Coppa Italia - Secondo turno','',''],
+    ['2013/14','Serie A - 19° posto','Coppa Italia - Quarto turno','','']
 ];
 const pageAvail=(c,k)=>c==='Serie A'||c==='Serie B'?!!STAND[k]&&((STAND[k].comp||'Serie A')===c):c==='Coppa Italia'?!!CUP[k]:c==='Europa League'?!!EUR[k]:c==='Champions League'?!!UCL[k]:/^Supercoppa italiana$/i.test(c)?!!SUPC[k]:false;
 function goComp(c,key){ const k=key.replace('/','-'); if(c==='Serie A'||c==='Serie B'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else if(c==='Europa League'){S.eur=k;S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+k;} else if(/^Supercoppa italiana$/i.test(c)){S.sup=k;S.opp=null;S.open=null;S.tab='sup';location.hash='sup/'+k;} else if(c==='Champions League'){S.ucl=k;S.opp=null;S.open=null;S.tab='ucl';location.hash='ucl/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0); }
