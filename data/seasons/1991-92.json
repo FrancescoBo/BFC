@@ -1,0 +1,4050 @@
+{
+ "season": "1991/92",
+ "matches": [
+  {
+   "id": "1991-08-21-fidelis-andria-coppa-italia",
+   "season": "1991/92",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Primo turno - Andata",
+    "stage": "r64",
+    "number": null,
+    "leg": 1
+   },
+   "date": "1991-08-21",
+   "home": "Bologna",
+   "away": "Fidelis Andria",
+   "score": {
+    "ft": [
+     2,
+     3
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "villa-renato": 90,
+    "affuso-emilio": 82,
+    "traversa-martino": 35,
+    "evangelisti-luca": 90,
+    "poli-fabio": 90,
+    "galvani-romano": 90,
+    "gerolin-manuel": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 90,
+    "campione-giuseppe": 56,
+    "negro-paolo": 9
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "villa-renato",
+     "affuso-emilio",
+     "traversa-martino",
+     "evangelisti-luca",
+     "poli-fabio",
+     "galvani-romano",
+     "gerolin-manuel",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe"
+    ],
+    "bench": [
+     "campione-giuseppe",
+     "negro-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 35,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "traversa-martino"
+    },
+    {
+     "min": 82,
+     "extra": null,
+     "in": "negro-paolo",
+     "out": "affuso-emilio"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 3,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Leoni E.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 30,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Insanguine V.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "BOL",
+     "player": "detari-lajos",
+     "player_name": "Détári L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 79,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mastini F.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Insanguine V.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2621
+  },
+  {
+   "id": "1991-08-24-fidelis-andria-coppa-italia",
+   "season": "1991/92",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Primo turno - Ritorno",
+    "stage": "r64",
+    "number": null,
+    "leg": 2
+   },
+   "date": "1991-08-24",
+   "home": "Fidelis Andria",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "villa-renato": 90,
+    "affuso-emilio": 90,
+    "negro-paolo": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 90,
+    "galvani-romano": 90,
+    "gerolin-manuel": 58,
+    "mariani-pietro": 46,
+    "detari-lajos": 90,
+    "turkyilmaz-kubilay": 90,
+    "campione-giuseppe": 45,
+    "anaclerio-giuseppe": 33
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "villa-renato",
+     "affuso-emilio",
+     "negro-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "galvani-romano",
+     "gerolin-manuel",
+     "mariani-pietro",
+     "detari-lajos",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "campione-giuseppe",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "mariani-pietro"
+    },
+    {
+     "min": 58,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "gerolin-manuel"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 73,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mastini F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 85,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Monari L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "maifredi-luigi",
+   "city": "Andria",
+   "num": 2622
+  },
+  {
+   "id": "1991-09-01-cosenza-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "1",
+    "stage": "matchday",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1991-09-01",
+   "home": "Bologna",
+   "away": "Cosenza",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "negro-paolo": 90,
+    "evangelisti-luca": 46,
+    "poli-fabio": 90,
+    "gerolin-manuel": 32,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 90,
+    "anaclerio-giuseppe": 59,
+    "di-gia-pierluigi": 45
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "villa-renato",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "gerolin-manuel",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "anaclerio-giuseppe",
+     "di-gia-pierluigi"
+    ]
+   },
+   "subs": [
+    {
+     "min": 32,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "gerolin-manuel"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "in": "di-gia-pierluigi",
+     "out": "evangelisti-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 10,
+     "extra": null,
+     "team": "BOL",
+     "player": "detari-lajos",
+     "player_name": "Détári L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 27,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Marulla L.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 63,
+     "extra": null,
+     "team": "BOL",
+     "player": "incocciati-giuseppe",
+     "player_name": "Incocciati G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2623
+  },
+  {
+   "id": "1991-09-08-taranto-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "2",
+    "stage": "matchday",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1991-09-08",
+   "home": "Taranto",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "negro-paolo": 90,
+    "evangelisti-luca": 78,
+    "poli-fabio": 90,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 59,
+    "anaclerio-giuseppe": 32,
+    "trosce-carlo": 13
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "villa-renato",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "anaclerio-giuseppe",
+     "trosce-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 59,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "turkyilmaz-kubilay"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "in": "trosce-carlo",
+     "out": "evangelisti-luca"
+    }
+   ],
+   "events": [],
+   "coach": "maifredi-luigi",
+   "city": "Taranto",
+   "num": 2624
+  },
+  {
+   "id": "1991-09-15-messina-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "3",
+    "stage": "matchday",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1991-09-15",
+   "home": "Bologna",
+   "away": "Messina",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 57,
+    "list-paolo": 90,
+    "negro-paolo": 23,
+    "evangelisti-luca": 90,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 90,
+    "anaclerio-giuseppe": 68,
+    "affuso-emilio": 34
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "anaclerio-giuseppe",
+     "affuso-emilio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 23,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "negro-paolo"
+    },
+    {
+     "min": 57,
+     "extra": null,
+     "in": "affuso-emilio",
+     "out": "villa-renato"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 5,
+     "extra": null,
+     "team": "BOL",
+     "player": "turkyilmaz-kubilay",
+     "player_name": "Türkyilmaz K.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 15,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Protti I.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 50,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Sacchetti P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "incocciati-giuseppe",
+     "player_name": "Incocciati G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2625
+  },
+  {
+   "id": "1991-09-22-brescia-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "4",
+    "stage": "matchday",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1991-09-22",
+   "home": "Brescia",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "affuso-emilio": 90,
+    "list-paolo": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 90,
+    "anaclerio-giuseppe": 70,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 90,
+    "trosce-carlo": 30,
+    "barbieri-luca": 21
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "affuso-emilio",
+     "list-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "anaclerio-giuseppe",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe"
+    ],
+    "bench": [
+     "trosce-carlo",
+     "barbieri-luca"
+    ]
+   },
+   "subs": [
+    {
+     "min": 61,
+     "extra": null,
+     "in": "trosce-carlo",
+     "out": "anaclerio-giuseppe"
+    },
+    {
+     "min": 70,
+     "extra": null,
+     "in": "barbieri-luca",
+     "out": "anaclerio-giuseppe"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 50,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Ganz M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "maifredi-luigi",
+   "city": "Brescia",
+   "num": 2626
+  },
+  {
+   "id": "1991-09-29-lucchese-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "5",
+    "stage": "matchday",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1991-09-29",
+   "home": "Bologna",
+   "away": "Lucchese",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "list-paolo": 90,
+    "traversa-martino": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 85,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 40,
+    "villa-renato": 51,
+    "anaclerio-giuseppe": 6
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "list-paolo",
+     "traversa-martino",
+     "evangelisti-luca",
+     "poli-fabio",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe"
+    ],
+    "bench": [
+     "villa-renato",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 40,
+     "extra": null,
+     "in": "villa-renato",
+     "out": "incocciati-giuseppe"
+    },
+    {
+     "min": 85,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "poli-fabio"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 33,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "BOL",
+     "player": "detari-lajos",
+     "player_name": "Détári L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2627
+  },
+  {
+   "id": "1991-10-06-cesena-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "6",
+    "stage": "matchday",
+    "number": 6,
+    "leg": null
+   },
+   "date": "1991-10-06",
+   "home": "Cesena",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "list-paolo": 90,
+    "traversa-martino": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 40,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 72,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "turkyilmaz-kubilay": 90,
+    "anaclerio-giuseppe": 51,
+    "campione-giuseppe": 19
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "list-paolo",
+     "traversa-martino",
+     "evangelisti-luca",
+     "poli-fabio",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "anaclerio-giuseppe",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 40,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "poli-fabio"
+    },
+    {
+     "min": 72,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "di-gia-pierluigi"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 71,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Lerda F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "maifredi-luigi",
+   "city": "Cesena",
+   "num": 2628
+  },
+  {
+   "id": "1991-10-13-piacenza-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "7",
+    "stage": "matchday",
+    "number": 7,
+    "leg": null
+   },
+   "date": "1991-10-13",
+   "home": "Piacenza",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "traversa-martino": 90,
+    "evangelisti-luca": 90,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 73,
+    "anaclerio-giuseppe": 18,
+    "negro-paolo": 1
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "traversa-martino",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "detari-lajos",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "anaclerio-giuseppe",
+     "negro-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 73,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "turkyilmaz-kubilay"
+    },
+    {
+     "min": 90,
+     "extra": null,
+     "in": "negro-paolo",
+     "out": "trosce-carlo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "BOL",
+     "player": "villa-renato",
+     "player_name": "Villa R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "maifredi-luigi",
+   "city": "Piacenza",
+   "num": 2629
+  },
+  {
+   "id": "1991-10-20-padova-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "8",
+    "stage": "matchday",
+    "number": 8,
+    "leg": null
+   },
+   "date": "1991-10-20",
+   "home": "Bologna",
+   "away": "Padova",
+   "score": {
+    "ft": [
+     4,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "evangelisti-luca": 90,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 87,
+    "turkyilmaz-kubilay": 90,
+    "anaclerio-giuseppe": 4
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 87,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "incocciati-giuseppe"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "BOL",
+     "player": "incocciati-giuseppe",
+     "player_name": "Incocciati G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 10,
+     "extra": null,
+     "team": "BOL",
+     "player": "incocciati-giuseppe",
+     "player_name": "Incocciati G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "BOL",
+     "player": "trosce-carlo",
+     "player_name": "Troscè C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 58,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Livio A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 83,
+     "extra": null,
+     "team": "BOL",
+     "player": "detari-lajos",
+     "player_name": "Détári L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2630
+  },
+  {
+   "id": "1991-10-27-palermo-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "9",
+    "stage": "matchday",
+    "number": 9,
+    "leg": null
+   },
+   "date": "1991-10-27",
+   "home": "Bologna",
+   "away": "Palermo",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "list-paolo": 77,
+    "evangelisti-luca": 90,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 87,
+    "turkyilmaz-kubilay": 90,
+    "campione-giuseppe": 14,
+    "anaclerio-giuseppe": 4
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "campione-giuseppe",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 77,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "list-paolo"
+    },
+    {
+     "min": 87,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "incocciati-giuseppe"
+    }
+   ],
+   "events": [],
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2631
+  },
+  {
+   "id": "1991-11-03-avellino-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "10",
+    "stage": "matchday",
+    "number": 10,
+    "leg": null
+   },
+   "date": "1991-11-03",
+   "home": "Avellino",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "evangelisti-luca": 90,
+    "trosce-carlo": 90,
+    "anaclerio-giuseppe": 26,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "turkyilmaz-kubilay": 90,
+    "traversa-martino": 21,
+    "campione-giuseppe": 45
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "anaclerio-giuseppe",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "traversa-martino",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 26,
+     "extra": null,
+     "in": "traversa-martino",
+     "out": "anaclerio-giuseppe"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "traversa-martino"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 41,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Parpiglia C.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "maifredi-luigi",
+   "city": "Avellino",
+   "num": 2632
+  },
+  {
+   "id": "1991-11-10-reggiana-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "11",
+    "stage": "matchday",
+    "number": 11,
+    "leg": null
+   },
+   "date": "1991-11-10",
+   "home": "Bologna",
+   "away": "Reggiana",
+   "score": {
+    "ft": [
+     0,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "negro-paolo": 65,
+    "evangelisti-luca": 90,
+    "anaclerio-giuseppe": 65,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 90,
+    "campione-giuseppe": 26,
+    "bonini-massimo": 26
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "anaclerio-giuseppe",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe"
+    ],
+    "bench": [
+     "campione-giuseppe",
+     "bonini-massimo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 65,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "anaclerio-giuseppe"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "negro-paolo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 63,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Ravanelli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Ravanelli F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2633
+  },
+  {
+   "id": "1991-11-17-udinese-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "12",
+    "stage": "matchday",
+    "number": 12,
+    "leg": null
+   },
+   "date": "1991-11-17",
+   "home": "Udinese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     4,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "negro-paolo": 68,
+    "evangelisti-luca": 90,
+    "di-gia-pierluigi": 62,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 75,
+    "turkyilmaz-kubilay": 90,
+    "anaclerio-giuseppe": 29,
+    "campione-giuseppe": 16
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "anaclerio-giuseppe",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 62,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "di-gia-pierluigi"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "incocciati-giuseppe"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 37,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Balbo A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 56,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Balbo A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 68,
+     "extra": null,
+     "team": "BOL",
+     "player": "negro-paolo",
+     "player_name": "Negro P.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Udine",
+   "num": 2634
+  },
+  {
+   "id": "1991-11-24-pescara-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "13",
+    "stage": "matchday",
+    "number": 13,
+    "leg": null
+   },
+   "date": "1991-11-24",
+   "home": "Bologna",
+   "away": "Pescara",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "evangelisti-luca": 90,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 37,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "campione-giuseppe": 76,
+    "turkyilmaz-kubilay": 90,
+    "bonini-massimo": 54,
+    "anaclerio-giuseppe": 15
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "campione-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "bonini-massimo",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 37,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "di-gia-pierluigi"
+    },
+    {
+     "min": 76,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "campione-giuseppe"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 47,
+     "extra": null,
+     "team": "BOL",
+     "player": "detari-lajos",
+     "player_name": "Détári L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 60,
+     "extra": null,
+     "team": "BOL",
+     "player": "villa-renato",
+     "player_name": "Villa R.",
+     "assist": null,
+     "kind": "own_goal"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2635
+  },
+  {
+   "id": "1991-12-01-pisa-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "14",
+    "stage": "matchday",
+    "number": 14,
+    "leg": null
+   },
+   "date": "1991-12-01",
+   "home": "Pisa",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 41,
+    "list-paolo": 90,
+    "evangelisti-luca": 90,
+    "bonini-massimo": 90,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "campione-giuseppe": 41,
+    "incocciati-giuseppe": 90,
+    "negro-paolo": 50,
+    "trosce-carlo": 1
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "evangelisti-luca",
+     "bonini-massimo",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "campione-giuseppe",
+     "incocciati-giuseppe"
+    ],
+    "bench": [
+     "negro-paolo",
+     "trosce-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 41,
+     "extra": null,
+     "in": "negro-paolo",
+     "out": "campione-giuseppe"
+    },
+    {
+     "min": 90,
+     "extra": null,
+     "in": "trosce-carlo",
+     "out": "detari-lajos"
+    }
+   ],
+   "events": [
+    {
+     "type": "card",
+     "card": "red",
+     "min": 41,
+     "extra": null,
+     "team": "BOL",
+     "player": "villa-renato",
+     "player_name": "Villa R.",
+     "reason": null
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Pisa",
+   "num": 2636
+  },
+  {
+   "id": "1991-12-08-lecce-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "15",
+    "stage": "matchday",
+    "number": 15,
+    "leg": null
+   },
+   "date": "1991-12-08",
+   "home": "Bologna",
+   "away": "Lecce",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "evangelisti-luca": 90,
+    "bonini-massimo": 90,
+    "di-gia-pierluigi": 69,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 90,
+    "campione-giuseppe": 22
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "evangelisti-luca",
+     "bonini-massimo",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 69,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "di-gia-pierluigi"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 63,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Benedetti P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "detari-lajos",
+     "player_name": "Détári L.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2637
+  },
+  {
+   "id": "1991-12-15-modena-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "16",
+    "stage": "matchday",
+    "number": 16,
+    "leg": null
+   },
+   "date": "1991-12-15",
+   "home": "Modena",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "evangelisti-luca": 75,
+    "bonini-massimo": 90,
+    "di-gia-pierluigi": 90,
+    "gerolin-manuel": 46,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 90,
+    "campione-giuseppe": 45,
+    "trosce-carlo": 16
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "evangelisti-luca",
+     "bonini-massimo",
+     "di-gia-pierluigi",
+     "gerolin-manuel",
+     "detari-lajos",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "campione-giuseppe",
+     "trosce-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "gerolin-manuel"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "trosce-carlo",
+     "out": "evangelisti-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 12,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Provitali F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 81,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bosi G.",
+     "reason": null
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Modena",
+   "num": 2638
+  },
+  {
+   "id": "1991-12-22-venezia-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "17",
+    "stage": "matchday",
+    "number": 17,
+    "leg": null
+   },
+   "date": "1991-12-22",
+   "home": "Bologna",
+   "away": "Venezia",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "villa-renato": 53,
+    "list-paolo": 90,
+    "evangelisti-luca": 90,
+    "bonini-massimo": 73,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "campione-giuseppe": 90,
+    "incocciati-giuseppe": 90,
+    "galvani-romano": 38,
+    "traversa-martino": 18
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "evangelisti-luca",
+     "bonini-massimo",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "campione-giuseppe",
+     "incocciati-giuseppe"
+    ],
+    "bench": [
+     "galvani-romano",
+     "traversa-martino"
+    ]
+   },
+   "subs": [
+    {
+     "min": 53,
+     "extra": null,
+     "in": "galvani-romano",
+     "out": "villa-renato"
+    },
+    {
+     "min": 73,
+     "extra": null,
+     "in": "traversa-martino",
+     "out": "bonini-massimo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 19,
+     "extra": null,
+     "team": "BOL",
+     "player": "list-paolo",
+     "player_name": "List P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "BOL",
+     "player": "villa-renato",
+     "player_name": "Villa R.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 45,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Patre T.",
+     "reason": null
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2639
+  },
+  {
+   "id": "1992-01-12-ancona-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "18",
+    "stage": "matchday",
+    "number": 18,
+    "leg": null
+   },
+   "date": "1992-01-12",
+   "home": "Ancona",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "list-paolo": 90,
+    "negro-paolo": 87,
+    "poli-fabio": 70,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 90,
+    "gerolin-manuel": 90,
+    "mariani-pietro": 90,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 89,
+    "villa-renato": 21,
+    "anaclerio-giuseppe": 2
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "list-paolo",
+     "negro-paolo",
+     "poli-fabio",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "gerolin-manuel",
+     "mariani-pietro",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "villa-renato",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 70,
+     "extra": null,
+     "in": "villa-renato",
+     "out": "poli-fabio"
+    },
+    {
+     "min": 89,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "turkyilmaz-kubilay"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 3,
+     "extra": null,
+     "team": "BOL",
+     "player": "turkyilmaz-kubilay",
+     "player_name": "Türkyilmaz K.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 33,
+     "extra": null,
+     "team": "BOL",
+     "player": "trosce-carlo",
+     "player_name": "Troscè C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 87,
+     "extra": null,
+     "team": "BOL",
+     "player": "negro-paolo",
+     "player_name": "Negro P.",
+     "reason": null
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Ancona",
+   "num": 2640
+  },
+  {
+   "id": "1992-01-19-casertana-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "19",
+    "stage": "matchday",
+    "number": 19,
+    "leg": null
+   },
+   "date": "1992-01-19",
+   "home": "Bologna",
+   "away": "Casertana",
+   "score": {
+    "ft": [
+     2,
+     3
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 90,
+    "list-paolo": 90,
+    "traversa-martino": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 90,
+    "trosce-carlo": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 54,
+    "turkyilmaz-kubilay": 90,
+    "anaclerio-giuseppe": 37
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "list-paolo",
+     "traversa-martino",
+     "evangelisti-luca",
+     "poli-fabio",
+     "trosce-carlo",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 54,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "incocciati-giuseppe"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 14,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 17,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Cerbone R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 65,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Cerbone R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Carbone B.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 74,
+     "extra": null,
+     "team": "BOL",
+     "player": "baroni-marco",
+     "player_name": "Baroni M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2641
+  },
+  {
+   "id": "1992-01-26-cosenza-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "20",
+    "stage": "matchday",
+    "number": 20,
+    "leg": null
+   },
+   "date": "1992-01-26",
+   "home": "Cosenza",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "baroni-marco": 90,
+    "list-paolo": 90,
+    "negro-paolo": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 61,
+    "bonini-massimo": 90,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 74,
+    "villa-renato": 30,
+    "anaclerio-giuseppe": 17
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "baroni-marco",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "bonini-massimo",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe"
+    ],
+    "bench": [
+     "villa-renato",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 61,
+     "extra": null,
+     "in": "villa-renato",
+     "out": "poli-fabio"
+    },
+    {
+     "min": 74,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "incocciati-giuseppe"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 35,
+     "extra": null,
+     "team": "BOL",
+     "player": "detari-lajos",
+     "player_name": "Détári L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Cosenza",
+   "num": 2642
+  },
+  {
+   "id": "1992-02-02-taranto-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "21",
+    "stage": "matchday",
+    "number": 21,
+    "leg": null
+   },
+   "date": "1992-02-02",
+   "home": "Bologna",
+   "away": "Taranto",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "baroni-marco": 90,
+    "list-paolo": 90,
+    "negro-paolo": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 65,
+    "di-gia-pierluigi": 74,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 90,
+    "trosce-carlo": 26,
+    "villa-renato": 17
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "baroni-marco",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "bonini-massimo",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe"
+    ],
+    "bench": [
+     "trosce-carlo",
+     "villa-renato"
+    ]
+   },
+   "subs": [
+    {
+     "min": 65,
+     "extra": null,
+     "in": "trosce-carlo",
+     "out": "bonini-massimo"
+    },
+    {
+     "min": 74,
+     "extra": null,
+     "in": "villa-renato",
+     "out": "di-gia-pierluigi"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 2,
+     "extra": null,
+     "team": "BOL",
+     "player": "detari-lajos",
+     "player_name": "Détári L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2643
+  },
+  {
+   "id": "1992-02-09-messina-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "22",
+    "stage": "matchday",
+    "number": 22,
+    "leg": null
+   },
+   "date": "1992-02-09",
+   "home": "Messina",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "negro-paolo": 90,
+    "poli-fabio": 63,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 90,
+    "gerolin-manuel": 90,
+    "mariani-pietro": 90,
+    "detari-lajos": 90,
+    "turkyilmaz-kubilay": 76,
+    "bonini-massimo": 28,
+    "campione-giuseppe": 15
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "villa-renato",
+     "list-paolo",
+     "negro-paolo",
+     "poli-fabio",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "gerolin-manuel",
+     "mariani-pietro",
+     "detari-lajos",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "bonini-massimo",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 63,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "poli-fabio"
+    },
+    {
+     "min": 76,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "turkyilmaz-kubilay"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 3,
+     "extra": null,
+     "team": "BOL",
+     "player": "turkyilmaz-kubilay",
+     "player_name": "Türkyilmaz K.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Messina",
+   "num": 2644
+  },
+  {
+   "id": "1992-02-16-brescia-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "23",
+    "stage": "matchday",
+    "number": 23,
+    "leg": null
+   },
+   "date": "1992-02-16",
+   "home": "Bologna",
+   "away": "Brescia",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "affuso-emilio": 90,
+    "negro-paolo": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 79,
+    "trosce-carlo": 90,
+    "bonini-massimo": 90,
+    "di-gia-pierluigi": 90,
+    "gerolin-manuel": 90,
+    "detari-lajos": 90,
+    "turkyilmaz-kubilay": 90,
+    "traversa-martino": 12
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "affuso-emilio",
+     "negro-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "trosce-carlo",
+     "bonini-massimo",
+     "di-gia-pierluigi",
+     "gerolin-manuel",
+     "detari-lajos",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "traversa-martino"
+    ]
+   },
+   "subs": [
+    {
+     "min": 79,
+     "extra": null,
+     "in": "traversa-martino",
+     "out": "poli-fabio"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 12,
+     "extra": null,
+     "team": "BOL",
+     "player": "detari-lajos",
+     "player_name": "Détári L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 18,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Luzardi L.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 48,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Saurini G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 89,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Rossi M.",
+     "reason": null
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2645
+  },
+  {
+   "id": "1992-02-23-lucchese-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "24",
+    "stage": "matchday",
+    "number": 24,
+    "leg": null
+   },
+   "date": "1992-02-23",
+   "home": "Lucchese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "villa-renato": 90,
+    "list-paolo": 73,
+    "negro-paolo": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 46,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 90,
+    "gerolin-manuel": 90,
+    "detari-lajos": 90,
+    "turkyilmaz-kubilay": 90,
+    "bonini-massimo": 45,
+    "incocciati-giuseppe": 18
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "villa-renato",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "gerolin-manuel",
+     "detari-lajos",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "bonini-massimo",
+     "incocciati-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "poli-fabio"
+    },
+    {
+     "min": 73,
+     "extra": null,
+     "in": "incocciati-giuseppe",
+     "out": "list-paolo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 11,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Giusti S.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 27,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Paci R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pascucci C.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Lucca",
+   "num": 2646
+  },
+  {
+   "id": "1992-03-01-cesena-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "25",
+    "stage": "matchday",
+    "number": 25,
+    "leg": null
+   },
+   "date": "1992-03-01",
+   "home": "Bologna",
+   "away": "Cesena",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "villa-renato": 90,
+    "affuso-emilio": 90,
+    "list-paolo": 90,
+    "negro-paolo": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 75,
+    "trosce-carlo": 52,
+    "gerolin-manuel": 90,
+    "detari-lajos": 90,
+    "turkyilmaz-kubilay": 90,
+    "anaclerio-giuseppe": 39,
+    "incocciati-giuseppe": 16
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "villa-renato",
+     "affuso-emilio",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "trosce-carlo",
+     "gerolin-manuel",
+     "detari-lajos",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "anaclerio-giuseppe",
+     "incocciati-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 52,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "trosce-carlo"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "incocciati-giuseppe",
+     "out": "poli-fabio"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "BOL",
+     "player": "turkyilmaz-kubilay",
+     "player_name": "Türkyilmaz K.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2647
+  },
+  {
+   "id": "1992-03-15-piacenza-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "26",
+    "stage": "matchday",
+    "number": 26,
+    "leg": null
+   },
+   "date": "1992-03-15",
+   "home": "Bologna",
+   "away": "Piacenza",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "villa-renato": 90,
+    "negro-paolo": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 80,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 90,
+    "gerolin-manuel": 90,
+    "mariani-pietro": 24,
+    "detari-lajos": 90,
+    "incocciati-giuseppe": 90,
+    "affuso-emilio": 67,
+    "bonini-massimo": 11
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "villa-renato",
+     "negro-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "gerolin-manuel",
+     "mariani-pietro",
+     "detari-lajos",
+     "incocciati-giuseppe"
+    ],
+    "bench": [
+     "affuso-emilio",
+     "bonini-massimo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 24,
+     "extra": null,
+     "in": "affuso-emilio",
+     "out": "mariani-pietro"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "poli-fabio"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 43,
+     "extra": null,
+     "team": "BOL",
+     "player": "detari-lajos",
+     "player_name": "Détári L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "gerolin-manuel",
+     "player_name": "Gerolin M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2648
+  },
+  {
+   "id": "1992-03-22-padova-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "27",
+    "stage": "matchday",
+    "number": 27,
+    "leg": null
+   },
+   "date": "1992-03-22",
+   "home": "Padova",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "villa-renato": 90,
+    "list-paolo": 90,
+    "negro-paolo": 90,
+    "evangelisti-luca": 90,
+    "poli-fabio": 73,
+    "trosce-carlo": 56,
+    "di-gia-pierluigi": 66,
+    "gerolin-manuel": 90,
+    "detari-lajos": 90,
+    "turkyilmaz-kubilay": 90,
+    "bonini-massimo": 35,
+    "affuso-emilio": 25
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "villa-renato",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "gerolin-manuel",
+     "detari-lajos",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "bonini-massimo",
+     "affuso-emilio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 56,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "trosce-carlo"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "in": "affuso-emilio",
+     "out": "di-gia-pierluigi"
+    }
+   ],
+   "events": [
+    {
+     "type": "card",
+     "card": "red",
+     "min": 73,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 73,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Longhi D.",
+     "reason": null
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Padova",
+   "num": 2649
+  },
+  {
+   "id": "1992-03-29-palermo-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "28",
+    "stage": "matchday",
+    "number": 28,
+    "leg": null
+   },
+   "date": "1992-03-29",
+   "home": "Palermo",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "villa-renato": 90,
+    "affuso-emilio": 90,
+    "list-paolo": 65,
+    "negro-paolo": 90,
+    "evangelisti-luca": 90,
+    "di-gia-pierluigi": 90,
+    "gerolin-manuel": 90,
+    "detari-lajos": 7,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 90,
+    "anaclerio-giuseppe": 84,
+    "campione-giuseppe": 26
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "villa-renato",
+     "affuso-emilio",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "di-gia-pierluigi",
+     "gerolin-manuel",
+     "detari-lajos",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "anaclerio-giuseppe",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 7,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "detari-lajos"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "list-paolo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 37,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Biffi R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "BOL",
+     "player": "turkyilmaz-kubilay",
+     "player_name": "Türkyilmaz K.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 61,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Cecconi L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Palermo",
+   "num": 2650
+  },
+  {
+   "id": "1992-04-05-avellino-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "29",
+    "stage": "matchday",
+    "number": 29,
+    "leg": null
+   },
+   "date": "1992-04-05",
+   "home": "Bologna",
+   "away": "Avellino",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "negro-paolo": 59,
+    "evangelisti-luca": 90,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 90,
+    "gerolin-manuel": 61,
+    "mariani-pietro": 74,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 90,
+    "affuso-emilio": 32,
+    "galvani-romano": 30
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "baroni-marco",
+     "villa-renato",
+     "negro-paolo",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "gerolin-manuel",
+     "mariani-pietro",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "affuso-emilio",
+     "galvani-romano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 59,
+     "extra": null,
+     "in": "affuso-emilio",
+     "out": "negro-paolo"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "in": "galvani-romano",
+     "out": "gerolin-manuel"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 8,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Battaglia L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 73,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Esposito V.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 74,
+     "extra": null,
+     "team": "BOL",
+     "player": "mariani-pietro",
+     "player_name": "Mariani P.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "BOL",
+     "player": "incocciati-giuseppe",
+     "player_name": "Incocciati G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 78,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Stringara P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "BOL",
+     "player": "turkyilmaz-kubilay",
+     "player_name": "Türkyilmaz K.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2651
+  },
+  {
+   "id": "1992-04-12-reggiana-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "30",
+    "stage": "matchday",
+    "number": 30,
+    "leg": null
+   },
+   "date": "1992-04-12",
+   "home": "Reggiana",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "list-paolo": 46,
+    "negro-paolo": 90,
+    "evangelisti-luca": 61,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 90,
+    "gerolin-manuel": 90,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 90,
+    "bonini-massimo": 45,
+    "galvani-romano": 30
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "negro-paolo",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "gerolin-manuel",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "bonini-massimo",
+     "galvani-romano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "list-paolo"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "in": "galvani-romano",
+     "out": "evangelisti-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 4,
+     "extra": null,
+     "team": "BOL",
+     "player": "incocciati-giuseppe",
+     "player_name": "Incocciati G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 27,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bertoni A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Morello D.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 65,
+     "extra": null,
+     "team": "BOL",
+     "player": "incocciati-giuseppe",
+     "player_name": "Incocciati G.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Reggio Emilia",
+   "num": 2652
+  },
+  {
+   "id": "1992-04-18-udinese-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "31",
+    "stage": "matchday",
+    "number": 31,
+    "leg": null
+   },
+   "date": "1992-04-18",
+   "home": "Bologna",
+   "away": "Udinese",
+   "score": {
+    "ft": [
+     4,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "negro-paolo": 90,
+    "evangelisti-luca": 40,
+    "trosce-carlo": 90,
+    "bonini-massimo": 90,
+    "galvani-romano": 90,
+    "di-gia-pierluigi": 90,
+    "incocciati-giuseppe": 57,
+    "turkyilmaz-kubilay": 90,
+    "gerolin-manuel": 51,
+    "mariani-pietro": 34
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "baroni-marco",
+     "villa-renato",
+     "negro-paolo",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "bonini-massimo",
+     "galvani-romano",
+     "di-gia-pierluigi",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "gerolin-manuel",
+     "mariani-pietro"
+    ]
+   },
+   "subs": [
+    {
+     "min": 40,
+     "extra": null,
+     "in": "gerolin-manuel",
+     "out": "evangelisti-luca"
+    },
+    {
+     "min": 57,
+     "extra": null,
+     "in": "mariani-pietro",
+     "out": "incocciati-giuseppe"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 19,
+     "extra": null,
+     "team": "BOL",
+     "player": "turkyilmaz-kubilay",
+     "player_name": "Türkyilmaz K.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "BOL",
+     "player": "turkyilmaz-kubilay",
+     "player_name": "Türkyilmaz K.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 79,
+     "extra": null,
+     "team": "BOL",
+     "player": "mariani-pietro",
+     "player_name": "Mariani P.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Giuliani G.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 89,
+     "extra": null,
+     "team": "BOL",
+     "player": "turkyilmaz-kubilay",
+     "player_name": "Türkyilmaz K.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Nappi M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2653
+  },
+  {
+   "id": "1992-05-03-pescara-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "32",
+    "stage": "matchday",
+    "number": 32,
+    "leg": null
+   },
+   "date": "1992-05-03",
+   "home": "Pescara",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     5,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "list-paolo": 50,
+    "evangelisti-luca": 90,
+    "trosce-carlo": 55,
+    "bonini-massimo": 90,
+    "galvani-romano": 90,
+    "di-gia-pierluigi": 90,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 90,
+    "campione-giuseppe": 41,
+    "mariani-pietro": 36
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "baroni-marco",
+     "villa-renato",
+     "list-paolo",
+     "evangelisti-luca",
+     "trosce-carlo",
+     "bonini-massimo",
+     "galvani-romano",
+     "di-gia-pierluigi",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "campione-giuseppe",
+     "mariani-pietro"
+    ]
+   },
+   "subs": [
+    {
+     "min": 50,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "list-paolo"
+    },
+    {
+     "min": 55,
+     "extra": null,
+     "in": "mariani-pietro",
+     "out": "trosce-carlo"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 26,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Gelsi M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 47,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Massara F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 61,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bivi E.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 78,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bivi E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pagano R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Pescara",
+   "num": 2654
+  },
+  {
+   "id": "1992-05-10-pisa-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "33",
+    "stage": "matchday",
+    "number": 33,
+    "leg": null
+   },
+   "date": "1992-05-10",
+   "home": "Bologna",
+   "away": "Pisa",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "baroni-marco": 90,
+    "villa-renato": 90,
+    "negro-paolo": 90,
+    "evangelisti-luca": 63,
+    "poli-fabio": 90,
+    "trosce-carlo": 45,
+    "bonini-massimo": 90,
+    "galvani-romano": 90,
+    "mariani-pietro": 90,
+    "turkyilmaz-kubilay": 90,
+    "gerolin-manuel": 46,
+    "anaclerio-giuseppe": 28
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "baroni-marco",
+     "villa-renato",
+     "negro-paolo",
+     "evangelisti-luca",
+     "poli-fabio",
+     "trosce-carlo",
+     "bonini-massimo",
+     "galvani-romano",
+     "mariani-pietro",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "gerolin-manuel",
+     "anaclerio-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 45,
+     "extra": null,
+     "in": "gerolin-manuel",
+     "out": "trosce-carlo"
+    },
+    {
+     "min": 63,
+     "extra": null,
+     "in": "anaclerio-giuseppe",
+     "out": "evangelisti-luca"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 85,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Scarafoni L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2655
+  },
+  {
+   "id": "1992-05-17-lecce-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "34",
+    "stage": "matchday",
+    "number": 34,
+    "leg": null
+   },
+   "date": "1992-05-17",
+   "home": "Lecce",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "villa-renato": 90,
+    "affuso-emilio": 90,
+    "list-paolo": 90,
+    "negro-paolo": 90,
+    "poli-fabio": 53,
+    "anaclerio-giuseppe": 90,
+    "galvani-romano": 46,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "incocciati-giuseppe": 90,
+    "gerolin-manuel": 45,
+    "campione-giuseppe": 38
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "villa-renato",
+     "affuso-emilio",
+     "list-paolo",
+     "negro-paolo",
+     "poli-fabio",
+     "anaclerio-giuseppe",
+     "galvani-romano",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "incocciati-giuseppe"
+    ],
+    "bench": [
+     "gerolin-manuel",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "gerolin-manuel",
+     "out": "galvani-romano"
+    },
+    {
+     "min": 53,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "poli-fabio"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 59,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pasculli P.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Lecce",
+   "num": 2656
+  },
+  {
+   "id": "1992-05-24-modena-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "35",
+    "stage": "matchday",
+    "number": 35,
+    "leg": null
+   },
+   "date": "1992-05-24",
+   "home": "Bologna",
+   "away": "Modena",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "baroni-marco": 46,
+    "villa-renato": 90,
+    "negro-paolo": 90,
+    "trosce-carlo": 70,
+    "evangelisti-luca": 90,
+    "di-gia-pierluigi": 90,
+    "gerolin-manuel": 90,
+    "mariani-pietro": 90,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 90,
+    "affuso-emilio": 45,
+    "poli-fabio": 21
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "baroni-marco",
+     "villa-renato",
+     "negro-paolo",
+     "trosce-carlo",
+     "evangelisti-luca",
+     "di-gia-pierluigi",
+     "gerolin-manuel",
+     "mariani-pietro",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "affuso-emilio",
+     "poli-fabio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "affuso-emilio",
+     "out": "baroni-marco"
+    },
+    {
+     "min": 70,
+     "extra": null,
+     "in": "poli-fabio",
+     "out": "trosce-carlo"
+    }
+   ],
+   "events": [],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2657
+  },
+  {
+   "id": "1992-05-31-venezia-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "36",
+    "stage": "matchday",
+    "number": 36,
+    "leg": null
+   },
+   "date": "1992-05-31",
+   "home": "Venezia",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 90,
+    "villa-renato": 90,
+    "affuso-emilio": 71,
+    "list-paolo": 90,
+    "negro-paolo": 90,
+    "traversa-martino": 90,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "rimondini-riccardo": 90,
+    "incocciati-giuseppe": 59,
+    "turkyilmaz-kubilay": 90,
+    "poli-fabio": 32,
+    "campione-giuseppe": 20
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "villa-renato",
+     "affuso-emilio",
+     "list-paolo",
+     "negro-paolo",
+     "traversa-martino",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "rimondini-riccardo",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "poli-fabio",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 59,
+     "extra": null,
+     "in": "poli-fabio",
+     "out": "incocciati-giuseppe"
+    },
+    {
+     "min": 71,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "affuso-emilio"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Simonini F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Venezia",
+   "num": 2658
+  },
+  {
+   "id": "1992-06-07-ancona-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "37",
+    "stage": "matchday",
+    "number": 37,
+    "leg": null
+   },
+   "date": "1992-06-07",
+   "home": "Bologna",
+   "away": "Ancona",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "pazzagli-andrea": 44,
+    "villa-renato": 90,
+    "affuso-emilio": 90,
+    "list-paolo": 30,
+    "negro-paolo": 90,
+    "poli-fabio": 90,
+    "trosce-carlo": 90,
+    "di-gia-pierluigi": 90,
+    "mariani-pietro": 90,
+    "incocciati-giuseppe": 90,
+    "turkyilmaz-kubilay": 90,
+    "traversa-martino": 61,
+    "cervellati-riccardo": 47
+   },
+   "lineups": {
+    "starters": [
+     "pazzagli-andrea",
+     "villa-renato",
+     "affuso-emilio",
+     "list-paolo",
+     "negro-paolo",
+     "poli-fabio",
+     "trosce-carlo",
+     "di-gia-pierluigi",
+     "mariani-pietro",
+     "incocciati-giuseppe",
+     "turkyilmaz-kubilay"
+    ],
+    "bench": [
+     "traversa-martino",
+     "cervellati-riccardo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 30,
+     "extra": null,
+     "in": "traversa-martino",
+     "out": "list-paolo"
+    },
+    {
+     "min": 44,
+     "extra": null,
+     "in": "cervellati-riccardo",
+     "out": "pazzagli-andrea"
+    }
+   ],
+   "events": [
+    {
+     "type": "goal",
+     "min": 26,
+     "extra": null,
+     "team": "BOL",
+     "player": "turkyilmaz-kubilay",
+     "player_name": "Türkyilmaz K.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Ermini F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Bologna",
+   "num": 2659
+  },
+  {
+   "id": "1992-06-14-casertana-serie-b",
+   "season": "1991/92",
+   "competition": "Serie B",
+   "round": {
+    "label": "38",
+    "stage": "matchday",
+    "number": 38,
+    "leg": null
+   },
+   "date": "1992-06-14",
+   "home": "Casertana",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "mins": {
+    "cervellati-riccardo": 90,
+    "villa-renato": 90,
+    "affuso-emilio": 90,
+    "negro-paolo": 90,
+    "traversa-martino": 90,
+    "poli-fabio": 90,
+    "trosce-carlo": 60,
+    "anaclerio-giuseppe": 90,
+    "di-gia-pierluigi": 29,
+    "rimondini-riccardo": 90,
+    "campione-giuseppe": 90,
+    "galvani-romano": 6,
+    "incocciati-giuseppe": 31
+   },
+   "lineups": {
+    "starters": [
+     "cervellati-riccardo",
+     "villa-renato",
+     "affuso-emilio",
+     "negro-paolo",
+     "traversa-martino",
+     "poli-fabio",
+     "trosce-carlo",
+     "anaclerio-giuseppe",
+     "di-gia-pierluigi",
+     "rimondini-riccardo",
+     "campione-giuseppe"
+    ],
+    "bench": [
+     "galvani-romano",
+     "incocciati-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 29,
+     "extra": null,
+     "in": "galvani-romano",
+     "out": "di-gia-pierluigi"
+    },
+    {
+     "min": 60,
+     "extra": null,
+     "in": "incocciati-giuseppe",
+     "out": "trosce-carlo"
+    }
+   ],
+   "events": [
+    {
+     "type": "card",
+     "card": "red",
+     "min": 34,
+     "extra": null,
+     "team": "BOL",
+     "player": "galvani-romano",
+     "player_name": "Galvani R.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 51,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Manzo A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "coach": "sonetti-nedo",
+   "city": "Caserta",
+   "num": 2660
+  }
+ ]
+}

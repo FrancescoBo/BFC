@@ -170,3 +170,11 @@ Da segnalare:
 - Autogol: Bucaro (Cesena–Bologna 1-0, 2') e Gualco (Cremonese–Bologna 2-2, 65') a favore dell'avversario. Cremonese–Bologna: rosso a Maspero senza minuto (unico rosso senza minuto: ammesso nel controllo dati).
 - Bologna–Bari 2-3 (28ª): Transfermarkt dà un rosso all'89' a Pilato, portiere non in campo (né titolare né subentrato): tenuto così, da verificare.
 - Cartellini: molti senza minuto (nel campionato 1992/93 Transfermarkt non lo indica per quasi tutti i gialli).
+
+## 1991/92 (Serie B e Coppa Italia, 40 partite) — fonte Transfermarkt
+- Allenatori Luigi Maifredi (Coppa Italia e fino alla 9ª giornata di campionato circa) e Nedo Sonetti (dalla 10ª, Udinese-Bologna 17/11/1991), presi dal campo «allenatore» di Transfermarkt per ogni partita.
+- Numerazione 2621–2660 e città verificate su bolognafc.it/storico-stagione/1991-92/ (stesse 40 partite, avversari e risultati). Differenza: il ritorno di Coppa Italia ad Andria è datato 25/08/1991 sul sito, 24/08 su Transfermarkt (tenuta quest'ultima).
+- Bologna 11º con 36 punti (12 V, 12 N, 14 P, 37-41): coincide con la classifica di Transfermarkt; i 38 risultati del Bologna coincidono con le pagine delle giornate. Ordine a parità di punti: quello di Transfermarkt (Venezia/Taranto a 35 sistemate come da Wikipedia: Venezia 15ª, Taranto 16ª, Casertana 17ª, Palermo 18ª); in Wikipedia la classifica finale non era leggibile.
+- Coppa Italia: tabellone da Wikipedia in inglese (le date non vi sono): date approssimate per i turni, esatte solo per le gare del Parma (worldfootball.net). Le gare ai supplementari riportano il risultato finale.
+- Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
+- Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.

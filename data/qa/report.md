@@ -1,13 +1,53 @@
 # Report controlli
 
-- partite: 1451 (arricchite: 1442, solo seed: 9)
+- partite: 1491 (arricchite: 1482, solo seed: 9)
 - errori: 0
-- avvisi: 625
+- avvisi: 665
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1991-08-21-fidelis-andria-coppa-italia: id diretta mancante
+- 1991-08-24-fidelis-andria-coppa-italia: id diretta mancante
+- 1991-09-01-cosenza-serie-b: id diretta mancante
+- 1991-09-08-taranto-serie-b: id diretta mancante
+- 1991-09-15-messina-serie-b: id diretta mancante
+- 1991-09-22-brescia-serie-b: id diretta mancante
+- 1991-09-29-lucchese-serie-b: id diretta mancante
+- 1991-10-06-cesena-serie-b: id diretta mancante
+- 1991-10-13-piacenza-serie-b: id diretta mancante
+- 1991-10-20-padova-serie-b: id diretta mancante
+- 1991-10-27-palermo-serie-b: id diretta mancante
+- 1991-11-03-avellino-serie-b: id diretta mancante
+- 1991-11-10-reggiana-serie-b: id diretta mancante
+- 1991-11-17-udinese-serie-b: id diretta mancante
+- 1991-11-24-pescara-serie-b: id diretta mancante
+- 1991-12-01-pisa-serie-b: id diretta mancante
+- 1991-12-08-lecce-serie-b: id diretta mancante
+- 1991-12-15-modena-serie-b: id diretta mancante
+- 1991-12-22-venezia-serie-b: id diretta mancante
+- 1992-01-12-ancona-serie-b: id diretta mancante
+- 1992-01-19-casertana-serie-b: id diretta mancante
+- 1992-01-26-cosenza-serie-b: id diretta mancante
+- 1992-02-02-taranto-serie-b: id diretta mancante
+- 1992-02-09-messina-serie-b: id diretta mancante
+- 1992-02-16-brescia-serie-b: id diretta mancante
+- 1992-02-23-lucchese-serie-b: id diretta mancante
+- 1992-03-01-cesena-serie-b: id diretta mancante
+- 1992-03-15-piacenza-serie-b: id diretta mancante
+- 1992-03-22-padova-serie-b: id diretta mancante
+- 1992-03-29-palermo-serie-b: id diretta mancante
+- 1992-04-05-avellino-serie-b: id diretta mancante
+- 1992-04-12-reggiana-serie-b: id diretta mancante
+- 1992-04-18-udinese-serie-b: id diretta mancante
+- 1992-05-03-pescara-serie-b: id diretta mancante
+- 1992-05-10-pisa-serie-b: id diretta mancante
+- 1992-05-17-lecce-serie-b: id diretta mancante
+- 1992-05-24-modena-serie-b: id diretta mancante
+- 1992-05-31-venezia-serie-b: id diretta mancante
+- 1992-06-07-ancona-serie-b: id diretta mancante
+- 1992-06-14-casertana-serie-b: id diretta mancante
 - 1992-08-23-monza-coppa-italia: id diretta mancante
 - 1992-09-06-venezia-serie-b: id diretta mancante
 - 1992-09-13-lucchese-serie-b: id diretta mancante
