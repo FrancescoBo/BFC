@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 1539 (arricchite: 1530, solo seed: 9)
+- partite: 1577 (arricchite: 1568, solo seed: 9)
 - errori: 0
-- avvisi: 713
+- avvisi: 751
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1989-08-23-triestina-coppa-italia: id diretta mancante
+- 1989-08-27-juventus-serie-a: id diretta mancante
+- 1989-08-30-lazio-coppa-italia: id diretta mancante
+- 1989-09-03-inter-serie-a: id diretta mancante
+- 1989-09-06-udinese-serie-a: id diretta mancante
+- 1989-09-10-bari-serie-a: id diretta mancante
+- 1989-09-17-cesena-serie-a: id diretta mancante
+- 1989-09-24-genoa-serie-a: id diretta mancante
+- 1989-10-01-cremonese-serie-a: id diretta mancante
+- 1989-10-08-ascoli-serie-a: id diretta mancante
+- 1989-10-22-lazio-serie-a: id diretta mancante
+- 1989-10-29-atalanta-serie-a: id diretta mancante
+- 1989-11-05-fiorentina-serie-a: id diretta mancante
+- 1989-11-19-verona-serie-a: id diretta mancante
+- 1989-11-26-sampdoria-serie-a: id diretta mancante
+- 1989-12-03-milan-serie-a: id diretta mancante
+- 1989-12-10-lecce-serie-a: id diretta mancante
+- 1989-12-17-napoli-serie-a: id diretta mancante
+- 1989-12-30-roma-serie-a: id diretta mancante
+- 1990-01-03-fiorentina-coppa-italia: id diretta mancante
+- 1990-01-07-juventus-serie-a: id diretta mancante
+- 1990-01-10-napoli-coppa-italia: id diretta mancante
+- 1990-01-14-inter-serie-a: id diretta mancante
+- 1990-01-17-udinese-serie-a: id diretta mancante
+- 1990-01-21-bari-serie-a: id diretta mancante
+- 1990-01-28-cesena-serie-a: id diretta mancante
+- 1990-02-04-genoa-serie-a: id diretta mancante
+- 1990-02-11-cremonese-serie-a: id diretta mancante
+- 1990-02-18-ascoli-serie-a: id diretta mancante
+- 1990-02-25-lazio-serie-a: id diretta mancante
+- 1990-03-04-atalanta-serie-a: id diretta mancante
+- 1990-03-11-fiorentina-serie-a: id diretta mancante
+- 1990-03-18-verona-serie-a: id diretta mancante
+- 1990-03-25-sampdoria-serie-a: id diretta mancante
+- 1990-04-08-milan-serie-a: id diretta mancante
+- 1990-04-14-lecce-serie-a: id diretta mancante
+- 1990-04-22-napoli-serie-a: id diretta mancante
+- 1990-04-29-roma-serie-a: id diretta mancante
 - 1990-09-05-reggiana-coppa-italia: id diretta mancante
 - 1990-09-09-pisa-serie-a: id diretta mancante
 - 1990-09-12-reggiana-coppa-italia: id diretta mancante
