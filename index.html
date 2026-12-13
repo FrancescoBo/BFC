@@ -302,7 +302,7 @@ function keepSeasonVisible(){ const fs=$('#f-season'); const a=fs&&fs.querySelec
 function buildFilters(){ const _f=$('#f-season'); if(_f) _f.dataset.sl=_f.scrollLeft; buildFilters0(); const f2=$('#f-season'); if(f2){ { const lb=f2.querySelector('.flabel'); if(lb) f2.style.setProperty('--lw',(lb.offsetWidth+10)+'px'); } f2.scrollLeft=+(f2.dataset.sl||0); if(!f2.dataset.init){ f2.dataset.init='1'; keepSeasonVisible(); } } }
 function buildFilters0(){
   if(S.tab==='season'||S.tab==='cup'||S.tab==='eur'||S.tab==='ucl'||S.tab==='sup'||S.tab==='int'||S.tab==='uefa'){
-    const pk=((S.tab==='season'?S.stag:S.tab==='eur'?S.eur:S.tab==='ucl'?S.ucl:S.tab==='sup'?S.sup:S.tab==='int'?S.int:S.tab==='uefa'?S.uefa:S.cup)||'').replace('-','/'), pc=S.tab==='season'?((STAND[pk]||{}).comp||'Serie A'):S.tab==='eur'?'Europa League':S.tab==='ucl'?'Champions League':S.tab==='sup'?'Supercoppa italiana':S.tab==='int'?'Coppa Intertoto':S.tab==='uefa'?'Coppa UEFA':'Coppa Italia';
+    const pk=((S.tab==='season'?S.stag:S.tab==='eur'?S.eur:S.tab==='ucl'?S.ucl:S.tab==='sup'?S.sup:S.tab==='int'?S.int:S.tab==='uefa'?S.uefa:S.cup)||'').replace('-','/'), pc=S.tab==='season'?((STAND[pk]||{}).comp||'Serie A'):S.tab==='eur'?'Europa League':S.tab==='ucl'?'Champions League':S.tab==='sup'?'Supercoppa italiana':S.tab==='int'?'Coppa Intertoto':S.tab==='uefa'?'Europa League':'Coppa Italia';
     const fs=$('#f-season'); fs.replaceChildren(h('span',{class:'flabel'},'Stagione'));
     for(const s of ['all',...SEASONS]){ const ok=s!=='all'&&pageAvail(pc,s); fs.append(h('button',{class:(s==='all'?'all ':'')+'chip'+(ok||s===pk||s==='all'?'':' dis'),type:'button','aria-pressed':s===pk,onclick:s==='all'?()=>{S.tab='results';location.hash='results';render();scrollTo(0,0);}:ok&&s!==pk?()=>goComp(pc,s):null},s==='all'?'Tutte':s)); }
     const fc=$('#f-comp'); fc.replaceChildren(h('span',{class:'flabel'},'Competizione'));
@@ -935,7 +935,7 @@ const tflag=n=>TEAMCC[n]?`<img class="flag" src="assets/flags/${TEAMCC[n]}.svg" 
 const ELICO='<path fill="#c5ccd6" transform="scale(8)" d="M21 5h3v1h-3zM43 5h4v1h-4zM21 6h1v1h-1zM27 6h13v1h-13zM21 7h1v1h-1zM27 7h13v1h-13zM45 7h1v1h-1zM21 8h1v1h-1zM27 8h13v1h-13zM45 8h1v1h-1zM28 9h12v1h-12zM45 9h1v1h-1zM22 10h1v1h-1zM28 10h12v1h-12zM22 11h1v1h-1zM28 11h11v1h-11zM44 11h1v1h-1zM22 12h1v1h-1zM28 12h11v1h-11zM44 12h1v1h-1zM28 13h11v1h-11zM44 13h1v1h-1zM23 14h1v1h-1zM28 14h11v1h-11zM23 15h1v1h-1zM28 15h11v1h-11zM43 15h1v1h-1zM23 16h1v1h-1zM28 16h11v1h-11zM43 16h1v1h-1zM29 17h10v1h-10zM24 18h1v1h-1zM29 18h9v1h-9zM42 18h1v1h-1zM24 19h1v1h-1zM29 19h9v1h-9zM42 19h1v1h-1zM29 20h9v1h-9zM42 20h1v1h-1zM25 21h1v1h-1zM29 21h9v1h-9zM25 22h1v1h-1zM29 22h9v1h-9zM41 22h1v1h-1zM25 23h1v1h-1zM29 23h9v1h-9zM41 23h1v1h-1zM30 24h8v1h-8zM41 24h1v1h-1zM26 25h1v1h-1zM30 25h8v1h-8zM26 26h1v1h-1zM30 26h7v1h-7zM40 26h1v1h-1zM26 27h1v1h-1zM30 27h7v1h-7zM40 27h1v1h-1zM30 28h7v1h-7zM40 28h1v1h-1zM27 29h1v1h-1zM30 29h7v1h-7zM27 30h1v1h-1zM30 30h7v1h-7zM39 30h1v1h-1zM27 31h1v1h-1zM30 31h7v1h-7zM39 31h1v1h-1zM30 32h7v1h-7zM28 33h1v1h-1zM30 33h7v1h-7zM38 33h1v1h-1zM28 34h1v1h-1zM30 34h7v1h-7zM38 34h1v1h-1zM31 35h6v1h-6zM38 35h1v1h-1zM29 36h1v1h-1zM31 36h6v1h-6zM29 37h1v1h-1zM31 37h7v1h-7zM29 38h9v1h-9zM29 39h9v1h-9zM29 40h10v1h-10zM28 41h11v1h-11zM28 42h11v1h-11zM28 43h12v1h-12zM27 44h13v1h-13zM27 45h13v1h-13zM27 46h14v1h-14zM26 47h15v1h-15zM26 48h15v1h-15zM26 49h15v1h-15zM26 50h15v1h-15zM25 51h17v1h-17zM25 52h17v1h-17zM25 53h17v1h-17zM25 54h17v1h-17zM25 55h18v1h-18zM24 56h19v1h-19zM24 57h19v1h-19zM24 58h20v1h-20zM24 59h19v1h-19z"/><image href="https://static.thenounproject.com/png/europa-league-cup-icon-3424890-512.png" width="512" height="512" style="filter:drop-shadow(0 0 6px rgba(255,255,255,.55))"/>';
 const UCLICO='<path fill="#c5ccd6" transform="scale(8)" d="M20 4h4v1h-4zM40 4h4v1h-4zM18 5h2v1h-2zM24 5h1v1h-1zM39 5h1v1h-1zM44 5h2v1h-2zM17 6h2v1h-2zM25 6h1v1h-1zM38 6h1v1h-1zM45 6h2v1h-2zM17 7h1v1h-1zM25 7h1v1h-1zM38 7h1v1h-1zM46 7h1v1h-1zM16 8h1v1h-1zM25 8h1v1h-1zM38 8h1v1h-1zM47 8h1v1h-1zM16 9h1v1h-1zM24 9h1v1h-1zM39 9h1v1h-1zM47 9h1v1h-1zM16 10h1v1h-1zM23 10h2v1h-2zM39 10h2v1h-2zM47 10h1v1h-1zM16 11h1v1h-1zM22 11h1v1h-1zM41 11h1v1h-1zM47 11h1v1h-1zM16 12h1v1h-1zM21 12h1v1h-1zM27 12h10v1h-10zM42 12h1v1h-1zM47 12h1v1h-1zM16 13h1v1h-1zM20 13h1v1h-1zM23 13h18v1h-18zM43 13h1v1h-1zM47 13h1v1h-1zM16 14h1v1h-1zM20 14h1v1h-1zM22 14h20v1h-20zM43 14h1v1h-1zM47 14h1v1h-1zM16 15h1v1h-1zM20 15h22v1h-22zM43 15h1v1h-1zM47 15h1v1h-1zM16 16h1v1h-1zM20 16h24v1h-24zM47 16h1v1h-1zM16 17h1v1h-1zM21 17h22v1h-22zM47 17h1v1h-1zM16 18h1v1h-1zM22 18h20v1h-20zM47 18h1v1h-1zM16 19h1v1h-1zM21 19h22v1h-22zM47 19h1v1h-1zM16 20h1v1h-1zM20 20h24v1h-24zM47 20h1v1h-1zM16 21h1v1h-1zM18 21h28v1h-28zM47 21h1v1h-1zM17 22h28v1h-28zM46 22h1v1h-1zM17 23h1v1h-1zM19 23h26v1h-26zM46 23h1v1h-1zM17 24h1v1h-1zM19 24h26v1h-26zM46 24h1v1h-1zM17 25h1v1h-1zM19 25h26v1h-26zM46 25h1v1h-1zM18 26h28v1h-28zM18 27h28v1h-28zM18 28h28v1h-28zM19 29h26v1h-26zM19 30h26v1h-26zM19 31h26v1h-26zM20 32h24v1h-24zM20 33h24v1h-24zM20 34h24v1h-24zM21 35h22v1h-22zM21 36h22v1h-22zM21 37h22v1h-22zM22 38h20v1h-20zM23 39h18v1h-18zM23 40h18v1h-18zM23 41h18v1h-18zM24 42h16v1h-16zM24 43h16v1h-16zM24 44h16v1h-16zM25 45h14v1h-14zM25 46h14v1h-14zM26 47h12v1h-12zM26 48h12v1h-12zM27 49h10v1h-10zM28 50h8v1h-8zM28 51h8v1h-8zM27 52h10v1h-10zM25 53h14v1h-14zM23 54h18v1h-18zM22 55h20v1h-20zM22 56h20v1h-20zM22 57h20v1h-20zM23 58h18v1h-18zM26 59h12v1h-12z"/><image href="https://static.thenounproject.com/png/uefa-champions-league-cup-icon-3424882-512.png" width="512" height="512" style="filter:drop-shadow(0 0 6px rgba(255,255,255,.55))"/>';
 const INTICO='<polygon fill="#c5ccd6" points="165.6,118.8 160.6,169 167.3,227.5 192.4,327.9 219.2,450 225.9,458.4 311.2,458.4 317.9,450 344.7,327.9 369.8,227.5 374.8,169 369.8,118.8 330,100 200,100"/><circle fill="#f2c230" cx="264.3" cy="128.8" r="88.7"/><image href="https://static.thenounproject.com/png/intertoto-cup-icon-3424901-512.png" width="512" height="512" style="filter:drop-shadow(0 0 6px rgba(255,255,255,.55))"/>';
-const UEFA={'1999/00':{name:'Coppa UEFA 1999/00',src:'Wikipedia (it.wikipedia)',note:"Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nei turni a due partite sono indicati i due risultati (andata · ritorno). Fonte: Wikipedia (it.wikipedia). Date: quelle del Bologna dai suoi dati; per le altre gare, approssimate alla data del turno (possono differire di qualche giorno). Icona del vincitore: The Noun Project",rows:`R1|Steaua Bucarest|LASK Linz|2|0|||1999-09-16
+const UEFA={'1999/00':{name:'Coppa UEFA 1999/00',src:'Wikipedia (it.wikipedia)',note:"Da sinistra a destra, dal primo turno alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; nei turni a due partite sono indicati i due risultati (andata · ritorno). Il turno di qualificazione non è riportato (il Bologna entrava dal primo turno). Fonte: Wikipedia (it.wikipedia). Date: quelle del Bologna dai suoi dati; per le altre gare, approssimate alla data del turno (possono differire di qualche giorno). Icona del vincitore: The Noun Project",rows:`R1|Steaua Bucarest|LASK Linz|2|0|||1999-09-16
 R1|LASK Linz|Steaua Bucarest|2|3|||1999-09-30
 R1|Wolfsburg|Debreceni|2|0|||1999-09-16
 R1|Debreceni|Wolfsburg|2|1|||1999-09-30
@@ -943,14 +943,14 @@ R1|Stella Rossa|Montpellier|0|1|||1999-09-16
 R1|Montpellier|Stella Rossa|2|2|||1999-09-30
 R1|Udinese|Aalborg|1|0|||1999-09-16
 R1|Aalborg|Udinese|1|2|||1999-09-30
-R1|Stabaek|Deportivo La Coruna|1|0|||1999-09-16
-R1|Deportivo La Coruna|Stabaek|2|0|||1999-09-30
-R1|Partizan Belgrado|Leeds|1|3|||1999-09-16
-R1|Leeds|Partizan Belgrado|1|0|||1999-09-30
+R1|Stabaek|Deportivo|1|0|||1999-09-16
+R1|Deportivo|Stabaek|2|0|||1999-09-30
+R1|Partizan|Leeds|1|3|||1999-09-16
+R1|Leeds|Partizan|1|0|||1999-09-30
 R1|HJK Helsinki|Lione|0|1|||1999-09-16
 R1|Lione|HJK Helsinki|5|1|||1999-09-30
-R1|Atletico Madrid|Ankaragucu|3|0|||1999-09-16
-R1|Ankaragucu|Atletico Madrid|1|0|||1999-09-30
+R1|Atl. Madrid|Ankaragucu|3|0|||1999-09-16
+R1|Ankaragucu|Atl. Madrid|1|0|||1999-09-30
 R1|MTK Budapest|Fenerbahce|0|0|||1999-09-16
 R1|Fenerbahce|MTK Budapest|0|2|||1999-09-30
 R1|Anderlecht|Olimpia Lubiana|3|1|||1999-09-16
@@ -961,8 +961,8 @@ R1|Bodo/Glimt|Werder Brema|0|5|||1999-09-16
 R1|Werder Brema|Bodo/Glimt|1|1|||1999-09-30
 R1|Viking|Sporting|3|0|||1999-09-16
 R1|Sporting|Viking|1|0|||1999-09-30
-R1|Maccabi Tel Aviv|Lens|2|2|||1999-09-16
-R1|Lens|Maccabi Tel Aviv|2|1|||1999-09-30
+R1|M. Tel Aviv|Lens|2|2|||1999-09-16
+R1|Lens|M. Tel Aviv|2|1|||1999-09-30
 R1|Kaiserslautern|Kilmarnock|3|0|||1999-09-16
 R1|Kilmarnock|Kaiserslautern|0|2|||1999-09-30
 R1|Helsingborg|Karpaty Lviv|1|1|||1999-09-16
@@ -983,8 +983,8 @@ R1|Grazer AK|Spartak Trnava|3|0|||1999-09-16
 R1|Spartak Trnava|Grazer AK|2|1|||1999-09-30
 R1|Hajduk Spalato|Levski Sofia|0|0|||1999-09-16
 R1|Levski Sofia|Hajduk Spalato|3|0|||1999-09-30
-R1|Celtic|Hapoel Tel Aviv|2|0|||1999-09-16
-R1|Hapoel Tel Aviv|Celtic|0|1|||1999-09-30
+R1|Celtic|H. Tel Aviv|2|0|||1999-09-16
+R1|H. Tel Aviv|Celtic|0|1|||1999-09-30
 R1|Losanna|Celta Vigo|3|2|||1999-09-16
 R1|Celta Vigo|Losanna|4|0|||1999-09-30
 R1|Ionikos|Nantes|1|3|||1999-09-16
@@ -1017,16 +1017,16 @@ R1|Sigma Olomouc|Maiorca|1|3|||1999-09-16
 R1|Maiorca|Sigma Olomouc|0|0|||1999-09-30
 R1|Benfica|Dinamo Bucarest|0|1|||1999-09-16
 R1|Dinamo Bucarest|Benfica|0|2|||1999-09-30
-R1|Ajax|Dukla B. Bystrica|6|1|||1999-09-16
-R1|Dukla B. Bystrica|Ajax|1|3|||1999-09-30
+R1|Ajax|Dukla B.B.|6|1|||1999-09-16
+R1|Dukla B.B.|Ajax|1|3|||1999-09-30
 R1|Tottenham|Zimbru|3|0|||1999-09-16
 R1|Zimbru|Tottenham|0|0|||1999-09-30
 R1|Zenit|Bologna|0|3|||1999-09-16
 R1|Bologna|Zenit|2|2|||1999-09-30
 R1|Anorthosis|Legia Varsavia|1|0|||1999-09-16
 R1|Legia Varsavia|Anorthosis|2|0|||1999-09-30
-R1|Lokomotivi Tbilisi|PAOK|0|7|||1999-09-16
-R1|PAOK|Lokomotivi Tbilisi|2|0|||1999-09-30
+R1|Lokomotivi Tb.|PAOK|0|7|||1999-09-16
+R1|PAOK|Lokomotivi Tb.|2|0|||1999-09-30
 R1|AB Copenaghen|Grasshoppers|0|2|||1999-09-16
 R1|Grasshoppers|AB Copenaghen|1|1|||1999-09-30
 R1|Zurigo|Lierse|1|0|||1999-09-16
@@ -1035,8 +1035,8 @@ R2|Aris|Celta Vigo|2|2|||1999-10-21
 R2|Celta Vigo|Aris|2|0|||1999-11-02
 R2|Udinese|Legia Varsavia|1|0|||1999-10-21
 R2|Legia Varsavia|Udinese|1|1|||1999-11-02
-R2|Deportivo La Coruna|Montpellier|3|1|||1999-10-21
-R2|Montpellier|Deportivo La Coruna|0|2|||1999-11-02
+R2|Deportivo|Montpellier|3|1|||1999-10-21
+R2|Montpellier|Deportivo|0|2|||1999-11-02
 R2|Widzew Lodz|Monaco|1|1|||1999-10-21
 R2|Monaco|Widzew Lodz|2|0|||1999-11-02
 R2|MTK Budapest|AEK Atene|2|1|||1999-10-21
@@ -1049,8 +1049,8 @@ R2|PAOK|Benfica|1|2|||1999-10-21
 R2|Benfica|PAOK|1|2|4|1|1999-11-02
 R2|Inter Bratislava|Nantes|0|3|||1999-10-21
 R2|Nantes|Inter Bratislava|4|0|||1999-11-02
-R2|Atletico Madrid|Amica Wronki|1|0|||1999-10-21
-R2|Amica Wronki|Atletico Madrid|1|4|||1999-11-02
+R2|Atl. Madrid|Amica Wronki|1|0|||1999-10-21
+R2|Amica Wronki|Atl. Madrid|1|4|||1999-11-02
 R2|Parma|Helsingborg|1|0|||1999-10-21
 R2|Helsingborg|Parma|1|3|||1999-11-02
 R2|Grazer AK|Panathinaikos|2|1|||1999-10-21
@@ -1093,12 +1093,12 @@ R3|Spartak Mosca|Leeds|2|1|||1999-11-23
 R3|Leeds|Spartak Mosca|1|0|||1999-12-09
 R3|Slavia Praga|Steaua Bucarest|4|1|||1999-11-23
 R3|Steaua Bucarest|Slavia Praga|1|1|||1999-12-09
-R3|Udinese|Bayer Leverkusen|0|1|||1999-11-23
-R3|Bayer Leverkusen|Udinese|1|2|||1999-12-09
+R3|Udinese|Leverkusen|0|1|||1999-11-23
+R3|Leverkusen|Udinese|1|2|||1999-12-09
 R3|Arsenal|Nantes|3|0|||1999-11-23
 R3|Nantes|Arsenal|3|3|||1999-12-09
-R3|Deportivo La Coruna|Panathinaikos|4|2|||1999-11-23
-R3|Panathinaikos|Deportivo La Coruna|1|1|||1999-12-09
+R3|Deportivo|Panathinaikos|4|2|||1999-11-23
+R3|Panathinaikos|Deportivo|1|1|||1999-12-09
 R3|Parma|Sturm Graz|2|1|||1999-11-23
 R3|Sturm Graz|Parma|3|3|||1999-12-09
 R3|Lione|Werder Brema|3|0|||1999-11-23
@@ -1107,8 +1107,8 @@ R3|Olympiakos|Juventus|1|3|||1999-11-23
 R3|Juventus|Olympiakos|1|2|||1999-12-09
 R3|Celta Vigo|Benfica|7|0|||1999-11-23
 R3|Benfica|Celta Vigo|1|1|||1999-12-09
-R3|Wolfsburg|Atletico Madrid|2|3|||1999-11-23
-R3|Atletico Madrid|Wolfsburg|2|1|||1999-12-09
+R3|Wolfsburg|Atl. Madrid|2|3|||1999-11-23
+R3|Atl. Madrid|Wolfsburg|2|1|||1999-12-09
 R3|Lens|Kaiserslautern|1|2|||1999-11-23
 R3|Kaiserslautern|Lens|1|4|||1999-12-09
 R4|Maiorca|Monaco|4|1|||2000-03-02
@@ -1119,14 +1119,14 @@ R4|Roma|Leeds|0|0|||2000-03-02
 R4|Leeds|Roma|1|0|||2000-03-09
 R4|Slavia Praga|Udinese|1|0|||2000-03-02
 R4|Udinese|Slavia Praga|2|1|||2000-03-09
-R4|Arsenal|Deportivo La Coruna|5|1|||2000-03-02
-R4|Deportivo La Coruna|Arsenal|2|1|||2000-03-09
+R4|Arsenal|Deportivo|5|1|||2000-03-02
+R4|Deportivo|Arsenal|2|1|||2000-03-09
 R4|Parma|Werder Brema|1|0|||2000-03-02
 R4|Werder Brema|Parma|3|1|||2000-03-09
 R4|Juventus|Celta Vigo|1|0|||2000-03-02
 R4|Celta Vigo|Juventus|4|0|||2000-03-09
-R4|Atletico Madrid|Lens|2|2|||2000-03-02
-R4|Lens|Atletico Madrid|4|2|||2000-03-09
+R4|Atl. Madrid|Lens|2|2|||2000-03-02
+R4|Lens|Atl. Madrid|4|2|||2000-03-09
 QF|Maiorca|Galatasaray|1|4|||2000-03-16
 QF|Galatasaray|Maiorca|2|1|||2000-03-23
 QF|Leeds|Slavia Praga|3|0|||2000-03-16
@@ -1139,82 +1139,7 @@ SF|Galatasaray|Leeds|2|0|||2000-04-06
 SF|Leeds|Galatasaray|2|2|||2000-04-20
 SF|Arsenal|Lens|1|0|||2000-04-06
 SF|Lens|Arsenal|1|2|||2000-04-20
-F|Galatasaray|Arsenal|0|0|4|1|2000-05-17`,qual:`Q|Sachtar|Sileks|3|1|||1999-08-11
-Q|Sileks|Sachtar|2|1|||1999-08-25
-Q|HJK Helsinki|Shirak|2|0|||1999-08-11
-Q|Shirak|HJK Helsinki|1|0|||1999-08-25
-Q|Lokomotivi Tbilisi|Linfield|1|0|||1999-08-11
-Q|Linfield|Lokomotivi Tbilisi|1|1|||1999-08-25
-Q|Sheriff|Sigma Olomouc|1|1|||1999-08-11
-Q|Sigma Olomouc|Sheriff|0|0|||1999-08-25
-Q|Yerevan|Hapoel Tel Aviv|0|2|||1999-08-11
-Q|Hapoel Tel Aviv|Yerevan|2|1|||1999-08-25
-Q|Neftchi|Stella Rossa|2|3|||1999-08-11
-Q|Stella Rossa|Neftchi|1|0|||1999-08-25
-Q|Vllaznia|Spartak Trnava|1|1|||1999-08-11
-Q|Spartak Trnava|Vllaznia|2|0|||1999-08-25
-Q|BATE Borisov|Lokomotiv Mosca|1|7|||1999-08-11
-Q|Lokomotiv Mosca|BATE Borisov|5|0|||1999-08-25
-Q|Lantana|Torpedo Kutaisi|0|5|||1999-08-11
-Q|Torpedo Kutaisi|Lantana|4|2|||1999-08-25
-Q|Liepajas Metalurgs|Lech Poznan|3|2|||1999-08-11
-Q|Lech Poznan|Liepajas Metalurgs|3|1|||1999-08-25
-Q|Gorica|Inter CableTel|2|0|||1999-08-11
-Q|Inter CableTel|Gorica|1|0|||1999-08-25
-Q|Vojvodina|Ujpest|4|0|||1999-08-11
-Q|Ujpest|Vojvodina|1|1|||1999-08-25
-Q|Viljandi|Club Brugge|0|3|||1999-08-11
-Q|Club Brugge|Viljandi|2|0|||1999-08-25
-Q|Belshyna|Omonia|1|5|||1999-08-11
-Q|Omonia|Belshyna|3|0|||1999-08-25
-Q|Kryvbas|Shamkir|3|0|||1999-08-11
-Q|Shamkir|Kryvbas|0|2|||1999-08-25
-Q|KI Klaksvik|Grazer AK|0|5|||1999-08-11
-Q|Grazer AK|KI Klaksvik|4|0|||1999-08-25
-Q|Riga|Helsingborg|0|0|||1999-08-11
-Q|Helsingborg|Riga|5|0|||1999-08-25
-Q|VPS|St Johnstone|1|1|||1999-08-11
-Q|St Johnstone|VPS|2|0|||1999-08-25
-Q|Inter Bratislava|Bylis|3|1|||1999-08-11
-Q|Bylis|Inter Bratislava|0|2|||1999-08-25
-Q|Bodo/Glimt|Vaduz|1|0|||1999-08-11
-Q|Vaduz|Bodo/Glimt|1|2|||1999-08-25
-Q|Viking|Principat|7|0|||1999-08-11
-Q|Principat|Viking|0|11|||1999-08-25
-Q|Maccabi Tel Aviv|Kaunas|3|1|||1999-08-11
-Q|Kaunas|Maccabi Tel Aviv|2|1|||1999-08-25
-Q|Steaua Bucarest|Levadia|3|0|||1999-08-11
-Q|Levadia|Steaua Bucarest|1|4|||1999-08-25
-Q|Lyngby|Birkirkara|7|0|||1999-08-11
-Q|Birkirkara|Lyngby|0|0|||1999-08-25
-Q|Ankaragucu|B36 Torshavn|1|0|||1999-08-11
-Q|B36 Torshavn|Ankaragucu|0|2|||1999-08-25
-Q|Sliema Wanderers|Zurigo|0|3|||1999-08-11
-Q|Zurigo|Sliema Wanderers|1|0|||1999-08-25
-Q|Grasshoppers|Bray Wanderers|4|0|||1999-08-11
-Q|Bray Wanderers|Grasshoppers|0|4|||1999-08-25
-Q|IFK Goteborg|Cork City|3|0|||1999-08-11
-Q|Cork City|IFK Goteborg|1|0|||1999-08-25
-Q|FC Mondercange|Dinamo Bucarest|2|6|||1999-08-11
-Q|Dinamo Bucarest|FC Mondercange|7|0|||1999-08-25
-Q|Vardar|Legia Varsavia|0|5|||1999-08-11
-Q|Legia Varsavia|Vardar|4|0|||1999-08-25
-Q|APOEL|Levski Sofia|0|0|||1999-08-11
-Q|Levski Sofia|APOEL|2|0|||1999-08-25
-Q|Anderlecht|Leiftur|6|1|||1999-08-11
-Q|Leiftur|Anderlecht|0|3|||1999-08-25
-Q|Olimpia Lubiana|Kareda|1|1|||1999-08-11
-Q|Kareda|Olimpia Lubiana|2|2|||1999-08-25
-Q|Hajduk Spalato|Dudelange|5|0|||1999-08-11
-Q|Dudelange|Hajduk Spalato|1|1|||1999-08-25
-Q|Cwmbran Town|Celtic|0|6|||1999-08-11
-Q|Celtic|Cwmbran Town|4|0|||1999-08-25
-Q|Portadown|CSKA Sofia|0|3|||1999-08-11
-Q|CSKA Sofia|Portadown|5|0|||1999-08-25
-Q|Ferencvaros|Constructorul Chisinau|3|1|||1999-08-11
-Q|Constructorul Chisinau|Ferencvaros|1|1|||1999-08-25
-Q|KR Reykjavik|Kilmarnock|1|0|||1999-08-11
-Q|Kilmarnock|KR Reykjavik|2|0|||1999-08-25`}};
+F|Galatasaray|Arsenal|0|0|4|1|2000-05-17`}};
 const INT={'2002/03':{name:'Coppa Intertoto 2002/03',src:'Wikipedia (en.wikipedia, 2002 UEFA Intertoto Cup). Date: quelle del Bologna dai suoi dati; per le altre gare approssimate alla data del turno (primo turno 22 e 29 giugno, secondo 6 e 13 luglio, terzo 20 e 27 luglio, semifinali 31 luglio e 7 agosto, finali 13 e 27 agosto 2002)',note:"Da sinistra a destra, dal primo turno alle finali. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori; andata · ritorno. Non c'era una finale unica: le tre vincitrici delle finali, Málaga, Fulham e Stoccarda, si sono qualificate alla Coppa UEFA 2002/03 (il Bologna ha perso la finale con il Fulham). Icona delle vincitrici: «intertoto cup» di Evgeni Moryakov, The Noun Project.",rows:`R1|Rijeka|St Patrick's Athletic|3|2|||2002-06-22
 R1|St Patrick's Athletic|Rijeka|1|0|||2002-06-29
 R1|Lokeren|WIT Georgia|3|1|||2002-06-22
@@ -3396,8 +3321,7 @@ function viewCup(v,KD){
   const key=((UFK?S.uefa:INTK?S.int:SUP?S.sup:S.cup)||'').replace('-','/'), cd=(UFK?UEFA:INTK?INT:SUP?SUPC:CUP)[key], CN=UFK?'Coppa UEFA':INTK?'Coppa Intertoto':SUP?'Supercoppa italiana':'Coppa Italia', CD=CN;
   const back=seasonNav(key,CN);
   if(!cd){ v.append(back,h('div',{class:'card'},'Tabellone non disponibile.')); return; }
-  v.append(back); drawBracket(v,cd,UFK?{RO:['R1','R2','R3','R4','QF','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Sedicesimi di finale',R4:'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1254,eu:true,flags:false,iconSVG:ELICO,iconSize:22,note:cd.note}:INTK?{RO:['R1','R2','R3','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno',SF:'Semifinali',F:'Finali'},W7:1254,eu:true,flags:false,BW:172,iconSVG:INTICO,iconSize:22,note:cd.note}:SUP?{RO:['SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:'https://upload.wikimedia.org/wikipedia/commons/b/b2/Supercoppaitaliana.png',iconSize:24,note:'Da sinistra a destra, dalle semifinali alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori. Fonte: diretta.it · Icona del vincitore: Napoletano, CC BY-SA 2.5, via Wikimedia Commons'}:(key==='2004/05'||key==='2003/04'||key==='2002/03'||key==='2001/02'||key==='2000/01'||key==='1999/00')?{RO:['16','8','QF','SF','F'],W7:1254,RN:cupRN(key)}:/(^|\n)128\|/.test(cd.rows)?{RO:['128','64','32','16','8','QF','SF','F'],RN:cupRN(key)}:{RO:['64','32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key)});
-  if(UFK&&cd.qual) drawBracket(v,{rows:cd.qual,src:cd.src},{RO:['Q'],RN:{Q:'Turno di qualificazione'},W7:1254,eu:true,flags:false,BW:172,away:true,title:CN+' '+key+' - turno di qualificazione',note:'Andata · ritorno; a parità nel totale decidono i rigori o, prima, i gol in trasferta. Fonte: Wikipedia (it.wikipedia)'});
+  v.append(back); drawBracket(v,cd,UFK?{RO:['R1','R2','R3','R4','QF','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Sedicesimi di finale',R4:'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1320,eu:true,flags:true,BW:176,GX:12,fpx:11.5,iconSVG:ELICO,iconSize:22,note:cd.note}:INTK?{RO:['R1','R2','R3','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno',SF:'Semifinali',F:'Finali'},W7:1254,eu:true,flags:false,BW:172,iconSVG:INTICO,iconSize:22,note:cd.note}:SUP?{RO:['SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:'https://upload.wikimedia.org/wikipedia/commons/b/b2/Supercoppaitaliana.png',iconSize:24,note:'Da sinistra a destra, dalle semifinali alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori. Fonte: diretta.it · Icona del vincitore: Napoletano, CC BY-SA 2.5, via Wikimedia Commons'}:(key==='2004/05'||key==='2003/04'||key==='2002/03'||key==='2001/02'||key==='2000/01'||key==='1999/00')?{RO:['16','8','QF','SF','F'],W7:1254,RN:cupRN(key)}:/(^|\n)128\|/.test(cd.rows)?{RO:['128','64','32','16','8','QF','SF','F'],RN:cupRN(key)}:{RO:['64','32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key)});
   const cm=D.matches.filter(m=>m.season===key&&m.comp===CD).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
   const mb=h('div',{class:'card',id:'smatches',style:'margin-top:16px'},h('h2',{},'Partite'),h('p',{class:'note'},CN+' '+key+'. Clic su una riga per il dettaglio; clic su una sfida del Bologna nel tabellone per aprirla qui.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(cm)))));
@@ -3434,8 +3358,9 @@ const RES=[
     ['2000/01','Serie A - 10° posto','Coppa Italia - Secondo turno','',''],
     ['1999/00','Serie A - 12° posto','Coppa Italia - Ottavi di finale','Coppa UEFA - Sedicesimi di finale','']
 ];
-const pageAvail=(c,k)=>c==='Serie A'||c==='Serie B'?!!STAND[k]&&((STAND[k].comp||'Serie A')===c):c==='Coppa Italia'?!!CUP[k]:c==='Europa League'?!!EUR[k]:c==='Champions League'?!!UCL[k]:/^Supercoppa italiana$/i.test(c)?!!SUPC[k]:c==='Coppa Intertoto'?!!INT[k]:c==='Coppa UEFA'?!!UEFA[k]:false;
-function goComp(c,key){ const k=key.replace('/','-'); if(c==='Serie A'||c==='Serie B'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else if(c==='Europa League'){S.eur=k;S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+k;} else if(/^Supercoppa italiana$/i.test(c)){S.sup=k;S.opp=null;S.open=null;S.tab='sup';location.hash='sup/'+k;} else if(c==='Champions League'){S.ucl=k;S.opp=null;S.open=null;S.tab='ucl';location.hash='ucl/'+k;} else if(c==='Coppa Intertoto'){S.int=k;S.opp=null;S.open=null;S.tab='int';location.hash='int/'+k;} else if(c==='Coppa UEFA'){S.uefa=k;S.opp=null;S.open=null;S.tab='uefa';location.hash='uefa/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0); }
+Object.assign(TEAMCC,{'AB Copenaghen': 'dk', 'AEK Atene': 'gr', 'Aalborg': 'dk', 'Ajax': 'nl', 'Amica Wronki': 'pl', 'Ankaragucu': 'tr', 'Anorthosis': 'cy', 'Aris': 'gr', 'Atl. Madrid': 'es', 'Leverkusen': 'de', 'Beira-Mar': 'pt', 'Brondby': 'dk', 'CSKA Sofia': 'bg', 'Debreceni': 'hu', 'Deportivo': 'es', 'Dinamo Bucarest': 'ro', 'Dukla B.B.': 'sk', 'Grasshoppers': 'ch', 'Grazer AK': 'at', 'HJK Helsinki': 'fi', 'Hajduk Spalato': 'hr', 'Hapoel Haifa': 'il', 'H. Tel Aviv': 'il', 'Helsingborg': 'se', 'IFK Goteborg': 'se', 'Inter Bratislava': 'sk', 'Ionikos': 'gr', 'Kaiserslautern': 'de', 'Karpaty Lviv': 'ua', 'Kilmarnock': 'gb-sct', 'Kryvbas': 'ua', 'LASK Linz': 'at', 'Lech Poznan': 'pl', 'Leeds': 'gb-eng', 'Legia Varsavia': 'pl', 'Lens': 'fr', 'Levski Sofia': 'bg', 'Lierse': 'be', 'Lokomotiv Mosca': 'ru', 'Lokomotivi Tb.': 'ge', 'Losanna': 'ch', 'Lyngby': 'dk', 'MTK Budapest': 'hu', 'Maiorca': 'es', 'Montpellier': 'fr', 'Nantes': 'fr', 'Newcastle': 'gb-eng', 'Olimpia Lubiana': 'si', 'Olympiakos': 'gr', 'Omonia': 'cy', 'Osijek': 'hr', 'Parma': 'it', 'Partizan': 'rs', 'Rapid Vienna': 'at', 'Roda Kerkrade': 'nl', 'Sachtar': 'ua', 'Skonto': 'lv', 'Spartak Mosca': 'ru', 'Spartak Trnava': 'sk', 'St Johnstone': 'gb-sct', 'Stabaek': 'no', 'Steaua Bucarest': 'ro', 'Teplice': 'cz', 'Torpedo Kutaisi': 'ge', 'Tottenham': 'gb-eng', 'Udinese': 'it', 'Viking': 'no', 'Vitesse': 'nl', 'Vitoria Setubal': 'pt', 'Vojvodina': 'rs', 'Werder Brema': 'de', 'West Ham': 'gb-eng', 'Widzew Lodz': 'pl', 'Wolfsburg': 'de', 'Zenit': 'ru', 'Zimbru': 'md', 'Zurigo': 'ch', 'M. Tel Aviv': 'il', 'Dortmund': 'de', 'Atletico Madrid': 'es'});
+const pageAvail=(c,k)=>c==='Serie A'||c==='Serie B'?!!STAND[k]&&((STAND[k].comp||'Serie A')===c):c==='Coppa Italia'?!!CUP[k]:c==='Europa League'?!!(EUR[k]||UEFA[k]):c==='Champions League'?!!UCL[k]:/^Supercoppa italiana$/i.test(c)?!!SUPC[k]:c==='Coppa Intertoto'?!!INT[k]:c==='Coppa UEFA'?!!UEFA[k]:false;
+function goComp(c,key){ const k=key.replace('/','-'); if(c==='Serie A'||c==='Serie B'){S.stag=k;S.opp=null;S.open=null;S.tab='season';location.hash='season/'+k;} else if(c==='Europa League'&&!EUR[key]&&UEFA[key]){S.uefa=k;S.opp=null;S.open=null;S.tab='uefa';location.hash='uefa/'+k;} else if(c==='Europa League'){S.eur=k;S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+k;} else if(/^Supercoppa italiana$/i.test(c)){S.sup=k;S.opp=null;S.open=null;S.tab='sup';location.hash='sup/'+k;} else if(c==='Champions League'){S.ucl=k;S.opp=null;S.open=null;S.tab='ucl';location.hash='ucl/'+k;} else if(c==='Coppa Intertoto'){S.int=k;S.opp=null;S.open=null;S.tab='int';location.hash='int/'+k;} else if(c==='Coppa UEFA'){S.uefa=k;S.opp=null;S.open=null;S.tab='uefa';location.hash='uefa/'+k;} else {S.cup=k;S.tab='cup';location.hash='cup/'+k;} render();scrollTo(0,0); }
 function seasonNav(key,cur){
   const row=RES.find(r=>r[0]===key); const comps=row?row.slice(1).filter(Boolean).map(c=>c.replace(/\s+-\s+[\s\S]*$/,'').replace(/\s*_\(in corso\)_/,'')):[];
   const has={'Serie A':()=>!!STAND[key]&&!STAND[key].comp,'Serie B':()=>!!STAND[key]&&STAND[key].comp==='Serie B','Coppa Italia':()=>!!CUP[key],'Europa League':()=>!!EUR[key],'Champions League':()=>!!UCL[key],'Supercoppa italiana':()=>!!SUPC[key],'Coppa Intertoto':()=>!!INT[key],'Coppa UEFA':()=>!!UEFA[key]};
