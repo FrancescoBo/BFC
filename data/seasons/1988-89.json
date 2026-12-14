@@ -2038,7 +2038,7 @@
      "player": null,
      "player_name": "Daněk V.",
      "assist": null,
-     "kind": "open"
+     "kind": "penalty"
     },
     {
      "type": "goal",
@@ -2058,7 +2058,87 @@
      "player": null,
      "player_name": "Daněk V.",
      "assist": null,
-     "kind": "penalty"
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "rubio-hugo",
+     "player_name": "Rubio H.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "stringara-paolo",
+     "player_name": "Stringara P.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "luppi-gianluca",
+     "player_name": "Luppi G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "monza-marco",
+     "player_name": "Monza M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Záleský J.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Škarabela P.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Nečas R.",
+     "reason": null
     }
    ]
   },

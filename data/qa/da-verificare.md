@@ -182,7 +182,8 @@ Da segnalare:
 ## 1988/89
 - Numerazione 2492–2534 verificata su bolognafc.it/storico-stagione/1988-89/ (stesse 43 partite).
 - Bologna 14º con 29 punti (8 V, 13 N, 13 P, 26-43): coincide con la classifica; i 306 risultati delle giornate producono la stessa classifica di Wikipedia.
-- Formazione mancante: Coppa Mitropa, 08/12/1988, Bologna-Banik Ostrava 1-2 (Transfermarkt riporta solo 10 titolari del Bologna): registrata come «seed» con soli marcatori.
+- Formazione mancante: Coppa Mitropa, 08/12/1988, Bologna-Banik Ostrava 1-2 (Transfermarkt riporta solo 10 titolari del Bologna; cercata anche su l'Unità del 9/12/1988, it.wikipedia, fcb.cz, SoloBologna, bolognafc.it: nessuna dà gli undici). Registrata come «seed» con marcatori (Daněk rig. 15', Poli 79', Daněk 88') e cartellini senza minuto (espulsi Rubio e Stringara; ammoniti Luppi, De Marchi, Monza, Záleský, Škarabela, Nečas) da l'Unità. Discordanze: bolognafc.it dà Alessio come marcatore del Bologna, fcb.cz De Marchi all'83'; prevalgono Poli (Transfermarkt, l'Unità, it.wikipedia).
+- Mitropa, finale d'andata a Ostrava: 16/11/1988 per Transfermarkt, bolognafc.it e de.wikipedia (usata); 12/11/1988 per fcb.cz e it.wikipedia. Semifinale d'andata: Kincses al 78' per Transfermarkt, al 68' per SoloBologna.
 - Coppa Italia: date e luoghi delle gare dei gironi da Transfermarkt/bolognafc.it; per i quarti e le semifinali mancano le date. Seconda fase, quarti e semifinali da Wikipedia.
 - Autogol assegnati manualmente: Demol (Juventus), Baresi (Milan), Albiero (Como); conteggio gol verificato su tutte le partite.
 ## 1989/90
