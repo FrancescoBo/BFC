@@ -1,13 +1,55 @@
 # Report controlli
 
-- partite: 1577 (arricchite: 1568, solo seed: 9)
+- partite: 1620 (arricchite: 1610, solo seed: 10)
 - errori: 0
-- avvisi: 751
+- avvisi: 793
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1988-08-21-sambenedettese-coppa-italia: id diretta mancante
+- 1988-08-24-spezia-coppa-italia: id diretta mancante
+- 1988-08-28-barletta-coppa-italia: id diretta mancante
+- 1988-08-31-bari-coppa-italia: id diretta mancante
+- 1988-09-03-napoli-coppa-italia: id diretta mancante
+- 1988-10-09-pisa-serie-a: id diretta mancante
+- 1988-10-16-roma-serie-a: id diretta mancante
+- 1988-10-20-ferencvaros-coppa-mitropa: id diretta mancante
+- 1988-10-23-como-serie-a: id diretta mancante
+- 1988-10-30-atalanta-serie-a: id diretta mancante
+- 1988-11-02-ferencvaros-coppa-mitropa: id diretta mancante
+- 1988-11-06-juventus-serie-a: id diretta mancante
+- 1988-11-16-banik-ostrava-coppa-mitropa: id diretta mancante
+- 1988-11-20-sampdoria-serie-a: id diretta mancante
+- 1988-11-27-lazio-serie-a: id diretta mancante
+- 1988-12-04-cesena-serie-a: id diretta mancante
+- 1988-12-11-torino-serie-a: id diretta mancante
+- 1988-12-18-napoli-serie-a: id diretta mancante
+- 1988-12-31-ascoli-serie-a: id diretta mancante
+- 1989-01-08-inter-serie-a: id diretta mancante
+- 1989-01-15-lecce-serie-a: id diretta mancante
+- 1989-01-22-verona-serie-a: id diretta mancante
+- 1989-01-29-pescara-serie-a: id diretta mancante
+- 1989-02-05-fiorentina-serie-a: id diretta mancante
+- 1989-02-12-milan-serie-a: id diretta mancante
+- 1989-02-19-pisa-serie-a: id diretta mancante
+- 1989-02-26-roma-serie-a: id diretta mancante
+- 1989-03-05-como-serie-a: id diretta mancante
+- 1989-03-12-atalanta-serie-a: id diretta mancante
+- 1989-03-19-juventus-serie-a: id diretta mancante
+- 1989-04-02-sampdoria-serie-a: id diretta mancante
+- 1989-04-09-lazio-serie-a: id diretta mancante
+- 1989-04-16-cesena-serie-a: id diretta mancante
+- 1989-04-30-torino-serie-a: id diretta mancante
+- 1989-05-07-napoli-serie-a: id diretta mancante
+- 1989-05-14-ascoli-serie-a: id diretta mancante
+- 1989-05-21-inter-serie-a: id diretta mancante
+- 1989-05-28-lecce-serie-a: id diretta mancante
+- 1989-06-04-verona-serie-a: id diretta mancante
+- 1989-06-11-pescara-serie-a: id diretta mancante
+- 1989-06-18-fiorentina-serie-a: id diretta mancante
+- 1989-06-25-milan-serie-a: id diretta mancante
 - 1989-08-23-triestina-coppa-italia: id diretta mancante
 - 1989-08-27-juventus-serie-a: id diretta mancante
 - 1989-08-30-lazio-coppa-italia: id diretta mancante

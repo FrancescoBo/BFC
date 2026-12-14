@@ -179,6 +179,12 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1988/89
+- Numerazione 2492–2534 verificata su bolognafc.it/storico-stagione/1988-89/ (stesse 43 partite).
+- Bologna 14º con 29 punti (8 V, 13 N, 13 P, 26-43): coincide con la classifica; i 306 risultati delle giornate producono la stessa classifica di Wikipedia.
+- Formazione mancante: Coppa Mitropa, 08/12/1988, Bologna-Banik Ostrava 1-2 (Transfermarkt riporta solo 10 titolari del Bologna): registrata come «seed» con soli marcatori.
+- Coppa Italia: date e luoghi delle gare dei gironi da Transfermarkt/bolognafc.it; per i quarti e le semifinali mancano le date. Seconda fase, quarti e semifinali da Wikipedia.
+- Autogol assegnati manualmente: Demol (Juventus), Baresi (Milan), Albiero (Como); conteggio gol verificato su tutte le partite.
 ## 1989/90
 - Numerazione 2535–2572 verificata su bolognafc.it/storico-stagione/1989-90/ (stesse 38 partite; il sito riporta Bologna-Verona al 9 novembre e Lecce-Bologna al 14 «marzo», Transfermarkt 19 novembre e 14 aprile: usate le date di Transfermarkt).
 - Bologna 8º con 34 punti (9 V, 16 N, 9 P, 29-36): coincide con la classifica; tutti i 306 risultati delle giornate producono la stessa classifica.

@@ -1,0 +1,5496 @@
+{
+ "season": "1988/89",
+ "matches": [
+  {
+   "id": "1988-08-21-sambenedettese-coppa-italia",
+   "season": "1988/89",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 7",
+    "stage": "group",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1988-08-21",
+   "home": "Sambenedettese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "San Benedetto del Tronto",
+   "num": 2492,
+   "mins": {
+    "cusin-nello": 90,
+    "demol-stephane": 46,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "galvani-romano": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 30,
+    "lorenzo-giuseppe": 90,
+    "rubio-hugo": 90,
+    "quaggiotto-alessandro": 61,
+    "ottoni-claudio": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 6,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Roselli E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 51,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Cardelli M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "galvani-romano",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "lorenzo-giuseppe",
+     "rubio-hugo"
+    ],
+    "bench": [
+     "quaggiotto-alessandro",
+     "ottoni-claudio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 30,
+     "extra": null,
+     "in": "quaggiotto-alessandro",
+     "out": "bonetti-ivano"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "in": "ottoni-claudio",
+     "out": "demol-stephane"
+    }
+   ]
+  },
+  {
+   "id": "1988-08-24-spezia-coppa-italia",
+   "season": "1988/89",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 7",
+    "stage": "group",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1988-08-24",
+   "home": "Bologna",
+   "away": "Spezia",
+   "score": {
+    "ft": [
+     5,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Rimini",
+   "num": 2493,
+   "mins": {
+    "cusin-nello": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "quaggiotto-alessandro": 90,
+    "galvani-romano": 90,
+    "pecci-eraldo": 71,
+    "bonetti-ivano": 90,
+    "lorenzo-giuseppe": 90,
+    "rubio-hugo": 76,
+    "ottoni-claudio": 20,
+    "neri-danilo": 15
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 28,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 57,
+     "extra": null,
+     "team": "BOL",
+     "player": "quaggiotto-alessandro",
+     "player_name": "Quaggiotto A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 69,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "quaggiotto-alessandro",
+     "galvani-romano",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "lorenzo-giuseppe",
+     "rubio-hugo"
+    ],
+    "bench": [
+     "ottoni-claudio",
+     "neri-danilo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 71,
+     "extra": null,
+     "in": "ottoni-claudio",
+     "out": "pecci-eraldo"
+    },
+    {
+     "min": 76,
+     "extra": null,
+     "in": "neri-danilo",
+     "out": "rubio-hugo"
+    }
+   ]
+  },
+  {
+   "id": "1988-08-28-barletta-coppa-italia",
+   "season": "1988/89",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 7",
+    "stage": "group",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1988-08-28",
+   "home": "Bologna",
+   "away": "Barletta",
+   "score": {
+    "ft": [
+     5,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Ferrara",
+   "num": 2494,
+   "mins": {
+    "cusin-nello": 80,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "quaggiotto-alessandro": 46,
+    "galvani-romano": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 78,
+    "lorenzo-giuseppe": 90,
+    "rubio-hugo": 90,
+    "ottoni-claudio": 45,
+    "neri-danilo": 13,
+    "sorrentino-roberto": 11
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 2,
+     "extra": null,
+     "team": "BOL",
+     "player": "rubio-hugo",
+     "player_name": "Rubio H.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 24,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mazzaferro A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 56,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 64,
+     "extra": null,
+     "team": "BOL",
+     "player": "demol-stephane",
+     "player_name": "Demol S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "BOL",
+     "player": "rubio-hugo",
+     "player_name": "Rubio H.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 73,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "quaggiotto-alessandro",
+     "galvani-romano",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "lorenzo-giuseppe",
+     "rubio-hugo"
+    ],
+    "bench": [
+     "ottoni-claudio",
+     "neri-danilo",
+     "sorrentino-roberto"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "ottoni-claudio",
+     "out": "quaggiotto-alessandro"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "in": "neri-danilo",
+     "out": "bonetti-ivano"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "in": "sorrentino-roberto",
+     "out": "cusin-nello"
+    }
+   ]
+  },
+  {
+   "id": "1988-08-31-bari-coppa-italia",
+   "season": "1988/89",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 7",
+    "stage": "group",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1988-08-31",
+   "home": "Bari",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bari",
+   "num": 2495,
+   "mins": {
+    "cusin-nello": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 46,
+    "galvani-romano": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "lorenzo-giuseppe": 90,
+    "rubio-hugo": 59,
+    "ottoni-claudio": 45,
+    "neri-danilo": 32
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 60,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Loseto G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "galvani-romano",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "lorenzo-giuseppe",
+     "rubio-hugo"
+    ],
+    "bench": [
+     "ottoni-claudio",
+     "neri-danilo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "ottoni-claudio",
+     "out": "poli-fabio"
+    },
+    {
+     "min": 59,
+     "extra": null,
+     "in": "neri-danilo",
+     "out": "rubio-hugo"
+    }
+   ]
+  },
+  {
+   "id": "1988-09-03-napoli-coppa-italia",
+   "season": "1988/89",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 7",
+    "stage": "group",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1988-09-03",
+   "home": "Napoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Avellino",
+   "num": 2496,
+   "mins": {
+    "cusin-nello": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "quaggiotto-alessandro": 90,
+    "galvani-romano": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "lorenzo-giuseppe": 90,
+    "rubio-hugo": 57,
+    "neri-danilo": 34
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Maradona D.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "quaggiotto-alessandro",
+     "galvani-romano",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "lorenzo-giuseppe",
+     "rubio-hugo"
+    ],
+    "bench": [
+     "neri-danilo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 57,
+     "extra": null,
+     "in": "neri-danilo",
+     "out": "rubio-hugo"
+    }
+   ]
+  },
+  {
+   "id": "1988-10-09-pisa-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "1",
+    "stage": "matchday",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1988-10-09",
+   "home": "Pisa",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Pisa",
+   "num": 2497,
+   "mins": {
+    "cusin-nello": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 80,
+    "bonini-massimo": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "marronaro-lorenzo": 69,
+    "lorenzo-giuseppe": 90,
+    "alessio-angelo": 22,
+    "de-marchi-marco": 11
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 2,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "alessio-angelo",
+     "de-marchi-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 69,
+     "extra": null,
+     "in": "alessio-angelo",
+     "out": "marronaro-lorenzo"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "in": "de-marchi-marco",
+     "out": "poli-fabio"
+    }
+   ]
+  },
+  {
+   "id": "1988-10-16-roma-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "2",
+    "stage": "matchday",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1988-10-16",
+   "home": "Bologna",
+   "away": "Roma",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2498,
+   "mins": {
+    "cusin-nello": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 77,
+    "bonini-massimo": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "marronaro-lorenzo": 90,
+    "lorenzo-giuseppe": 66,
+    "alessio-angelo": 25,
+    "aaltonen-mika": 14
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Desideri S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Tempestilli A.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Andrade",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "alessio-angelo",
+     "aaltonen-mika"
+    ]
+   },
+   "subs": [
+    {
+     "min": 66,
+     "extra": null,
+     "in": "alessio-angelo",
+     "out": "lorenzo-giuseppe"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "in": "aaltonen-mika",
+     "out": "poli-fabio"
+    }
+   ]
+  },
+  {
+   "id": "1988-10-20-ferencvaros-coppa-mitropa",
+   "season": "1988/89",
+   "competition": "Coppa Mitropa",
+   "round": {
+    "label": "Semifinale - Andata",
+    "stage": "sf",
+    "number": null,
+    "leg": 1
+   },
+   "date": "1988-10-20",
+   "home": "Bologna",
+   "away": "Ferencváros",
+   "score": {
+    "ft": [
+     5,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Modena",
+   "num": 2499,
+   "mins": {
+    "cusin-nello": 90,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 73,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "aaltonen-mika": 90,
+    "alessio-angelo": 90,
+    "marronaro-lorenzo": 90,
+    "lorenzo-giuseppe": 59,
+    "bonini-massimo": 32,
+    "demol-stephane": 18
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 43,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 54,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 57,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Kincses S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": 68,
+     "extra": null,
+     "team": "BOL",
+     "player": "villa-renato",
+     "player_name": "Villa R.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 78,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Kincses S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": 80,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bánki J.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 87,
+     "extra": null,
+     "team": "BOL",
+     "player": "aaltonen-mika",
+     "player_name": "Aaltonen M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "aaltonen-mika",
+     "alessio-angelo",
+     "marronaro-lorenzo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "bonini-massimo",
+     "demol-stephane"
+    ]
+   },
+   "subs": [
+    {
+     "min": 59,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "lorenzo-giuseppe"
+    },
+    {
+     "min": 73,
+     "extra": null,
+     "in": "demol-stephane",
+     "out": "villa-renato"
+    }
+   ]
+  },
+  {
+   "id": "1988-10-23-como-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "3",
+    "stage": "matchday",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1988-10-23",
+   "home": "Como",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Como",
+   "num": 2500,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 52,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 73,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "lorenzo-giuseppe": 90,
+    "alessio-angelo": 39,
+    "aaltonen-mika": 18
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 73,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Corneliusson D.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Milton L.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonetti-ivano",
+     "player_name": "Bonetti I.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "alessio-angelo",
+     "aaltonen-mika"
+    ]
+   },
+   "subs": [
+    {
+     "min": 52,
+     "extra": null,
+     "in": "alessio-angelo",
+     "out": "monza-marco"
+    },
+    {
+     "min": 73,
+     "extra": null,
+     "in": "aaltonen-mika",
+     "out": "stringara-paolo"
+    }
+   ]
+  },
+  {
+   "id": "1988-10-30-atalanta-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "4",
+    "stage": "matchday",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1988-10-30",
+   "home": "Atalanta",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bergamo",
+   "num": 2501,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 75,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 80,
+    "marronaro-lorenzo": 90,
+    "lorenzo-giuseppe": 46,
+    "alessio-angelo": 45,
+    "aaltonen-mika": 16
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 37,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Evair",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 80,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonetti-ivano",
+     "player_name": "Bonetti I.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Prytz R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Esposito V.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "cusin-nello",
+     "player_name": "Cusin N.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "pecci-eraldo",
+     "player_name": "Pecci E.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "stringara-paolo",
+     "player_name": "Stringara P.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "alessio-angelo",
+     "aaltonen-mika"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "alessio-angelo",
+     "out": "lorenzo-giuseppe"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "aaltonen-mika",
+     "out": "monza-marco"
+    }
+   ]
+  },
+  {
+   "id": "1988-11-02-ferencvaros-coppa-mitropa",
+   "season": "1988/89",
+   "competition": "Coppa Mitropa",
+   "round": {
+    "label": "Semifinale - Ritorno",
+    "stage": "sf",
+    "number": null,
+    "leg": 2
+   },
+   "date": "1988-11-02",
+   "home": "Ferencváros",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     3,
+     3
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Budapest",
+   "num": 2502,
+   "mins": {
+    "sorrentino-roberto": 90,
+    "monza-marco": 56,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 65,
+    "bonini-massimo": 90,
+    "aaltonen-mika": 90,
+    "alessio-angelo": 90,
+    "lorenzo-giuseppe": 90,
+    "stringara-paolo": 35,
+    "giannelli-massimo": 26
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 26,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 31,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Topor A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 33,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 34,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Fischer P.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": 85,
+     "extra": null,
+     "team": "BOL",
+     "player": "sorrentino-roberto",
+     "player_name": "Sorrentino R.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 86,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Fischer P.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "sorrentino-roberto",
+     "monza-marco",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "aaltonen-mika",
+     "alessio-angelo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "stringara-paolo",
+     "giannelli-massimo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 56,
+     "extra": null,
+     "in": "stringara-paolo",
+     "out": "monza-marco"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "in": "giannelli-massimo",
+     "out": "poli-fabio"
+    }
+   ]
+  },
+  {
+   "id": "1988-11-06-juventus-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "5",
+    "stage": "matchday",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1988-11-06",
+   "home": "Bologna",
+   "away": "Juventus",
+   "score": {
+    "ft": [
+     3,
+     4
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2503,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 90,
+    "de-marchi-marco": 22,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 46,
+    "pecci-eraldo": 90,
+    "marronaro-lorenzo": 90,
+    "lorenzo-giuseppe": 69,
+    "alessio-angelo": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 15,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Rui Barros",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": 20,
+     "extra": null,
+     "team": "BOL",
+     "player": "stringara-paolo",
+     "player_name": "Stringara P.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 42,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Altobelli A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 52,
+     "extra": null,
+     "team": "BOL",
+     "player": "demol-stephane",
+     "player_name": "Demol S.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 66,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": 72,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Tacconi S.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Laudrup M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "BOL",
+     "player": "alessio-angelo",
+     "player_name": "Alessio A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": 85,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Altobelli A.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 88,
+     "extra": null,
+     "team": "BOL",
+     "player": "alessio-angelo",
+     "player_name": "Alessio A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "lorenzo-giuseppe",
+     "alessio-angelo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 22,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "de-marchi-marco"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "in": "alessio-angelo",
+     "out": "stringara-paolo"
+    }
+   ]
+  },
+  {
+   "id": "1988-11-16-banik-ostrava-coppa-mitropa",
+   "season": "1988/89",
+   "competition": "Coppa Mitropa",
+   "round": {
+    "label": "Finale - Andata",
+    "stage": "final",
+    "number": null,
+    "leg": 1
+   },
+   "date": "1988-11-16",
+   "home": "Banik Ostrava",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Ostrava",
+   "num": 2504,
+   "mins": {
+    "sorrentino-roberto": 40,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "stringara-paolo": 90,
+    "bonetti-ivano": 90,
+    "aaltonen-mika": 90,
+    "alessio-angelo": 90,
+    "lorenzo-giuseppe": 65,
+    "cusin-nello": 51,
+    "bonini-massimo": 26
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 14,
+     "extra": null,
+     "team": "BOL",
+     "player": "alessio-angelo",
+     "player_name": "Alessio A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 32,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Chýlek R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 58,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Fabry D.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "sorrentino-roberto",
+     "monza-marco",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "stringara-paolo",
+     "bonetti-ivano",
+     "aaltonen-mika",
+     "alessio-angelo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "cusin-nello",
+     "bonini-massimo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 40,
+     "extra": null,
+     "in": "cusin-nello",
+     "out": "sorrentino-roberto"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "lorenzo-giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "1988-11-20-sampdoria-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "6",
+    "stage": "matchday",
+    "number": 6,
+    "leg": null
+   },
+   "date": "1988-11-20",
+   "home": "Sampdoria",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     4,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Genova",
+   "num": 2505,
+   "mins": {
+    "cusin-nello": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "alessio-angelo": 67,
+    "lorenzo-giuseppe": 34,
+    "monza-marco": 24
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 4,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mancini R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 34,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 43,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Muñoz V.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Dossena G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 61,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Vialli G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 78,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pellegrini S.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "alessio-angelo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "monza-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 67,
+     "extra": null,
+     "in": "monza-marco",
+     "out": "alessio-angelo"
+    }
+   ]
+  },
+  {
+   "id": "1988-11-27-lazio-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "7",
+    "stage": "matchday",
+    "number": 7,
+    "leg": null
+   },
+   "date": "1988-11-27",
+   "home": "Bologna",
+   "away": "Lazio",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2506,
+   "mins": {
+    "cusin-nello": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 83,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 75,
+    "marronaro-lorenzo": 90,
+    "rubio-hugo": 16,
+    "monza-marco": 8
+   },
+   "events": [
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonetti-ivano",
+     "player_name": "Bonetti I.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Icardi A.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Beruatto P.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "rubio-hugo",
+     "monza-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 75,
+     "extra": null,
+     "in": "rubio-hugo",
+     "out": "alessio-angelo"
+    },
+    {
+     "min": 83,
+     "extra": null,
+     "in": "monza-marco",
+     "out": "stringara-paolo"
+    }
+   ]
+  },
+  {
+   "id": "1988-12-04-cesena-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "8",
+    "stage": "matchday",
+    "number": 8,
+    "leg": null
+   },
+   "date": "1988-12-04",
+   "home": "Cesena",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Cesena",
+   "num": 2507,
+   "mins": {
+    "cusin-nello": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 46,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "marronaro-lorenzo": 61,
+    "lorenzo-giuseppe": 90,
+    "monza-marco": 45,
+    "alessio-angelo": 30
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 17,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Domini S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 26,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Agostini M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Agostini M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "demol-stephane",
+     "player_name": "Demol S.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "stringara-paolo",
+     "player_name": "Stringara P.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "monza-marco",
+     "alessio-angelo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "monza-marco",
+     "out": "stringara-paolo"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "in": "alessio-angelo",
+     "out": "marronaro-lorenzo"
+    }
+   ]
+  },
+  {
+   "id": "1988-12-08-banik-ostrava-coppa-mitropa",
+   "season": "1988/89",
+   "competition": "Coppa Mitropa",
+   "round": {
+    "label": "Finale - Ritorno",
+    "stage": "final",
+    "number": null,
+    "leg": 2
+   },
+   "date": "1988-12-08",
+   "home": "Bologna",
+   "away": "Banik Ostrava",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "seed",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2508,
+   "mins": {},
+   "events": [
+    {
+     "type": "goal",
+     "min": 15,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Daněk V.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 79,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 88,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Daněk V.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ]
+  },
+  {
+   "id": "1988-12-11-torino-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "9",
+    "stage": "matchday",
+    "number": 9,
+    "leg": null
+   },
+   "date": "1988-12-11",
+   "home": "Bologna",
+   "away": "Torino",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2509,
+   "mins": {
+    "sorrentino-roberto": 90,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "pecci-eraldo": 78,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 68,
+    "marronaro-lorenzo": 90,
+    "villa-renato": 23,
+    "lorenzo-giuseppe": 13
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 6,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 18,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Marangon E.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "sorrentino-roberto",
+     "monza-marco",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "poli-fabio",
+     "bonini-massimo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "villa-renato",
+     "lorenzo-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 68,
+     "extra": null,
+     "in": "villa-renato",
+     "out": "alessio-angelo"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "pecci-eraldo"
+    }
+   ]
+  },
+  {
+   "id": "1988-12-18-napoli-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "10",
+    "stage": "matchday",
+    "number": 10,
+    "leg": null
+   },
+   "date": "1988-12-18",
+   "home": "Napoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     3,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Napoli",
+   "num": 2510,
+   "mins": {
+    "sorrentino-roberto": 90,
+    "monza-marco": 63,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 90,
+    "marronaro-lorenzo": 46,
+    "stringara-paolo": 45,
+    "lorenzo-giuseppe": 28
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 26,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Careca",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 53,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Maradona D.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Maradona D.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 79,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Maradona D.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "luppi-gianluca",
+     "player_name": "Luppi G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonini-massimo",
+     "player_name": "Bonini M.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "sorrentino-roberto",
+     "monza-marco",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "poli-fabio",
+     "bonini-massimo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "stringara-paolo",
+     "lorenzo-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "stringara-paolo",
+     "out": "marronaro-lorenzo"
+    },
+    {
+     "min": 63,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "monza-marco"
+    }
+   ]
+  },
+  {
+   "id": "1988-12-31-ascoli-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "11",
+    "stage": "matchday",
+    "number": 11,
+    "leg": null
+   },
+   "date": "1988-12-31",
+   "home": "Bologna",
+   "away": "Ascoli",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2511,
+   "mins": {
+    "sorrentino-roberto": 90,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 75,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 90,
+    "lorenzo-giuseppe": 64,
+    "marronaro-lorenzo": 27,
+    "bonini-massimo": 16
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 10,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonetti-ivano",
+     "player_name": "Bonetti I.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "alessio-angelo",
+     "player_name": "Alessio A.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Benetti P.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bongiorni G.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "sorrentino-roberto",
+     "monza-marco",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "marronaro-lorenzo",
+     "bonini-massimo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 64,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "lorenzo-giuseppe"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "poli-fabio"
+    }
+   ]
+  },
+  {
+   "id": "1989-01-08-inter-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "12",
+    "stage": "matchday",
+    "number": 12,
+    "leg": null
+   },
+   "date": "1989-01-08",
+   "home": "Inter",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Milano",
+   "num": 2512,
+   "mins": {
+    "monza-marco": 90,
+    "sorrentino-roberto": 90,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 74,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 78,
+    "marronaro-lorenzo": 68,
+    "rubio-hugo": 23,
+    "lorenzo-giuseppe": 17
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 72,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Serena A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "second_yellow",
+     "min": 78,
+     "extra": null,
+     "team": "BOL",
+     "player": "alessio-angelo",
+     "player_name": "Alessio A.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Zenga W.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Matthäus L.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "monza-marco",
+     "player_name": "Monza M.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "monza-marco",
+     "sorrentino-roberto",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "rubio-hugo",
+     "lorenzo-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 68,
+     "extra": null,
+     "in": "rubio-hugo",
+     "out": "marronaro-lorenzo"
+    },
+    {
+     "min": 74,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "stringara-paolo"
+    }
+   ]
+  },
+  {
+   "id": "1989-01-15-lecce-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "13",
+    "stage": "matchday",
+    "number": 13,
+    "leg": null
+   },
+   "date": "1989-01-15",
+   "home": "Bologna",
+   "away": "Lecce",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2513,
+   "mins": {
+    "sorrentino-roberto": 90,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 72,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 75,
+    "marronaro-lorenzo": 90,
+    "stringara-paolo": 19,
+    "bonini-massimo": 16
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 5,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 47,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 71,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Benedetti P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "second_yellow",
+     "min": 78,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Baroni M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "villa-renato",
+     "player_name": "Villa R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonini-massimo",
+     "player_name": "Bonini M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Terraneo G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Conte A.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "sorrentino-roberto",
+     "monza-marco",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "stringara-paolo",
+     "bonini-massimo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 72,
+     "extra": null,
+     "in": "stringara-paolo",
+     "out": "poli-fabio"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "alessio-angelo"
+    }
+   ]
+  },
+  {
+   "id": "1989-01-22-verona-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "14",
+    "stage": "matchday",
+    "number": 14,
+    "leg": null
+   },
+   "date": "1989-01-22",
+   "home": "Bologna",
+   "away": "Verona",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2514,
+   "mins": {
+    "sorrentino-roberto": 90,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 59,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "pecci-eraldo": 76,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 90,
+    "marronaro-lorenzo": 90,
+    "rubio-hugo": 32,
+    "stringara-paolo": 15
+   },
+   "events": [
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "villa-renato",
+     "player_name": "Villa R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Marangon F.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bruni L.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "sorrentino-roberto",
+     "monza-marco",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "rubio-hugo",
+     "stringara-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 59,
+     "extra": null,
+     "in": "rubio-hugo",
+     "out": "demol-stephane"
+    },
+    {
+     "min": 76,
+     "extra": null,
+     "in": "stringara-paolo",
+     "out": "pecci-eraldo"
+    }
+   ]
+  },
+  {
+   "id": "1989-01-29-pescara-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "15",
+    "stage": "matchday",
+    "number": 15,
+    "leg": null
+   },
+   "date": "1989-01-29",
+   "home": "Pescara",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     3,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Pescara",
+   "num": 2515,
+   "mins": {
+    "sorrentino-roberto": 20,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 66,
+    "alessio-angelo": 90,
+    "marronaro-lorenzo": 90,
+    "cusin-nello": 71,
+    "lorenzo-giuseppe": 25
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 59,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Tita",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Berlinghieri P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "BOL",
+     "player": "demol-stephane",
+     "player_name": "Demol S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 79,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Berlinghieri P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Camplone A.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Ciarlantini L.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonini-massimo",
+     "player_name": "Bonini M.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "sorrentino-roberto",
+     "monza-marco",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "poli-fabio",
+     "bonini-massimo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "cusin-nello",
+     "lorenzo-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 20,
+     "extra": null,
+     "in": "cusin-nello",
+     "out": "sorrentino-roberto"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "bonetti-ivano"
+    }
+   ]
+  },
+  {
+   "id": "1989-02-05-fiorentina-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "16",
+    "stage": "matchday",
+    "number": 16,
+    "leg": null
+   },
+   "date": "1989-02-05",
+   "home": "Bologna",
+   "away": "Fiorentina",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2516,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 68,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 46,
+    "bonetti-ivano": 90,
+    "marronaro-lorenzo": 90,
+    "lorenzo-giuseppe": 90,
+    "bonini-massimo": 45,
+    "alessio-angelo": 23
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 42,
+     "extra": null,
+     "team": "BOL",
+     "player": "monza-marco",
+     "player_name": "Monza M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "monza-marco",
+     "player_name": "Monza M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonetti-ivano",
+     "player_name": "Bonetti I.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mattei L.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Cucchi E.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "demol-stephane",
+     "villa-renato",
+     "poli-fabio",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "bonini-massimo",
+     "alessio-angelo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "bonini-massimo",
+     "out": "pecci-eraldo"
+    },
+    {
+     "min": 68,
+     "extra": null,
+     "in": "alessio-angelo",
+     "out": "monza-marco"
+    }
+   ]
+  },
+  {
+   "id": "1989-02-12-milan-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "17",
+    "stage": "matchday",
+    "number": 17,
+    "leg": null
+   },
+   "date": "1989-02-12",
+   "home": "Milan",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Milano",
+   "num": 2517,
+   "mins": {
+    "monza-marco": 90,
+    "poli-fabio": 73,
+    "cusin-nello": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 73,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 85,
+    "alessio-angelo": 90,
+    "marronaro-lorenzo": 90,
+    "rubio-hugo": 18,
+    "lorenzo-giuseppe": 6
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 72,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Van Basten M.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 73,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Baresi F.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Gullit R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "luppi-gianluca",
+     "player_name": "Luppi G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "alessio-angelo",
+     "player_name": "Alessio A.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "monza-marco",
+     "poli-fabio",
+     "cusin-nello",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "bonini-massimo",
+     "stringara-paolo",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "rubio-hugo",
+     "lorenzo-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 73,
+     "extra": null,
+     "in": "rubio-hugo",
+     "out": "demol-stephane"
+    },
+    {
+     "min": 85,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "stringara-paolo"
+    }
+   ]
+  },
+  {
+   "id": "1989-02-19-pisa-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "18",
+    "stage": "matchday",
+    "number": 18,
+    "leg": null
+   },
+   "date": "1989-02-19",
+   "home": "Bologna",
+   "away": "Pisa",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2518,
+   "mins": {
+    "cusin-nello": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 66,
+    "bonetti-ivano": 90,
+    "marronaro-lorenzo": 90,
+    "rubio-hugo": 46,
+    "lorenzo-giuseppe": 45,
+    "monza-marco": 25
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 89,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonini-massimo",
+     "player_name": "Bonini M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Been M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Brandani M.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "rubio-hugo"
+    ],
+    "bench": [
+     "lorenzo-giuseppe",
+     "monza-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "rubio-hugo"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "in": "monza-marco",
+     "out": "pecci-eraldo"
+    }
+   ]
+  },
+  {
+   "id": "1989-02-26-roma-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "19",
+    "stage": "matchday",
+    "number": 19,
+    "leg": null
+   },
+   "date": "1989-02-26",
+   "home": "Roma",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Roma",
+   "num": 2519,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "bonini-massimo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 46,
+    "marronaro-lorenzo": 90,
+    "lorenzo-giuseppe": 45,
+    "giannelli-massimo": 1
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Völler R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "luppi-gianluca",
+     "player_name": "Luppi G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "monza-marco",
+     "player_name": "Monza M.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "bonini-massimo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "lorenzo-giuseppe",
+     "giannelli-massimo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "alessio-angelo"
+    },
+    {
+     "min": 90,
+     "extra": null,
+     "in": "giannelli-massimo",
+     "out": "demol-stephane"
+    }
+   ]
+  },
+  {
+   "id": "1989-03-05-como-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "20",
+    "stage": "matchday",
+    "number": 20,
+    "leg": null
+   },
+   "date": "1989-03-05",
+   "home": "Bologna",
+   "away": "Como",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2520,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "bonini-massimo": 53,
+    "pecci-eraldo": 67,
+    "bonetti-ivano": 90,
+    "marronaro-lorenzo": 90,
+    "lorenzo-giuseppe": 90,
+    "poli-fabio": 38,
+    "stringara-paolo": 24
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 69,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Albiero M.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 78,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Albiero M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonini-massimo",
+     "player_name": "Bonini M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Annoni E.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Maccoppi S.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Milton L.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "bonini-massimo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "poli-fabio",
+     "stringara-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 53,
+     "extra": null,
+     "in": "poli-fabio",
+     "out": "bonini-massimo"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "in": "stringara-paolo",
+     "out": "pecci-eraldo"
+    }
+   ]
+  },
+  {
+   "id": "1989-03-12-atalanta-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "21",
+    "stage": "matchday",
+    "number": 21,
+    "leg": null
+   },
+   "date": "1989-03-12",
+   "home": "Bologna",
+   "away": "Atalanta",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2521,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "marronaro-lorenzo": 90,
+    "lorenzo-giuseppe": 34,
+    "alessio-angelo": 57
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 10,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Evair",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "monza-marco",
+     "player_name": "Monza M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "poli-fabio",
+     "player_name": "Poli F.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Contratto R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Barcella C.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Esposito V.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Madonna A.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "alessio-angelo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 34,
+     "extra": null,
+     "in": "alessio-angelo",
+     "out": "lorenzo-giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "1989-03-19-juventus-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "22",
+    "stage": "matchday",
+    "number": 22,
+    "leg": null
+   },
+   "date": "1989-03-19",
+   "home": "Juventus",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Torino",
+   "num": 2522,
+   "mins": {
+    "cusin-nello": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "pecci-eraldo": 66,
+    "bonetti-ivano": 90,
+    "marronaro-lorenzo": 90,
+    "lorenzo-giuseppe": 64,
+    "rubio-hugo": 27,
+    "stringara-paolo": 25
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 49,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Laudrup M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 56,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Rui Barros",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Galia R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "villa-renato",
+     "player_name": "Villa R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "de-marchi-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "rubio-hugo",
+     "stringara-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 64,
+     "extra": null,
+     "in": "rubio-hugo",
+     "out": "lorenzo-giuseppe"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "in": "stringara-paolo",
+     "out": "pecci-eraldo"
+    }
+   ]
+  },
+  {
+   "id": "1989-04-02-sampdoria-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "23",
+    "stage": "matchday",
+    "number": 23,
+    "leg": null
+   },
+   "date": "1989-04-02",
+   "home": "Bologna",
+   "away": "Sampdoria",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2523,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 90,
+    "demol-stephane": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "marronaro-lorenzo": 60,
+    "rubio-hugo": 69,
+    "lorenzo-giuseppe": 31,
+    "stringara-paolo": 22
+   },
+   "events": [
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Salsano F.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "demol-stephane",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "rubio-hugo"
+    ],
+    "bench": [
+     "lorenzo-giuseppe",
+     "stringara-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 60,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "marronaro-lorenzo"
+    },
+    {
+     "min": 69,
+     "extra": null,
+     "in": "stringara-paolo",
+     "out": "rubio-hugo"
+    }
+   ]
+  },
+  {
+   "id": "1989-04-09-lazio-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "24",
+    "stage": "matchday",
+    "number": 24,
+    "leg": null
+   },
+   "date": "1989-04-09",
+   "home": "Lazio",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Roma",
+   "num": 2524,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "demol-stephane": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "pecci-eraldo": 78,
+    "bonetti-ivano": 90,
+    "marronaro-lorenzo": 90,
+    "rubio-hugo": 71,
+    "lorenzo-giuseppe": 20,
+    "stringara-paolo": 13
+   },
+   "events": [
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Marino R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Piscedda M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Di Canio P.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "demol-stephane",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "rubio-hugo"
+    ],
+    "bench": [
+     "lorenzo-giuseppe",
+     "stringara-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 71,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "rubio-hugo"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "in": "stringara-paolo",
+     "out": "pecci-eraldo"
+    }
+   ]
+  },
+  {
+   "id": "1989-04-16-cesena-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "25",
+    "stage": "matchday",
+    "number": 25,
+    "leg": null
+   },
+   "date": "1989-04-16",
+   "home": "Bologna",
+   "away": "Cesena",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2525,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 68,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "lorenzo-giuseppe": 90,
+    "rubio-hugo": 46,
+    "marronaro-lorenzo": 45,
+    "alessio-angelo": 23
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 12,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 30,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Agostini M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 44,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Agostini M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonini-massimo",
+     "player_name": "Bonini M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "pecci-eraldo",
+     "player_name": "Pecci E.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Domini S.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "lorenzo-giuseppe",
+     "rubio-hugo"
+    ],
+    "bench": [
+     "marronaro-lorenzo",
+     "alessio-angelo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "rubio-hugo"
+    },
+    {
+     "min": 68,
+     "extra": null,
+     "in": "alessio-angelo",
+     "out": "monza-marco"
+    }
+   ]
+  },
+  {
+   "id": "1989-04-30-torino-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "26",
+    "stage": "matchday",
+    "number": 26,
+    "leg": null
+   },
+   "date": "1989-04-30",
+   "home": "Torino",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Torino",
+   "num": 2526,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 90,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 90,
+    "marronaro-lorenzo": 70,
+    "lorenzo-giuseppe": 21,
+    "rubio-hugo": 1
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 30,
+     "extra": null,
+     "team": "BOL",
+     "player": "alessio-angelo",
+     "player_name": "Alessio A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 84,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Skoro H.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Cravero R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Sabato A.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Müller",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonini-massimo",
+     "player_name": "Bonini M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "alessio-angelo",
+     "player_name": "Alessio A.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "lorenzo-giuseppe",
+     "rubio-hugo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 70,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "marronaro-lorenzo"
+    },
+    {
+     "min": 90,
+     "extra": null,
+     "in": "rubio-hugo",
+     "out": "alessio-angelo"
+    }
+   ]
+  },
+  {
+   "id": "1989-05-07-napoli-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "27",
+    "stage": "matchday",
+    "number": 27,
+    "leg": null
+   },
+   "date": "1989-05-07",
+   "home": "Bologna",
+   "away": "Napoli",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2527,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 85,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 71,
+    "lorenzo-giuseppe": 90,
+    "marronaro-lorenzo": 20,
+    "demol-stephane": 6
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 22,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 25,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Careca",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "luppi-gianluca",
+     "player_name": "Luppi G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Carannante A.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "marronaro-lorenzo",
+     "demol-stephane"
+    ]
+   },
+   "subs": [
+    {
+     "min": 71,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "alessio-angelo"
+    },
+    {
+     "min": 85,
+     "extra": null,
+     "in": "demol-stephane",
+     "out": "monza-marco"
+    }
+   ]
+  },
+  {
+   "id": "1989-05-14-ascoli-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "28",
+    "stage": "matchday",
+    "number": 28,
+    "leg": null
+   },
+   "date": "1989-05-14",
+   "home": "Ascoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Ascoli Piceno",
+   "num": 2528,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 90,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 77,
+    "bonetti-ivano": 77,
+    "lorenzo-giuseppe": 90,
+    "alessio-angelo": 14,
+    "marronaro-lorenzo": 14
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 74,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Casagrande",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Destro F.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Rodia V.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Delloglio A.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "luppi-gianluca",
+     "player_name": "Luppi G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "monza-marco",
+     "player_name": "Monza M.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 77,
+     "extra": null,
+     "in": "alessio-angelo",
+     "out": "pecci-eraldo"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "bonetti-ivano"
+    }
+   ]
+  },
+  {
+   "id": "1989-05-21-inter-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "29",
+    "stage": "matchday",
+    "number": 29,
+    "leg": null
+   },
+   "date": "1989-05-21",
+   "home": "Bologna",
+   "away": "Inter",
+   "score": {
+    "ft": [
+     0,
+     6
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2529,
+   "mins": {
+    "monza-marco": 90,
+    "cusin-nello": 90,
+    "de-marchi-marco": 46,
+    "demol-stephane": 90,
+    "villa-renato": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "marronaro-lorenzo": 90,
+    "lorenzo-giuseppe": 60,
+    "alessio-angelo": 45,
+    "rubio-hugo": 31
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 31,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Matthäus L.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 53,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Díaz R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 64,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Serena A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Díaz R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 83,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Serena A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 86,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Matteoli G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "monza-marco",
+     "player_name": "Monza M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "stringara-paolo",
+     "player_name": "Stringara P.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "monza-marco",
+     "cusin-nello",
+     "de-marchi-marco",
+     "demol-stephane",
+     "villa-renato",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "marronaro-lorenzo",
+     "lorenzo-giuseppe"
+    ],
+    "bench": [
+     "alessio-angelo",
+     "rubio-hugo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "alessio-angelo",
+     "out": "de-marchi-marco"
+    },
+    {
+     "min": 60,
+     "extra": null,
+     "in": "rubio-hugo",
+     "out": "lorenzo-giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "1989-05-28-lecce-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "30",
+    "stage": "matchday",
+    "number": 30,
+    "leg": null
+   },
+   "date": "1989-05-28",
+   "home": "Lecce",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Lecce",
+   "num": 2530,
+   "mins": {
+    "cusin-nello": 90,
+    "monza-marco": 41,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "bonini-massimo": 73,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 60,
+    "alessio-angelo": 90,
+    "marronaro-lorenzo": 90,
+    "lorenzo-giuseppe": 50,
+    "poli-fabio": 18
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 30,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pasculli P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 60,
+     "extra": null,
+     "team": "BOL",
+     "player": "bonetti-ivano",
+     "player_name": "Bonetti I.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "de-marchi-marco",
+     "player_name": "De Marchi M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Moriero F.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Barbas J.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "stringara-paolo",
+     "player_name": "Stringara P.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "monza-marco",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "lorenzo-giuseppe",
+     "poli-fabio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 41,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "monza-marco"
+    },
+    {
+     "min": 73,
+     "extra": null,
+     "in": "poli-fabio",
+     "out": "bonini-massimo"
+    }
+   ]
+  },
+  {
+   "id": "1989-06-04-verona-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "31",
+    "stage": "matchday",
+    "number": 31,
+    "leg": null
+   },
+   "date": "1989-06-04",
+   "home": "Verona",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Verona",
+   "num": 2531,
+   "mins": {
+    "cusin-nello": 90,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 77,
+    "bonini-massimo": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 90,
+    "marronaro-lorenzo": 88,
+    "lorenzo-giuseppe": 14,
+    "rubio-hugo": 3
+   },
+   "events": [
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "luppi-gianluca",
+     "player_name": "Luppi G.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "lorenzo-giuseppe",
+     "rubio-hugo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 77,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "poli-fabio"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "in": "rubio-hugo",
+     "out": "marronaro-lorenzo"
+    }
+   ]
+  },
+  {
+   "id": "1989-06-11-pescara-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "32",
+    "stage": "matchday",
+    "number": 32,
+    "leg": null
+   },
+   "date": "1989-06-11",
+   "home": "Bologna",
+   "away": "Pescara",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2532,
+   "mins": {
+    "cusin-nello": 90,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 90,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 77,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 90,
+    "marronaro-lorenzo": 46,
+    "lorenzo-giuseppe": 13,
+    "monza-marco": 14
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 57,
+     "extra": null,
+     "team": "BOL",
+     "player": "alessio-angelo",
+     "player_name": "Alessio A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 58,
+     "extra": null,
+     "team": "BOL",
+     "player": "lorenzo-giuseppe",
+     "player_name": "Lorenzo G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Gatta G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Dicara G.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Marchegiani F.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Gasperini G.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "lorenzo-giuseppe",
+     "monza-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "lorenzo-giuseppe",
+     "out": "marronaro-lorenzo"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "in": "monza-marco",
+     "out": "pecci-eraldo"
+    }
+   ]
+  },
+  {
+   "id": "1989-06-18-fiorentina-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "33",
+    "stage": "matchday",
+    "number": 33,
+    "leg": null
+   },
+   "date": "1989-06-18",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Firenze",
+   "num": 2533,
+   "mins": {
+    "cusin-nello": 53,
+    "de-marchi-marco": 90,
+    "luppi-gianluca": 28,
+    "villa-renato": 90,
+    "poli-fabio": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 90,
+    "bonetti-ivano": 90,
+    "alessio-angelo": 90,
+    "rubio-hugo": 90,
+    "monza-marco": 54,
+    "sorrentino-roberto": 38
+   },
+   "events": [
+    {
+     "type": "card",
+     "card": "red",
+     "min": 65,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Carobbi S.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 81,
+     "extra": null,
+     "team": "BOL",
+     "player": "monza-marco",
+     "player_name": "Monza M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "pecci-eraldo",
+     "player_name": "Pecci E.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "alessio-angelo",
+     "player_name": "Alessio A.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "villa-renato",
+     "player_name": "Villa R.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "cusin-nello",
+     "de-marchi-marco",
+     "luppi-gianluca",
+     "villa-renato",
+     "poli-fabio",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "alessio-angelo",
+     "rubio-hugo"
+    ],
+    "bench": [
+     "monza-marco",
+     "sorrentino-roberto"
+    ]
+   },
+   "subs": [
+    {
+     "min": 28,
+     "extra": null,
+     "in": "monza-marco",
+     "out": "luppi-gianluca"
+    },
+    {
+     "min": 53,
+     "extra": null,
+     "in": "sorrentino-roberto",
+     "out": "cusin-nello"
+    }
+   ]
+  },
+  {
+   "id": "1989-06-25-milan-serie-a",
+   "season": "1988/89",
+   "competition": "Serie A",
+   "round": {
+    "label": "34",
+    "stage": "matchday",
+    "number": 34,
+    "leg": null
+   },
+   "date": "1989-06-25",
+   "home": "Bologna",
+   "away": "Milan",
+   "score": {
+    "ft": [
+     1,
+     4
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "maifredi-luigi",
+   "city": "Bologna",
+   "num": 2534,
+   "mins": {
+    "sorrentino-roberto": 90,
+    "de-marchi-marco": 90,
+    "villa-renato": 90,
+    "bonini-massimo": 90,
+    "stringara-paolo": 90,
+    "pecci-eraldo": 77,
+    "bonetti-ivano": 90,
+    "giannelli-massimo": 75,
+    "alessio-angelo": 90,
+    "marronaro-lorenzo": 90,
+    "rubio-hugo": 90,
+    "villa-luca": 16,
+    "campione-giuseppe": 14
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 3,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mannari G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Van Basten M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 59,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Colombo A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 87,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Van Basten M.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "villa-renato",
+     "player_name": "Villa R.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "stringara-paolo",
+     "player_name": "Stringara P.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Tassotti M.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "sorrentino-roberto",
+     "de-marchi-marco",
+     "villa-renato",
+     "bonini-massimo",
+     "stringara-paolo",
+     "pecci-eraldo",
+     "bonetti-ivano",
+     "giannelli-massimo",
+     "alessio-angelo",
+     "marronaro-lorenzo",
+     "rubio-hugo"
+    ],
+    "bench": [
+     "villa-luca",
+     "campione-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 75,
+     "extra": null,
+     "in": "villa-luca",
+     "out": "giannelli-massimo"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "in": "campione-giuseppe",
+     "out": "pecci-eraldo"
+    }
+   ]
+  }
+ ]
+}
