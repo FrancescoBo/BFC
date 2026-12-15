@@ -1,0 +1,2930 @@
+{
+ "season": "1979/80",
+ "matches": [
+  {
+   "id": "1979-08-22-sambenedettese-coppa-italia",
+   "season": "1979/80",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 4",
+    "stage": "group",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1979-08-22",
+   "home": "Sambenedettese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "San Benedetto del Tronto",
+   "num": 2122,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "perego-antonio": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 5,
+    "sali-renato": 82,
+    "albinelli-fabio": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "petrini-carlo": 90,
+    "savoldi-giuseppe": 90,
+    "spinozzi-arcadio": 86,
+    "mastalli-ennio": 9
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "BOL",
+     "player": "dossena-giuseppe",
+     "player_name": "Dossena G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "BOL",
+     "player": "petrini-carlo",
+     "player_name": "Petrini C.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "perego-antonio",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "albinelli-fabio",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "petrini-carlo",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "spinozzi-arcadio",
+     "mastalli-ennio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 5,
+     "extra": null,
+     "in": "spinozzi-arcadio",
+     "out": "bachlechner-klaus"
+    },
+    {
+     "min": 82,
+     "extra": null,
+     "in": "mastalli-ennio",
+     "out": "sali-renato"
+    }
+   ]
+  },
+  {
+   "id": "1979-08-26-inter-coppa-italia",
+   "season": "1979/80",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 4",
+    "stage": "group",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1979-08-26",
+   "home": "Bologna",
+   "away": "Inter",
+   "score": {
+    "ft": [
+     1,
+     3
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2123,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "perego-antonio": 90,
+    "mastropasqua-giorgio": 79,
+    "bachlechner-klaus": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 67,
+    "petrini-carlo": 90,
+    "savoldi-giuseppe": 90,
+    "mastalli-ennio": 24,
+    "marchini-paolo": 12
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 28,
+     "extra": null,
+     "team": "BOL",
+     "player": "castronaro-angelo",
+     "player_name": "Castronaro A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Muraro C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 66,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Altobelli A.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 87,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Baresi G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "perego-antonio",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "petrini-carlo",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "mastalli-ennio",
+     "marchini-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 67,
+     "extra": null,
+     "in": "mastalli-ennio",
+     "out": "colomba-franco"
+    },
+    {
+     "min": 79,
+     "extra": null,
+     "in": "marchini-paolo",
+     "out": "mastropasqua-giorgio"
+    }
+   ]
+  },
+  {
+   "id": "1979-09-05-atalanta-coppa-italia",
+   "season": "1979/80",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 4",
+    "stage": "group",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1979-09-05",
+   "home": "Bologna",
+   "away": "Atalanta",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2124,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "perego-antonio": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "spinozzi-arcadio": 55,
+    "paris-adelmo": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "petrini-carlo": 55,
+    "savoldi-giuseppe": 90,
+    "mastalli-ennio": 36,
+    "sali-renato": 36
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 30,
+     "extra": null,
+     "team": "BOL",
+     "player": "colomba-franco",
+     "player_name": "Colomba F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mei G.",
+     "assist": null,
+     "kind": "own_goal"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "perego-antonio",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "petrini-carlo",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "mastalli-ennio",
+     "sali-renato"
+    ]
+   },
+   "subs": [
+    {
+     "min": 55,
+     "extra": null,
+     "in": "mastalli-ennio",
+     "out": "petrini-carlo"
+    },
+    {
+     "min": 55,
+     "extra": null,
+     "in": "sali-renato",
+     "out": "spinozzi-arcadio"
+    }
+   ]
+  },
+  {
+   "id": "1979-09-09-spal-coppa-italia",
+   "season": "1979/80",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 4",
+    "stage": "group",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1979-09-09",
+   "home": "SPAL",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Ferrara",
+   "num": 2125,
+   "mins": {
+    "rossi-maurizio": 90,
+    "perego-antonio": 46,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "marchini-paolo": 90,
+    "paris-adelmo": 90,
+    "rossi-leonardo": 90,
+    "mastalli-ennio": 48,
+    "petrini-carlo": 90,
+    "savoldi-giuseppe": 90,
+    "castronaro-angelo": 45,
+    "dossena-giuseppe": 43
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Gibellini M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "rossi-maurizio",
+     "perego-antonio",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "marchini-paolo",
+     "paris-adelmo",
+     "rossi-leonardo",
+     "mastalli-ennio",
+     "petrini-carlo",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "castronaro-angelo",
+     "dossena-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "castronaro-angelo",
+     "out": "perego-antonio"
+    },
+    {
+     "min": 48,
+     "extra": null,
+     "in": "dossena-giuseppe",
+     "out": "mastalli-ennio"
+    }
+   ]
+  },
+  {
+   "id": "1979-09-16-juventus-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "1",
+    "stage": "matchday",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1979-09-16",
+   "home": "Juventus",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Torino",
+   "num": 2126,
+   "mins": {
+    "paris-adelmo": 90,
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "albinelli-fabio": 90,
+    "dossena-giuseppe": 90,
+    "castronaro-angelo": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 63,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Causio F.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "paris-adelmo",
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "albinelli-fabio",
+     "dossena-giuseppe",
+     "castronaro-angelo",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1979-09-23-perugia-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "2",
+    "stage": "matchday",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1979-09-23",
+   "home": "Bologna",
+   "away": "Perugia",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2127,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 78,
+    "paris-adelmo": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "mastalli-ennio": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "albinelli-fabio": 13
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 12,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Goretti M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "mastalli-ennio",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "albinelli-fabio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 78,
+     "extra": null,
+     "in": "albinelli-fabio",
+     "out": "spinozzi-arcadio"
+    }
+   ]
+  },
+  {
+   "id": "1979-09-30-roma-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "3",
+    "stage": "matchday",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1979-09-30",
+   "home": "Roma",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Roma",
+   "num": 2128,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 40,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "albinelli-fabio": 90,
+    "savoldi-giuseppe": 90,
+    "chiarugi-luciano": 51
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 56,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": "chiarugi-luciano",
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 59,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pruzzo R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 66,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiarugi-luciano",
+     "player_name": "Chiarugi L.",
+     "assist": "colomba-franco",
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "albinelli-fabio",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "chiarugi-luciano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 40,
+     "extra": null,
+     "in": "chiarugi-luciano",
+     "out": "paris-adelmo"
+    }
+   ]
+  },
+  {
+   "id": "1979-10-07-inter-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "4",
+    "stage": "matchday",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1979-10-07",
+   "home": "Bologna",
+   "away": "Inter",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2129,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 80,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "chiarugi-luciano": 90,
+    "savoldi-giuseppe": 90,
+    "mastalli-ennio": 11
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 7,
+     "extra": null,
+     "team": "BOL",
+     "player": "mastropasqua-giorgio",
+     "player_name": "Mastropasqua G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bini G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 40,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Beccalossi E.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "chiarugi-luciano",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "mastalli-ennio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 80,
+     "extra": null,
+     "in": "mastalli-ennio",
+     "out": "sali-renato"
+    }
+   ]
+  },
+  {
+   "id": "1979-10-14-avellino-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "5",
+    "stage": "matchday",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1979-10-14",
+   "home": "Avellino",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Avellino",
+   "num": 2130,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "albinelli-fabio": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 86,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "petrini-carlo": 5
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 85,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pellegrini C.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "albinelli-fabio",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "petrini-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 86,
+     "extra": null,
+     "in": "petrini-carlo",
+     "out": "dossena-giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "1979-10-21-fiorentina-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "6",
+    "stage": "matchday",
+    "number": 6,
+    "leg": null
+   },
+   "date": "1979-10-21",
+   "home": "Bologna",
+   "away": "Fiorentina",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2131,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "albinelli-fabio": 90,
+    "paris-adelmo": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "mastalli-ennio": 76,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "chiarugi-luciano": 15
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 15,
+     "extra": null,
+     "team": "BOL",
+     "player": "mastropasqua-giorgio",
+     "player_name": "Mastropasqua G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "BOL",
+     "player": "mastropasqua-giorgio",
+     "player_name": "Mastropasqua G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 86,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Antognoni G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "colomba-franco",
+     "player_name": "Colomba F.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "albinelli-fabio",
+     "paris-adelmo",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "mastalli-ennio",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "chiarugi-luciano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 76,
+     "extra": null,
+     "in": "chiarugi-luciano",
+     "out": "mastalli-ennio"
+    }
+   ]
+  },
+  {
+   "id": "1979-10-28-ascoli-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "7",
+    "stage": "matchday",
+    "number": 7,
+    "leg": null
+   },
+   "date": "1979-10-28",
+   "home": "Ascoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Ascoli Piceno",
+   "num": 2132,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "marchini-paolo": 90,
+    "paris-adelmo": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "mastalli-ennio": 59,
+    "savoldi-giuseppe": 90,
+    "petrini-carlo": 32
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 49,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bellotto G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "BOL",
+     "player": "marchini-paolo",
+     "player_name": "Marchini P.",
+     "assist": null,
+     "kind": "own_goal"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "marchini-paolo",
+     "paris-adelmo",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "mastalli-ennio",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "petrini-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 59,
+     "extra": null,
+     "in": "petrini-carlo",
+     "out": "mastalli-ennio"
+    }
+   ]
+  },
+  {
+   "id": "1979-11-04-cagliari-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "8",
+    "stage": "matchday",
+    "number": 8,
+    "leg": null
+   },
+   "date": "1979-11-04",
+   "home": "Bologna",
+   "away": "Cagliari",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2133,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "albinelli-fabio": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "dossena-giuseppe": 90,
+    "mastalli-ennio": 61,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "marchini-paolo": 30
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 25,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Selvaggi F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "albinelli-fabio",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "dossena-giuseppe",
+     "mastalli-ennio",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "marchini-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 61,
+     "extra": null,
+     "in": "marchini-paolo",
+     "out": "mastalli-ennio"
+    }
+   ]
+  },
+  {
+   "id": "1979-11-11-catanzaro-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "9",
+    "stage": "matchday",
+    "number": 9,
+    "leg": null
+   },
+   "date": "1979-11-11",
+   "home": "Bologna",
+   "away": "Catanzaro",
+   "score": {
+    "ft": [
+     4,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2134,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 85,
+    "colomba-franco": 90,
+    "chiarugi-luciano": 90,
+    "savoldi-giuseppe": 90,
+    "petrini-carlo": 6
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 3,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 21,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Orazi A.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 25,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiarugi-luciano",
+     "player_name": "Chiarugi L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 44,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Nicolini E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "chiarugi-luciano",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "petrini-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 85,
+     "extra": null,
+     "in": "petrini-carlo",
+     "out": "dossena-giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "1979-11-25-pescara-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "10",
+    "stage": "matchday",
+    "number": 10,
+    "leg": null
+   },
+   "date": "1979-11-25",
+   "home": "Pescara",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Pescara",
+   "num": 2135,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 90,
+    "colomba-franco": 57,
+    "chiarugi-luciano": 90,
+    "savoldi-giuseppe": 90,
+    "dossena-giuseppe": 34
+   },
+   "events": [
+    {
+     "type": "card",
+     "card": "red",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "mastropasqua-giorgio",
+     "player_name": "Mastropasqua G.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "colomba-franco",
+     "chiarugi-luciano",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "dossena-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 57,
+     "extra": null,
+     "in": "dossena-giuseppe",
+     "out": "colomba-franco"
+    }
+   ]
+  },
+  {
+   "id": "1979-12-02-lazio-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "11",
+    "stage": "matchday",
+    "number": 11,
+    "leg": null
+   },
+   "date": "1979-12-02",
+   "home": "Bologna",
+   "away": "Lazio",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2136,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "mastalli-ennio": 83,
+    "colomba-franco": 90,
+    "chiarugi-luciano": 90,
+    "savoldi-giuseppe": 90,
+    "fusini-luciano": 8
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 74,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiarugi-luciano",
+     "player_name": "Chiarugi L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "sali-renato",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "mastalli-ennio",
+     "colomba-franco",
+     "chiarugi-luciano",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "fusini-luciano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 83,
+     "extra": null,
+     "in": "fusini-luciano",
+     "out": "mastalli-ennio"
+    }
+   ]
+  },
+  {
+   "id": "1979-12-09-milan-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "12",
+    "stage": "matchday",
+    "number": 12,
+    "leg": null
+   },
+   "date": "1979-12-09",
+   "home": "Bologna",
+   "away": "Milan",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2137,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 54,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "chiarugi-luciano": 90,
+    "savoldi-giuseppe": 90,
+    "mastropasqua-giorgio": 37
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 50,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Vecchi W.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "chiarugi-luciano",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "mastropasqua-giorgio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 54,
+     "extra": null,
+     "in": "mastropasqua-giorgio",
+     "out": "castronaro-angelo"
+    }
+   ]
+  },
+  {
+   "id": "1979-12-16-udinese-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "13",
+    "stage": "matchday",
+    "number": 13,
+    "leg": null
+   },
+   "date": "1979-12-16",
+   "home": "Udinese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Udine",
+   "num": 2138,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 51,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "mastalli-ennio": 40
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 87,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "mastalli-ennio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 51,
+     "extra": null,
+     "in": "mastalli-ennio",
+     "out": "zuccheri-fulvio"
+    }
+   ]
+  },
+  {
+   "id": "1979-12-30-napoli-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "14",
+    "stage": "matchday",
+    "number": 14,
+    "leg": null
+   },
+   "date": "1979-12-30",
+   "home": "Bologna",
+   "away": "Napoli",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2139,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "chiarugi-luciano": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "chiarugi-luciano",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1980-01-06-torino-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "15",
+    "stage": "matchday",
+    "number": 15,
+    "leg": null
+   },
+   "date": "1980-01-06",
+   "home": "Torino",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Torino",
+   "num": 2140,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1980-01-13-juventus-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "16",
+    "stage": "matchday",
+    "number": 16,
+    "leg": null
+   },
+   "date": "1980-01-13",
+   "home": "Bologna",
+   "away": "Juventus",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2141,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "albinelli-fabio": 90,
+    "spinozzi-arcadio": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 61,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "petrini-carlo": 30
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Causio F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 69,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Brio S.",
+     "assist": null,
+     "kind": "own_goal"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "albinelli-fabio",
+     "spinozzi-arcadio",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "petrini-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 61,
+     "extra": null,
+     "in": "petrini-carlo",
+     "out": "castronaro-angelo"
+    }
+   ]
+  },
+  {
+   "id": "1980-01-20-perugia-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "17",
+    "stage": "matchday",
+    "number": 17,
+    "leg": null
+   },
+   "date": "1980-01-20",
+   "home": "Perugia",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Perugia",
+   "num": 2142,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "fusini-luciano": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 82,
+    "mastalli-ennio": 9
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 29,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Casarsa G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "fusini-luciano",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "mastalli-ennio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 82,
+     "extra": null,
+     "in": "mastalli-ennio",
+     "out": "savoldi-giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "1980-01-27-roma-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "18",
+    "stage": "matchday",
+    "number": 18,
+    "leg": null
+   },
+   "date": "1980-01-27",
+   "home": "Bologna",
+   "away": "Roma",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2143,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "fusini-luciano": 90,
+    "zuccheri-fulvio": 26,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "chiarugi-luciano": 65
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 8,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bartolomei A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 51,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "fusini-luciano",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "chiarugi-luciano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 26,
+     "extra": null,
+     "in": "chiarugi-luciano",
+     "out": "zuccheri-fulvio"
+    }
+   ]
+  },
+  {
+   "id": "1980-02-03-inter-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "19",
+    "stage": "matchday",
+    "number": 19,
+    "leg": null
+   },
+   "date": "1980-02-03",
+   "home": "Inter",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Milano",
+   "num": 2144,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "fusini-luciano": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "fusini-luciano",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1980-02-10-avellino-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "20",
+    "stage": "matchday",
+    "number": 20,
+    "leg": null
+   },
+   "date": "1980-02-10",
+   "home": "Bologna",
+   "away": "Avellino",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2145,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "albinelli-fabio": 90,
+    "paris-adelmo": 90,
+    "fusini-luciano": 90,
+    "castronaro-angelo": 64,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "mastalli-ennio": 27
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 71,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "albinelli-fabio",
+     "paris-adelmo",
+     "fusini-luciano",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "mastalli-ennio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 64,
+     "extra": null,
+     "in": "mastalli-ennio",
+     "out": "castronaro-angelo"
+    }
+   ]
+  },
+  {
+   "id": "1980-02-24-fiorentina-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "21",
+    "stage": "matchday",
+    "number": 21,
+    "leg": null
+   },
+   "date": "1980-02-24",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Firenze",
+   "num": 2146,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "fusini-luciano": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "mastalli-ennio": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "fusini-luciano",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "mastalli-ennio",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1980-03-02-ascoli-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "22",
+    "stage": "matchday",
+    "number": 22,
+    "leg": null
+   },
+   "date": "1980-03-02",
+   "home": "Bologna",
+   "away": "Ascoli",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2147,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "chiarugi-luciano": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "chiarugi-luciano",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1980-03-09-cagliari-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "23",
+    "stage": "matchday",
+    "number": 23,
+    "leg": null
+   },
+   "date": "1980-03-09",
+   "home": "Cagliari",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Cagliari",
+   "num": 2148,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "petrini-carlo": 80,
+    "savoldi-giuseppe": 90,
+    "chiarugi-luciano": 11
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 59,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Selvaggi F.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "petrini-carlo",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "chiarugi-luciano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 80,
+     "extra": null,
+     "in": "chiarugi-luciano",
+     "out": "petrini-carlo"
+    }
+   ]
+  },
+  {
+   "id": "1980-03-23-catanzaro-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "24",
+    "stage": "matchday",
+    "number": 24,
+    "leg": null
+   },
+   "date": "1980-03-23",
+   "home": "Catanzaro",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Catanzaro",
+   "num": 2149,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1980-03-30-pescara-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "25",
+    "stage": "matchday",
+    "number": 25,
+    "leg": null
+   },
+   "date": "1980-03-30",
+   "home": "Bologna",
+   "away": "Pescara",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2150,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "fusini-luciano": 46,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "chiarugi-luciano": 90,
+    "savoldi-giuseppe": 90,
+    "paris-adelmo": 45
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "fusini-luciano",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "chiarugi-luciano",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "paris-adelmo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "paris-adelmo",
+     "out": "fusini-luciano"
+    }
+   ]
+  },
+  {
+   "id": "1980-04-05-lazio-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "26",
+    "stage": "matchday",
+    "number": 26,
+    "leg": null
+   },
+   "date": "1980-04-05",
+   "home": "Lazio",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Roma",
+   "num": 2151,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "fusini-luciano": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "mastalli-ennio": 58,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "castronaro-angelo": 33
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 77,
+     "extra": null,
+     "team": "BOL",
+     "player": "dossena-giuseppe",
+     "player_name": "Dossena G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "fusini-luciano",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "mastalli-ennio",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "castronaro-angelo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 58,
+     "extra": null,
+     "in": "castronaro-angelo",
+     "out": "mastalli-ennio"
+    }
+   ]
+  },
+  {
+   "id": "1980-04-13-milan-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "27",
+    "stage": "matchday",
+    "number": 27,
+    "leg": null
+   },
+   "date": "1980-04-13",
+   "home": "Milan",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     4,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Milano",
+   "num": 2152,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "spinozzi-arcadio": 90,
+    "paris-adelmo": 90,
+    "fusini-luciano": 46,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "mastalli-ennio": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 20,
+     "extra": null,
+     "team": "BOL",
+     "player": "colomba-franco",
+     "player_name": "Colomba F.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 25,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Maldera A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 63,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "spinozzi-arcadio",
+     "player_name": "Spinozzi A.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "spinozzi-arcadio",
+     "paris-adelmo",
+     "fusini-luciano",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "mastalli-ennio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "mastalli-ennio",
+     "out": "fusini-luciano"
+    }
+   ]
+  },
+  {
+   "id": "1980-04-27-udinese-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "28",
+    "stage": "matchday",
+    "number": 28,
+    "leg": null
+   },
+   "date": "1980-04-27",
+   "home": "Bologna",
+   "away": "Udinese",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2153,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "mastropasqua-giorgio": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 90,
+    "mastalli-ennio": 82,
+    "colomba-franco": 90,
+    "chiarugi-luciano": 90,
+    "savoldi-giuseppe": 90,
+    "fusini-luciano": 9
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 16,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 72,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pianca E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "BOL",
+     "player": "zuccheri-fulvio",
+     "player_name": "Zuccheri F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "mastropasqua-giorgio",
+     "bachlechner-klaus",
+     "sali-renato",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "mastalli-ennio",
+     "colomba-franco",
+     "chiarugi-luciano",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "fusini-luciano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 82,
+     "extra": null,
+     "in": "fusini-luciano",
+     "out": "mastalli-ennio"
+    }
+   ]
+  },
+  {
+   "id": "1980-05-04-napoli-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "29",
+    "stage": "matchday",
+    "number": 29,
+    "leg": null
+   },
+   "date": "1980-05-04",
+   "home": "Napoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Napoli",
+   "num": 2154,
+   "mins": {
+    "rossi-maurizio": 90,
+    "perego-antonio": 90,
+    "sali-renato": 90,
+    "albinelli-fabio": 48,
+    "gamberini-marcello": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 90,
+    "dossena-giuseppe": 90,
+    "mastalli-ennio": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "fusini-luciano": 43
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 17,
+     "extra": null,
+     "team": "BOL",
+     "player": "dossena-giuseppe",
+     "player_name": "Dossena G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Damiani O.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "rossi-maurizio",
+     "perego-antonio",
+     "sali-renato",
+     "albinelli-fabio",
+     "gamberini-marcello",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "dossena-giuseppe",
+     "mastalli-ennio",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "fusini-luciano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 48,
+     "extra": null,
+     "in": "fusini-luciano",
+     "out": "albinelli-fabio"
+    }
+   ]
+  },
+  {
+   "id": "1980-05-11-torino-serie-a",
+   "season": "1979/80",
+   "competition": "Serie A",
+   "round": {
+    "label": "30",
+    "stage": "matchday",
+    "number": 30,
+    "leg": null
+   },
+   "date": "1980-05-11",
+   "home": "Bologna",
+   "away": "Torino",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "perani-marino",
+   "city": "Bologna",
+   "num": 2155,
+   "mins": {
+    "rossi-maurizio": 90,
+    "perego-antonio": 90,
+    "mastropasqua-giorgio": 29,
+    "sali-renato": 90,
+    "gamberini-marcello": 90,
+    "perani-daniele": 90,
+    "fogli-mirko": 90,
+    "fusini-luciano": 90,
+    "zuccheri-fulvio": 90,
+    "castronaro-angelo": 90,
+    "belli-fausto": 90,
+    "perani-claudio": 62
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 2,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Graziani F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 38,
+     "extra": null,
+     "team": "BOL",
+     "player": "perego-antonio",
+     "player_name": "Perego A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Graziani F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "rossi-maurizio",
+     "perego-antonio",
+     "mastropasqua-giorgio",
+     "sali-renato",
+     "gamberini-marcello",
+     "perani-daniele",
+     "fogli-mirko",
+     "fusini-luciano",
+     "zuccheri-fulvio",
+     "castronaro-angelo",
+     "belli-fausto"
+    ],
+    "bench": [
+     "perani-claudio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 29,
+     "extra": null,
+     "in": "perani-claudio",
+     "out": "mastropasqua-giorgio"
+    }
+   ]
+  }
+ ]
+}

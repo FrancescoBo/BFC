@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 1956 (arricchite: 1942, solo seed: 14)
+- partite: 1990 (arricchite: 1976, solo seed: 14)
 - errori: 0
-- avvisi: 1125
+- avvisi: 1159
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1979-08-22-sambenedettese-coppa-italia: id diretta mancante
+- 1979-08-26-inter-coppa-italia: id diretta mancante
+- 1979-09-05-atalanta-coppa-italia: id diretta mancante
+- 1979-09-09-spal-coppa-italia: id diretta mancante
+- 1979-09-16-juventus-serie-a: id diretta mancante
+- 1979-09-23-perugia-serie-a: id diretta mancante
+- 1979-09-30-roma-serie-a: id diretta mancante
+- 1979-10-07-inter-serie-a: id diretta mancante
+- 1979-10-14-avellino-serie-a: id diretta mancante
+- 1979-10-21-fiorentina-serie-a: id diretta mancante
+- 1979-10-28-ascoli-serie-a: id diretta mancante
+- 1979-11-04-cagliari-serie-a: id diretta mancante
+- 1979-11-11-catanzaro-serie-a: id diretta mancante
+- 1979-11-25-pescara-serie-a: id diretta mancante
+- 1979-12-02-lazio-serie-a: id diretta mancante
+- 1979-12-09-milan-serie-a: id diretta mancante
+- 1979-12-16-udinese-serie-a: id diretta mancante
+- 1979-12-30-napoli-serie-a: id diretta mancante
+- 1980-01-06-torino-serie-a: id diretta mancante
+- 1980-01-13-juventus-serie-a: id diretta mancante
+- 1980-01-20-perugia-serie-a: id diretta mancante
+- 1980-01-27-roma-serie-a: id diretta mancante
+- 1980-02-03-inter-serie-a: id diretta mancante
+- 1980-02-10-avellino-serie-a: id diretta mancante
+- 1980-02-24-fiorentina-serie-a: id diretta mancante
+- 1980-03-02-ascoli-serie-a: id diretta mancante
+- 1980-03-09-cagliari-serie-a: id diretta mancante
+- 1980-03-23-catanzaro-serie-a: id diretta mancante
+- 1980-03-30-pescara-serie-a: id diretta mancante
+- 1980-04-05-lazio-serie-a: id diretta mancante
+- 1980-04-13-milan-serie-a: id diretta mancante
+- 1980-04-27-udinese-serie-a: id diretta mancante
+- 1980-05-04-napoli-serie-a: id diretta mancante
+- 1980-05-11-torino-serie-a: id diretta mancante
 - 1980-08-20-pisa-coppa-italia: id diretta mancante
 - 1980-08-31-napoli-coppa-italia: id diretta mancante
 - 1980-09-03-vicenza-coppa-italia: id diretta mancante
