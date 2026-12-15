@@ -179,6 +179,15 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1982/83
+- Numerazione 2228–2272 verificata su bolognafc.it/storico-stagione/1982-83/ (45 partite, stessi risultati e date; la pagina elenca le due gare con il Pisa fuori ordine, 2259 e 2263, ma sono in ordine di data).
+- Allenatori: Magni 1ª-9ª, Carosi 10ª-23ª, Cervellati 24ª-38ª (pagina del Bologna 1982-1983 su Wikipedia: dal 9 novembre e dal 5 marzo). Le gare di Coppa Italia sono attribuite per data (ottavi a Cervellati).
+- Transfermarkt non ha i cartellini gialli del 1982/83 e per cinque espulsioni del Bologna (Fabbri a Arezzo, Gibellini a Bari, Turone a Bergamo, Roselli a Catania, Frappampina a Lecce) non dà il minuto: il rosso c'è ma il minuto è vuoto, e i minuti giocati di quei giocatori arrivano al fischio finale (o fino al cambio). Il rosso di Fabbri con il Palermo è al 90'.
+- Milan-Bologna (24/10/1982): Transfermarkt dà il primo gol di Jordan al 32', Wikipedia al 21'; ho usato Transfermarkt.
+- Marco Marocchi e Giancarlo Marocchi: sono due giocatori diversi (centrocampisti); i due nomi sono distinti da Transfermarkt e dalla rosa di Wikipedia.
+- Date di nascita mancanti per Martelli, Di Sarno, Marcomini, Treggia, Salice, Di Donato e Lippi Bruni (Transfermarkt non era raggiungibile al momento di raccogliere i dati anagrafici); le altre da Wikipedia.
+- Classifica: Reggiana e Bologna (32) e Foggia e Bari (30) sono a pari merito; l'ordine nelle tabelle è quello di Wikipedia, e nella pagina il Bologna è 18º. Catania promosso dopo il triangolare con Cremonese e Como (45 punti, pari merito).
+- Coppa Italia: Reggiana-Cagliari (18/08/1982, primo turno) assegnata 0-2 a tavolino; i risultati dei turni sono quelli di Wikipedia, che non indica il vincitore di Pisa-Bologna ma il Pisa è nei quarti (regola dei gol fuori casa).
 ## 1983/84
 - Numerazione 2273–2313 verificata su bolognafc.it/storico-stagione/1983-84/ (41 partite, compresi i due turni di Coppa Italia Serie C). La pagina riporta alcuni risultati in trasferta con le squadre in ordine casa-trasferta (ad esempio Rondinella-Bologna 1-0 e Cosenza-Bologna 1-0), e ho usato i punteggi di Transfermarkt.
 - Due gare di campionato (Bologna-Treviso 15/01/1984 e Treviso-Bologna 27/05/1984) e le due di Coppa Italia Serie C non hanno le formazioni: solo punteggio e marcatori da bolognafc.it, senza minuti (Wikipedia dà i minuti del solo ritorno con la Rondinella).

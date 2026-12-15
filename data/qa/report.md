@@ -1,13 +1,58 @@
 # Report controlli
 
-- partite: 1839 (arricchite: 1825, solo seed: 14)
+- partite: 1884 (arricchite: 1870, solo seed: 14)
 - errori: 0
-- avvisi: 1008
+- avvisi: 1053
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1982-08-18-campobasso-coppa-italia: id diretta mancante
+- 1982-08-22-pisa-coppa-italia: id diretta mancante
+- 1982-08-29-nocerina-coppa-italia: id diretta mancante
+- 1982-09-01-cavese-coppa-italia: id diretta mancante
+- 1982-09-05-fiorentina-coppa-italia: id diretta mancante
+- 1982-09-12-varese-serie-b: id diretta mancante
+- 1982-09-19-atalanta-serie-b: id diretta mancante
+- 1982-09-26-foggia-serie-b: id diretta mancante
+- 1982-10-03-palermo-serie-b: id diretta mancante
+- 1982-10-10-perugia-serie-b: id diretta mancante
+- 1982-10-17-lazio-serie-b: id diretta mancante
+- 1982-10-24-milan-serie-b: id diretta mancante
+- 1982-10-31-pistoiese-serie-b: id diretta mancante
+- 1982-11-07-como-serie-b: id diretta mancante
+- 1982-11-14-sambenedettese-serie-b: id diretta mancante
+- 1982-11-21-arezzo-serie-b: id diretta mancante
+- 1982-11-28-campobasso-serie-b: id diretta mancante
+- 1982-12-05-cavese-serie-b: id diretta mancante
+- 1982-12-12-bari-serie-b: id diretta mancante
+- 1982-12-19-catania-serie-b: id diretta mancante
+- 1983-01-02-lecce-serie-b: id diretta mancante
+- 1983-01-09-reggiana-serie-b: id diretta mancante
+- 1983-01-16-cremonese-serie-b: id diretta mancante
+- 1983-01-23-monza-serie-b: id diretta mancante
+- 1983-01-30-varese-serie-b: id diretta mancante
+- 1983-02-13-atalanta-serie-b: id diretta mancante
+- 1983-02-20-foggia-serie-b: id diretta mancante
+- 1983-02-27-palermo-serie-b: id diretta mancante
+- 1983-03-06-perugia-serie-b: id diretta mancante
+- 1983-03-13-lazio-serie-b: id diretta mancante
+- 1983-03-20-milan-serie-b: id diretta mancante
+- 1983-03-23-pisa-coppa-italia: id diretta mancante
+- 1983-03-27-pistoiese-serie-b: id diretta mancante
+- 1983-04-02-como-serie-b: id diretta mancante
+- 1983-04-10-sambenedettese-serie-b: id diretta mancante
+- 1983-04-13-pisa-coppa-italia: id diretta mancante
+- 1983-04-17-arezzo-serie-b: id diretta mancante
+- 1983-04-24-campobasso-serie-b: id diretta mancante
+- 1983-05-01-cavese-serie-b: id diretta mancante
+- 1983-05-08-bari-serie-b: id diretta mancante
+- 1983-05-15-catania-serie-b: id diretta mancante
+- 1983-05-22-lecce-serie-b: id diretta mancante
+- 1983-05-29-reggiana-serie-b: id diretta mancante
+- 1983-06-05-cremonese-serie-b: id diretta mancante
+- 1983-06-11-monza-serie-b: id diretta mancante
 - 1983-08-21-udinese-coppa-italia: id diretta mancante
 - 1983-08-24-cavese-coppa-italia: id diretta mancante
 - 1983-08-28-napoli-coppa-italia: id diretta mancante
