@@ -1,13 +1,58 @@
 # Report controlli
 
-- partite: 1620 (arricchite: 1610, solo seed: 10)
+- partite: 1665 (arricchite: 1655, solo seed: 10)
 - errori: 0
-- avvisi: 793
+- avvisi: 838
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1987-08-23-campobasso-coppa-italia: id diretta mancante
+- 1987-08-26-cesena-coppa-italia: id diretta mancante
+- 1987-08-30-verona-coppa-italia: id diretta mancante
+- 1987-09-02-spal-coppa-italia: id diretta mancante
+- 1987-09-06-messina-coppa-italia: id diretta mancante
+- 1987-09-13-lecce-serie-b: id diretta mancante
+- 1987-09-20-udinese-serie-b: id diretta mancante
+- 1987-09-27-lazio-serie-b: id diretta mancante
+- 1987-10-04-brescia-serie-b: id diretta mancante
+- 1987-10-11-messina-serie-b: id diretta mancante
+- 1987-10-18-genoa-serie-b: id diretta mancante
+- 1987-10-25-parma-serie-b: id diretta mancante
+- 1987-11-01-taranto-serie-b: id diretta mancante
+- 1987-11-08-catanzaro-serie-b: id diretta mancante
+- 1987-11-15-sambenedettese-serie-b: id diretta mancante
+- 1987-11-22-bari-serie-b: id diretta mancante
+- 1987-11-29-modena-serie-b: id diretta mancante
+- 1987-12-06-cremonese-serie-b: id diretta mancante
+- 1987-12-13-triestina-serie-b: id diretta mancante
+- 1987-12-20-padova-serie-b: id diretta mancante
+- 1988-01-03-piacenza-serie-b: id diretta mancante
+- 1988-01-06-inter-coppa-italia: id diretta mancante
+- 1988-01-10-atalanta-serie-b: id diretta mancante
+- 1988-01-17-arezzo-serie-b: id diretta mancante
+- 1988-01-20-inter-coppa-italia: id diretta mancante
+- 1988-01-24-barletta-serie-b: id diretta mancante
+- 1988-02-07-lecce-serie-b: id diretta mancante
+- 1988-02-14-udinese-serie-b: id diretta mancante
+- 1988-02-21-lazio-serie-b: id diretta mancante
+- 1988-03-06-brescia-serie-b: id diretta mancante
+- 1988-03-13-messina-serie-b: id diretta mancante
+- 1988-03-20-genoa-serie-b: id diretta mancante
+- 1988-03-27-parma-serie-b: id diretta mancante
+- 1988-04-02-taranto-serie-b: id diretta mancante
+- 1988-04-10-catanzaro-serie-b: id diretta mancante
+- 1988-04-17-sambenedettese-serie-b: id diretta mancante
+- 1988-04-24-bari-serie-b: id diretta mancante
+- 1988-05-01-modena-serie-b: id diretta mancante
+- 1988-05-08-cremonese-serie-b: id diretta mancante
+- 1988-05-15-triestina-serie-b: id diretta mancante
+- 1988-05-22-padova-serie-b: id diretta mancante
+- 1988-05-29-piacenza-serie-b: id diretta mancante
+- 1988-06-05-atalanta-serie-b: id diretta mancante
+- 1988-06-12-arezzo-serie-b: id diretta mancante
+- 1988-06-19-barletta-serie-b: id diretta mancante
 - 1988-08-21-sambenedettese-coppa-italia: id diretta mancante
 - 1988-08-24-spezia-coppa-italia: id diretta mancante
 - 1988-08-28-barletta-coppa-italia: id diretta mancante

@@ -97,7 +97,7 @@ for m in matches:
             return b, o
         b90, o90 = goals(max_min=90)
         exp = (sc['ft'][0], sc['ft'][1]) if sc.get('ft') else None
-        if exp:
+        if exp and not m.get('goals_unknown'):
             eb, eo = (exp[0], exp[1]) if bol_home else (exp[1], exp[0])
             if (b90, o90) != (eb, eo): errors.append(f'{mid}: gol nei 90\' {b90}-{o90} (Bologna-avversario) ≠ punteggio {eb}-{eo}')
         if sc.get('aet'):

@@ -179,6 +179,12 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1987/88
+- Numerazione 2447–2491 verificata su bolognafc.it/storico-stagione/1987-88/ (stesse 45 partite, stessi risultati).
+- Serie B: Bologna primo con 51 punti (17 V, 17 N, 4 P, 62-37); i 380 risultati delle giornate producono la classifica di Wikipedia.
+- Partita senza marcatori: Coppa Italia, 02/09/1987, SPAL-Bologna 1-1 (rigori 5-4): Transfermarkt riporta la formazione ma non gol né cambi (`goals_unknown`); sequenza dei rigori non disponibile anche per Messina-Bologna 1-1 (rigori 4-2) (`shootout_unknown`).
+- Coppa Italia: date delle gare dei gironi di altre squadre e dei tabelloni ottavi/quarti/semifinali da Transfermarkt e Wikipedia; finale di ritorno il 18/05/1988 (Transfermarkt; Wikipedia riporta il 19/05).
+- Allenatore: Maifredi L.; autogol: nessuno rilevato.
 ## 1988/89
 - Numerazione 2492–2534 verificata su bolognafc.it/storico-stagione/1988-89/ (stesse 43 partite).
 - Bologna 14º con 29 punti (8 V, 13 N, 13 P, 26-43): coincide con la classifica; i 306 risultati delle giornate producono la stessa classifica di Wikipedia.
