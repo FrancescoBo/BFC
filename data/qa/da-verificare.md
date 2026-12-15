@@ -182,7 +182,7 @@ Da segnalare:
 ## 1987/88
 - Numerazione 2447–2491 verificata su bolognafc.it/storico-stagione/1987-88/ (stesse 45 partite, stessi risultati).
 - Serie B: Bologna primo con 51 punti (17 V, 17 N, 4 P, 62-37); i 380 risultati delle giornate producono la classifica di Wikipedia.
-- Partita senza marcatori: Coppa Italia, 02/09/1987, SPAL-Bologna 1-1 (rigori 5-4): Transfermarkt riporta la formazione ma non gol né cambi (`goals_unknown`); sequenza dei rigori non disponibile anche per Messina-Bologna 1-1 (rigori 4-2) (`shootout_unknown`).
+- Coppa Italia, 02/09/1987, SPAL-Bologna 1-1 (rigori 5-4): Transfermarkt riporta solo la formazione, senza cambi; marcatori Marocchi 17' e Paradiso 86' da bolognafc.it, RSSSF e it.wikipedia. Sequenza dei rigori non registrata per questa gara e per Messina-Bologna 1-1 (rigori 4-2) (`shootout_unknown`).
 - Coppa Italia: date delle gare dei gironi di altre squadre e dei tabelloni ottavi/quarti/semifinali da Transfermarkt e Wikipedia; finale di ritorno il 18/05/1988 (Transfermarkt; Wikipedia riporta il 19/05).
 - Allenatore: Maifredi L.; autogol: nessuno rilevato.
 ## 1988/89

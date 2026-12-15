@@ -364,7 +364,28 @@
     "marronaro-lorenzo": 90,
     "pradella-loris": 90
    },
-   "events": [],
+   "events": [
+    {
+     "type": "goal",
+     "min": 17,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchi-giancarlo",
+     "player_name": "Marocchi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 86,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Paradiso",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
    "lineups": {
     "starters": [
      "cavalieri-enrico",
@@ -382,8 +403,7 @@
     "bench": []
    },
    "subs": [],
-   "shootout_unknown": true,
-   "goals_unknown": true
+   "shootout_unknown": true
   },
   {
    "id": "1987-09-06-messina-coppa-italia",
