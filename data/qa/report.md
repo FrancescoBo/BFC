@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 1990 (arricchite: 1976, solo seed: 14)
+- partite: 2024 (arricchite: 2010, solo seed: 14)
 - errori: 0
-- avvisi: 1159
+- avvisi: 1193
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1978-08-30-bari-coppa-italia: id diretta mancante
+- 1978-09-03-vicenza-coppa-italia: id diretta mancante
+- 1978-09-10-lazio-coppa-italia: id diretta mancante
+- 1978-09-17-pistoiese-coppa-italia: id diretta mancante
+- 1978-10-01-inter-serie-a: id diretta mancante
+- 1978-10-08-ascoli-serie-a: id diretta mancante
+- 1978-10-15-vicenza-serie-a: id diretta mancante
+- 1978-10-22-roma-serie-a: id diretta mancante
+- 1978-10-29-juventus-serie-a: id diretta mancante
+- 1978-11-05-fiorentina-serie-a: id diretta mancante
+- 1978-11-12-avellino-serie-a: id diretta mancante
+- 1978-11-19-atalanta-serie-a: id diretta mancante
+- 1978-11-26-catanzaro-serie-a: id diretta mancante
+- 1978-12-03-verona-serie-a: id diretta mancante
+- 1978-12-10-lazio-serie-a: id diretta mancante
+- 1978-12-17-napoli-serie-a: id diretta mancante
+- 1979-01-07-torino-serie-a: id diretta mancante
+- 1979-01-14-milan-serie-a: id diretta mancante
+- 1979-01-21-perugia-serie-a: id diretta mancante
+- 1979-01-28-inter-serie-a: id diretta mancante
+- 1979-02-04-ascoli-serie-a: id diretta mancante
+- 1979-02-11-vicenza-serie-a: id diretta mancante
+- 1979-02-18-roma-serie-a: id diretta mancante
+- 1979-03-04-juventus-serie-a: id diretta mancante
+- 1979-03-11-fiorentina-serie-a: id diretta mancante
+- 1979-03-18-avellino-serie-a: id diretta mancante
+- 1979-03-25-atalanta-serie-a: id diretta mancante
+- 1979-04-01-catanzaro-serie-a: id diretta mancante
+- 1979-04-08-verona-serie-a: id diretta mancante
+- 1979-04-14-lazio-serie-a: id diretta mancante
+- 1979-04-22-napoli-serie-a: id diretta mancante
+- 1979-04-29-torino-serie-a: id diretta mancante
+- 1979-05-06-milan-serie-a: id diretta mancante
+- 1979-05-13-perugia-serie-a: id diretta mancante
 - 1979-08-22-sambenedettese-coppa-italia: id diretta mancante
 - 1979-08-26-inter-coppa-italia: id diretta mancante
 - 1979-09-05-atalanta-coppa-italia: id diretta mancante
