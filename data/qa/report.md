@@ -1,8 +1,8 @@
 # Report controlli
 
-- partite: 1839 (arricchite: 1823, solo seed: 16)
+- partite: 1839 (arricchite: 1825, solo seed: 14)
 - errori: 0
-- avvisi: 1006
+- avvisi: 1008
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
@@ -18,6 +18,7 @@
 - 1983-10-02-spal-serie-c1: id diretta mancante
 - 1983-10-09-vicenza-serie-c1: id diretta mancante
 - 1983-10-16-rondinella-serie-c1: id diretta mancante
+- 1983-10-23-reggiana-serie-c1: id diretta mancante
 - 1983-10-30-modena-serie-c1: id diretta mancante
 - 1983-11-06-parma-serie-c1: id diretta mancante
 - 1983-11-13-rimini-serie-c1: id diretta mancante
@@ -35,6 +36,7 @@
 - 1984-02-26-rondinella-serie-c1: id diretta mancante
 - 1984-03-11-modena-serie-c1: id diretta mancante
 - 1984-03-18-parma-serie-c1: id diretta mancante
+- 1984-03-25-reggiana-serie-c1: id diretta mancante
 - 1984-04-01-rimini-serie-c1: id diretta mancante
 - 1984-04-08-ancona-serie-c1: id diretta mancante
 - 1984-04-15-carrarese-serie-c1: id diretta mancante

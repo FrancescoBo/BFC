@@ -1057,14 +1057,29 @@
    },
    "excel_score": null,
    "diretta": null,
-   "status": "seed",
-   "mins": {},
+   "status": "enriched",
    "coach": "cade-giancarlo",
    "city": "Bologna",
+   "num": 2283,
+   "mins": {
+    "bianchi-massimo": 90,
+    "bombardi-roberto": 90,
+    "logozzo-antonio": 90,
+    "dona-dario": 90,
+    "paris-adelmo": 90,
+    "ferri-fabio": 90,
+    "zerpelloni-vittorio": 56,
+    "pin-livio": 90,
+    "frutti-sauro": 90,
+    "facchini-luciano": 90,
+    "macina-marco": 82,
+    "marocchi-giancarlo": 35,
+    "de-ponti-gianluca": 9
+   },
    "events": [
     {
      "type": "goal",
-     "min": null,
+     "min": 62,
      "extra": null,
      "team": "BOL",
      "player": "macina-marco",
@@ -1073,8 +1088,39 @@
      "kind": "open"
     }
    ],
-   "num": 2283,
-   "goal_minutes_unknown": true
+   "lineups": {
+    "starters": [
+     "bianchi-massimo",
+     "bombardi-roberto",
+     "logozzo-antonio",
+     "dona-dario",
+     "paris-adelmo",
+     "ferri-fabio",
+     "zerpelloni-vittorio",
+     "pin-livio",
+     "frutti-sauro",
+     "facchini-luciano",
+     "macina-marco"
+    ],
+    "bench": [
+     "marocchi-giancarlo",
+     "de-ponti-gianluca"
+    ]
+   },
+   "subs": [
+    {
+     "min": 56,
+     "extra": null,
+     "in": "marocchi-giancarlo",
+     "out": "zerpelloni-vittorio"
+    },
+    {
+     "min": 82,
+     "extra": null,
+     "in": "de-ponti-gianluca",
+     "out": "macina-marco"
+    }
+   ]
   },
   {
    "id": "1983-10-30-modena-serie-c1",
@@ -2924,14 +2970,29 @@
    },
    "excel_score": null,
    "diretta": null,
-   "status": "seed",
-   "mins": {},
+   "status": "enriched",
    "coach": "cade-giancarlo",
    "city": "Reggio Emilia",
+   "num": 2304,
+   "mins": {
+    "bianchi-massimo": 90,
+    "bombardi-roberto": 90,
+    "logozzo-antonio": 90,
+    "dona-dario": 90,
+    "fabbri-franco": 90,
+    "ferri-fabio": 90,
+    "gazzaneo-francesco": 90,
+    "pin-livio": 90,
+    "frutti-sauro": 90,
+    "facchini-luciano": 69,
+    "foglietti-fabrizio": 69,
+    "zerpelloni-vittorio": 22,
+    "de-ponti-gianluca": 22
+   },
    "events": [
     {
      "type": "goal",
-     "min": null,
+     "min": 15,
      "extra": null,
      "team": "BOL",
      "player": "foglietti-fabrizio",
@@ -2941,7 +3002,7 @@
     },
     {
      "type": "goal",
-     "min": null,
+     "min": 81,
      "extra": null,
      "team": "BOL",
      "player": "frutti-sauro",
@@ -2951,7 +3012,7 @@
     },
     {
      "type": "goal",
-     "min": null,
+     "min": 88,
      "extra": null,
      "team": "BOL",
      "player": "zerpelloni-vittorio",
@@ -2960,8 +3021,39 @@
      "kind": "own_goal"
     }
    ],
-   "num": 2304,
-   "goal_minutes_unknown": true
+   "lineups": {
+    "starters": [
+     "bianchi-massimo",
+     "bombardi-roberto",
+     "logozzo-antonio",
+     "dona-dario",
+     "fabbri-franco",
+     "ferri-fabio",
+     "gazzaneo-francesco",
+     "pin-livio",
+     "frutti-sauro",
+     "facchini-luciano",
+     "foglietti-fabrizio"
+    ],
+    "bench": [
+     "zerpelloni-vittorio",
+     "de-ponti-gianluca"
+    ]
+   },
+   "subs": [
+    {
+     "min": 69,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "facchini-luciano"
+    },
+    {
+     "min": 69,
+     "extra": null,
+     "in": "de-ponti-gianluca",
+     "out": "foglietti-fabrizio"
+    }
+   ]
   },
   {
    "id": "1984-04-01-rimini-serie-c1",
