@@ -1,13 +1,60 @@
 # Report controlli
 
-- partite: 1665 (arricchite: 1655, solo seed: 10)
+- partite: 1712 (arricchite: 1702, solo seed: 10)
 - errori: 0
-- avvisi: 838
+- avvisi: 885
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1986-08-24-udinese-coppa-italia: id diretta mancante
+- 1986-08-27-cavese-coppa-italia: id diretta mancante
+- 1986-08-31-catania-coppa-italia: id diretta mancante
+- 1986-09-03-inter-coppa-italia: id diretta mancante
+- 1986-09-07-catanzaro-coppa-italia: id diretta mancante
+- 1986-09-14-catania-serie-b: id diretta mancante
+- 1986-09-21-campobasso-serie-b: id diretta mancante
+- 1986-09-28-genoa-serie-b: id diretta mancante
+- 1986-10-05-lazio-serie-b: id diretta mancante
+- 1986-10-12-triestina-serie-b: id diretta mancante
+- 1986-10-19-vicenza-serie-b: id diretta mancante
+- 1986-10-26-lecce-serie-b: id diretta mancante
+- 1986-11-02-arezzo-serie-b: id diretta mancante
+- 1986-11-09-cremonese-serie-b: id diretta mancante
+- 1986-11-16-messina-serie-b: id diretta mancante
+- 1986-11-23-bari-serie-b: id diretta mancante
+- 1986-11-30-parma-serie-b: id diretta mancante
+- 1986-12-07-cagliari-serie-b: id diretta mancante
+- 1986-12-14-pisa-serie-b: id diretta mancante
+- 1986-12-21-sambenedettese-serie-b: id diretta mancante
+- 1987-01-04-taranto-serie-b: id diretta mancante
+- 1987-01-18-cesena-serie-b: id diretta mancante
+- 1987-01-25-modena-serie-b: id diretta mancante
+- 1987-02-01-pescara-serie-b: id diretta mancante
+- 1987-02-08-catania-serie-b: id diretta mancante
+- 1987-02-15-campobasso-serie-b: id diretta mancante
+- 1987-02-25-roma-coppa-italia: id diretta mancante
+- 1987-03-01-genoa-serie-b: id diretta mancante
+- 1987-03-08-lazio-serie-b: id diretta mancante
+- 1987-03-15-triestina-serie-b: id diretta mancante
+- 1987-03-22-vicenza-serie-b: id diretta mancante
+- 1987-03-29-lecce-serie-b: id diretta mancante
+- 1987-04-05-arezzo-serie-b: id diretta mancante
+- 1987-04-08-roma-coppa-italia: id diretta mancante
+- 1987-04-12-cremonese-serie-b: id diretta mancante
+- 1987-04-18-messina-serie-b: id diretta mancante
+- 1987-04-26-bari-serie-b: id diretta mancante
+- 1987-04-29-napoli-coppa-italia: id diretta mancante
+- 1987-05-03-parma-serie-b: id diretta mancante
+- 1987-05-07-napoli-coppa-italia: id diretta mancante
+- 1987-05-10-cagliari-serie-b: id diretta mancante
+- 1987-05-17-pisa-serie-b: id diretta mancante
+- 1987-05-23-sambenedettese-serie-b: id diretta mancante
+- 1987-05-31-taranto-serie-b: id diretta mancante
+- 1987-06-07-pescara-serie-b: id diretta mancante
+- 1987-06-14-cesena-serie-b: id diretta mancante
+- 1987-06-21-modena-serie-b: id diretta mancante
 - 1987-08-23-campobasso-coppa-italia: id diretta mancante
 - 1987-08-26-cesena-coppa-italia: id diretta mancante
 - 1987-08-30-verona-coppa-italia: id diretta mancante

@@ -179,6 +179,13 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1986/87
+- Numerazione 2400–2446 verificata su bolognafc.it/storico-stagione/1986-87/ (stesse 47 partite, stessi risultati e marcatori).
+- Bologna 10º con 36 punti (10 V, 16 N, 12 P, 40-38): coincide con la classifica; i 380 risultati producono la classifica di Wikipedia prima delle penalizzazioni (Lazio -9, Cagliari -5, Triestina -4).
+- Date: Bologna-Pescara (17ª) recuperata l'01/02/1987 secondo bolognafc.it (Transfermarkt 11/01); dalla 22ª giornata (Genoa-Bologna 01/03/1987) le date di bolognafc.it e it.wikipedia sono di una settimana dopo quelle di Transfermarkt: adottate le prime. Coppa Italia, ritorno dei quarti: 07/05/1987 (bolognafc.it; it.wikipedia 06/05).
+- Omonimi: due «Paolo Rossi» nella rosa (525371 difensore 1960 = `rossi-paolo`, 579067 attaccante 1965 = `rossi-paolo-2`): abbinamento ID-data di nascita dedotto dall'ordine della rosa di Transfermarkt.
+- Cartellini: 6 espulsioni del Bologna segnalate da Transfermarkt come rosse; seconde ammonizioni non distinguibili.
+- Allenatori: Guerini V. fino al 12/04/1987 (28ª giornata), Fabbri G.B. dalla 29ª (it.wikipedia).
 ## 1987/88
 - Numerazione 2447–2491 verificata su bolognafc.it/storico-stagione/1987-88/ (stesse 45 partite, stessi risultati).
 - Serie B: Bologna primo con 51 punti (17 V, 17 N, 4 P, 62-37); i 380 risultati delle giornate producono la classifica di Wikipedia.
