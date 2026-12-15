@@ -1,13 +1,56 @@
 # Report controlli
 
-- partite: 1712 (arricchite: 1702, solo seed: 10)
+- partite: 1755 (arricchite: 1745, solo seed: 10)
 - errori: 0
-- avvisi: 885
+- avvisi: 928
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1985-08-21-pisa-coppa-italia: id diretta mancante
+- 1985-08-25-cremonese-coppa-italia: id diretta mancante
+- 1985-08-28-verona-coppa-italia: id diretta mancante
+- 1985-09-01-parma-coppa-italia: id diretta mancante
+- 1985-09-04-piacenza-coppa-italia: id diretta mancante
+- 1985-09-08-pescara-serie-b: id diretta mancante
+- 1985-09-15-lazio-serie-b: id diretta mancante
+- 1985-09-22-empoli-serie-b: id diretta mancante
+- 1985-09-29-vicenza-serie-b: id diretta mancante
+- 1985-10-06-cremonese-serie-b: id diretta mancante
+- 1985-10-13-monza-serie-b: id diretta mancante
+- 1985-10-20-catanzaro-serie-b: id diretta mancante
+- 1985-10-27-palermo-serie-b: id diretta mancante
+- 1985-11-03-brescia-serie-b: id diretta mancante
+- 1985-11-10-cesena-serie-b: id diretta mancante
+- 1985-11-17-triestina-serie-b: id diretta mancante
+- 1985-11-24-campobasso-serie-b: id diretta mancante
+- 1985-12-01-arezzo-serie-b: id diretta mancante
+- 1985-12-08-sambenedettese-serie-b: id diretta mancante
+- 1985-12-15-cagliari-serie-b: id diretta mancante
+- 1985-12-22-ascoli-serie-b: id diretta mancante
+- 1986-01-05-genoa-serie-b: id diretta mancante
+- 1986-01-12-perugia-serie-b: id diretta mancante
+- 1986-01-19-catania-serie-b: id diretta mancante
+- 1986-01-26-pescara-serie-b: id diretta mancante
+- 1986-02-02-lazio-serie-b: id diretta mancante
+- 1986-02-09-empoli-serie-b: id diretta mancante
+- 1986-02-16-vicenza-serie-b: id diretta mancante
+- 1986-02-23-cremonese-serie-b: id diretta mancante
+- 1986-03-02-monza-serie-b: id diretta mancante
+- 1986-03-09-catanzaro-serie-b: id diretta mancante
+- 1986-03-16-palermo-serie-b: id diretta mancante
+- 1986-03-29-brescia-serie-b: id diretta mancante
+- 1986-04-06-cesena-serie-b: id diretta mancante
+- 1986-04-13-triestina-serie-b: id diretta mancante
+- 1986-04-27-campobasso-serie-b: id diretta mancante
+- 1986-05-04-arezzo-serie-b: id diretta mancante
+- 1986-05-11-sambenedettese-serie-b: id diretta mancante
+- 1986-05-18-cagliari-serie-b: id diretta mancante
+- 1986-05-25-ascoli-serie-b: id diretta mancante
+- 1986-06-01-genoa-serie-b: id diretta mancante
+- 1986-06-08-perugia-serie-b: id diretta mancante
+- 1986-06-15-catania-serie-b: id diretta mancante
 - 1986-08-24-udinese-coppa-italia: id diretta mancante
 - 1986-08-27-cavese-coppa-italia: id diretta mancante
 - 1986-08-31-catania-coppa-italia: id diretta mancante

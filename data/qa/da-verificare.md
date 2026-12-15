@@ -179,6 +179,12 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1985/86
+- Numerazione 2357–2399 verificata su bolognafc.it/storico-stagione/1985-86/ (stesse 43 partite, stessi risultati e marcatori).
+- Bologna 6º con 41 punti (15 V, 11 N, 12 P, 37-29): coincide con la classifica; i 380 risultati producono la classifica di Wikipedia prima della penalizzazione (Triestina -1).
+- Coppa Italia: classifiche dei gironi calcolate dai risultati di Transfermarkt (due punti a vittoria; a parità di punti ordine per differenza reti, per Atalanta-Sampdoria-Lazio e Padova-Napoli-Lecce); quarto Torino-Sampdoria 3-4 come da Transfermarkt (Wikipedia: qualificazione assegnata alla Sampdoria per disordini dei tifosi durante i supplementari); date dei turni a eliminazione da Transfermarkt (solo prima gara di andata e di ritorno di ogni turno).
+- Allenatore: Mazzone C. per tutta la stagione (it.wikipedia).
+- Cartellini: espulsioni segnalate da Transfermarkt come rosse; seconde ammonizioni non distinguibili.
 ## 1986/87
 - Numerazione 2400–2446 verificata su bolognafc.it/storico-stagione/1986-87/ (stesse 47 partite, stessi risultati e marcatori).
 - Bologna 10º con 36 punti (10 V, 16 N, 12 P, 40-38): coincide con la classifica; i 380 risultati producono la classifica di Wikipedia prima delle penalizzazioni (Lazio -9, Cagliari -5, Triestina -4).
