@@ -1,0 +1,3250 @@
+{
+ "season": "1981/82",
+ "matches": [
+  {
+   "id": "1981-08-23-lazio-coppa-italia",
+   "season": "1981/82",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 7",
+    "stage": "group",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1981-08-23",
+   "home": "Lazio",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Roma",
+   "num": 2194,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 61,
+    "zuccheri-fulvio": 90,
+    "colomba-franco": 90,
+    "chiorri-alviero": 90,
+    "fiorini-giuliano": 85,
+    "cecilli-marco": 30,
+    "marocchi-marco": 6
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Ferretti S.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 40,
+     "extra": null,
+     "team": "BOL",
+     "player": "paris-adelmo",
+     "player_name": "Paris A.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "colomba-franco",
+     "chiorri-alviero",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "cecilli-marco",
+     "marocchi-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 61,
+     "extra": null,
+     "in": "cecilli-marco",
+     "out": "pileggi-danilo"
+    },
+    {
+     "min": 85,
+     "extra": null,
+     "in": "marocchi-marco",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1981-08-26-udinese-coppa-italia",
+   "season": "1981/82",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 7",
+    "stage": "group",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1981-08-26",
+   "home": "Udinese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Udine",
+   "num": 2195,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "cecilli-marco": 90,
+    "fabbri-franco": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 73,
+    "paris-adelmo": 80,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "colomba-franco": 90,
+    "chiorri-alviero": 90,
+    "fiorini-giuliano": 90,
+    "marocchi-marco": 18,
+    "chiodi-stefano": 11
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 27,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Lelé O.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "cecilli-marco",
+     "fabbri-franco",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "colomba-franco",
+     "chiorri-alviero",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "marocchi-marco",
+     "chiodi-stefano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 73,
+     "extra": null,
+     "in": "marocchi-marco",
+     "out": "baldini-franco"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "in": "chiodi-stefano",
+     "out": "paris-adelmo"
+    }
+   ]
+  },
+  {
+   "id": "1981-09-02-pisa-coppa-italia",
+   "season": "1981/82",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 7",
+    "stage": "group",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1981-09-02",
+   "home": "Bologna",
+   "away": "Pisa",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2196,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "colomba-franco": 90,
+    "chiorri-alviero": 69,
+    "fiorini-giuliano": 62,
+    "marocchi-marco": 29,
+    "chiodi-stefano": 22
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 15,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "colomba-franco",
+     "chiorri-alviero",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "marocchi-marco",
+     "chiodi-stefano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 62,
+     "extra": null,
+     "in": "marocchi-marco",
+     "out": "fiorini-giuliano"
+    },
+    {
+     "min": 69,
+     "extra": null,
+     "in": "chiodi-stefano",
+     "out": "chiorri-alviero"
+    }
+   ]
+  },
+  {
+   "id": "1981-09-06-reggiana-coppa-italia",
+   "season": "1981/82",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 7",
+    "stage": "group",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1981-09-06",
+   "home": "Bologna",
+   "away": "Reggiana",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2197,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 59,
+    "zuccheri-fulvio": 90,
+    "colomba-franco": 46,
+    "chiorri-alviero": 90,
+    "marocchi-marco": 90,
+    "chiodi-stefano": 90,
+    "mancini-roberto": 45,
+    "cecilli-marco": 32
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 20,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchi-marco",
+     "player_name": "Marocchi M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 22,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiodi-stefano",
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Zandoli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Trevisanello S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "colomba-franco",
+     "chiorri-alviero",
+     "marocchi-marco",
+     "chiodi-stefano"
+    ],
+    "bench": [
+     "mancini-roberto",
+     "cecilli-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "mancini-roberto",
+     "out": "colomba-franco"
+    },
+    {
+     "min": 59,
+     "extra": null,
+     "in": "cecilli-marco",
+     "out": "paris-adelmo"
+    }
+   ]
+  },
+  {
+   "id": "1981-09-13-cagliari-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "1",
+    "stage": "matchday",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1981-09-13",
+   "home": "Bologna",
+   "away": "Cagliari",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2198,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "mozzini-roberto": 90,
+    "benedetti-corrado": 90,
+    "paris-adelmo": 90,
+    "baldini-franco": 90,
+    "pileggi-danilo": 89,
+    "zuccheri-fulvio": 90,
+    "colomba-franco": 90,
+    "chiorri-alviero": 90,
+    "fiorini-giuliano": 73,
+    "mancini-roberto": 18,
+    "chiodi-stefano": 2
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 20,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bellini G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiorri-alviero",
+     "player_name": "Chiorri A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "mozzini-roberto",
+     "benedetti-corrado",
+     "paris-adelmo",
+     "baldini-franco",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "colomba-franco",
+     "chiorri-alviero",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "mancini-roberto",
+     "chiodi-stefano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 73,
+     "extra": null,
+     "in": "mancini-roberto",
+     "out": "fiorini-giuliano"
+    },
+    {
+     "min": 89,
+     "extra": null,
+     "in": "chiodi-stefano",
+     "out": "pileggi-danilo"
+    }
+   ]
+  },
+  {
+   "id": "1981-09-20-torino-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "2",
+    "stage": "matchday",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1981-09-20",
+   "home": "Torino",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Torino",
+   "num": 2199,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 78,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 70,
+    "colomba-franco": 90,
+    "chiorri-alviero": 90,
+    "chiodi-stefano": 90,
+    "cecilli-marco": 21,
+    "mancini-roberto": 13
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 78,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pulici P.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "colomba-franco",
+     "chiorri-alviero",
+     "chiodi-stefano"
+    ],
+    "bench": [
+     "cecilli-marco",
+     "mancini-roberto"
+    ]
+   },
+   "subs": [
+    {
+     "min": 70,
+     "extra": null,
+     "in": "cecilli-marco",
+     "out": "zuccheri-fulvio"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "in": "mancini-roberto",
+     "out": "baldini-franco"
+    }
+   ]
+  },
+  {
+   "id": "1981-09-27-catanzaro-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "3",
+    "stage": "matchday",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1981-09-27",
+   "home": "Bologna",
+   "away": "Catanzaro",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2200,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "colomba-franco": 90,
+    "chiorri-alviero": 90,
+    "marocchi-marco": 62,
+    "fiorini-giuliano": 90,
+    "mancini-roberto": 29
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "colomba-franco",
+     "chiorri-alviero",
+     "marocchi-marco",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "mancini-roberto"
+    ]
+   },
+   "subs": [
+    {
+     "min": 62,
+     "extra": null,
+     "in": "mancini-roberto",
+     "out": "marocchi-marco"
+    }
+   ]
+  },
+  {
+   "id": "1981-10-04-como-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "4",
+    "stage": "matchday",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1981-10-04",
+   "home": "Como",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Como",
+   "num": 2201,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "cecilli-marco": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "chiorri-alviero": 57,
+    "fiorini-giuliano": 75,
+    "mancini-roberto": 34,
+    "chiodi-stefano": 16
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 15,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Nicoletti M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Rosa G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 74,
+     "extra": null,
+     "team": "BOL",
+     "player": "pileggi-danilo",
+     "player_name": "Pileggi D.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 78,
+     "extra": null,
+     "team": "BOL",
+     "player": "mancini-roberto",
+     "player_name": "Mancini R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "cecilli-marco",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "sali-renato",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "neumann-herbert",
+     "colomba-franco",
+     "chiorri-alviero",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "mancini-roberto",
+     "chiodi-stefano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 57,
+     "extra": null,
+     "in": "mancini-roberto",
+     "out": "chiorri-alviero"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "chiodi-stefano",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1981-10-11-milan-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "5",
+    "stage": "matchday",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1981-10-11",
+   "home": "Bologna",
+   "away": "Milan",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2202,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "cecilli-marco": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "fiorini-giuliano": 60,
+    "chiodi-stefano": 31
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "cecilli-marco",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "sali-renato",
+     "baldini-franco",
+     "paris-adelmo",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "chiodi-stefano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 60,
+     "extra": null,
+     "in": "chiodi-stefano",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1981-10-25-avellino-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "6",
+    "stage": "matchday",
+    "number": 6,
+    "leg": null
+   },
+   "date": "1981-10-25",
+   "home": "Avellino",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Avellino",
+   "num": 2203,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "cecilli-marco": 90,
+    "benedetti-corrado": 90,
+    "mozzini-roberto": 90,
+    "sali-renato": 90,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 88,
+    "chiodi-stefano": 90,
+    "tinti-tullio": 3
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 8,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiodi-stefano",
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "cecilli-marco",
+     "benedetti-corrado",
+     "mozzini-roberto",
+     "sali-renato",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "chiodi-stefano"
+    ],
+    "bench": [
+     "tinti-tullio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 88,
+     "extra": null,
+     "in": "tinti-tullio",
+     "out": "mancini-roberto"
+    }
+   ]
+  },
+  {
+   "id": "1981-11-01-cesena-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "7",
+    "stage": "matchday",
+    "number": 7,
+    "leg": null
+   },
+   "date": "1981-11-01",
+   "home": "Bologna",
+   "away": "Cesena",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2204,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "cecilli-marco": 54,
+    "benedetti-corrado": 90,
+    "mozzini-roberto": 90,
+    "carrera-giorgio": 90,
+    "baldini-franco": 64,
+    "paris-adelmo": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "chiodi-stefano": 90,
+    "zuccheri-fulvio": 37,
+    "chiorri-alviero": 27
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "cecilli-marco",
+     "benedetti-corrado",
+     "mozzini-roberto",
+     "carrera-giorgio",
+     "baldini-franco",
+     "paris-adelmo",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "chiodi-stefano"
+    ],
+    "bench": [
+     "zuccheri-fulvio",
+     "chiorri-alviero"
+    ]
+   },
+   "subs": [
+    {
+     "min": 54,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "cecilli-marco"
+    },
+    {
+     "min": 64,
+     "extra": null,
+     "in": "chiorri-alviero",
+     "out": "baldini-franco"
+    }
+   ]
+  },
+  {
+   "id": "1981-11-08-roma-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "8",
+    "stage": "matchday",
+    "number": 8,
+    "leg": null
+   },
+   "date": "1981-11-08",
+   "home": "Roma",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     3,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Roma",
+   "num": 2205,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "cecilli-marco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 77,
+    "paris-adelmo": 90,
+    "tinti-tullio": 46,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "chiodi-stefano": 90,
+    "mancini-roberto": 45,
+    "zuccheri-fulvio": 14
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pruzzo R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 53,
+     "extra": null,
+     "team": "BOL",
+     "player": "mancini-roberto",
+     "player_name": "Mancini R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Conti B.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pruzzo R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "cecilli-marco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "tinti-tullio",
+     "neumann-herbert",
+     "colomba-franco",
+     "chiodi-stefano"
+    ],
+    "bench": [
+     "mancini-roberto",
+     "zuccheri-fulvio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "mancini-roberto",
+     "out": "tinti-tullio"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "baldini-franco"
+    }
+   ]
+  },
+  {
+   "id": "1981-11-22-juventus-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "9",
+    "stage": "matchday",
+    "number": 9,
+    "leg": null
+   },
+   "date": "1981-11-22",
+   "home": "Juventus",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Torino",
+   "num": 2206,
+   "mins": {
+    "baldini-franco": 46,
+    "paris-adelmo": 90,
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "mozzini-roberto": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "chiodi-stefano": 69,
+    "zuccheri-fulvio": 45,
+    "macina-marco": 22
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 17,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Virdis P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 48,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Cabrini A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "baldini-franco",
+     "paris-adelmo",
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "mozzini-roberto",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "chiodi-stefano"
+    ],
+    "bench": [
+     "zuccheri-fulvio",
+     "macina-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "baldini-franco"
+    },
+    {
+     "min": 69,
+     "extra": null,
+     "in": "macina-marco",
+     "out": "chiodi-stefano"
+    }
+   ]
+  },
+  {
+   "id": "1981-11-29-napoli-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "10",
+    "stage": "matchday",
+    "number": 10,
+    "leg": null
+   },
+   "date": "1981-11-29",
+   "home": "Bologna",
+   "away": "Napoli",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2207,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "mozzini-roberto": 90,
+    "paris-adelmo": 63,
+    "tinti-tullio": 90,
+    "zuccheri-fulvio": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "fiorini-giuliano": 71,
+    "baldini-franco": 28,
+    "macina-marco": 20
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 5,
+     "extra": null,
+     "team": "BOL",
+     "player": "benedetti-corrado",
+     "player_name": "Benedetti C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 10,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Damiani O.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 22,
+     "extra": null,
+     "team": "BOL",
+     "player": "benedetti-corrado",
+     "player_name": "Benedetti C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 59,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bruscolotti G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "mozzini-roberto",
+     "paris-adelmo",
+     "tinti-tullio",
+     "zuccheri-fulvio",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "baldini-franco",
+     "macina-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 63,
+     "extra": null,
+     "in": "baldini-franco",
+     "out": "paris-adelmo"
+    },
+    {
+     "min": 71,
+     "extra": null,
+     "in": "macina-marco",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1981-12-13-fiorentina-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "11",
+    "stage": "matchday",
+    "number": 11,
+    "leg": null
+   },
+   "date": "1981-12-13",
+   "home": "Bologna",
+   "away": "Fiorentina",
+   "score": {
+    "ft": [
+     0,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2208,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "chiodi-stefano": 66,
+    "fiorini-giuliano": 25
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 1,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pecci E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Miani L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "chiodi-stefano"
+    ],
+    "bench": [
+     "fiorini-giuliano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 66,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "chiodi-stefano"
+    }
+   ]
+  },
+  {
+   "id": "1981-12-20-udinese-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "12",
+    "stage": "matchday",
+    "number": 12,
+    "leg": null
+   },
+   "date": "1981-12-20",
+   "home": "Udinese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Udine",
+   "num": 2209,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "cecilli-marco": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 73,
+    "paris-adelmo": 90,
+    "zuccheri-fulvio": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "fiorini-giuliano": 88,
+    "mozzini-roberto": 18,
+    "baldini-franco": 3
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 58,
+     "extra": null,
+     "team": "BOL",
+     "player": "mancini-roberto",
+     "player_name": "Mancini R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 63,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Causio F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 69,
+     "extra": null,
+     "team": "BOL",
+     "player": "neumann-herbert",
+     "player_name": "Neumann H.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 83,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Orazi A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "cecilli-marco",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "paris-adelmo",
+     "zuccheri-fulvio",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "mozzini-roberto",
+     "baldini-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 73,
+     "extra": null,
+     "in": "mozzini-roberto",
+     "out": "carrera-giorgio"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "in": "baldini-franco",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1982-01-03-genoa-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "13",
+    "stage": "matchday",
+    "number": 13,
+    "leg": null
+   },
+   "date": "1982-01-03",
+   "home": "Bologna",
+   "away": "Genoa",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2210,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "fiorini-giuliano": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 43,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Briaschi M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 57,
+     "extra": null,
+     "team": "BOL",
+     "player": "mancini-roberto",
+     "player_name": "Mancini R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1982-01-10-inter-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "14",
+    "stage": "matchday",
+    "number": 14,
+    "leg": null
+   },
+   "date": "1982-01-10",
+   "home": "Inter",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Milano",
+   "num": 2211,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "cecilli-marco": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "baldini-franco": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "neumann-herbert": 61,
+    "colomba-franco": 90,
+    "mancini-roberto": 47,
+    "fiorini-giuliano": 44,
+    "chiorri-alviero": 30
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 34,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bergomi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Altobelli A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 79,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "cecilli-marco",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "baldini-franco",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto"
+    ],
+    "bench": [
+     "fiorini-giuliano",
+     "chiorri-alviero"
+    ]
+   },
+   "subs": [
+    {
+     "min": 47,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "mancini-roberto"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "in": "chiorri-alviero",
+     "out": "neumann-herbert"
+    }
+   ]
+  },
+  {
+   "id": "1982-01-17-ascoli-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "15",
+    "stage": "matchday",
+    "number": 15,
+    "leg": null
+   },
+   "date": "1982-01-17",
+   "home": "Bologna",
+   "away": "Ascoli",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2212,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "fiorini-giuliano": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mandorlini A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 54,
+     "extra": null,
+     "team": "BOL",
+     "player": "pileggi-danilo",
+     "player_name": "Pileggi D.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 60,
+     "extra": null,
+     "team": "BOL",
+     "player": "mancini-roberto",
+     "player_name": "Mancini R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1982-01-24-cagliari-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "16",
+    "stage": "matchday",
+    "number": 16,
+    "leg": null
+   },
+   "date": "1982-01-24",
+   "home": "Cagliari",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Cagliari",
+   "num": 2213,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 85,
+    "zuccheri-fulvio": 90,
+    "neumann-herbert": 90,
+    "chiorri-alviero": 90,
+    "mancini-roberto": 90,
+    "tinti-tullio": 6
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiorri-alviero",
+     "player_name": "Chiorri A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Osellame C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Osellame C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "BOL",
+     "player": "mancini-roberto",
+     "player_name": "Mancini R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "neumann-herbert",
+     "chiorri-alviero",
+     "mancini-roberto"
+    ],
+    "bench": [
+     "tinti-tullio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 85,
+     "extra": null,
+     "in": "tinti-tullio",
+     "out": "pileggi-danilo"
+    }
+   ]
+  },
+  {
+   "id": "1982-01-31-torino-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "17",
+    "stage": "matchday",
+    "number": 17,
+    "leg": null
+   },
+   "date": "1982-01-31",
+   "home": "Bologna",
+   "away": "Torino",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2214,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "benedetti-corrado": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "chiorri-alviero": 76,
+    "mancini-roberto": 90,
+    "chiodi-stefano": 15
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "benedetti-corrado",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "neumann-herbert",
+     "colomba-franco",
+     "chiorri-alviero",
+     "mancini-roberto"
+    ],
+    "bench": [
+     "chiodi-stefano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 76,
+     "extra": null,
+     "in": "chiodi-stefano",
+     "out": "chiorri-alviero"
+    }
+   ]
+  },
+  {
+   "id": "1982-02-07-catanzaro-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "18",
+    "stage": "matchday",
+    "number": 18,
+    "leg": null
+   },
+   "date": "1982-02-07",
+   "home": "Catanzaro",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Catanzaro",
+   "num": 2215,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "cecilli-marco": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 68,
+    "zuccheri-fulvio": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "fiorini-giuliano": 46,
+    "chiodi-stefano": 45,
+    "tinti-tullio": 23
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 11,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Sabato A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "cecilli-marco",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "colomba-franco",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "chiodi-stefano",
+     "tinti-tullio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "chiodi-stefano",
+     "out": "fiorini-giuliano"
+    },
+    {
+     "min": 68,
+     "extra": null,
+     "in": "tinti-tullio",
+     "out": "pileggi-danilo"
+    }
+   ]
+  },
+  {
+   "id": "1982-02-14-como-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "19",
+    "stage": "matchday",
+    "number": 19,
+    "leg": null
+   },
+   "date": "1982-02-14",
+   "home": "Bologna",
+   "away": "Como",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2216,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "cecilli-marco": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "chiodi-stefano": 46,
+    "macina-marco": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 46,
+     "extra": null,
+     "team": "BOL",
+     "player": "colomba-franco",
+     "player_name": "Colomba F.",
+     "assist": "cecilli-marco",
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "cecilli-marco",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "colomba-franco",
+     "mancini-roberto",
+     "chiodi-stefano"
+    ],
+    "bench": [
+     "macina-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "macina-marco",
+     "out": "chiodi-stefano"
+    }
+   ]
+  },
+  {
+   "id": "1982-02-28-milan-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "20",
+    "stage": "matchday",
+    "number": 20,
+    "leg": null
+   },
+   "date": "1982-02-28",
+   "home": "Milan",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Milano",
+   "num": 2217,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "cecilli-marco": 26,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "baldini-franco": 78,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "colomba-franco": 90,
+    "chiorri-alviero": 90,
+    "mancini-roberto": 90,
+    "zuccheri-fulvio": 65,
+    "chiodi-stefano": 13
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 32,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Moro A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 63,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiorri-alviero",
+     "player_name": "Chiorri A.",
+     "assist": "colomba-franco",
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 65,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Buriani R.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Piotti O.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "cecilli-marco",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "colomba-franco",
+     "chiorri-alviero",
+     "mancini-roberto"
+    ],
+    "bench": [
+     "zuccheri-fulvio",
+     "chiodi-stefano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 26,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "cecilli-marco"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "in": "chiodi-stefano",
+     "out": "baldini-franco"
+    }
+   ]
+  },
+  {
+   "id": "1982-03-07-avellino-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "21",
+    "stage": "matchday",
+    "number": 21,
+    "leg": null
+   },
+   "date": "1982-03-07",
+   "home": "Bologna",
+   "away": "Avellino",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Bologna",
+   "num": 2218,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 57,
+    "colomba-franco": 90,
+    "chiorri-alviero": 90,
+    "mancini-roberto": 90,
+    "macina-marco": 34
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "BOL",
+     "player": "mancini-roberto",
+     "player_name": "Mancini R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "colomba-franco",
+     "chiorri-alviero",
+     "mancini-roberto"
+    ],
+    "bench": [
+     "macina-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 57,
+     "extra": null,
+     "in": "macina-marco",
+     "out": "pileggi-danilo"
+    }
+   ]
+  },
+  {
+   "id": "1982-03-14-cesena-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "22",
+    "stage": "matchday",
+    "number": 22,
+    "leg": null
+   },
+   "date": "1982-03-14",
+   "home": "Cesena",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     4,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "burgnich-tarcisio",
+   "city": "Cesena",
+   "num": 2219,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "mozzini-roberto": 30,
+    "baldini-franco": 66,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "colomba-franco": 90,
+    "chiorri-alviero": 90,
+    "mancini-roberto": 90,
+    "zuccheri-fulvio": 61,
+    "macina-marco": 25
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Garlini O.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 26,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Schachner W.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 72,
+     "extra": null,
+     "team": "BOL",
+     "player": "fabbri-franco",
+     "player_name": "Fabbri F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 82,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Garlini O.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 87,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Garlini O.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "colomba-franco",
+     "chiorri-alviero",
+     "mancini-roberto"
+    ],
+    "bench": [
+     "zuccheri-fulvio",
+     "macina-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 30,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "mozzini-roberto"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "in": "macina-marco",
+     "out": "baldini-franco"
+    }
+   ]
+  },
+  {
+   "id": "1982-03-21-roma-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "23",
+    "stage": "matchday",
+    "number": 23,
+    "leg": null
+   },
+   "date": "1982-03-21",
+   "home": "Bologna",
+   "away": "Roma",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "liguori-francesco",
+   "city": "Bologna",
+   "num": 2220,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "mozzini-roberto": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "neumann-herbert": 67,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "fiorini-giuliano": 86,
+    "baldini-franco": 24,
+    "macina-marco": 5
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 20,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 48,
+     "extra": null,
+     "team": "BOL",
+     "player": "mancini-roberto",
+     "player_name": "Mancini R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "mozzini-roberto",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "baldini-franco",
+     "macina-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 67,
+     "extra": null,
+     "in": "baldini-franco",
+     "out": "neumann-herbert"
+    },
+    {
+     "min": 86,
+     "extra": null,
+     "in": "macina-marco",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1982-03-28-juventus-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "24",
+    "stage": "matchday",
+    "number": 24,
+    "leg": null
+   },
+   "date": "1982-03-28",
+   "home": "Bologna",
+   "away": "Juventus",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "liguori-francesco",
+   "city": "Bologna",
+   "num": 2221,
+   "mins": {
+    "paris-adelmo": 90,
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "cilona-luciano": 90,
+    "mozzini-roberto": 90,
+    "pileggi-danilo": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 89,
+    "fiorini-giuliano": 87,
+    "chiorri-alviero": 4,
+    "chiodi-stefano": 2
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "paris-adelmo",
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "cilona-luciano",
+     "mozzini-roberto",
+     "pileggi-danilo",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "chiorri-alviero",
+     "chiodi-stefano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 87,
+     "extra": null,
+     "in": "chiorri-alviero",
+     "out": "fiorini-giuliano"
+    },
+    {
+     "min": 89,
+     "extra": null,
+     "in": "chiodi-stefano",
+     "out": "mancini-roberto"
+    }
+   ]
+  },
+  {
+   "id": "1982-04-04-napoli-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "25",
+    "stage": "matchday",
+    "number": 25,
+    "leg": null
+   },
+   "date": "1982-04-04",
+   "home": "Napoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "liguori-francesco",
+   "city": "Napoli",
+   "num": 2222,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "cilona-luciano": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "neumann-herbert": 90,
+    "colomba-franco": 42,
+    "mancini-roberto": 90,
+    "fiorini-giuliano": 60,
+    "baldini-franco": 49,
+    "chiorri-alviero": 31
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 44,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bruscolotti G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 52,
+     "extra": null,
+     "team": "BOL",
+     "player": "fabbri-franco",
+     "player_name": "Fabbri F.",
+     "assist": null,
+     "kind": "own_goal"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "cilona-luciano",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "neumann-herbert",
+     "colomba-franco",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "baldini-franco",
+     "chiorri-alviero"
+    ]
+   },
+   "subs": [
+    {
+     "min": 42,
+     "extra": null,
+     "in": "baldini-franco",
+     "out": "colomba-franco"
+    },
+    {
+     "min": 60,
+     "extra": null,
+     "in": "chiorri-alviero",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1982-04-18-fiorentina-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "26",
+    "stage": "matchday",
+    "number": 26,
+    "leg": null
+   },
+   "date": "1982-04-18",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "liguori-francesco",
+   "city": "Firenze",
+   "num": 2223,
+   "mins": {
+    "zinetti-giuseppe": 60,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "cilona-luciano": 90,
+    "tinti-tullio": 77,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "neumann-herbert": 90,
+    "mancini-roberto": 90,
+    "chiodi-stefano": 90,
+    "boschin-oriano": 31,
+    "baldini-franco": 14
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 51,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Graziani F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "cilona-luciano",
+     "tinti-tullio",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "neumann-herbert",
+     "mancini-roberto",
+     "chiodi-stefano"
+    ],
+    "bench": [
+     "boschin-oriano",
+     "baldini-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 60,
+     "extra": null,
+     "in": "boschin-oriano",
+     "out": "zinetti-giuseppe"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "in": "baldini-franco",
+     "out": "tinti-tullio"
+    }
+   ]
+  },
+  {
+   "id": "1982-04-25-udinese-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "27",
+    "stage": "matchday",
+    "number": 27,
+    "leg": null
+   },
+   "date": "1982-04-25",
+   "home": "Bologna",
+   "away": "Udinese",
+   "score": {
+    "ft": [
+     0,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "liguori-francesco",
+   "city": "Bologna",
+   "num": 2224,
+   "mins": {
+    "boschin-oriano": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "cilona-luciano": 90,
+    "paris-adelmo": 90,
+    "tinti-tullio": 56,
+    "pileggi-danilo": 90,
+    "neumann-herbert": 90,
+    "mancini-roberto": 90,
+    "fiorini-giuliano": 90,
+    "macina-marco": 35
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 27,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Gerolin M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Causio F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "boschin-oriano",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "cilona-luciano",
+     "paris-adelmo",
+     "tinti-tullio",
+     "pileggi-danilo",
+     "neumann-herbert",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "macina-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 56,
+     "extra": null,
+     "in": "macina-marco",
+     "out": "tinti-tullio"
+    }
+   ]
+  },
+  {
+   "id": "1982-05-02-genoa-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "28",
+    "stage": "matchday",
+    "number": 28,
+    "leg": null
+   },
+   "date": "1982-05-02",
+   "home": "Genoa",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "liguori-francesco",
+   "city": "Genova",
+   "num": 2225,
+   "mins": {
+    "boschin-oriano": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "carrera-giorgio": 90,
+    "mozzini-roberto": 90,
+    "paris-adelmo": 90,
+    "tinti-tullio": 46,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "neumann-herbert": 90,
+    "mancini-roberto": 90,
+    "macina-marco": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Boito F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "boschin-oriano",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "carrera-giorgio",
+     "mozzini-roberto",
+     "paris-adelmo",
+     "tinti-tullio",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "neumann-herbert",
+     "mancini-roberto"
+    ],
+    "bench": [
+     "macina-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "macina-marco",
+     "out": "tinti-tullio"
+    }
+   ]
+  },
+  {
+   "id": "1982-05-09-inter-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "29",
+    "stage": "matchday",
+    "number": 29,
+    "leg": null
+   },
+   "date": "1982-05-09",
+   "home": "Bologna",
+   "away": "Inter",
+   "score": {
+    "ft": [
+     3,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "liguori-francesco",
+   "city": "Bologna",
+   "num": 2226,
+   "mins": {
+    "boschin-oriano": 90,
+    "fabbri-franco": 90,
+    "carrera-giorgio": 90,
+    "cilona-luciano": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "fiorini-giuliano": 85,
+    "tinti-tullio": 6
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 8,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Centi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 19,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 25,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "BOL",
+     "player": "mancini-roberto",
+     "player_name": "Mancini R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "boschin-oriano",
+     "fabbri-franco",
+     "carrera-giorgio",
+     "cilona-luciano",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "colomba-franco",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "tinti-tullio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 85,
+     "extra": null,
+     "in": "tinti-tullio",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1982-05-16-ascoli-serie-a",
+   "season": "1981/82",
+   "competition": "Serie A",
+   "round": {
+    "label": "30",
+    "stage": "matchday",
+    "number": 30,
+    "leg": null
+   },
+   "date": "1982-05-16",
+   "home": "Ascoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "liguori-francesco",
+   "city": "Ascoli Piceno",
+   "num": 2227,
+   "mins": {
+    "boschin-oriano": 90,
+    "fabbri-franco": 82,
+    "carrera-giorgio": 90,
+    "cilona-luciano": 90,
+    "mozzini-roberto": 90,
+    "baldini-franco": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "colomba-franco": 90,
+    "mancini-roberto": 90,
+    "fiorini-giuliano": 61,
+    "benedetti-corrado": 9
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 12,
+     "extra": null,
+     "team": "BOL",
+     "player": "mozzini-roberto",
+     "player_name": "Mozzini R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 61,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Menichini L.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 61,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Torrisi F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Greco G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "boschin-oriano",
+     "fabbri-franco",
+     "carrera-giorgio",
+     "cilona-luciano",
+     "mozzini-roberto",
+     "baldini-franco",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "colomba-franco",
+     "mancini-roberto",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "benedetti-corrado"
+    ]
+   },
+   "subs": [
+    {
+     "min": 82,
+     "extra": null,
+     "in": "benedetti-corrado",
+     "out": "fabbri-franco"
+    }
+   ]
+  }
+ ]
+}

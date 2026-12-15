@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 1884 (arricchite: 1870, solo seed: 14)
+- partite: 1918 (arricchite: 1904, solo seed: 14)
 - errori: 0
-- avvisi: 1053
+- avvisi: 1087
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1981-08-23-lazio-coppa-italia: id diretta mancante
+- 1981-08-26-udinese-coppa-italia: id diretta mancante
+- 1981-09-02-pisa-coppa-italia: id diretta mancante
+- 1981-09-06-reggiana-coppa-italia: id diretta mancante
+- 1981-09-13-cagliari-serie-a: id diretta mancante
+- 1981-09-20-torino-serie-a: id diretta mancante
+- 1981-09-27-catanzaro-serie-a: id diretta mancante
+- 1981-10-04-como-serie-a: id diretta mancante
+- 1981-10-11-milan-serie-a: id diretta mancante
+- 1981-10-25-avellino-serie-a: id diretta mancante
+- 1981-11-01-cesena-serie-a: id diretta mancante
+- 1981-11-08-roma-serie-a: id diretta mancante
+- 1981-11-22-juventus-serie-a: id diretta mancante
+- 1981-11-29-napoli-serie-a: id diretta mancante
+- 1981-12-13-fiorentina-serie-a: id diretta mancante
+- 1981-12-20-udinese-serie-a: id diretta mancante
+- 1982-01-03-genoa-serie-a: id diretta mancante
+- 1982-01-10-inter-serie-a: id diretta mancante
+- 1982-01-17-ascoli-serie-a: id diretta mancante
+- 1982-01-24-cagliari-serie-a: id diretta mancante
+- 1982-01-31-torino-serie-a: id diretta mancante
+- 1982-02-07-catanzaro-serie-a: id diretta mancante
+- 1982-02-14-como-serie-a: id diretta mancante
+- 1982-02-28-milan-serie-a: id diretta mancante
+- 1982-03-07-avellino-serie-a: id diretta mancante
+- 1982-03-14-cesena-serie-a: id diretta mancante
+- 1982-03-21-roma-serie-a: id diretta mancante
+- 1982-03-28-juventus-serie-a: id diretta mancante
+- 1982-04-04-napoli-serie-a: id diretta mancante
+- 1982-04-18-fiorentina-serie-a: id diretta mancante
+- 1982-04-25-udinese-serie-a: id diretta mancante
+- 1982-05-02-genoa-serie-a: id diretta mancante
+- 1982-05-09-inter-serie-a: id diretta mancante
+- 1982-05-16-ascoli-serie-a: id diretta mancante
 - 1982-08-18-campobasso-coppa-italia: id diretta mancante
 - 1982-08-22-pisa-coppa-italia: id diretta mancante
 - 1982-08-29-nocerina-coppa-italia: id diretta mancante

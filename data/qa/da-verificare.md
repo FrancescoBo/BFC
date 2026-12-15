@@ -179,6 +179,18 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1981/82
+- Numerazione 2194–2227 verificata su bolognafc.it/storico-stagione/1981-82/ (34 partite, stessi risultati e ordine). La pagina indica 23 agosto anche per Bologna-Reggiana di Coppa Italia, giocata il 6 settembre 1981 (Transfermarkt e Wikipedia): ho usato il 6 settembre.
+- Fiorentina-Bologna: Transfermarkt riporta l'11 aprile 1982, Wikipedia e il sito del Bologna il 18 aprile; ho usato il 18 aprile (26ª giornata, dopo Napoli-Bologna del 4 aprile).
+- Allenatori: Burgnich fino alla 22ª giornata (Cesena-Bologna 4-1 del 14 marzo), Liguori dalla 23ª, dal 15 marzo 1982 (Wikipedia). Le quattro gare di Coppa Italia sono di Burgnich.
+- Transfermarkt non ha i cartellini gialli del 1981/82. Cartellini rossi: Fiorini ad Ascoli (61') e, per gli avversari, Menichini (Ascoli, 61') e Piotti (Milan, 90').
+- Juventus-Bologna (22/11/1981): la formazione dell'elenco dei titolari di Transfermarkt è sul campo, ricavata dal riquadro con i numeri di maglia (Baldini, Paris, Zinetti, Fabbri, Benedetti, Carrera, Mozzini, Neumann, Colomba, Mancini, Chiodi).
+- Gol: tutti i marcatori e i minuti coincidono con la pagina di Wikipedia sulla stagione; Fabbri ha fatto un'autorete a Napoli (52') e un gol a Cesena (72').
+- Le presenze e i gol di Serie A e di Coppa Italia di tutti i giocatori coincidono con la tabella di statistiche della pagina del Bologna 1981-1982 su Wikipedia.
+- Date di nascita (Wikipedia): Mancini 27/11/1964, Mozzini 22/10/1951, Benedetti 20/1/1957, Baldini 3/10/1960, Zuccheri 2/10/1958, Chiorri 2/3/1959, Chiodi 26/12/1956, Neumann 14/11/1953, Cecilli 7/5/1960, Sali 11/6/1949, Carrera 25/1/1955, Tinti 2/3/1958. Allenatori: Burgnich 25/4/1939, Liguori 12/6/1946. Neumann è registrato con nazionalità Germania.
+- Coppa Italia: Reggiana-Sampdoria ai rigori 3-5 (RSSSF e tabella dei quarti di Wikipedia; il tabellino della pagina riporta 4-3). Lazio-Reggiana assegnata 0-2 a tavolino (1-1 sul campo). Quarti, semifinali e finale con la regola dei gol fuori casa; le date dei turni sono quelle di Wikipedia.
+- Classifica: Napoli e Inter (35) e Avellino, Torino e Cesena (27) e Cagliari e Genoa (25) a pari merito: l'ordine nelle tabelle è quello di Wikipedia (classifica avulsa). L'Inter (5ª) ha giocato la Coppa delle Coppe come vincitrice della Coppa Italia.
+
 ## 1982/83
 - Numerazione 2228–2272 verificata su bolognafc.it/storico-stagione/1982-83/ (45 partite, stessi risultati e date; la pagina elenca le due gare con il Pisa fuori ordine, 2259 e 2263, ma sono in ordine di data).
 - Allenatori: Magni 1ª-9ª, Carosi 10ª-23ª, Cervellati 24ª-38ª (pagina del Bologna 1982-1983 su Wikipedia: dal 9 novembre e dal 5 marzo). Le gare di Coppa Italia sono attribuite per data (ottavi a Cervellati).
