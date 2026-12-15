@@ -1,13 +1,48 @@
 # Report controlli
 
-- partite: 1798 (arricchite: 1788, solo seed: 10)
+- partite: 1839 (arricchite: 1823, solo seed: 16)
 - errori: 0
-- avvisi: 971
+- avvisi: 1006
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1983-08-21-udinese-coppa-italia: id diretta mancante
+- 1983-08-24-cavese-coppa-italia: id diretta mancante
+- 1983-08-28-napoli-coppa-italia: id diretta mancante
+- 1983-08-31-cosenza-coppa-italia: id diretta mancante
+- 1983-09-04-varese-coppa-italia: id diretta mancante
+- 1983-09-18-fanfulla-serie-c1: id diretta mancante
+- 1983-09-25-prato-serie-c1: id diretta mancante
+- 1983-10-02-spal-serie-c1: id diretta mancante
+- 1983-10-09-vicenza-serie-c1: id diretta mancante
+- 1983-10-16-rondinella-serie-c1: id diretta mancante
+- 1983-10-30-modena-serie-c1: id diretta mancante
+- 1983-11-06-parma-serie-c1: id diretta mancante
+- 1983-11-13-rimini-serie-c1: id diretta mancante
+- 1983-11-20-ancona-serie-c1: id diretta mancante
+- 1983-11-27-carrarese-serie-c1: id diretta mancante
+- 1983-12-04-sanremese-serie-c1: id diretta mancante
+- 1983-12-11-fano-serie-c1: id diretta mancante
+- 1983-12-18-legnano-serie-c1: id diretta mancante
+- 1984-01-08-brescia-serie-c1: id diretta mancante
+- 1984-01-22-trento-serie-c1: id diretta mancante
+- 1984-01-29-fanfulla-serie-c1: id diretta mancante
+- 1984-02-05-prato-serie-c1: id diretta mancante
+- 1984-02-12-spal-serie-c1: id diretta mancante
+- 1984-02-19-vicenza-serie-c1: id diretta mancante
+- 1984-02-26-rondinella-serie-c1: id diretta mancante
+- 1984-03-11-modena-serie-c1: id diretta mancante
+- 1984-03-18-parma-serie-c1: id diretta mancante
+- 1984-04-01-rimini-serie-c1: id diretta mancante
+- 1984-04-08-ancona-serie-c1: id diretta mancante
+- 1984-04-15-carrarese-serie-c1: id diretta mancante
+- 1984-04-29-sanremese-serie-c1: id diretta mancante
+- 1984-05-06-fano-serie-c1: id diretta mancante
+- 1984-05-13-legnano-serie-c1: id diretta mancante
+- 1984-05-20-brescia-serie-c1: id diretta mancante
+- 1984-06-03-trento-serie-c1: id diretta mancante
 - 1984-08-22-avellino-coppa-italia: id diretta mancante
 - 1984-08-26-spal-coppa-italia: id diretta mancante
 - 1984-08-29-pisa-coppa-italia: id diretta mancante

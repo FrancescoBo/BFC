@@ -179,6 +179,17 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1983/84
+- Numerazione 2273–2313 verificata su bolognafc.it/storico-stagione/1983-84/ (41 partite, compresi i due turni di Coppa Italia Serie C). La pagina riporta alcuni risultati in trasferta con le squadre in ordine casa-trasferta (ad esempio Rondinella-Bologna 1-0 e Cosenza-Bologna 1-0), e ho usato i punteggi di Transfermarkt.
+- Quattro gare di campionato (Reggiana-Bologna 23/10/1983, Treviso-Bologna 15/01/1984, Reggiana-Bologna 25/03/1984, Treviso-Bologna 27/05/1984) e le due di Coppa Italia Serie C non hanno le formazioni: solo punteggio e marcatori da bolognafc.it, senza minuti (Wikipedia dà i minuti del solo ritorno con la Rondinella).
+- Coppa Italia Serie C: il sito del Bologna riporta il ritorno come «6 novembre 1983» e «3-1 (8-5 dcr)», mentre Wikipedia dà 30 novembre 1983, 3-2 e rigori 5-3 per la Rondinella (4-4 nel totale); ho seguito Wikipedia per data, punteggio e rigori, senza la sequenza dei tiratori.
+- Marcatore Fida: ho assegnato il gol del ritorno di Coppa Italia Serie C a Fida M. (già presente nell'archivio, classe 1967), perché la fonte indica solo il cognome.
+- Minuto mancante per un gol in otto partite (Transfermarkt non lo riporta o la gara non ha minuti): è segnato nel file con la nota goal_minutes_unknown.
+- Vicenza-Bologna (19/02/1984) assegnata al Bologna per 2-0 a tavolino (bolognafc.it: nessun gol): la partita ha la formazione di Transfermarkt ma nessun gol, e il controllo dei gol è disattivato per questa gara.
+- Bologna-Fanfulla (29/01/1984): la sostituzione di Fabbri al 46' di Bologna-Fanfulla (29/01/1984) è attribuita da Transfermarkt a Graziano Lorusso, nato nel 1974 (già presente nell'archivio per il 1993/94): non può essere lui, e ho creato un giocatore a parte (Lorusso N.D.) da identificare.
+- Gol assegnato a Frutti anziché a Paris nel 2º gol di Bologna-Prato 4-1 (25/09/1983) per accordo con il sito del Bologna.
+- Bologna secondo a pari punti con il Parma (48) in base a Wikipedia; il sito del Bologna e Transfermarkt non specificano il criterio di spareggio (la differenza reti: Parma +27, Bologna +25). Allenatore: Cadè G. per tutta la stagione (federossoblu.com; nascita da Transfermarkt).
+- Coppa Italia: classifiche dei gironi calcolate dai risultati di Transfermarkt e confrontate con RSSSF (girone 3 uguale); a pari punti ordine per differenza reti; date dei turni a eliminazione da Transfermarkt (solo prima gara di andata e di ritorno di ogni turno).
 ## 1984/85
 - Numerazione 2314–2356 verificata su bolognafc.it/storico-stagione/1984-85/ (stesse 43 partite, stessi risultati; la pagina ha un'etichetta di giornata duplicata, R18, ma l'ordine per data è coerente con Transfermarkt).
 - Pescara-Bologna (13/01/1985): la pagina del Bologna riporta 1-0 ma Transfermarkt e il marcatore (Roselli, Pescara) indicano 0-1 per il Bologna.

@@ -80,7 +80,7 @@ for m in matches:
     # gol vs punteggio
     ev = m.get('events')
     for e in (ev or []):
-        if e.get('min') is None and not (e['type'] == 'card' and e['card'] in ('yellow', 'second_yellow', 'red')): errors.append(f'{mid}: minuto mancante in evento {e["type"]} (ammesso solo per i cartellini)')
+        if e.get('min') is None and not (e['type'] == 'card' and e['card'] in ('yellow', 'second_yellow', 'red')) and not (e['type'] == 'goal' and m.get('goal_minutes_unknown')): errors.append(f'{mid}: minuto mancante in evento {e["type"]} (ammesso solo per i cartellini)')
     if ev is None:
         errors.append(f'{mid}: events mancante')
     else:
@@ -89,8 +89,8 @@ for m in matches:
             b = o = 0
             for e in ev:
                 if e['type'] != 'goal': continue
-                if max_min is not None and e['min'] > max_min: continue
-                if min_min is not None and e['min'] < min_min: continue
+                if max_min is not None and e['min'] is not None and e['min'] > max_min: continue
+                if min_min is not None and e['min'] is not None and e['min'] < min_min: continue
                 own = e.get('kind') == 'own_goal'
                 bol = (e['team'] == 'BOL') != own
                 b += bol; o += (not bol)
