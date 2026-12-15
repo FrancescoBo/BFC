@@ -179,6 +179,15 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1984/85
+- Numerazione 2314–2356 verificata su bolognafc.it/storico-stagione/1984-85/ (stesse 43 partite, stessi risultati; la pagina ha un'etichetta di giornata duplicata, R18, ma l'ordine per data è coerente con Transfermarkt).
+- Pescara-Bologna (13/01/1985): la pagina del Bologna riporta 1-0 ma Transfermarkt e il marcatore (Roselli, Pescara) indicano 0-1 per il Bologna.
+- Pisa-Bologna 2-2 (23/09/1984): Transfermarkt attribuisce il 2-1 del Pisa a un autogol di Logozzo, il sito del Bologna a Kieft; ho usato Kieft.
+- Date: Campobasso-Bologna (giornata 9) il 13/11/1984 dal sito del Bologna, Transfermarkt riporta l'11/11.
+- Bologna 9º con 36 punti (9 V, 18 N, 11 P, 25-31), a pari punti con altre quattro squadre; coincide con la classifica di Wikipedia. Il Padova (35 punti) è stato retrocesso d'ufficio.
+- Allenatori: Santin P. fino alla quinta giornata e alla Coppa Italia, Pace B. dal 18/10/1984 (federossoblu.com; la data esatta del cambio panchina non è stata verificata sulle cronache). Date di nascita da Transfermarkt.
+- Coppa Italia: classifiche dei gironi calcolate dai risultati di Transfermarkt e coincidenti con Wikipedia per il girone 2; ordine a pari punti per differenza reti; date dei turni a eliminazione da Transfermarkt (solo prima gara di andata e di ritorno di ogni turno).
+- Cartellini: espulsioni segnalate da Transfermarkt come rosse; ammonizioni quasi assenti.
 ## 1985/86
 - Numerazione 2357–2399 verificata su bolognafc.it/storico-stagione/1985-86/ (stesse 43 partite, stessi risultati e marcatori).
 - Bologna 6º con 41 punti (15 V, 11 N, 12 P, 37-29): coincide con la classifica; i 380 risultati producono la classifica di Wikipedia prima della penalizzazione (Triestina -1).

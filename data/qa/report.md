@@ -1,13 +1,56 @@
 # Report controlli
 
-- partite: 1755 (arricchite: 1745, solo seed: 10)
+- partite: 1798 (arricchite: 1788, solo seed: 10)
 - errori: 0
-- avvisi: 928
+- avvisi: 971
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1984-08-22-avellino-coppa-italia: id diretta mancante
+- 1984-08-26-spal-coppa-italia: id diretta mancante
+- 1984-08-29-pisa-coppa-italia: id diretta mancante
+- 1984-09-02-inter-coppa-italia: id diretta mancante
+- 1984-09-09-francavilla-coppa-italia: id diretta mancante
+- 1984-09-16-padova-serie-b: id diretta mancante
+- 1984-09-23-pisa-serie-b: id diretta mancante
+- 1984-09-30-sambenedettese-serie-b: id diretta mancante
+- 1984-10-07-bari-serie-b: id diretta mancante
+- 1984-10-14-empoli-serie-b: id diretta mancante
+- 1984-10-21-triestina-serie-b: id diretta mancante
+- 1984-10-28-perugia-serie-b: id diretta mancante
+- 1984-11-04-parma-serie-b: id diretta mancante
+- 1984-11-13-campobasso-serie-b: id diretta mancante
+- 1984-11-18-arezzo-serie-b: id diretta mancante
+- 1984-11-25-catania-serie-b: id diretta mancante
+- 1984-12-02-genoa-serie-b: id diretta mancante
+- 1984-12-09-lecce-serie-b: id diretta mancante
+- 1984-12-16-monza-serie-b: id diretta mancante
+- 1984-12-23-taranto-serie-b: id diretta mancante
+- 1985-01-06-cagliari-serie-b: id diretta mancante
+- 1985-01-13-pescara-serie-b: id diretta mancante
+- 1985-01-20-varese-serie-b: id diretta mancante
+- 1985-01-27-cesena-serie-b: id diretta mancante
+- 1985-02-03-padova-serie-b: id diretta mancante
+- 1985-02-17-pisa-serie-b: id diretta mancante
+- 1985-02-24-sambenedettese-serie-b: id diretta mancante
+- 1985-03-03-bari-serie-b: id diretta mancante
+- 1985-03-10-empoli-serie-b: id diretta mancante
+- 1985-03-17-triestina-serie-b: id diretta mancante
+- 1985-03-24-perugia-serie-b: id diretta mancante
+- 1985-03-31-parma-serie-b: id diretta mancante
+- 1985-04-06-campobasso-serie-b: id diretta mancante
+- 1985-04-14-arezzo-serie-b: id diretta mancante
+- 1985-04-21-catania-serie-b: id diretta mancante
+- 1985-04-28-genoa-serie-b: id diretta mancante
+- 1985-05-05-lecce-serie-b: id diretta mancante
+- 1985-05-12-monza-serie-b: id diretta mancante
+- 1985-05-19-taranto-serie-b: id diretta mancante
+- 1985-05-26-cagliari-serie-b: id diretta mancante
+- 1985-06-02-pescara-serie-b: id diretta mancante
+- 1985-06-09-varese-serie-b: id diretta mancante
+- 1985-06-16-cesena-serie-b: id diretta mancante
 - 1985-08-21-pisa-coppa-italia: id diretta mancante
 - 1985-08-25-cremonese-coppa-italia: id diretta mancante
 - 1985-08-28-verona-coppa-italia: id diretta mancante

@@ -1,0 +1,4055 @@
+{
+ "season": "1984/85",
+ "matches": [
+  {
+   "id": "1984-08-22-avellino-coppa-italia",
+   "season": "1984/85",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 2",
+    "stage": "group",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1984-08-22",
+   "home": "Bologna",
+   "away": "Avellino",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "santin-pietro",
+   "city": "Bologna",
+   "num": 2314,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 46,
+    "marocchi-giancarlo": 90,
+    "pin-livio": 90,
+    "greco-giuseppe": 90,
+    "marocchino-domenico": 90,
+    "frutti-sauro": 77,
+    "marronaro-lorenzo": 45,
+    "zerpelloni-vittorio": 14
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "pin-livio",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marronaro-lorenzo",
+     "zerpelloni-vittorio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "gazzaneo-francesco"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "frutti-sauro"
+    }
+   ]
+  },
+  {
+   "id": "1984-08-26-spal-coppa-italia",
+   "season": "1984/85",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 2",
+    "stage": "group",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1984-08-26",
+   "home": "Bologna",
+   "away": "SPAL",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "santin-pietro",
+   "city": "Bologna",
+   "num": 2315,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "romano-vincenzo": 46,
+    "logozzo-antonio": 90,
+    "zerpelloni-vittorio": 70,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 90,
+    "marocchino-domenico": 90,
+    "frutti-sauro": 46,
+    "marronaro-lorenzo": 45,
+    "bombardi-roberto": 45,
+    "foglietti-fabrizio": 21
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "zerpelloni-vittorio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marronaro-lorenzo",
+     "bombardi-roberto",
+     "foglietti-fabrizio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "frutti-sauro"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "in": "bombardi-roberto",
+     "out": "romano-vincenzo"
+    },
+    {
+     "min": 70,
+     "extra": null,
+     "in": "foglietti-fabrizio",
+     "out": "zerpelloni-vittorio"
+    }
+   ]
+  },
+  {
+   "id": "1984-08-29-pisa-coppa-italia",
+   "season": "1984/85",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 2",
+    "stage": "group",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1984-08-29",
+   "home": "Pisa",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "santin-pietro",
+   "city": "Pistoia",
+   "num": 2316,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "zerpelloni-vittorio": 46,
+    "gazzaneo-francesco": 90,
+    "greco-giuseppe": 90,
+    "marocchino-domenico": 65,
+    "marronaro-lorenzo": 81,
+    "frutti-sauro": 90,
+    "marocchi-giancarlo": 45,
+    "bellotto-riccardo": 26,
+    "foglietti-fabrizio": 10
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Armenise M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 77,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Baldieri P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "frutti-sauro",
+     "player_name": "Frutti S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "zerpelloni-vittorio",
+     "gazzaneo-francesco",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marocchi-giancarlo",
+     "bellotto-riccardo",
+     "foglietti-fabrizio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marocchi-giancarlo",
+     "out": "zerpelloni-vittorio"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "in": "bellotto-riccardo",
+     "out": "marocchino-domenico"
+    },
+    {
+     "min": 81,
+     "extra": null,
+     "in": "foglietti-fabrizio",
+     "out": "marronaro-lorenzo"
+    }
+   ]
+  },
+  {
+   "id": "1984-09-02-inter-coppa-italia",
+   "season": "1984/85",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 2",
+    "stage": "group",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1984-09-02",
+   "home": "Bologna",
+   "away": "Inter",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "santin-pietro",
+   "city": "Bologna",
+   "num": 2317,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 50,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 90,
+    "zerpelloni-vittorio": 41
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Altobelli A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "zerpelloni-vittorio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 50,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "bombardi-roberto"
+    }
+   ]
+  },
+  {
+   "id": "1984-09-09-francavilla-coppa-italia",
+   "season": "1984/85",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 2",
+    "stage": "group",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1984-09-09",
+   "home": "Francavilla",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     3
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "santin-pietro",
+   "city": "Francavilla",
+   "num": 2318,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "greco-giuseppe": 90,
+    "marocchino-domenico": 65,
+    "marronaro-lorenzo": 89,
+    "frutti-sauro": 90,
+    "marocchi-giancarlo": 26,
+    "zerpelloni-vittorio": 2
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 2,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchino-domenico",
+     "player_name": "Marocchino D.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 13,
+     "extra": null,
+     "team": "BOL",
+     "player": "frutti-sauro",
+     "player_name": "Frutti S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 18,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Nobili B.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 61,
+     "extra": null,
+     "team": "BOL",
+     "player": "frutti-sauro",
+     "player_name": "Frutti S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 65,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Magnini S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "fabbri-franco",
+     "player_name": "Fabbri F.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Calcagni S.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "yellow",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pierleoni L.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marocchi-giancarlo",
+     "zerpelloni-vittorio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 65,
+     "extra": null,
+     "in": "marocchi-giancarlo",
+     "out": "marocchino-domenico"
+    },
+    {
+     "min": 89,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "marronaro-lorenzo"
+    }
+   ]
+  },
+  {
+   "id": "1984-09-16-padova-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "1",
+    "stage": "matchday",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1984-09-16",
+   "home": "Padova",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "santin-pietro",
+   "city": "Padova",
+   "num": 2319,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 46,
+    "greco-giuseppe": 90,
+    "marocchino-domenico": 90,
+    "frutti-sauro": 90,
+    "marronaro-lorenzo": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 14,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pradella L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Sorbello O.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marronaro-lorenzo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "marocchi-giancarlo"
+    }
+   ]
+  },
+  {
+   "id": "1984-09-23-pisa-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "2",
+    "stage": "matchday",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1984-09-23",
+   "home": "Bologna",
+   "away": "Pisa",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "santin-pietro",
+   "city": "Bologna",
+   "num": 2320,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 37,
+    "marocchino-domenico": 46,
+    "frutti-sauro": 90,
+    "zerpelloni-vittorio": 54,
+    "marronaro-lorenzo": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 13,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Armenise M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 19,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchi-giancarlo",
+     "player_name": "Marocchi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 39,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Kieft W.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 77,
+     "extra": null,
+     "team": "BOL",
+     "player": "frutti-sauro",
+     "player_name": "Frutti S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "fabbri-franco",
+     "player_name": "Fabbri F.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "zerpelloni-vittorio",
+     "marronaro-lorenzo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 37,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "greco-giuseppe"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "marocchino-domenico"
+    }
+   ]
+  },
+  {
+   "id": "1984-09-30-sambenedettese-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "3",
+    "stage": "matchday",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1984-09-30",
+   "home": "Sambenedettese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "santin-pietro",
+   "city": "San Benedetto del Tronto",
+   "num": 2321,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "zerpelloni-vittorio": 70,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 85,
+    "piangerelli-giacomo": 21,
+    "luppi-gianluca": 6
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "zerpelloni-vittorio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "piangerelli-giacomo",
+     "luppi-gianluca"
+    ]
+   },
+   "subs": [
+    {
+     "min": 70,
+     "extra": null,
+     "in": "piangerelli-giacomo",
+     "out": "zerpelloni-vittorio"
+    },
+    {
+     "min": 85,
+     "extra": null,
+     "in": "luppi-gianluca",
+     "out": "frutti-sauro"
+    }
+   ]
+  },
+  {
+   "id": "1984-10-07-bari-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "4",
+    "stage": "matchday",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1984-10-07",
+   "home": "Bologna",
+   "away": "Bari",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "santin-pietro",
+   "city": "Bologna",
+   "num": 2322,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "zerpelloni-vittorio": 59,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 82,
+    "greco-giuseppe": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 90,
+    "marocchino-domenico": 32,
+    "luppi-gianluca": 9
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 77,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchino-domenico",
+     "player_name": "Marocchino D.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "zerpelloni-vittorio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marocchino-domenico",
+     "luppi-gianluca"
+    ]
+   },
+   "subs": [
+    {
+     "min": 59,
+     "extra": null,
+     "in": "marocchino-domenico",
+     "out": "zerpelloni-vittorio"
+    },
+    {
+     "min": 82,
+     "extra": null,
+     "in": "luppi-gianluca",
+     "out": "marocchi-giancarlo"
+    }
+   ]
+  },
+  {
+   "id": "1984-10-14-empoli-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "5",
+    "stage": "matchday",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1984-10-14",
+   "home": "Empoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "santin-pietro",
+   "city": "Empoli",
+   "num": 2323,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 57,
+    "greco-giuseppe": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 46,
+    "marocchino-domenico": 45,
+    "zerpelloni-vittorio": 34
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marocchino-domenico",
+     "zerpelloni-vittorio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marocchino-domenico",
+     "out": "frutti-sauro"
+    },
+    {
+     "min": 57,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "marocchi-giancarlo"
+    }
+   ]
+  },
+  {
+   "id": "1984-10-21-triestina-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "6",
+    "stage": "matchday",
+    "number": 6,
+    "leg": null
+   },
+   "date": "1984-10-21",
+   "home": "Bologna",
+   "away": "Triestina",
+   "score": {
+    "ft": [
+     3,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2324,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "zerpelloni-vittorio": 46,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 71,
+    "greco-giuseppe": 90,
+    "marocchino-domenico": 90,
+    "frutti-sauro": 90,
+    "piangerelli-giacomo": 45,
+    "fabbri-franco": 20
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 21,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchi-giancarlo",
+     "player_name": "Marocchi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 33,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "De Giorgis G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 42,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Romano F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 60,
+     "extra": null,
+     "team": "BOL",
+     "player": "greco-giuseppe",
+     "player_name": "Greco G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 69,
+     "extra": null,
+     "team": "BOL",
+     "player": "frutti-sauro",
+     "player_name": "Frutti S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Braglia P.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "zerpelloni-vittorio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "piangerelli-giacomo",
+     "fabbri-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "piangerelli-giacomo",
+     "out": "zerpelloni-vittorio"
+    },
+    {
+     "min": 71,
+     "extra": null,
+     "in": "fabbri-franco",
+     "out": "marocchi-giancarlo"
+    }
+   ]
+  },
+  {
+   "id": "1984-10-28-perugia-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "7",
+    "stage": "matchday",
+    "number": 7,
+    "leg": null
+   },
+   "date": "1984-10-28",
+   "home": "Perugia",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Perugia",
+   "num": 2325,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 61,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "pin-livio": 90,
+    "marocchino-domenico": 68,
+    "frutti-sauro": 90,
+    "fabbri-franco": 30,
+    "marronaro-lorenzo": 23
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "pin-livio",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "fabbri-franco",
+     "marronaro-lorenzo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 61,
+     "extra": null,
+     "in": "fabbri-franco",
+     "out": "logozzo-antonio"
+    },
+    {
+     "min": 68,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "marocchino-domenico"
+    }
+   ]
+  },
+  {
+   "id": "1984-11-04-parma-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "8",
+    "stage": "matchday",
+    "number": 8,
+    "leg": null
+   },
+   "date": "1984-11-04",
+   "home": "Bologna",
+   "away": "Parma",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2326,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "pin-livio": 90,
+    "marocchino-domenico": 82,
+    "frutti-sauro": 88,
+    "marronaro-lorenzo": 9,
+    "fabbri-franco": 3
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 8,
+     "extra": null,
+     "team": "BOL",
+     "player": "ferri-fabio",
+     "player_name": "Ferri F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pin G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "pin-livio",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marronaro-lorenzo",
+     "fabbri-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 82,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "marocchino-domenico"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "in": "fabbri-franco",
+     "out": "frutti-sauro"
+    }
+   ]
+  },
+  {
+   "id": "1984-11-13-campobasso-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "9",
+    "stage": "matchday",
+    "number": 9,
+    "leg": null
+   },
+   "date": "1984-11-13",
+   "home": "Campobasso",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Campobasso",
+   "num": 2327,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 77,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "marocchino-domenico": 90,
+    "frutti-sauro": 56,
+    "marronaro-lorenzo": 35,
+    "zerpelloni-vittorio": 14
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marronaro-lorenzo",
+     "zerpelloni-vittorio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 56,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "frutti-sauro"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "logozzo-antonio"
+    }
+   ]
+  },
+  {
+   "id": "1984-11-18-arezzo-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "10",
+    "stage": "matchday",
+    "number": 10,
+    "leg": null
+   },
+   "date": "1984-11-18",
+   "home": "Bologna",
+   "away": "Arezzo",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2328,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 82,
+    "greco-giuseppe": 90,
+    "marocchino-domenico": 58,
+    "frutti-sauro": 90,
+    "marocchi-giancarlo": 33,
+    "zerpelloni-vittorio": 9
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 3,
+     "extra": null,
+     "team": "BOL",
+     "player": "frutti-sauro",
+     "player_name": "Frutti S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 30,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Doveri E.",
+     "assist": null,
+     "kind": "own_goal"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marocchi-giancarlo",
+     "zerpelloni-vittorio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 58,
+     "extra": null,
+     "in": "marocchi-giancarlo",
+     "out": "marocchino-domenico"
+    },
+    {
+     "min": 82,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "gazzaneo-francesco"
+    }
+   ]
+  },
+  {
+   "id": "1984-11-25-catania-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "11",
+    "stage": "matchday",
+    "number": 11,
+    "leg": null
+   },
+   "date": "1984-11-25",
+   "home": "Catania",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Catania",
+   "num": 2329,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 67,
+    "greco-giuseppe": 90,
+    "marocchino-domenico": 46,
+    "frutti-sauro": 90,
+    "marronaro-lorenzo": 45,
+    "zerpelloni-vittorio": 24
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 20,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Polenta A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marronaro-lorenzo",
+     "zerpelloni-vittorio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "marocchino-domenico"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "gazzaneo-francesco"
+    }
+   ]
+  },
+  {
+   "id": "1984-12-02-genoa-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "12",
+    "stage": "matchday",
+    "number": 12,
+    "leg": null
+   },
+   "date": "1984-12-02",
+   "home": "Bologna",
+   "away": "Genoa",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2330,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 42,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 46,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 90,
+    "fabbri-franco": 49,
+    "marocchino-domenico": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 15,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Auteri G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 39,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchi-giancarlo",
+     "player_name": "Marocchi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Chiappino L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "fabbri-franco",
+     "marocchino-domenico"
+    ]
+   },
+   "subs": [
+    {
+     "min": 42,
+     "extra": null,
+     "in": "fabbri-franco",
+     "out": "bombardi-roberto"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marocchino-domenico",
+     "out": "greco-giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "1984-12-09-lecce-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "13",
+    "stage": "matchday",
+    "number": 13,
+    "leg": null
+   },
+   "date": "1984-12-09",
+   "home": "Lecce",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Lecce",
+   "num": 2331,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 52,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "zerpelloni-vittorio": 90,
+    "gazzaneo-francesco": 90,
+    "greco-giuseppe": 90,
+    "marocchino-domenico": 90,
+    "frutti-sauro": 65,
+    "fabbri-franco": 39,
+    "marronaro-lorenzo": 26
+   },
+   "events": [
+    {
+     "type": "card",
+     "card": "red",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchino-domenico",
+     "player_name": "Marocchino D.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "zerpelloni-vittorio",
+     "gazzaneo-francesco",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "fabbri-franco",
+     "marronaro-lorenzo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 52,
+     "extra": null,
+     "in": "fabbri-franco",
+     "out": "bombardi-roberto"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "frutti-sauro"
+    }
+   ]
+  },
+  {
+   "id": "1984-12-16-monza-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "14",
+    "stage": "matchday",
+    "number": 14,
+    "leg": null
+   },
+   "date": "1984-12-16",
+   "home": "Monza",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Monza",
+   "num": 2332,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 60,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "zerpelloni-vittorio": 72,
+    "gazzaneo-francesco": 90,
+    "greco-giuseppe": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 90,
+    "marocchi-giancarlo": 31,
+    "piangerelli-giacomo": 19
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 27,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bolis M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 40,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "zerpelloni-vittorio",
+     "gazzaneo-francesco",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marocchi-giancarlo",
+     "piangerelli-giacomo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 60,
+     "extra": null,
+     "in": "marocchi-giancarlo",
+     "out": "bombardi-roberto"
+    },
+    {
+     "min": 72,
+     "extra": null,
+     "in": "piangerelli-giacomo",
+     "out": "zerpelloni-vittorio"
+    }
+   ]
+  },
+  {
+   "id": "1984-12-23-taranto-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "15",
+    "stage": "matchday",
+    "number": 15,
+    "leg": null
+   },
+   "date": "1984-12-23",
+   "home": "Bologna",
+   "away": "Taranto",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2333,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 68,
+    "foglietti-fabrizio": 23
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 84,
+     "extra": null,
+     "team": "BOL",
+     "player": "ferri-fabio",
+     "player_name": "Ferri F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "foglietti-fabrizio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 68,
+     "extra": null,
+     "in": "foglietti-fabrizio",
+     "out": "frutti-sauro"
+    }
+   ]
+  },
+  {
+   "id": "1985-01-06-cagliari-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "16",
+    "stage": "matchday",
+    "number": 16,
+    "leg": null
+   },
+   "date": "1985-01-06",
+   "home": "Bologna",
+   "away": "Cagliari",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2334,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 39,
+    "marocchi-giancarlo": 80,
+    "greco-giuseppe": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 90,
+    "zerpelloni-vittorio": 52,
+    "marocchino-domenico": 11
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 84,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Poli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "logozzo-antonio",
+     "player_name": "Logozzo A.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "zerpelloni-vittorio",
+     "marocchino-domenico"
+    ]
+   },
+   "subs": [
+    {
+     "min": 39,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "gazzaneo-francesco"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "in": "marocchino-domenico",
+     "out": "marocchi-giancarlo"
+    }
+   ]
+  },
+  {
+   "id": "1985-01-13-pescara-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "17",
+    "stage": "matchday",
+    "number": 17,
+    "leg": null
+   },
+   "date": "1985-01-13",
+   "home": "Pescara",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Pescara",
+   "num": 2335,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "piangerelli-giacomo": 90,
+    "zerpelloni-vittorio": 90,
+    "marocchi-giancarlo": 82,
+    "greco-giuseppe": 90,
+    "marocchino-domenico": 66,
+    "marronaro-lorenzo": 90,
+    "foglietti-fabrizio": 25,
+    "frutti-sauro": 9
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Roselli G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "piangerelli-giacomo",
+     "zerpelloni-vittorio",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "foglietti-fabrizio",
+     "frutti-sauro"
+    ]
+   },
+   "subs": [
+    {
+     "min": 66,
+     "extra": null,
+     "in": "foglietti-fabrizio",
+     "out": "marocchino-domenico"
+    },
+    {
+     "min": 82,
+     "extra": null,
+     "in": "frutti-sauro",
+     "out": "marocchi-giancarlo"
+    }
+   ]
+  },
+  {
+   "id": "1985-01-20-varese-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "18",
+    "stage": "matchday",
+    "number": 18,
+    "leg": null
+   },
+   "date": "1985-01-20",
+   "home": "Bologna",
+   "away": "Varese",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2336,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "zerpelloni-vittorio": 90,
+    "gazzaneo-francesco": 90,
+    "pin-livio": 90,
+    "greco-giuseppe": 78,
+    "marronaro-lorenzo": 83,
+    "frutti-sauro": 90,
+    "piangerelli-giacomo": 13,
+    "marocchi-giancarlo": 8
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 56,
+     "extra": null,
+     "team": "BOL",
+     "player": "greco-giuseppe",
+     "player_name": "Greco G.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "zerpelloni-vittorio",
+     "gazzaneo-francesco",
+     "pin-livio",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "piangerelli-giacomo",
+     "marocchi-giancarlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 78,
+     "extra": null,
+     "in": "piangerelli-giacomo",
+     "out": "greco-giuseppe"
+    },
+    {
+     "min": 83,
+     "extra": null,
+     "in": "marocchi-giancarlo",
+     "out": "marronaro-lorenzo"
+    }
+   ]
+  },
+  {
+   "id": "1985-01-27-cesena-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "19",
+    "stage": "matchday",
+    "number": 19,
+    "leg": null
+   },
+   "date": "1985-01-27",
+   "home": "Cesena",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Cesena",
+   "num": 2337,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "pin-livio": 90,
+    "greco-giuseppe": 84,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 75,
+    "piangerelli-giacomo": 16,
+    "foglietti-fabrizio": 7
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "pin-livio",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "piangerelli-giacomo",
+     "foglietti-fabrizio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 75,
+     "extra": null,
+     "in": "piangerelli-giacomo",
+     "out": "frutti-sauro"
+    },
+    {
+     "min": 84,
+     "extra": null,
+     "in": "foglietti-fabrizio",
+     "out": "greco-giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "1985-02-03-padova-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "20",
+    "stage": "matchday",
+    "number": 20,
+    "leg": null
+   },
+   "date": "1985-02-03",
+   "home": "Bologna",
+   "away": "Padova",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2338,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "pin-livio": 70,
+    "greco-giuseppe": 90,
+    "foglietti-fabrizio": 90,
+    "marronaro-lorenzo": 46,
+    "marocchino-domenico": 45,
+    "piangerelli-giacomo": 21
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "BOL",
+     "player": "greco-giuseppe",
+     "player_name": "Greco G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 83,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchino-domenico",
+     "player_name": "Marocchino D.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "pin-livio",
+     "greco-giuseppe",
+     "foglietti-fabrizio",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "marocchino-domenico",
+     "piangerelli-giacomo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marocchino-domenico",
+     "out": "marronaro-lorenzo"
+    },
+    {
+     "min": 70,
+     "extra": null,
+     "in": "piangerelli-giacomo",
+     "out": "pin-livio"
+    }
+   ]
+  },
+  {
+   "id": "1985-02-17-pisa-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "21",
+    "stage": "matchday",
+    "number": 21,
+    "leg": null
+   },
+   "date": "1985-02-17",
+   "home": "Pisa",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     4,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Pisa",
+   "num": 2339,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 68,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "pin-livio": 46,
+    "greco-giuseppe": 90,
+    "foglietti-fabrizio": 90,
+    "marronaro-lorenzo": 90,
+    "zerpelloni-vittorio": 45,
+    "marocchi-giancarlo": 23
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 31,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Giovannelli P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 82,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Kieft W.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 86,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Berggreen K.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Galli G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "pin-livio",
+     "greco-giuseppe",
+     "foglietti-fabrizio",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "zerpelloni-vittorio",
+     "marocchi-giancarlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "pin-livio"
+    },
+    {
+     "min": 68,
+     "extra": null,
+     "in": "marocchi-giancarlo",
+     "out": "bombardi-roberto"
+    }
+   ]
+  },
+  {
+   "id": "1985-02-24-sambenedettese-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "22",
+    "stage": "matchday",
+    "number": 22,
+    "leg": null
+   },
+   "date": "1985-02-24",
+   "home": "Bologna",
+   "away": "Sambenedettese",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2340,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "luppi-gianluca": 90,
+    "logozzo-antonio": 90,
+    "zerpelloni-vittorio": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "pin-livio": 90,
+    "greco-giuseppe": 80,
+    "foglietti-fabrizio": 75,
+    "frutti-sauro": 90,
+    "marronaro-lorenzo": 16,
+    "piangerelli-giacomo": 11
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 61,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchi-giancarlo",
+     "player_name": "Marocchi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Ferrari D.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "luppi-gianluca",
+     "logozzo-antonio",
+     "zerpelloni-vittorio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "pin-livio",
+     "greco-giuseppe",
+     "foglietti-fabrizio",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marronaro-lorenzo",
+     "piangerelli-giacomo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 75,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "foglietti-fabrizio"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "in": "piangerelli-giacomo",
+     "out": "greco-giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "1985-03-03-bari-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "23",
+    "stage": "matchday",
+    "number": 23,
+    "leg": null
+   },
+   "date": "1985-03-03",
+   "home": "Bari",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     4,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bari",
+   "num": 2341,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "zerpelloni-vittorio": 90,
+    "marocchi-giancarlo": 76,
+    "greco-giuseppe": 90,
+    "marronaro-lorenzo": 78,
+    "frutti-sauro": 90,
+    "foglietti-fabrizio": 15,
+    "ferri-fabio": 13
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 25,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bergossi A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Lopez A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 82,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bivi E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 89,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Piraccini A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "zerpelloni-vittorio",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "foglietti-fabrizio",
+     "ferri-fabio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 76,
+     "extra": null,
+     "in": "foglietti-fabrizio",
+     "out": "marocchi-giancarlo"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "in": "ferri-fabio",
+     "out": "marronaro-lorenzo"
+    }
+   ]
+  },
+  {
+   "id": "1985-03-10-empoli-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "24",
+    "stage": "matchday",
+    "number": 24,
+    "leg": null
+   },
+   "date": "1985-03-10",
+   "home": "Bologna",
+   "away": "Empoli",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2342,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "zerpelloni-vittorio": 65,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 55,
+    "foglietti-fabrizio": 36,
+    "piangerelli-giacomo": 26
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "zerpelloni-vittorio",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "foglietti-fabrizio",
+     "piangerelli-giacomo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 55,
+     "extra": null,
+     "in": "foglietti-fabrizio",
+     "out": "frutti-sauro"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "in": "piangerelli-giacomo",
+     "out": "zerpelloni-vittorio"
+    }
+   ]
+  },
+  {
+   "id": "1985-03-17-triestina-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "25",
+    "stage": "matchday",
+    "number": 25,
+    "leg": null
+   },
+   "date": "1985-03-17",
+   "home": "Triestina",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Trieste",
+   "num": 2343,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 78,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "pin-livio": 90,
+    "greco-giuseppe": 64,
+    "frutti-sauro": 90,
+    "zerpelloni-vittorio": 27,
+    "marronaro-lorenzo": 13
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Braghin M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "pin-livio",
+     "greco-giuseppe",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "zerpelloni-vittorio",
+     "marronaro-lorenzo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 64,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "greco-giuseppe"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "ferri-fabio"
+    }
+   ]
+  },
+  {
+   "id": "1985-03-24-perugia-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "26",
+    "stage": "matchday",
+    "number": 26,
+    "leg": null
+   },
+   "date": "1985-03-24",
+   "home": "Bologna",
+   "away": "Perugia",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2344,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 46,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "pin-livio": 90,
+    "greco-giuseppe": 90,
+    "frutti-sauro": 90,
+    "marocchino-domenico": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 31,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Massi S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 46,
+     "extra": null,
+     "team": "BOL",
+     "player": "frutti-sauro",
+     "player_name": "Frutti S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 77,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Graziani V.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "pin-livio",
+     "greco-giuseppe",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marocchino-domenico"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marocchino-domenico",
+     "out": "ferri-fabio"
+    }
+   ]
+  },
+  {
+   "id": "1985-03-31-parma-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "27",
+    "stage": "matchday",
+    "number": 27,
+    "leg": null
+   },
+   "date": "1985-03-31",
+   "home": "Parma",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Parma",
+   "num": 2345,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "pin-livio": 75,
+    "marocchino-domenico": 59,
+    "frutti-sauro": 90,
+    "tortora-vincenzo": 32,
+    "marronaro-lorenzo": 16
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Macina M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "pin-livio",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "tortora-vincenzo",
+     "marronaro-lorenzo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 59,
+     "extra": null,
+     "in": "tortora-vincenzo",
+     "out": "marocchino-domenico"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "pin-livio"
+    }
+   ]
+  },
+  {
+   "id": "1985-04-06-campobasso-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "28",
+    "stage": "matchday",
+    "number": 28,
+    "leg": null
+   },
+   "date": "1985-04-06",
+   "home": "Bologna",
+   "away": "Campobasso",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2346,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 61,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 90,
+    "marocchino-domenico": 71,
+    "frutti-sauro": 90,
+    "luppi-gianluca": 30,
+    "marronaro-lorenzo": 20
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 50,
+     "extra": null,
+     "team": "BOL",
+     "player": "romano-vincenzo",
+     "player_name": "Romano V.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Tacchi O.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchi-giancarlo",
+     "player_name": "Marocchi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 87,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Tacchi O.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marocchino-domenico",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "luppi-gianluca",
+     "marronaro-lorenzo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 61,
+     "extra": null,
+     "in": "luppi-gianluca",
+     "out": "piangerelli-giacomo"
+    },
+    {
+     "min": 71,
+     "extra": null,
+     "in": "marronaro-lorenzo",
+     "out": "marocchino-domenico"
+    }
+   ]
+  },
+  {
+   "id": "1985-04-14-arezzo-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "29",
+    "stage": "matchday",
+    "number": 29,
+    "leg": null
+   },
+   "date": "1985-04-14",
+   "home": "Arezzo",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Arezzo",
+   "num": 2347,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 64,
+    "marocchino-domenico": 14,
+    "greco-giuseppe": 14
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marocchino-domenico",
+     "greco-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 64,
+     "extra": null,
+     "in": "marocchino-domenico",
+     "out": "frutti-sauro"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "in": "greco-giuseppe",
+     "out": "marocchino-domenico"
+    }
+   ]
+  },
+  {
+   "id": "1985-04-21-catania-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "30",
+    "stage": "matchday",
+    "number": 30,
+    "leg": null
+   },
+   "date": "1985-04-21",
+   "home": "Bologna",
+   "away": "Catania",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2348,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 61,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 65,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 90,
+    "zerpelloni-vittorio": 30,
+    "pin-livio": 26
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 25,
+     "extra": null,
+     "team": "BOL",
+     "player": "greco-giuseppe",
+     "player_name": "Greco G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Coppola G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "zerpelloni-vittorio",
+     "pin-livio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 61,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "ferri-fabio"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "in": "pin-livio",
+     "out": "piangerelli-giacomo"
+    }
+   ]
+  },
+  {
+   "id": "1985-04-28-genoa-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "31",
+    "stage": "matchday",
+    "number": 31,
+    "leg": null
+   },
+   "date": "1985-04-28",
+   "home": "Genoa",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Genova",
+   "num": 2349,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "pin-livio": 56,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 90,
+    "greco-giuseppe": 35
+   },
+   "events": [
+    {
+     "type": "card",
+     "card": "red",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Rotella F.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "pin-livio",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "greco-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 56,
+     "extra": null,
+     "in": "greco-giuseppe",
+     "out": "pin-livio"
+    }
+   ]
+  },
+  {
+   "id": "1985-05-05-lecce-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "32",
+    "stage": "matchday",
+    "number": 32,
+    "leg": null
+   },
+   "date": "1985-05-05",
+   "home": "Bologna",
+   "away": "Lecce",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2350,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 65,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 58,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 90,
+    "zerpelloni-vittorio": 33,
+    "fabbri-franco": 26
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 47,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchi-giancarlo",
+     "player_name": "Marocchi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Paciocco R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "zerpelloni-vittorio",
+     "fabbri-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 58,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "greco-giuseppe"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "in": "fabbri-franco",
+     "out": "romano-vincenzo"
+    }
+   ]
+  },
+  {
+   "id": "1985-05-12-monza-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "33",
+    "stage": "matchday",
+    "number": 33,
+    "leg": null
+   },
+   "date": "1985-05-12",
+   "home": "Bologna",
+   "away": "Monza",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2351,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 11,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 90,
+    "greco-giuseppe": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 75,
+    "fabbri-franco": 80,
+    "marocchino-domenico": 16
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 7,
+     "extra": null,
+     "team": "BOL",
+     "player": "frutti-sauro",
+     "player_name": "Frutti S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 82,
+     "extra": null,
+     "team": "BOL",
+     "player": "marronaro-lorenzo",
+     "player_name": "Marronaro L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "fabbri-franco",
+     "marocchino-domenico"
+    ]
+   },
+   "subs": [
+    {
+     "min": 11,
+     "extra": null,
+     "in": "fabbri-franco",
+     "out": "romano-vincenzo"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "marocchino-domenico",
+     "out": "frutti-sauro"
+    }
+   ]
+  },
+  {
+   "id": "1985-05-19-taranto-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "34",
+    "stage": "matchday",
+    "number": 34,
+    "leg": null
+   },
+   "date": "1985-05-19",
+   "home": "Taranto",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Taranto",
+   "num": 2352,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "luppi-gianluca": 58,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "marocchi-giancarlo": 75,
+    "greco-giuseppe": 90,
+    "foglietti-fabrizio": 90,
+    "marronaro-lorenzo": 90,
+    "zerpelloni-vittorio": 33,
+    "fabbri-franco": 16
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "foglietti-fabrizio",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "zerpelloni-vittorio",
+     "fabbri-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 58,
+     "extra": null,
+     "in": "zerpelloni-vittorio",
+     "out": "luppi-gianluca"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "fabbri-franco",
+     "out": "marocchi-giancarlo"
+    }
+   ]
+  },
+  {
+   "id": "1985-05-26-cagliari-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "35",
+    "stage": "matchday",
+    "number": 35,
+    "leg": null
+   },
+   "date": "1985-05-26",
+   "home": "Cagliari",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Cagliari",
+   "num": 2353,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 63,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 73,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 90,
+    "marocchino-domenico": 28,
+    "greco-giuseppe": 18
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 60,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pusceddu V.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 82,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Crusco A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "marocchino-domenico",
+     "greco-giuseppe"
+    ]
+   },
+   "subs": [
+    {
+     "min": 63,
+     "extra": null,
+     "in": "marocchino-domenico",
+     "out": "fabbri-franco"
+    },
+    {
+     "min": 73,
+     "extra": null,
+     "in": "greco-giuseppe",
+     "out": "piangerelli-giacomo"
+    }
+   ]
+  },
+  {
+   "id": "1985-06-02-pescara-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "36",
+    "stage": "matchday",
+    "number": 36,
+    "leg": null
+   },
+   "date": "1985-06-02",
+   "home": "Bologna",
+   "away": "Pescara",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2354,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 46,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "pin-livio": 90,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 60,
+    "greco-giuseppe": 45,
+    "marocchino-domenico": 31
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "pin-livio",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "greco-giuseppe",
+     "marocchino-domenico"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "greco-giuseppe",
+     "out": "piangerelli-giacomo"
+    },
+    {
+     "min": 60,
+     "extra": null,
+     "in": "marocchino-domenico",
+     "out": "frutti-sauro"
+    }
+   ]
+  },
+  {
+   "id": "1985-06-09-varese-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "37",
+    "stage": "matchday",
+    "number": 37,
+    "leg": null
+   },
+   "date": "1985-06-09",
+   "home": "Varese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Varese",
+   "num": 2355,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "bombardi-roberto": 90,
+    "romano-vincenzo": 90,
+    "logozzo-antonio": 90,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 52,
+    "marronaro-lorenzo": 90,
+    "luppi-gianluca": 39
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 82,
+     "extra": null,
+     "team": "BOL",
+     "player": "gazzaneo-francesco",
+     "player_name": "Gazzaneo F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "bombardi-roberto",
+     "romano-vincenzo",
+     "logozzo-antonio",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo"
+    ],
+    "bench": [
+     "luppi-gianluca"
+    ]
+   },
+   "subs": [
+    {
+     "min": 52,
+     "extra": null,
+     "in": "luppi-gianluca",
+     "out": "greco-giuseppe"
+    }
+   ]
+  },
+  {
+   "id": "1985-06-16-cesena-serie-b",
+   "season": "1984/85",
+   "competition": "Serie B",
+   "round": {
+    "label": "38",
+    "stage": "matchday",
+    "number": 38,
+    "leg": null
+   },
+   "date": "1985-06-16",
+   "home": "Bologna",
+   "away": "Cesena",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pace-bruno",
+   "city": "Bologna",
+   "num": 2356,
+   "mins": {
+    "zinetti-giuseppe": 76,
+    "ferri-fabio": 90,
+    "fabbri-franco": 90,
+    "luppi-gianluca": 90,
+    "romano-vincenzo": 90,
+    "piangerelli-giacomo": 90,
+    "gazzaneo-francesco": 90,
+    "marocchi-giancarlo": 90,
+    "greco-giuseppe": 57,
+    "marronaro-lorenzo": 90,
+    "frutti-sauro": 90,
+    "bellotto-riccardo": 34,
+    "tortora-vincenzo": 15
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "ferri-fabio",
+     "fabbri-franco",
+     "luppi-gianluca",
+     "romano-vincenzo",
+     "piangerelli-giacomo",
+     "gazzaneo-francesco",
+     "marocchi-giancarlo",
+     "greco-giuseppe",
+     "marronaro-lorenzo",
+     "frutti-sauro"
+    ],
+    "bench": [
+     "bellotto-riccardo",
+     "tortora-vincenzo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 57,
+     "extra": null,
+     "in": "bellotto-riccardo",
+     "out": "greco-giuseppe"
+    },
+    {
+     "min": 76,
+     "extra": null,
+     "in": "tortora-vincenzo",
+     "out": "zinetti-giuseppe"
+    }
+   ]
+  }
+ ]
+}
