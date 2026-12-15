@@ -4730,8 +4730,68 @@ function drawBracket(v,cd,o){
 }
 /* nomi dei turni di Coppa Italia come su Wikipedia: fino al 2020/21 «Primo…Quarto turno», dal 2021/22 «Turno preliminare», «Trentaduesimi», «Sedicesimi»; poi ottavi, quarti, semifinali, finale */
 const CIC={
- '1983/84':{name:'Coppa Italia Serie C 1983/84',src:'Wikipedia (it.wikipedia: pagina del Bologna 1983-1984 e della Coppa Italia Serie C 1983-1984) e bolognafc.it. Il Bologna entrava ai sedicesimi di finale (il resto del tabellone non è rappresentato perché la pagina di Wikipedia non riporta gli altri risultati). Doppia sfida con andata e ritorno: il Bologna ha vinto 2-1 in casa il 9 novembre 1983 ed è stato battuto 2-3 a Firenze il 30 novembre (4-4 nel totale), poi ai rigori 3-5. Vinse la Coppa il Fanfulla sull\'Ancona.',rows:`16|Bologna|Rondinella|2|1|||1983-11-09
-16|Rondinella|Bologna|3|2|5|3|1983-11-30`},
+ '1983/84':{name:'Coppa Italia Serie C 1983/84',src:'Wikipedia (it.wikipedia: pagina della Coppa Italia Serie C 1983-1984, dalla quale vengono tutte le partite del tabellone; pagina del Bologna 1983-1984) e bolognafc.it. 108 squadre di Serie C1 e C2: 20 passavano le eliminatorie (24 gironi da quattro e un turno di spareggio) e si univano alle dodici uscite dalla prima fase della Coppa Italia. Dai sedicesimi tutti i turni si giocavano con andata e ritorno, con i rigori a parità nel totale (la regola dei gol fuori casa non valeva: il Bologna avrebbe passato il turno). Nel tabellone la prima gara è l\'andata e la seconda il ritorno, con la casa effettiva di ciascuna gara; date dei turni: 9 e 30 novembre, 25 gennaio e 8 febbraio, 29 febbraio e 14 marzo, 4 aprile e 2 maggio, 8 e 15 giugno 1984. Il Bologna entrava ai sedicesimi: vinse 2-1 in casa il 9 novembre 1983 e perse 3-2 a Firenze il 30 novembre (4-4 nel totale), poi 8-5 ai rigori. Vinse la Coppa il Fanfulla sull\'Ancona (0-0 all\'andata, 2-0 ai supplementari al ritorno)',rows:`16|Campania|Afragolese|1|1|||1983-11-09
+16|Afragolese|Campania|0|0|4|2|1983-11-30
+16|Foggia|Potenza|1|0|||1983-11-09
+16|Potenza|Foggia|1|0|5|2|1983-11-30
+16|Ancona|Francavilla|3|1|||1983-11-09
+16|Francavilla|Ancona|1|1|||1983-11-30
+16|Ternana|Olbia|3|0|||1983-11-09
+16|Olbia|Ternana|0|0|||1983-11-30
+16|Lanerossi Vicenza|Legnano|0|1|||1983-11-09
+16|Legnano|Lanerossi Vicenza|1|4|||1983-11-30
+16|Fanfulla|Brescia|3|0|||1983-11-09
+16|Brescia|Fanfulla|2|2|||1983-11-30
+16|SPAL|Mestre|1|1|||1983-11-09
+16|Mestre|SPAL|1|0|||1983-11-30
+16|Cesenatico|Rimini|0|0|||1983-11-09
+16|Rimini|Cesenatico|1|1|2|4|1983-11-30
+16|Sanremese|Novara|0|0|||1983-11-09
+16|Novara|Sanremese|1|0|||1983-11-30
+16|Parma|Alessandria|2|4|||1983-11-09
+16|Alessandria|Parma|4|2|||1983-11-30
+16|Livorno|Carrarese|1|0|||1983-11-09
+16|Carrarese|Livorno|2|0|||1983-11-30
+16|Bologna|Rondinella|2|1|||1983-11-09
+16|Rondinella|Bologna|3|2|8|5|1983-11-30
+16|Salernitana|Siracusa|2|1|||1983-11-09
+16|Siracusa|Salernitana|2|2|||1983-11-30
+16|Reggina|Cosenza|0|0|||1983-11-09
+16|Cosenza|Reggina|2|4|||1983-11-30
+16|Casarano|Bari|0|0|||1983-11-09
+16|Bari|Casarano|2|1|||1983-11-30
+16|Taranto|Turris|3|0|||1983-11-09
+16|Turris|Taranto|2|2|||1983-11-30
+8|Afragolese|Potenza|1|0|||1984-01-25
+8|Potenza|Afragolese|1|0|3|4|1984-02-08
+8|Ancona|Ternana|1|1|||1984-01-25
+8|Ternana|Ancona|0|2|||1984-02-08
+8|Lanerossi Vicenza|Fanfulla|0|0|||1984-01-25
+8|Fanfulla|Lanerossi Vicenza|5|0|||1984-02-08
+8|Mestre|Cesenatico|2|1|||1984-01-25
+8|Cesenatico|Mestre|1|0|6|4|1984-02-08
+8|Novara|Alessandria|2|1|||1984-01-25
+8|Alessandria|Novara|1|2|||1984-02-08
+8|Carrarese|Rondinella|1|1|||1984-01-25
+8|Rondinella|Carrarese|1|1|3|5|1984-02-08
+8|Salernitana|Reggina|1|1|||1984-01-25
+8|Reggina|Salernitana|2|1|||1984-02-08
+8|Bari|Taranto|0|1|||1984-01-25
+8|Taranto|Bari|4|0|||1984-02-08
+QF|Afragolese|Ancona|1|0|||1984-02-29
+QF|Ancona|Afragolese|3|0|||1984-03-14
+QF|Fanfulla|Cesenatico|1|0|||1984-02-29
+QF|Cesenatico|Fanfulla|0|1|||1984-03-14
+QF|Novara|Carrarese|0|0|||1984-02-29
+QF|Carrarese|Novara|3|1|||1984-03-14
+QF|Reggina|Taranto|1|0|||1984-02-29
+QF|Taranto|Reggina|0|0|||1984-03-14
+SF|Ancona|Reggina|1|0|||1984-04-04
+SF|Reggina|Ancona|1|1|||1984-05-02
+SF|Fanfulla|Carrarese|0|0|||1984-04-04
+SF|Carrarese|Fanfulla|0|0|4|5|1984-05-02
+F|Fanfulla|Ancona|0|0|||1984-06-08
+F|Ancona|Fanfulla|0|2|||1984-06-15`},
  '1993/94':{name:'Coppa Italia Serie C 1993/94',src:'Wikipedia (it.wikipedia). Il Bologna, eliminato al primo turno della Coppa Italia, entrava ai sedicesimi di finale insieme alle altre nove squadre uscite al primo turno (la fase a gironi, 16 gruppi di cinque con gare uniche, non è rappresentata). Tutti i turni si giocavano con andata e ritorno (nel tabellone la prima gara è l\'andata e la seconda il ritorno, con la casa effettiva di ciascuna gara); a parità nel totale valeva la regola dei gol fuori casa, poi i rigori. Date: certe solo quelle delle partite del Bologna, le altre sono indicative (dentro gli intervalli ufficiali di ciascun turno). Vinse la Triestina sul Perugia (3-3 nel totale, per i gol fuori casa) · Icona del vincitore: Coccarda Coppa Italia LegaPro, via Wikipedia',rows:`16|Avellino|Avezzano|1|1|||1993-11-24
 16|Barletta|Sora|0|0|||1993-11-24
 16|Bologna|Montevarchi|1|0|||1993-11-24
@@ -4978,7 +5038,7 @@ function viewCup(v,KD){
   const key=((UFK?S.uefa:INTK?S.int:MTK?S.mit:SUP?S.sup:CIK?S.cic:S.cup)||'').replace('-','/'), cd=(UFK?UEFA:INTK?INT:MTK?MIT:SUP?SUPC:CIK?CIC:CUP)[key], CN=UFK?'Coppa UEFA':INTK?'Coppa Intertoto':MTK?'Coppa Mitropa':SUP?'Supercoppa italiana':CIK?'Coppa Italia Serie C':'Coppa Italia', CD=CN;
   const back=seasonNav(key,CN);
   if(!cd){ v.append(back,h('div',{class:'card'},'Tabellone non disponibile.')); return; }
-  v.append(back); drawBracket(v,cd,CIK&&key==='1983/84'?{RO:['16'],RN:{'16':'Sedicesimi di finale'},W7:700,BW:172,awayg:true}:CIK&&key==='1993/94'?{RO:['16','8','QF','SF','F'],RN:{'16':'Sedicesimi di finale','8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1254,BW:172,awayg:true,icon:'https://it.wikipedia.org/wiki/Special:FilePath/Coccarda_Coppa_Italia_LegaPro_color.svg',iconSize:24}:CIK?{RO:['R1','R2','R3','8','QF','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno','8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1500,BW:172,icon:'https://it.wikipedia.org/wiki/Special:FilePath/Coccarda_Coppa_Italia_LegaPro_color.svg',iconSize:24}:UFK?{RO:cd.ro||['R1','R2','R3','R4','QF','SF','F'],RN:cd.rn||{R1:'Primo turno',R2:'Secondo turno',R3:'Sedicesimi di finale',R4:'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:key==='1990/91'?1254:cd.w7||1320,eu:true,flags:true,BW:key==='1990/91'?158:176,GX:key==='1990/91'?22:12,fpx:key==='1990/91'?12.8:11.5,iconSVG:ELICO,iconSize:22,note:cd.note}:MTK?{RO:['SF','F'],RN:{SF:'Semifinali',F:'Finale'},W7:900,eu:true,flags:true,BW:176,GX:12,fpx:11.5,note:cd.note}:INTK?{RO:['R1','R2','R3','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno',SF:'Semifinali',F:'Finali'},W7:1254,eu:true,flags:true,BW:176,GX:12,fpx:11.5,iconSVG:INTICO,iconSize:22,note:cd.note}:SUP?{RO:['SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:'https://upload.wikimedia.org/wikipedia/commons/b/b2/Supercoppaitaliana.png',iconSize:24,note:'Da sinistra a destra, dalle semifinali alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori. Fonte: diretta.it · Icona del vincitore: Napoletano, CC BY-SA 2.5, via Wikimedia Commons'}:key==='1989/90'?{RO:['SF','F'],RN:{SF:'Semifinali',F:'Finale'},W7:700}:key==='1983/84'?{RO:['8','QF','SF','F'],RN:{'8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1100,awayg:true}:key==='1984/85'?{RO:['8','QF','SF','F'],RN:{'8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1100,awayg:true}:key==='1985/86'?{RO:['8','QF','SF','F'],RN:{'8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1100,awayg:true}:key==='1986/87'?{RO:['8','QF','SF','F'],RN:{'8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1100,awayg:true}:key==='1987/88'?{RO:['8','QF','SF','F'],RN:{'8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1100}:key==='1988/89'?{RO:['QF','SF','F'],RN:{QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:900,awayg:true}:(key==='1998/99'||key==='1997/98'||key==='1996/97'||key==='1995/96'||key==='1994/95'||key==='1993/94'||key==='1992/93'||key==='1991/92'||key==='1990/91')?{RO:['32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key),away:key==='1998/99',awayg:key==='1992/93'}:(key==='2004/05'||key==='2003/04'||key==='2002/03'||key==='2001/02'||key==='2000/01'||key==='1999/00'||key==='1998/99'||key==='1997/98'||key==='1996/97')?{RO:['16','8','QF','SF','F'],W7:1254,RN:cupRN(key),away:key==='1998/99'}:/(^|\n)128\|/.test(cd.rows)?{RO:['128','64','32','16','8','QF','SF','F'],RN:cupRN(key)}:{RO:['64','32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key)});
+  v.append(back); drawBracket(v,cd,CIK&&key==='1983/84'?{RO:['16','8','QF','SF','F'],RN:{'16':'Sedicesimi di finale','8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1254,BW:172,icon:'https://it.wikipedia.org/wiki/Special:FilePath/Coccarda_Coppa_Italia_LegaPro_color.svg',iconSize:24}:CIK&&key==='1993/94'?{RO:['16','8','QF','SF','F'],RN:{'16':'Sedicesimi di finale','8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1254,BW:172,awayg:true,icon:'https://it.wikipedia.org/wiki/Special:FilePath/Coccarda_Coppa_Italia_LegaPro_color.svg',iconSize:24}:CIK?{RO:['R1','R2','R3','8','QF','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno','8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1500,BW:172,icon:'https://it.wikipedia.org/wiki/Special:FilePath/Coccarda_Coppa_Italia_LegaPro_color.svg',iconSize:24}:UFK?{RO:cd.ro||['R1','R2','R3','R4','QF','SF','F'],RN:cd.rn||{R1:'Primo turno',R2:'Secondo turno',R3:'Sedicesimi di finale',R4:'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:key==='1990/91'?1254:cd.w7||1320,eu:true,flags:true,BW:key==='1990/91'?158:176,GX:key==='1990/91'?22:12,fpx:key==='1990/91'?12.8:11.5,iconSVG:ELICO,iconSize:22,note:cd.note}:MTK?{RO:['SF','F'],RN:{SF:'Semifinali',F:'Finale'},W7:900,eu:true,flags:true,BW:176,GX:12,fpx:11.5,note:cd.note}:INTK?{RO:['R1','R2','R3','SF','F'],RN:{R1:'Primo turno',R2:'Secondo turno',R3:'Terzo turno',SF:'Semifinali',F:'Finali'},W7:1254,eu:true,flags:true,BW:176,GX:12,fpx:11.5,iconSVG:INTICO,iconSize:22,note:cd.note}:SUP?{RO:['SF','F'],W7:1254,eu:true,flags:true,BW:172,icon:'https://upload.wikimedia.org/wikipedia/commons/b/b2/Supercoppaitaliana.png',iconSize:24,note:'Da sinistra a destra, dalle semifinali alla finale. Il vincitore di ogni sfida è in grassetto; tra parentesi i rigori. Fonte: diretta.it · Icona del vincitore: Napoletano, CC BY-SA 2.5, via Wikimedia Commons'}:key==='1989/90'?{RO:['SF','F'],RN:{SF:'Semifinali',F:'Finale'},W7:700}:key==='1983/84'?{RO:['8','QF','SF','F'],RN:{'8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1100,awayg:true}:key==='1984/85'?{RO:['8','QF','SF','F'],RN:{'8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1100,awayg:true}:key==='1985/86'?{RO:['8','QF','SF','F'],RN:{'8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1100,awayg:true}:key==='1986/87'?{RO:['8','QF','SF','F'],RN:{'8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1100,awayg:true}:key==='1987/88'?{RO:['8','QF','SF','F'],RN:{'8':'Ottavi di finale',QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:1100}:key==='1988/89'?{RO:['QF','SF','F'],RN:{QF:'Quarti di finale',SF:'Semifinali',F:'Finale'},W7:900,awayg:true}:(key==='1998/99'||key==='1997/98'||key==='1996/97'||key==='1995/96'||key==='1994/95'||key==='1993/94'||key==='1992/93'||key==='1991/92'||key==='1990/91')?{RO:['32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key),away:key==='1998/99',awayg:key==='1992/93'}:(key==='2004/05'||key==='2003/04'||key==='2002/03'||key==='2001/02'||key==='2000/01'||key==='1999/00'||key==='1998/99'||key==='1997/98'||key==='1996/97')?{RO:['16','8','QF','SF','F'],W7:1254,RN:cupRN(key),away:key==='1998/99'}:/(^|\n)128\|/.test(cd.rows)?{RO:['128','64','32','16','8','QF','SF','F'],RN:cupRN(key)}:{RO:['64','32','16','8','QF','SF','F'],W7:1254,RN:cupRN(key)});
   const wrap=(cd.ko||cd.gir2)?h('div',{style:'display:grid;grid-template-columns:repeat(auto-fit,minmax(480px,1fr));gap:16px;align-items:start;margin-top:16px'}):v; if(cd.ko||cd.gir2) v.append(wrap);
   const mkGir=(title,note,txt,bold,cols)=>h('div',{class:'card',style:(cd.ko||cd.gir2)?'margin:0':'margin-top:16px'},h('h2',{},title),h('p',{class:'note'},note||''),h('div',{style:'display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px 22px'},...txt.split('\n').map((g,i)=>h('div',{},h('div',{class:'flabel',style:'margin:0 0 4px'},'Girone '+(i+1)),h('table',{style:'width:100%'},h('thead',{},h('tr',{},h('th',{class:'tl'},'Squadra'),...cols.map(x=>h('th',{},x)))),h('tbody',{},...g.split(';').map(r=>{ const c=r.split(','); return h('tr',{class:c[0]==='Bologna'?'bfcrow':'',style:bold.has(c[0])?'font-weight:700':''},h('td',{class:'tl',html:esc(c[0])}),...c.slice(1).map(x=>h('td',{},x))); })))))));
   if(cd.gir){ const first=cd.rows.split('\n')[0].split('|')[0], q=cd.girbold?new Set(cd.girbold.split(',')):new Set(cd.rows.split('\n').map(l=>l.split('|')).filter(a=>a[0]===first).flatMap(a=>[a[1],a[2]])); wrap.append(mkGir(cd.girtitle||'Fase a gironi',cd.girnote,cd.gir,q,cd.gircols?cd.gircols.split(','):['Pt','G','V','N','P','GF','GS'])); }
