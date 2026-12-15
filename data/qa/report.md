@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 1918 (arricchite: 1904, solo seed: 14)
+- partite: 1956 (arricchite: 1942, solo seed: 14)
 - errori: 0
-- avvisi: 1087
+- avvisi: 1125
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1980-08-20-pisa-coppa-italia: id diretta mancante
+- 1980-08-31-napoli-coppa-italia: id diretta mancante
+- 1980-09-03-vicenza-coppa-italia: id diretta mancante
+- 1980-09-07-sampdoria-coppa-italia: id diretta mancante
+- 1980-09-14-ascoli-serie-a: id diretta mancante
+- 1980-09-21-perugia-serie-a: id diretta mancante
+- 1980-09-28-roma-serie-a: id diretta mancante
+- 1980-10-05-juventus-serie-a: id diretta mancante
+- 1980-10-19-pistoiese-serie-a: id diretta mancante
+- 1980-10-26-udinese-serie-a: id diretta mancante
+- 1980-11-09-brescia-serie-a: id diretta mancante
+- 1980-11-23-napoli-serie-a: id diretta mancante
+- 1980-11-30-inter-serie-a: id diretta mancante
+- 1980-12-14-cagliari-serie-a: id diretta mancante
+- 1980-12-21-fiorentina-serie-a: id diretta mancante
+- 1980-12-28-torino-serie-a: id diretta mancante
+- 1981-01-18-catanzaro-serie-a: id diretta mancante
+- 1981-01-25-avellino-serie-a: id diretta mancante
+- 1981-02-01-como-serie-a: id diretta mancante
+- 1981-02-08-ascoli-serie-a: id diretta mancante
+- 1981-02-15-perugia-serie-a: id diretta mancante
+- 1981-02-22-roma-serie-a: id diretta mancante
+- 1981-03-01-juventus-serie-a: id diretta mancante
+- 1981-03-04-lazio-coppa-italia: id diretta mancante
+- 1981-03-08-pistoiese-serie-a: id diretta mancante
+- 1981-03-15-udinese-serie-a: id diretta mancante
+- 1981-03-22-brescia-serie-a: id diretta mancante
+- 1981-03-25-lazio-coppa-italia: id diretta mancante
+- 1981-03-29-napoli-serie-a: id diretta mancante
+- 1981-04-04-inter-serie-a: id diretta mancante
+- 1981-04-12-cagliari-serie-a: id diretta mancante
+- 1981-04-26-fiorentina-serie-a: id diretta mancante
+- 1981-05-03-torino-serie-a: id diretta mancante
+- 1981-05-10-catanzaro-serie-a: id diretta mancante
+- 1981-05-17-avellino-serie-a: id diretta mancante
+- 1981-05-24-como-serie-a: id diretta mancante
+- 1981-05-28-torino-coppa-italia: id diretta mancante
+- 1981-06-06-torino-coppa-italia: id diretta mancante
 - 1981-08-23-lazio-coppa-italia: id diretta mancante
 - 1981-08-26-udinese-coppa-italia: id diretta mancante
 - 1981-09-02-pisa-coppa-italia: id diretta mancante

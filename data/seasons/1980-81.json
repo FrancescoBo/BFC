@@ -1,0 +1,3595 @@
+{
+ "season": "1980/81",
+ "matches": [
+  {
+   "id": "1980-08-20-pisa-coppa-italia",
+   "season": "1980/81",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 5",
+    "stage": "group",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1980-08-20",
+   "home": "Pisa",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Pisa",
+   "num": 2156,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 90,
+    "fiorini-giuliano": 75,
+    "marocchi-marco": 16
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 3,
+     "extra": null,
+     "team": "BOL",
+     "player": "dossena-giuseppe",
+     "player_name": "Dossena G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 11,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Cantarutti A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 41,
+     "extra": null,
+     "team": "BOL",
+     "player": "garritano-salvatore",
+     "player_name": "Garritano S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "benedetti-corrado",
+     "sali-renato",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "marocchi-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 75,
+     "extra": null,
+     "in": "marocchi-marco",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1980-08-31-napoli-coppa-italia",
+   "season": "1980/81",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 5",
+    "stage": "group",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1980-08-31",
+   "home": "Bologna",
+   "away": "Napoli",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2157,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 90,
+    "fiorini-giuliano": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 43,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Musella G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 72,
+     "extra": null,
+     "team": "BOL",
+     "player": "fabbri-franco",
+     "player_name": "Fabbri F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1980-09-03-vicenza-coppa-italia",
+   "season": "1980/81",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 5",
+    "stage": "group",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1980-09-03",
+   "home": "Bologna",
+   "away": "Vicenza",
+   "score": {
+    "ft": [
+     3,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2158,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 75,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 69,
+    "fiorini-giuliano": 90,
+    "gallo-paolo": 22,
+    "zuccheri-fulvio": 16
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 27,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 31,
+     "extra": null,
+     "team": "BOL",
+     "player": "paris-adelmo",
+     "player_name": "Paris A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 89,
+     "extra": null,
+     "team": "BOL",
+     "player": "zuccheri-fulvio",
+     "player_name": "Zuccheri F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "gallo-paolo",
+     "zuccheri-fulvio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 69,
+     "extra": null,
+     "in": "gallo-paolo",
+     "out": "garritano-salvatore"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "paris-adelmo"
+    }
+   ]
+  },
+  {
+   "id": "1980-09-07-sampdoria-coppa-italia",
+   "season": "1980/81",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 5",
+    "stage": "group",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1980-09-07",
+   "home": "Sampdoria",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Genova",
+   "num": 2159,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 65,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 88,
+    "fiorini-giuliano": 90,
+    "sali-renato": 26,
+    "gallo-paolo": 3
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 25,
+     "extra": null,
+     "team": "BOL",
+     "player": "garritano-salvatore",
+     "player_name": "Garritano S.",
+     "assist": "colomba-franco",
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "sali-renato",
+     "gallo-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 65,
+     "extra": null,
+     "in": "sali-renato",
+     "out": "benedetti-corrado"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "in": "gallo-paolo",
+     "out": "garritano-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1980-09-14-ascoli-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "1",
+    "stage": "matchday",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1980-09-14",
+   "home": "Bologna",
+   "away": "Ascoli",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2160,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "vullo-salvatore": 90,
+    "sali-renato": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 79,
+    "garritano-salvatore": 36,
+    "fiorini-giuliano": 55,
+    "gamberini-marcello": 12
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Anzivino D.",
+     "assist": null,
+     "kind": "own_goal"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "vullo-salvatore",
+     "sali-renato",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "fiorini-giuliano",
+     "gamberini-marcello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 36,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "garritano-salvatore"
+    },
+    {
+     "min": 79,
+     "extra": null,
+     "in": "gamberini-marcello",
+     "out": "eneas"
+    }
+   ]
+  },
+  {
+   "id": "1980-09-21-perugia-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "2",
+    "stage": "matchday",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1980-09-21",
+   "home": "Perugia",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Perugia",
+   "num": 2161,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 46,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "garritano-salvatore": 67,
+    "sali-renato": 45,
+    "fiorini-giuliano": 24
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "sali-renato",
+     "fiorini-giuliano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "sali-renato",
+     "out": "fabbri-franco"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "garritano-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1980-09-28-roma-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "3",
+    "stage": "matchday",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1980-09-28",
+   "home": "Bologna",
+   "away": "Roma",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2162,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "garritano-salvatore": 72,
+    "gamberini-marcello": 19
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 14,
+     "extra": null,
+     "team": "BOL",
+     "player": "garritano-salvatore",
+     "player_name": "Garritano S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 73,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pruzzo R.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "gamberini-marcello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 72,
+     "extra": null,
+     "in": "gamberini-marcello",
+     "out": "garritano-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1980-10-05-juventus-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "4",
+    "stage": "matchday",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1980-10-05",
+   "home": "Juventus",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Torino",
+   "num": 2163,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 79,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "garritano-salvatore": 79,
+    "fiorini-giuliano": 12,
+    "marocchi-marco": 12
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 83,
+     "extra": null,
+     "team": "BOL",
+     "player": "paris-adelmo",
+     "player_name": "Paris A.",
+     "assist": "eneas",
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "fiorini-giuliano",
+     "marocchi-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 79,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "garritano-salvatore"
+    },
+    {
+     "min": 79,
+     "extra": null,
+     "in": "marocchi-marco",
+     "out": "vullo-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1980-10-19-pistoiese-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "5",
+    "stage": "matchday",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1980-10-19",
+   "home": "Bologna",
+   "away": "Pistoiese",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2164,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "garritano-salvatore": 46,
+    "fiorini-giuliano": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 82,
+     "extra": null,
+     "team": "BOL",
+     "player": "bachlechner-klaus",
+     "player_name": "Bachlechner K.",
+     "assist": "eneas",
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 88,
+     "extra": null,
+     "team": "BOL",
+     "player": "paris-adelmo",
+     "player_name": "Paris A.",
+     "assist": "eneas",
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "fiorini-giuliano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "garritano-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1980-10-26-udinese-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "6",
+    "stage": "matchday",
+    "number": 6,
+    "leg": null
+   },
+   "date": "1980-10-26",
+   "home": "Udinese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Udine",
+   "num": 2165,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "garritano-salvatore": 70,
+    "fiorini-giuliano": 21
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 58,
+     "extra": null,
+     "team": "BOL",
+     "player": "eneas",
+     "player_name": "Enéas",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 85,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pradella L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "fiorini-giuliano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 70,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "garritano-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1980-11-09-brescia-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "7",
+    "stage": "matchday",
+    "number": 7,
+    "leg": null
+   },
+   "date": "1980-11-09",
+   "home": "Bologna",
+   "away": "Brescia",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2166,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 62,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "garritano-salvatore": 62,
+    "fiorini-giuliano": 29,
+    "gamberini-marcello": 29
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 33,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Salvioni V.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "fiorini-giuliano",
+     "gamberini-marcello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 62,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "garritano-salvatore"
+    },
+    {
+     "min": 62,
+     "extra": null,
+     "in": "gamberini-marcello",
+     "out": "vullo-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1980-11-23-napoli-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "8",
+    "stage": "matchday",
+    "number": 8,
+    "leg": null
+   },
+   "date": "1980-11-23",
+   "home": "Bologna",
+   "away": "Napoli",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2167,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 68,
+    "sali-renato": 90,
+    "vullo-salvatore": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 90,
+    "fiorini-giuliano": 90,
+    "marocchi-marco": 23
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pellegrini C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 73,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": "garritano-salvatore",
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "marocchi-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 68,
+     "extra": null,
+     "in": "marocchi-marco",
+     "out": "benedetti-corrado"
+    }
+   ]
+  },
+  {
+   "id": "1980-11-30-inter-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "9",
+    "stage": "matchday",
+    "number": 9,
+    "leg": null
+   },
+   "date": "1980-11-30",
+   "home": "Inter",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Milano",
+   "num": 2168,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 74,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 90,
+    "fiorini-giuliano": 90,
+    "marocchi-marco": 17
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Altobelli A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "marocchi-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 74,
+     "extra": null,
+     "in": "marocchi-marco",
+     "out": "vullo-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1980-12-14-cagliari-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "10",
+    "stage": "matchday",
+    "number": 10,
+    "leg": null
+   },
+   "date": "1980-12-14",
+   "home": "Cagliari",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Cagliari",
+   "num": 2169,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "fiorini-giuliano": 87,
+    "garritano-salvatore": 4
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "garritano-salvatore"
+    ]
+   },
+   "subs": [
+    {
+     "min": 87,
+     "extra": null,
+     "in": "garritano-salvatore",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1980-12-21-fiorentina-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "11",
+    "stage": "matchday",
+    "number": 11,
+    "leg": null
+   },
+   "date": "1980-12-21",
+   "home": "Bologna",
+   "away": "Fiorentina",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2170,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 82,
+    "fiorini-giuliano": 90,
+    "gamberini-marcello": 9
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 24,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": "pileggi-danilo",
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 47,
+     "extra": null,
+     "team": "BOL",
+     "player": "garritano-salvatore",
+     "player_name": "Garritano S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 54,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Guerrini G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "gamberini-marcello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 82,
+     "extra": null,
+     "in": "gamberini-marcello",
+     "out": "garritano-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1980-12-28-torino-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "12",
+    "stage": "matchday",
+    "number": 12,
+    "leg": null
+   },
+   "date": "1980-12-28",
+   "home": "Torino",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Torino",
+   "num": 2171,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "paris-adelmo": 80,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 86,
+    "fiorini-giuliano": 90,
+    "marocchi-marco": 11,
+    "gamberini-marcello": 5
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 47,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pulici P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 54,
+     "extra": null,
+     "team": "BOL",
+     "player": "paris-adelmo",
+     "player_name": "Paris A.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 83,
+     "extra": null,
+     "team": "BOL",
+     "player": "garritano-salvatore",
+     "player_name": "Garritano S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "marocchi-marco",
+     "gamberini-marcello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 80,
+     "extra": null,
+     "in": "marocchi-marco",
+     "out": "paris-adelmo"
+    },
+    {
+     "min": 86,
+     "extra": null,
+     "in": "gamberini-marcello",
+     "out": "garritano-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1981-01-18-catanzaro-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "13",
+    "stage": "matchday",
+    "number": 13,
+    "leg": null
+   },
+   "date": "1981-01-18",
+   "home": "Bologna",
+   "away": "Catanzaro",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2172,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 78,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "garritano-salvatore": 90,
+    "fiorini-giuliano": 13
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "fiorini-giuliano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 78,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "zuccheri-fulvio"
+    }
+   ]
+  },
+  {
+   "id": "1981-01-25-avellino-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "14",
+    "stage": "matchday",
+    "number": 14,
+    "leg": null
+   },
+   "date": "1981-01-25",
+   "home": "Avellino",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Avellino",
+   "num": 2173,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 54,
+    "sali-renato": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 74,
+    "garritano-salvatore": 90,
+    "vullo-salvatore": 37,
+    "fiorini-giuliano": 17
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 23,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Massa G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 77,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Criscimanni A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "vullo-salvatore",
+     "fiorini-giuliano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 54,
+     "extra": null,
+     "in": "vullo-salvatore",
+     "out": "benedetti-corrado"
+    },
+    {
+     "min": 74,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "eneas"
+    }
+   ]
+  },
+  {
+   "id": "1981-02-01-como-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "15",
+    "stage": "matchday",
+    "number": 15,
+    "leg": null
+   },
+   "date": "1981-02-01",
+   "home": "Bologna",
+   "away": "Como",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2174,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 80,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 90,
+    "fiorini-giuliano": 90,
+    "fabbri-franco": 11
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 5,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Gobbo R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 47,
+     "extra": null,
+     "team": "BOL",
+     "player": "colomba-franco",
+     "player_name": "Colomba F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "fabbri-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 80,
+     "extra": null,
+     "in": "fabbri-franco",
+     "out": "sali-renato"
+    }
+   ]
+  },
+  {
+   "id": "1981-02-08-ascoli-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "16",
+    "stage": "matchday",
+    "number": 16,
+    "leg": null
+   },
+   "date": "1981-02-08",
+   "home": "Ascoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Ascoli Piceno",
+   "num": 2175,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "vullo-salvatore": 90,
+    "gamberini-marcello": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 90,
+    "fiorini-giuliano": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 56,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 82,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bellotto G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "vullo-salvatore",
+     "gamberini-marcello",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1981-02-15-perugia-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "17",
+    "stage": "matchday",
+    "number": 17,
+    "leg": null
+   },
+   "date": "1981-02-15",
+   "home": "Bologna",
+   "away": "Perugia",
+   "score": {
+    "ft": [
+     4,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2176,
+   "mins": {
+    "boschin-oriano": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "vullo-salvatore": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 56,
+    "fiorini-giuliano": 86,
+    "eneas": 35,
+    "gallo-paolo": 5
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 44,
+     "extra": null,
+     "team": "BOL",
+     "player": "garritano-salvatore",
+     "player_name": "Garritano S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 53,
+     "extra": null,
+     "team": "BOL",
+     "player": "dossena-giuseppe",
+     "player_name": "Dossena G.",
+     "assist": "garritano-salvatore",
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 72,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "BOL",
+     "player": "eneas",
+     "player_name": "Enéas",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "boschin-oriano",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "eneas",
+     "gallo-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 56,
+     "extra": null,
+     "in": "eneas",
+     "out": "garritano-salvatore"
+    },
+    {
+     "min": 86,
+     "extra": null,
+     "in": "gallo-paolo",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1981-02-22-roma-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "18",
+    "stage": "matchday",
+    "number": 18,
+    "leg": null
+   },
+   "date": "1981-02-22",
+   "home": "Roma",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Roma",
+   "num": 2177,
+   "mins": {
+    "boschin-oriano": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 70,
+    "vullo-salvatore": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 66,
+    "fiorini-giuliano": 90,
+    "eneas": 25,
+    "gamberini-marcello": 21
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 29,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Falcão F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "BOL",
+     "player": "dossena-giuseppe",
+     "player_name": "Dossena G.",
+     "assist": "colomba-franco",
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "boschin-oriano",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "eneas",
+     "gamberini-marcello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 66,
+     "extra": null,
+     "in": "eneas",
+     "out": "garritano-salvatore"
+    },
+    {
+     "min": 70,
+     "extra": null,
+     "in": "gamberini-marcello",
+     "out": "benedetti-corrado"
+    }
+   ]
+  },
+  {
+   "id": "1981-03-01-juventus-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "19",
+    "stage": "matchday",
+    "number": 19,
+    "leg": null
+   },
+   "date": "1981-03-01",
+   "home": "Bologna",
+   "away": "Juventus",
+   "score": {
+    "ft": [
+     1,
+     5
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2178,
+   "mins": {
+    "boschin-oriano": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 46,
+    "fiorini-giuliano": 90,
+    "eneas": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 15,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bettega R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 24,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Brady L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 42,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Brady L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 59,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Cabrini A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Fanna P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 88,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "boschin-oriano",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "eneas"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "eneas",
+     "out": "garritano-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1981-03-04-lazio-coppa-italia",
+   "season": "1980/81",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Quarti di finale - Andata",
+    "stage": "qf",
+    "number": null,
+    "leg": 1
+   },
+   "date": "1981-03-04",
+   "home": "Lazio",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Roma",
+   "num": 2179,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "fiorini-giuliano": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 72,
+     "extra": null,
+     "team": "BOL",
+     "player": "paris-adelmo",
+     "player_name": "Paris A.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 77,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "fiorini-giuliano"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1981-03-08-pistoiese-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "20",
+    "stage": "matchday",
+    "number": 20,
+    "leg": null
+   },
+   "date": "1981-03-08",
+   "home": "Pistoiese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Pistoia",
+   "num": 2180,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 46,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "fiorini-giuliano": 84,
+    "zuccheri-fulvio": 45,
+    "garritano-salvatore": 7
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 8,
+     "extra": null,
+     "team": "BOL",
+     "player": "dossena-giuseppe",
+     "player_name": "Dossena G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 33,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "zuccheri-fulvio",
+     "garritano-salvatore"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "vullo-salvatore"
+    },
+    {
+     "min": 84,
+     "extra": null,
+     "in": "garritano-salvatore",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1981-03-15-udinese-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "21",
+    "stage": "matchday",
+    "number": 21,
+    "leg": null
+   },
+   "date": "1981-03-15",
+   "home": "Bologna",
+   "away": "Udinese",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2181,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 78,
+    "eneas": 90,
+    "fiorini-giuliano": 90,
+    "gamberini-marcello": 13
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 25,
+     "extra": null,
+     "team": "BOL",
+     "player": "pileggi-danilo",
+     "player_name": "Pileggi D.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "gamberini-marcello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 78,
+     "extra": null,
+     "in": "gamberini-marcello",
+     "out": "colomba-franco"
+    }
+   ]
+  },
+  {
+   "id": "1981-03-22-brescia-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "22",
+    "stage": "matchday",
+    "number": 22,
+    "leg": null
+   },
+   "date": "1981-03-22",
+   "home": "Brescia",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Brescia",
+   "num": 2182,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 89,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "garritano-salvatore": 90,
+    "zuccheri-fulvio": 2
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "zuccheri-fulvio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 89,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "pileggi-danilo"
+    }
+   ]
+  },
+  {
+   "id": "1981-03-25-lazio-coppa-italia",
+   "season": "1980/81",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Quarti di finale - Ritorno",
+    "stage": "qf",
+    "number": null,
+    "leg": 2
+   },
+   "date": "1981-03-25",
+   "home": "Bologna",
+   "away": "Lazio",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2183,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "vullo-salvatore": 90,
+    "gamberini-marcello": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 66,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 46,
+    "marocchi-marco": 45,
+    "zuccheri-fulvio": 25
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 44,
+     "extra": null,
+     "team": "BOL",
+     "player": "garritano-salvatore",
+     "player_name": "Garritano S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 67,
+     "extra": null,
+     "team": "BOL",
+     "player": "marocchi-marco",
+     "player_name": "Marocchi M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "gamberini-marcello",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "marocchi-marco",
+     "zuccheri-fulvio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "marocchi-marco",
+     "out": "garritano-salvatore"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "pileggi-danilo"
+    }
+   ]
+  },
+  {
+   "id": "1981-03-29-napoli-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "23",
+    "stage": "matchday",
+    "number": 23,
+    "leg": null
+   },
+   "date": "1981-03-29",
+   "home": "Napoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Napoli",
+   "num": 2184,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 46,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "zuccheri-fulvio": 52,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 90,
+    "fabbri-franco": 45,
+    "gamberini-marcello": 39
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Speggiorin W.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 38,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Damiani O.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 43,
+     "extra": null,
+     "team": "BOL",
+     "player": "garritano-salvatore",
+     "player_name": "Garritano S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "zuccheri-fulvio",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "fabbri-franco",
+     "gamberini-marcello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "fabbri-franco",
+     "out": "sali-renato"
+    },
+    {
+     "min": 52,
+     "extra": null,
+     "in": "gamberini-marcello",
+     "out": "zuccheri-fulvio"
+    }
+   ]
+  },
+  {
+   "id": "1981-04-04-inter-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "24",
+    "stage": "matchday",
+    "number": 24,
+    "leg": null
+   },
+   "date": "1981-04-04",
+   "home": "Bologna",
+   "away": "Inter",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2185,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 85,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 78,
+    "marocchi-marco": 90,
+    "fiorini-giuliano": 13,
+    "zuccheri-fulvio": 6
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 40,
+     "extra": null,
+     "team": "BOL",
+     "player": "fabbri-franco",
+     "player_name": "Fabbri F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 58,
+     "extra": null,
+     "team": "BOL",
+     "player": "dossena-giuseppe",
+     "player_name": "Dossena G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 77,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Beccalossi E.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "marocchi-marco"
+    ],
+    "bench": [
+     "fiorini-giuliano",
+     "zuccheri-fulvio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 78,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "eneas"
+    },
+    {
+     "min": 85,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "paris-adelmo"
+    }
+   ]
+  },
+  {
+   "id": "1981-04-12-cagliari-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "25",
+    "stage": "matchday",
+    "number": 25,
+    "leg": null
+   },
+   "date": "1981-04-12",
+   "home": "Bologna",
+   "away": "Cagliari",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2186,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 87,
+    "garritano-salvatore": 54,
+    "fiorini-giuliano": 37,
+    "marocchi-marco": 4
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 15,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Marchetti A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 18,
+     "extra": null,
+     "team": "BOL",
+     "player": "garritano-salvatore",
+     "player_name": "Garritano S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 43,
+     "extra": null,
+     "team": "BOL",
+     "player": "benedetti-corrado",
+     "player_name": "Benedetti C.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "fiorini-giuliano",
+     "marocchi-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 54,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "garritano-salvatore"
+    },
+    {
+     "min": 87,
+     "extra": null,
+     "in": "marocchi-marco",
+     "out": "eneas"
+    }
+   ]
+  },
+  {
+   "id": "1981-04-26-fiorentina-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "26",
+    "stage": "matchday",
+    "number": 26,
+    "leg": null
+   },
+   "date": "1981-04-26",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Firenze",
+   "num": 2187,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 70,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "garritano-salvatore": 61,
+    "fiorini-giuliano": 30,
+    "marocchi-marco": 21
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 4,
+     "extra": null,
+     "team": "BOL",
+     "player": "eneas",
+     "player_name": "Enéas",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Casagrande F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 22,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Manzo A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "fiorini-giuliano",
+     "marocchi-marco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 61,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "garritano-salvatore"
+    },
+    {
+     "min": 70,
+     "extra": null,
+     "in": "marocchi-marco",
+     "out": "paris-adelmo"
+    }
+   ]
+  },
+  {
+   "id": "1981-05-03-torino-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "27",
+    "stage": "matchday",
+    "number": 27,
+    "leg": null
+   },
+   "date": "1981-05-03",
+   "home": "Bologna",
+   "away": "Torino",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2188,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 75,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "garritano-salvatore": 72,
+    "fiorini-giuliano": 19,
+    "zuccheri-fulvio": 16
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 57,
+     "extra": null,
+     "team": "BOL",
+     "player": "dossena-giuseppe",
+     "player_name": "Dossena G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "fiorini-giuliano",
+     "zuccheri-fulvio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 72,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "garritano-salvatore"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "paris-adelmo"
+    }
+   ]
+  },
+  {
+   "id": "1981-05-10-catanzaro-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "28",
+    "stage": "matchday",
+    "number": 28,
+    "leg": null
+   },
+   "date": "1981-05-10",
+   "home": "Catanzaro",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Catanzaro",
+   "num": 2189,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "garritano-salvatore": 74,
+    "fiorini-giuliano": 90,
+    "gamberini-marcello": 17
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 27,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 30,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Palanca M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 42,
+     "extra": null,
+     "team": "BOL",
+     "player": "fabbri-franco",
+     "player_name": "Fabbri F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 69,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Palanca M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "garritano-salvatore",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "gamberini-marcello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 74,
+     "extra": null,
+     "in": "gamberini-marcello",
+     "out": "garritano-salvatore"
+    }
+   ]
+  },
+  {
+   "id": "1981-05-17-avellino-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "29",
+    "stage": "matchday",
+    "number": 29,
+    "leg": null
+   },
+   "date": "1981-05-17",
+   "home": "Bologna",
+   "away": "Avellino",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2190,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 90,
+    "colomba-franco": 90,
+    "marocchi-marco": 90,
+    "fiorini-giuliano": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "marocchi-marco",
+     "fiorini-giuliano"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1981-05-24-como-serie-a",
+   "season": "1980/81",
+   "competition": "Serie A",
+   "round": {
+    "label": "30",
+    "stage": "matchday",
+    "number": 30,
+    "leg": null
+   },
+   "date": "1981-05-24",
+   "home": "Como",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Como",
+   "num": 2191,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "sali-renato": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "dossena-giuseppe": 75,
+    "colomba-franco": 90,
+    "eneas": 90,
+    "fiorini-giuliano": 65,
+    "garritano-salvatore": 26
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 16,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Nicoletti M.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 25,
+     "extra": null,
+     "team": "BOL",
+     "player": "paris-adelmo",
+     "player_name": "Paris A.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 33,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Galia R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 75,
+     "extra": null,
+     "team": "BOL",
+     "player": "dossena-giuseppe",
+     "player_name": "Dossena G.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "fiorini-giuliano"
+    ],
+    "bench": [
+     "garritano-salvatore"
+    ]
+   },
+   "subs": [
+    {
+     "min": 65,
+     "extra": null,
+     "in": "garritano-salvatore",
+     "out": "fiorini-giuliano"
+    }
+   ]
+  },
+  {
+   "id": "1981-05-28-torino-coppa-italia",
+   "season": "1980/81",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Semifinale - Andata",
+    "stage": "sf",
+    "number": null,
+    "leg": 1
+   },
+   "date": "1981-05-28",
+   "home": "Bologna",
+   "away": "Torino",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Bologna",
+   "num": 2192,
+   "mins": {
+    "zinetti-giuseppe": 90,
+    "fabbri-franco": 90,
+    "bachlechner-klaus": 90,
+    "benedetti-corrado": 90,
+    "vullo-salvatore": 90,
+    "paris-adelmo": 90,
+    "pileggi-danilo": 90,
+    "colomba-franco": 90,
+    "eneas": 64,
+    "garritano-salvatore": 90,
+    "marocchi-marco": 64,
+    "fiorini-giuliano": 27,
+    "gamberini-marcello": 27
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 18,
+     "extra": null,
+     "team": "BOL",
+     "player": "paris-adelmo",
+     "player_name": "Paris A.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 31,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Sclosa C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "D'Amico V.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "BOL",
+     "player": "garritano-salvatore",
+     "player_name": "Garritano S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "fabbri-franco",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore",
+     "marocchi-marco"
+    ],
+    "bench": [
+     "fiorini-giuliano",
+     "gamberini-marcello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 64,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "eneas"
+    },
+    {
+     "min": 64,
+     "extra": null,
+     "in": "gamberini-marcello",
+     "out": "marocchi-marco"
+    }
+   ]
+  },
+  {
+   "id": "1981-06-06-torino-coppa-italia",
+   "season": "1980/81",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Semifinale - Ritorno",
+    "stage": "sf",
+    "number": null,
+    "leg": 2
+   },
+   "date": "1981-06-06",
+   "home": "Torino",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": [
+     3,
+     2
+    ],
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "radice-luigi",
+   "city": "Torino",
+   "num": 2193,
+   "mins": {
+    "zinetti-giuseppe": 120,
+    "bachlechner-klaus": 120,
+    "benedetti-corrado": 120,
+    "sali-renato": 120,
+    "vullo-salvatore": 60,
+    "paris-adelmo": 120,
+    "pileggi-danilo": 120,
+    "dossena-giuseppe": 120,
+    "colomba-franco": 120,
+    "eneas": 120,
+    "garritano-salvatore": 60,
+    "fiorini-giuliano": 61,
+    "zuccheri-fulvio": 61
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "BOL",
+     "player": "eneas",
+     "player_name": "Enéas",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 27,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pulici P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 78,
+     "extra": null,
+     "team": "BOL",
+     "player": "benedetti-corrado",
+     "player_name": "Benedetti C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 88,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "D'Amico V.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 98,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Graziani F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "zinetti-giuseppe",
+     "bachlechner-klaus",
+     "benedetti-corrado",
+     "sali-renato",
+     "vullo-salvatore",
+     "paris-adelmo",
+     "pileggi-danilo",
+     "dossena-giuseppe",
+     "colomba-franco",
+     "eneas",
+     "garritano-salvatore"
+    ],
+    "bench": [
+     "fiorini-giuliano",
+     "zuccheri-fulvio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 60,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "garritano-salvatore"
+    },
+    {
+     "min": 60,
+     "extra": null,
+     "in": "zuccheri-fulvio",
+     "out": "vullo-salvatore"
+    }
+   ]
+  }
+ ]
+}

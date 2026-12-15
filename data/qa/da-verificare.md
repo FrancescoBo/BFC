@@ -179,6 +179,18 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1980/81
+- Numerazione 2156–2193 verificata su bolognafc.it/storico-stagione/1980-81/ (38 partite, stessi risultati). La pagina indica 28/03/1981 per la semifinale d'andata Bologna-Torino (2192), giocata il 28 maggio 1981 (Transfermarkt e Wikipedia): ho usato il 28 maggio. Fiorentina-Bologna: la pagina riporta il 19 aprile, Transfermarkt e Wikipedia il 26 aprile; ho usato il 26 aprile.
+- Allenatore: Gigi Radice per tutta la stagione (Wikipedia).
+- Transfermarkt non ha i cartellini gialli: nelle gare di Roma-Bologna e Avellino-Bologna ne indica alcuni con minuto non valido (121), ignorati. Cartellino rosso: Dossena a Como (75').
+- Roma-Bologna 28/09/1980: l'elenco dei titolari di Transfermarkt ha una struttura diversa (33 nomi, solo cognomi per i primi); ho usato i primi undici, che coincidono con i titolari del Bologna.
+- Semifinale di ritorno Torino-Bologna (3-2 dts): 90' sul 2-2, gol di Graziani al 98'; i minuti dei giocatori arrivano a 120.
+- Coppa Italia, girone 5: giornate numerate 1-4 come sul sito del Bologna (il Bologna ha riposato in una giornata del girone; non verificato quale).
+- Le presenze e i gol di Serie A di tutti i giocatori coincidono con la tabella della pagina del Bologna 1980-1981 su Wikipedia.
+- Date di nascita (Wikipedia): Vullo 30/10/1953, Dossena 2/5/1958, Garritano 23/12/1955, Gamberini 10/10/1961, Enéas 18/3/1954 (Brasile). Paolo Gallo (1 presenza in campionato): data di nascita non trovata. Radice era già in archivio.
+- Classifica: la Juventus ha vinto con 44 punti; la tabella con la penalizzazione coincide con i risultati di Transfermarkt (V/N/P e gol di tutte le squadre). Brescia retrocesso per la classifica avulsa a pari punti (25) con Avellino, Ascoli, Udinese e Como.
+- Coppa Italia: la Roma era detentrice ed è entrata ai quarti; finale 1-1 e 1-1 dts, Roma ai rigori 4-2 (Torino-Roma del 17 giugno).
+
 ## 1981/82
 - Numerazione 2194–2227 verificata su bolognafc.it/storico-stagione/1981-82/ (34 partite, stessi risultati e ordine). La pagina indica 23 agosto anche per Bologna-Reggiana di Coppa Italia, giocata il 6 settembre 1981 (Transfermarkt e Wikipedia): ho usato il 6 settembre.
 - Fiorentina-Bologna: Transfermarkt riporta l'11 aprile 1982, Wikipedia e il sito del Bologna il 18 aprile; ho usato il 18 aprile (26ª giornata, dopo Napoli-Bologna del 4 aprile).
