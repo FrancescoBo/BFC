@@ -1,13 +1,53 @@
 # Report controlli
 
-- partite: 2058 (arricchite: 2043, solo seed: 15)
+- partite: 2098 (arricchite: 2083, solo seed: 15)
 - errori: 0
-- avvisi: 1226
+- avvisi: 1266
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1976-08-29-avellino-coppa-italia: id diretta mancante
+- 1976-09-01-brescia-coppa-italia: id diretta mancante
+- 1976-09-12-rimini-coppa-italia: id diretta mancante
+- 1976-09-19-roma-coppa-italia: id diretta mancante
+- 1976-10-03-verona-serie-a: id diretta mancante
+- 1976-10-10-torino-serie-a: id diretta mancante
+- 1976-10-24-lazio-serie-a: id diretta mancante
+- 1976-10-31-foggia-serie-a: id diretta mancante
+- 1976-11-07-cesena-serie-a: id diretta mancante
+- 1976-11-21-milan-serie-a: id diretta mancante
+- 1976-11-28-catanzaro-serie-a: id diretta mancante
+- 1976-12-05-genoa-serie-a: id diretta mancante
+- 1976-12-12-perugia-serie-a: id diretta mancante
+- 1976-12-19-juventus-serie-a: id diretta mancante
+- 1977-01-02-fiorentina-serie-a: id diretta mancante
+- 1977-01-09-inter-serie-a: id diretta mancante
+- 1977-01-16-napoli-serie-a: id diretta mancante
+- 1977-01-30-sampdoria-serie-a: id diretta mancante
+- 1977-02-06-roma-serie-a: id diretta mancante
+- 1977-02-13-verona-serie-a: id diretta mancante
+- 1977-02-21-torino-serie-a: id diretta mancante
+- 1977-02-28-lazio-serie-a: id diretta mancante
+- 1977-03-06-foggia-serie-a: id diretta mancante
+- 1977-03-13-cesena-serie-a: id diretta mancante
+- 1977-03-20-milan-serie-a: id diretta mancante
+- 1977-03-27-catanzaro-serie-a: id diretta mancante
+- 1977-04-03-genoa-serie-a: id diretta mancante
+- 1977-04-10-perugia-serie-a: id diretta mancante
+- 1977-04-17-juventus-serie-a: id diretta mancante
+- 1977-04-24-fiorentina-serie-a: id diretta mancante
+- 1977-05-02-inter-serie-a: id diretta mancante
+- 1977-05-08-napoli-serie-a: id diretta mancante
+- 1977-05-15-sampdoria-serie-a: id diretta mancante
+- 1977-05-22-roma-serie-a: id diretta mancante
+- 1977-06-01-spal-coppa-italia: id diretta mancante
+- 1977-06-09-spal-coppa-italia: id diretta mancante
+- 1977-06-15-milan-coppa-italia: id diretta mancante
+- 1977-06-22-napoli-coppa-italia: id diretta mancante
+- 1977-06-26-milan-coppa-italia: id diretta mancante
+- 1977-06-29-napoli-coppa-italia: id diretta mancante
 - 1977-08-24-ternana-coppa-italia: id diretta mancante
 - 1977-08-28-lazio-coppa-italia: id diretta mancante
 - 1977-09-04-monza-coppa-italia: id diretta mancante
