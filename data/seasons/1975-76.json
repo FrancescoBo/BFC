@@ -1,0 +1,2998 @@
+{
+ "season": "1975/76",
+ "matches": [
+  {
+   "id": "1975-08-27-genoa-coppa-italia",
+   "season": "1975/76",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 2",
+    "stage": "group",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1975-08-27",
+   "home": "Genoa",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Genova",
+   "num": 1980,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 90,
+    "bertuzzo-ezio": 90,
+    "clerici-sergio": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1975-08-31-como-coppa-italia",
+   "season": "1975/76",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 2",
+    "stage": "group",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1975-08-31",
+   "home": "Bologna",
+   "away": "Como",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1981,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 54,
+    "bertuzzo-ezio": 90,
+    "clerici-sergio": 90,
+    "massimelli-lionello": 37
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "massimelli-lionello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 54,
+     "extra": null,
+     "in": "massimelli-lionello",
+     "out": "vanello-sandro"
+    }
+   ]
+  },
+  {
+   "id": "1975-09-07-modena-coppa-italia",
+   "season": "1975/76",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 2",
+    "stage": "group",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1975-09-07",
+   "home": "Bologna",
+   "away": "Modena",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1982,
+   "mins": {
+    "buso-sergio": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "bertuzzo-ezio": 90,
+    "clerici-sergio": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 43,
+     "extra": null,
+     "team": "BOL",
+     "player": "bertuzzo-ezio",
+     "player_name": "Bertuzzo E.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "nanni-franco",
+     "rampanti-rosario",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1975-09-21-atalanta-coppa-italia",
+   "season": "1975/76",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone 2",
+    "stage": "group",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1975-09-21",
+   "home": "Atalanta",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bergamo",
+   "num": 1983,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "trevisanello-carlo": 46,
+    "nanni-franco": 90,
+    "bertuzzo-ezio": 90,
+    "clerici-sergio": 90,
+    "grop-oriano": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 13,
+     "extra": null,
+     "team": "BOL",
+     "player": "massimelli-lionello",
+     "player_name": "Massimelli L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Russo",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Vernacchia R.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "trevisanello-carlo",
+     "nanni-franco",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "grop-oriano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "grop-oriano",
+     "out": "trevisanello-carlo"
+    }
+   ]
+  },
+  {
+   "id": "1975-10-05-torino-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "1",
+    "stage": "matchday",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1975-10-05",
+   "home": "Bologna",
+   "away": "Torino",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1984,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 74,
+    "cereser-angelo": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "vanello-sandro": 90,
+    "rampanti-rosario": 90,
+    "bertuzzo-ezio": 90,
+    "clerici-sergio": 90,
+    "valmassoi-giorgio": 17
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 65,
+     "extra": null,
+     "team": "BOL",
+     "player": "bertuzzo-ezio",
+     "player_name": "Bertuzzo E.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "cereser-angelo",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "vanello-sandro",
+     "rampanti-rosario",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "valmassoi-giorgio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 74,
+     "extra": null,
+     "in": "valmassoi-giorgio",
+     "out": "cresci-franco"
+    }
+   ]
+  },
+  {
+   "id": "1975-10-12-verona-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "2",
+    "stage": "matchday",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1975-10-12",
+   "home": "Verona",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Verona",
+   "num": 1985,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 90,
+    "bertuzzo-ezio": 30,
+    "clerici-sergio": 90,
+    "massimelli-lionello": 61
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 50,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Vriz S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "massimelli-lionello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 30,
+     "extra": null,
+     "in": "massimelli-lionello",
+     "out": "bertuzzo-ezio"
+    }
+   ]
+  },
+  {
+   "id": "1975-10-19-milan-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "3",
+    "stage": "matchday",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1975-10-19",
+   "home": "Bologna",
+   "away": "Milan",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1986,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 54,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "trevisanello-carlo": 37
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 63,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Vincenzi F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 74,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiodi-stefano",
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "trevisanello-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 54,
+     "extra": null,
+     "in": "trevisanello-carlo",
+     "out": "vanello-sandro"
+    }
+   ]
+  },
+  {
+   "id": "1975-11-02-lazio-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "4",
+    "stage": "matchday",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1975-11-02",
+   "home": "Lazio",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Roma",
+   "num": 1987,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 76,
+    "bertuzzo-ezio": 90,
+    "chiodi-stefano": 90,
+    "trevisanello-carlo": 15
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 64,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Giordano B.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Brignani F.",
+     "assist": null,
+     "kind": "own_goal"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "bertuzzo-ezio",
+     "chiodi-stefano"
+    ],
+    "bench": [
+     "trevisanello-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 76,
+     "extra": null,
+     "in": "trevisanello-carlo",
+     "out": "vanello-sandro"
+    }
+   ]
+  },
+  {
+   "id": "1975-11-09-fiorentina-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "5",
+    "stage": "matchday",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1975-11-09",
+   "home": "Bologna",
+   "away": "Fiorentina",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1988,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 46,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "trevisanello-carlo": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Speggiorin W.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "BOL",
+     "player": "clerici-sergio",
+     "player_name": "Clerici S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "trevisanello-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "trevisanello-carlo",
+     "out": "vanello-sandro"
+    }
+   ]
+  },
+  {
+   "id": "1975-11-16-cagliari-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "6",
+    "stage": "matchday",
+    "number": 6,
+    "leg": null
+   },
+   "date": "1975-11-16",
+   "home": "Cagliari",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Cagliari",
+   "num": 1989,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "trevisanello-carlo": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "bertuzzo-ezio": 90,
+    "clerici-sergio": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Riva L.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "BOL",
+     "player": "clerici-sergio",
+     "player_name": "Clerici S.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 74,
+     "extra": null,
+     "team": "BOL",
+     "player": "nanni-franco",
+     "player_name": "Nanni F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "trevisanello-carlo",
+     "nanni-franco",
+     "rampanti-rosario",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1975-11-30-como-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "7",
+    "stage": "matchday",
+    "number": 7,
+    "leg": null
+   },
+   "date": "1975-11-30",
+   "home": "Bologna",
+   "away": "Como",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1990,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "trevisanello-carlo": 54,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "bertuzzo-ezio": 90,
+    "chiodi-stefano": 90,
+    "grop-oriano": 37
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 49,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Scanziani A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 73,
+     "extra": null,
+     "team": "BOL",
+     "player": "nanni-franco",
+     "player_name": "Nanni F.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "trevisanello-carlo",
+     "nanni-franco",
+     "rampanti-rosario",
+     "bertuzzo-ezio",
+     "chiodi-stefano"
+    ],
+    "bench": [
+     "grop-oriano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 54,
+     "extra": null,
+     "in": "grop-oriano",
+     "out": "trevisanello-carlo"
+    }
+   ]
+  },
+  {
+   "id": "1975-12-07-cesena-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "8",
+    "stage": "matchday",
+    "number": 8,
+    "leg": null
+   },
+   "date": "1975-12-07",
+   "home": "Cesena",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Cesena",
+   "num": 1991,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "nanni-franco",
+     "rampanti-rosario",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1975-12-14-perugia-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "9",
+    "stage": "matchday",
+    "number": 9,
+    "leg": null
+   },
+   "date": "1975-12-14",
+   "home": "Bologna",
+   "away": "Perugia",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1992,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 62,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "massimelli-lionello": 29
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 26,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiodi-stefano",
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Scarpa M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "massimelli-lionello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 62,
+     "extra": null,
+     "in": "massimelli-lionello",
+     "out": "cresci-franco"
+    }
+   ]
+  },
+  {
+   "id": "1975-12-21-sampdoria-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "10",
+    "stage": "matchday",
+    "number": 10,
+    "leg": null
+   },
+   "date": "1975-12-21",
+   "home": "Sampdoria",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Genova",
+   "num": 1993,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 33,
+    "vanello-sandro": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "massimelli-lionello": 58
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 32,
+     "extra": null,
+     "team": "BOL",
+     "player": "nanni-franco",
+     "player_name": "Nanni F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "massimelli-lionello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 33,
+     "extra": null,
+     "in": "massimelli-lionello",
+     "out": "rampanti-rosario"
+    }
+   ]
+  },
+  {
+   "id": "1976-01-04-roma-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "11",
+    "stage": "matchday",
+    "number": 11,
+    "leg": null
+   },
+   "date": "1976-01-04",
+   "home": "Bologna",
+   "away": "Roma",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1994,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 33,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Spadoni V.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 38,
+     "extra": null,
+     "team": "BOL",
+     "player": "rampanti-rosario",
+     "player_name": "Rampanti R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 53,
+     "extra": null,
+     "team": "BOL",
+     "player": "cresci-franco",
+     "player_name": "Cresci F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1976-01-11-napoli-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "12",
+    "stage": "matchday",
+    "number": 12,
+    "leg": null
+   },
+   "date": "1976-01-11",
+   "home": "Napoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Napoli",
+   "num": 1995,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 1,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiodi-stefano",
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Braglia G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 33,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiodi-stefano",
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 86,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Massa G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1976-01-18-juventus-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "13",
+    "stage": "matchday",
+    "number": 13,
+    "leg": null
+   },
+   "date": "1976-01-18",
+   "home": "Juventus",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Torino",
+   "num": 1996,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 57,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "bertuzzo-ezio": 34
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 15,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bettega R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "nanni-franco",
+     "rampanti-rosario",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "bertuzzo-ezio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 57,
+     "extra": null,
+     "in": "bertuzzo-ezio",
+     "out": "massimelli-lionello"
+    }
+   ]
+  },
+  {
+   "id": "1976-01-25-ascoli-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "14",
+    "stage": "matchday",
+    "number": 14,
+    "leg": null
+   },
+   "date": "1976-01-25",
+   "home": "Bologna",
+   "away": "Ascoli",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1997,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 53,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "trevisanello-carlo": 38
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 48,
+     "extra": null,
+     "team": "BOL",
+     "player": "clerici-sergio",
+     "player_name": "Clerici S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 52,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Ghetti P.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "nanni-franco",
+     "rampanti-rosario",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "trevisanello-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 53,
+     "extra": null,
+     "in": "trevisanello-carlo",
+     "out": "bellugi-mauro"
+    }
+   ]
+  },
+  {
+   "id": "1976-02-01-inter-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "15",
+    "stage": "matchday",
+    "number": 15,
+    "leg": null
+   },
+   "date": "1976-02-01",
+   "home": "Inter",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Milano",
+   "num": 1998,
+   "mins": {
+    "mancini-franco": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 90,
+    "chiodi-stefano": 56,
+    "clerici-sergio": 90,
+    "trevisanello-carlo": 35
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 39,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bertini M.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 69,
+     "extra": null,
+     "team": "BOL",
+     "player": "roversi-tazio",
+     "player_name": "Roversi T.",
+     "assist": null,
+     "kind": "own_goal"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "cereser-angelo",
+     "cresci-franco",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "trevisanello-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 56,
+     "extra": null,
+     "in": "trevisanello-carlo",
+     "out": "chiodi-stefano"
+    }
+   ]
+  },
+  {
+   "id": "1976-02-08-torino-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "16",
+    "stage": "matchday",
+    "number": 16,
+    "leg": null
+   },
+   "date": "1976-02-08",
+   "home": "Torino",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     3,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Torino",
+   "num": 1999,
+   "mins": {
+    "mancini-franco": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 67,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 90,
+    "bertuzzo-ezio": 90,
+    "clerici-sergio": 90,
+    "grop-oriano": 24
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 3,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pulici P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 43,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pulici P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 51,
+     "extra": null,
+     "team": "BOL",
+     "player": "clerici-sergio",
+     "player_name": "Clerici S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 77,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pulici P.",
+     "assist": null,
+     "kind": "penalty"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "cereser-angelo",
+     "cresci-franco",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "grop-oriano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 67,
+     "extra": null,
+     "in": "grop-oriano",
+     "out": "cresci-franco"
+    }
+   ]
+  },
+  {
+   "id": "1976-02-15-verona-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "17",
+    "stage": "matchday",
+    "number": 17,
+    "leg": null
+   },
+   "date": "1976-02-15",
+   "home": "Bologna",
+   "away": "Verona",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 2000,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 90,
+    "bertuzzo-ezio": 90,
+    "clerici-sergio": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1976-02-22-milan-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "18",
+    "stage": "matchday",
+    "number": 18,
+    "leg": null
+   },
+   "date": "1976-02-22",
+   "home": "Milan",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     3,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Milano",
+   "num": 2001,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 46,
+    "vanello-sandro": 90,
+    "bertuzzo-ezio": 90,
+    "clerici-sergio": 90,
+    "massimelli-lionello": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 5,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Calloni E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 52,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Calloni E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 62,
+     "extra": null,
+     "team": "BOL",
+     "player": "maselli-claudio",
+     "player_name": "Maselli C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Benetti R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "massimelli-lionello"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "massimelli-lionello",
+     "out": "rampanti-rosario"
+    }
+   ]
+  },
+  {
+   "id": "1976-02-29-lazio-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "19",
+    "stage": "matchday",
+    "number": 19,
+    "leg": null
+   },
+   "date": "1976-02-29",
+   "home": "Bologna",
+   "away": "Lazio",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 2002,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "nanni-franco": 90,
+    "bertuzzo-ezio": 46,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "mastalli-ennio": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 57,
+     "extra": null,
+     "team": "BOL",
+     "player": "clerici-sergio",
+     "player_name": "Clerici S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "nanni-franco",
+     "bertuzzo-ezio",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "mastalli-ennio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "mastalli-ennio",
+     "out": "bertuzzo-ezio"
+    }
+   ]
+  },
+  {
+   "id": "1976-03-07-fiorentina-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "20",
+    "stage": "matchday",
+    "number": 20,
+    "leg": null
+   },
+   "date": "1976-03-07",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Firenze",
+   "num": 2003,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "trevisanello-carlo": 90,
+    "nanni-franco": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 7,
+     "extra": null,
+     "team": "BOL",
+     "player": "massimelli-lionello",
+     "player_name": "Massimelli L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 18,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiodi-stefano",
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 84,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bresciani C.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "trevisanello-carlo",
+     "nanni-franco",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1976-03-14-cagliari-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "21",
+    "stage": "matchday",
+    "number": 21,
+    "leg": null
+   },
+   "date": "1976-03-14",
+   "home": "Bologna",
+   "away": "Cagliari",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 2004,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "trevisanello-carlo": 46,
+    "nanni-franco": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "grop-oriano": 45
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "trevisanello-carlo",
+     "nanni-franco",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "grop-oriano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "grop-oriano",
+     "out": "trevisanello-carlo"
+    }
+   ]
+  },
+  {
+   "id": "1976-03-21-como-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "22",
+    "stage": "matchday",
+    "number": 22,
+    "leg": null
+   },
+   "date": "1976-03-21",
+   "home": "Como",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Como",
+   "num": 2005,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 85,
+    "nanni-franco": 90,
+    "vanello-sandro": 53,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "bertuzzo-ezio": 38
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 19,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Rigamonti A.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 62,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Scanziani A.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 79,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pozzato D.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 85,
+     "extra": null,
+     "team": "BOL",
+     "player": "massimelli-lionello",
+     "player_name": "Massimelli L.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 90,
+     "extra": null,
+     "team": "BOL",
+     "player": "maselli-claudio",
+     "player_name": "Maselli C.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "nanni-franco",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "bertuzzo-ezio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 53,
+     "extra": null,
+     "in": "bertuzzo-ezio",
+     "out": "vanello-sandro"
+    }
+   ]
+  },
+  {
+   "id": "1976-03-28-cesena-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "23",
+    "stage": "matchday",
+    "number": 23,
+    "leg": null
+   },
+   "date": "1976-03-28",
+   "home": "Bologna",
+   "away": "Cesena",
+   "score": {
+    "ft": [
+     5,
+     3
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 2006,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 87,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "trevisanello-carlo": 34,
+    "nanni-franco": 90,
+    "vanello-sandro": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "mastalli-ennio": 57
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 3,
+     "extra": null,
+     "team": "BOL",
+     "player": "clerici-sergio",
+     "player_name": "Clerici S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 7,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Ceccarelli G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 17,
+     "extra": null,
+     "team": "BOL",
+     "player": "cresci-franco",
+     "player_name": "Cresci F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 24,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bertarelli G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 66,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Urban G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 72,
+     "extra": null,
+     "team": "BOL",
+     "player": "clerici-sergio",
+     "player_name": "Clerici S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 74,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiodi-stefano",
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 87,
+     "extra": null,
+     "team": "BOL",
+     "player": "cresci-franco",
+     "player_name": "Cresci F.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 87,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Zuccheri S.",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 89,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiodi-stefano",
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "maselli-claudio",
+     "trevisanello-carlo",
+     "nanni-franco",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "mastalli-ennio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 34,
+     "extra": null,
+     "in": "mastalli-ennio",
+     "out": "trevisanello-carlo"
+    }
+   ]
+  },
+  {
+   "id": "1976-04-04-perugia-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "24",
+    "stage": "matchday",
+    "number": 24,
+    "leg": null
+   },
+   "date": "1976-04-04",
+   "home": "Perugia",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Perugia",
+   "num": 2007,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "biancardi-paolo": 90,
+    "nanni-franco": 90,
+    "vanello-sandro": 56,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "bertuzzo-ezio": 35
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Vannini F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 78,
+     "extra": null,
+     "team": "BOL",
+     "player": "nanni-franco",
+     "player_name": "Nanni F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": null,
+     "extra": null,
+     "team": "BOL",
+     "player": "bellugi-mauro",
+     "player_name": "Bellugi M.",
+     "reason": null
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": null,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Curi R.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "biancardi-paolo",
+     "nanni-franco",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "bertuzzo-ezio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 56,
+     "extra": null,
+     "in": "bertuzzo-ezio",
+     "out": "vanello-sandro"
+    }
+   ]
+  },
+  {
+   "id": "1976-04-11-sampdoria-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "25",
+    "stage": "matchday",
+    "number": 25,
+    "leg": null
+   },
+   "date": "1976-04-11",
+   "home": "Bologna",
+   "away": "Sampdoria",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 2008,
+   "mins": {
+    "mancini-franco": 90,
+    "cereser-angelo": 90,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "biancardi-paolo": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "nanni-franco": 90,
+    "vanello-sandro": 90,
+    "bertuzzo-ezio": 90,
+    "clerici-sergio": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 32,
+     "extra": null,
+     "team": "BOL",
+     "player": "maselli-claudio",
+     "player_name": "Maselli C.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "cereser-angelo",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "biancardi-paolo",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "nanni-franco",
+     "vanello-sandro",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1976-04-18-roma-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "26",
+    "stage": "matchday",
+    "number": 26,
+    "leg": null
+   },
+   "date": "1976-04-18",
+   "home": "Roma",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Roma",
+   "num": 2009,
+   "mins": {
+    "mancini-franco": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "nanni-franco": 90,
+    "vanello-sandro": 90,
+    "bertuzzo-ezio": 90,
+    "clerici-sergio": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "cereser-angelo",
+     "cresci-franco",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "nanni-franco",
+     "vanello-sandro",
+     "bertuzzo-ezio",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1976-04-25-napoli-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "27",
+    "stage": "matchday",
+    "number": 27,
+    "leg": null
+   },
+   "date": "1976-04-25",
+   "home": "Bologna",
+   "away": "Napoli",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 2010,
+   "mins": {
+    "mancini-franco": 90,
+    "cereser-angelo": 90,
+    "cresci-franco": 90,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "massimelli-lionello": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "BOL",
+     "player": "clerici-sergio",
+     "player_name": "Clerici S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 88,
+     "extra": null,
+     "team": "BOL",
+     "player": "chiodi-stefano",
+     "player_name": "Chiodi S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "cereser-angelo",
+     "cresci-franco",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "massimelli-lionello",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1976-05-02-juventus-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "28",
+    "stage": "matchday",
+    "number": 28,
+    "leg": null
+   },
+   "date": "1976-05-02",
+   "home": "Bologna",
+   "away": "Juventus",
+   "score": {
+    "ft": [
+     1,
+     4
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 2011,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cereser-angelo": 74,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "massimelli-lionello": 90,
+    "nanni-franco": 90,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "bertuzzo-ezio": 17
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 36,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Gori S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 58,
+     "extra": null,
+     "team": "BOL",
+     "player": "massimelli-lionello",
+     "player_name": "Massimelli L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 69,
+     "extra": null,
+     "team": "BOL",
+     "player": "mancini-franco",
+     "player_name": "Mancini F.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bettega R.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 87,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bettega R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cereser-angelo",
+     "cresci-franco",
+     "roversi-tazio",
+     "massimelli-lionello",
+     "nanni-franco",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "bertuzzo-ezio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 74,
+     "extra": null,
+     "in": "bertuzzo-ezio",
+     "out": "cereser-angelo"
+    }
+   ]
+  },
+  {
+   "id": "1976-05-09-ascoli-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "29",
+    "stage": "matchday",
+    "number": 29,
+    "leg": null
+   },
+   "date": "1976-05-09",
+   "home": "Ascoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Ascoli",
+   "num": 2012,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "massimelli-lionello": 90,
+    "trevisanello-carlo": 67,
+    "rampanti-rosario": 90,
+    "vanello-sandro": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90,
+    "biancardi-paolo": 24
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "massimelli-lionello",
+     "trevisanello-carlo",
+     "rampanti-rosario",
+     "vanello-sandro",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": [
+     "biancardi-paolo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 67,
+     "extra": null,
+     "in": "biancardi-paolo",
+     "out": "trevisanello-carlo"
+    }
+   ]
+  },
+  {
+   "id": "1976-05-16-inter-serie-a",
+   "season": "1975/76",
+   "competition": "Serie A",
+   "round": {
+    "label": "30",
+    "stage": "matchday",
+    "number": 30,
+    "leg": null
+   },
+   "date": "1976-05-16",
+   "home": "Bologna",
+   "away": "Inter",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 2013,
+   "mins": {
+    "mancini-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "valmassoi-giorgio": 90,
+    "roversi-tazio": 90,
+    "biancardi-paolo": 90,
+    "massimelli-lionello": 90,
+    "trevisanello-carlo": 90,
+    "mastalli-ennio": 90,
+    "chiodi-stefano": 90,
+    "clerici-sergio": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 31,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Facchetti G.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Facchetti G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Boninsegna R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "mancini-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "valmassoi-giorgio",
+     "roversi-tazio",
+     "biancardi-paolo",
+     "massimelli-lionello",
+     "trevisanello-carlo",
+     "mastalli-ennio",
+     "chiodi-stefano",
+     "clerici-sergio"
+    ],
+    "bench": []
+   },
+   "subs": []
+  }
+ ]
+}

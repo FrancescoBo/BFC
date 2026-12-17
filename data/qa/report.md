@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 2098 (arricchite: 2083, solo seed: 15)
+- partite: 2132 (arricchite: 2117, solo seed: 15)
 - errori: 0
-- avvisi: 1266
+- avvisi: 1300
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1975-08-27-genoa-coppa-italia: id diretta mancante
+- 1975-08-31-como-coppa-italia: id diretta mancante
+- 1975-09-07-modena-coppa-italia: id diretta mancante
+- 1975-09-21-atalanta-coppa-italia: id diretta mancante
+- 1975-10-05-torino-serie-a: id diretta mancante
+- 1975-10-12-verona-serie-a: id diretta mancante
+- 1975-10-19-milan-serie-a: id diretta mancante
+- 1975-11-02-lazio-serie-a: id diretta mancante
+- 1975-11-09-fiorentina-serie-a: id diretta mancante
+- 1975-11-16-cagliari-serie-a: id diretta mancante
+- 1975-11-30-como-serie-a: id diretta mancante
+- 1975-12-07-cesena-serie-a: id diretta mancante
+- 1975-12-14-perugia-serie-a: id diretta mancante
+- 1975-12-21-sampdoria-serie-a: id diretta mancante
+- 1976-01-04-roma-serie-a: id diretta mancante
+- 1976-01-11-napoli-serie-a: id diretta mancante
+- 1976-01-18-juventus-serie-a: id diretta mancante
+- 1976-01-25-ascoli-serie-a: id diretta mancante
+- 1976-02-01-inter-serie-a: id diretta mancante
+- 1976-02-08-torino-serie-a: id diretta mancante
+- 1976-02-15-verona-serie-a: id diretta mancante
+- 1976-02-22-milan-serie-a: id diretta mancante
+- 1976-02-29-lazio-serie-a: id diretta mancante
+- 1976-03-07-fiorentina-serie-a: id diretta mancante
+- 1976-03-14-cagliari-serie-a: id diretta mancante
+- 1976-03-21-como-serie-a: id diretta mancante
+- 1976-03-28-cesena-serie-a: id diretta mancante
+- 1976-04-04-perugia-serie-a: id diretta mancante
+- 1976-04-11-sampdoria-serie-a: id diretta mancante
+- 1976-04-18-roma-serie-a: id diretta mancante
+- 1976-04-25-napoli-serie-a: id diretta mancante
+- 1976-05-02-juventus-serie-a: id diretta mancante
+- 1976-05-09-ascoli-serie-a: id diretta mancante
+- 1976-05-16-inter-serie-a: id diretta mancante
 - 1976-08-29-avellino-coppa-italia: id diretta mancante
 - 1976-09-01-brescia-coppa-italia: id diretta mancante
 - 1976-09-12-rimini-coppa-italia: id diretta mancante
