@@ -1,13 +1,46 @@
 # Report controlli
 
-- partite: 2024 (arricchite: 2010, solo seed: 14)
+- partite: 2058 (arricchite: 2043, solo seed: 15)
 - errori: 0
-- avvisi: 1193
+- avvisi: 1226
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1977-08-24-ternana-coppa-italia: id diretta mancante
+- 1977-08-28-lazio-coppa-italia: id diretta mancante
+- 1977-09-04-monza-coppa-italia: id diretta mancante
+- 1977-09-11-inter-serie-a: id diretta mancante
+- 1977-09-18-atalanta-serie-a: id diretta mancante
+- 1977-09-25-pescara-serie-a: id diretta mancante
+- 1977-10-02-foggia-serie-a: id diretta mancante
+- 1977-10-23-perugia-serie-a: id diretta mancante
+- 1977-10-30-verona-serie-a: id diretta mancante
+- 1977-11-06-torino-serie-a: id diretta mancante
+- 1977-11-20-milan-serie-a: id diretta mancante
+- 1977-11-27-fiorentina-serie-a: id diretta mancante
+- 1977-12-11-roma-serie-a: id diretta mancante
+- 1977-12-18-vicenza-serie-a: id diretta mancante
+- 1977-12-31-juventus-serie-a: id diretta mancante
+- 1978-01-08-genoa-serie-a: id diretta mancante
+- 1978-01-15-napoli-serie-a: id diretta mancante
+- 1978-01-22-lazio-serie-a: id diretta mancante
+- 1978-01-29-inter-serie-a: id diretta mancante
+- 1978-02-05-atalanta-serie-a: id diretta mancante
+- 1978-02-12-pescara-serie-a: id diretta mancante
+- 1978-02-19-foggia-serie-a: id diretta mancante
+- 1978-02-26-perugia-serie-a: id diretta mancante
+- 1978-03-05-verona-serie-a: id diretta mancante
+- 1978-03-12-torino-serie-a: id diretta mancante
+- 1978-03-19-milan-serie-a: id diretta mancante
+- 1978-03-26-fiorentina-serie-a: id diretta mancante
+- 1978-04-02-roma-serie-a: id diretta mancante
+- 1978-04-09-vicenza-serie-a: id diretta mancante
+- 1978-04-16-juventus-serie-a: id diretta mancante
+- 1978-04-23-genoa-serie-a: id diretta mancante
+- 1978-04-30-napoli-serie-a: id diretta mancante
+- 1978-05-07-lazio-serie-a: id diretta mancante
 - 1978-08-30-bari-coppa-italia: id diretta mancante
 - 1978-09-03-vicenza-coppa-italia: id diretta mancante
 - 1978-09-10-lazio-coppa-italia: id diretta mancante
