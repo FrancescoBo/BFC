@@ -1,0 +1,3350 @@
+{
+  "season": "1966/67",
+  "matches": [
+    {
+      "id": "1966-09-11-goztepe-coppa-delle-fiere",
+      "season": "1966/67",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Primo turno - Andata",
+        "stage": "r64",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1966-09-11",
+      "home": "Goztepe",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Smirne",
+      "num": 1590,
+      "country": "Turchia",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Yazar",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1966-09-18-mantova-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1966-09-18",
+      "home": "Mantova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Mantova",
+      "num": 1591,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "turra-faustino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Di Giacomo",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "turra-faustino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-09-25-foggia-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1966-09-25",
+      "home": "Bologna",
+      "away": "Foggia",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1592,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "vastola-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rinaldi",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "vastola-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-09-28-goztepe-coppa-delle-fiere",
+      "season": "1966/67",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Primo turno - Ritorno",
+        "stage": "r64",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1966-09-28",
+      "home": "Bologna",
+      "away": "Goztepe",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1593,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kiraz",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1966-10-02-cagliari-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1966-10-02",
+      "home": "Cagliari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Cagliari",
+      "num": 1594,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boninsegna",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-10-09-torino-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1966-10-09",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1595,
+      "mins": {
+        "rado-rino": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "vastola-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Facchin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "vastola-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-10-16-spal-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1966-10-16",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Ferrara",
+      "num": 1596,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "fogli-romano": 90,
+        "haller-helmut": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dell'Omodarme",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "muccini-manlio",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "fogli-romano",
+          "haller-helmut"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-10-23-lecco-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1966-10-23",
+      "home": "Bologna",
+      "away": "Lecco",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1597,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "vastola-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "vastola-giovanni",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-10-26-sparta-praga-coppa-delle-fiere",
+      "season": "1966/67",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Secondo turno - Andata",
+        "stage": "r32",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1966-10-26",
+      "home": "Sparta Praga",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Praga",
+      "num": 1598,
+      "country": "Repubblica Ceca",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Masek",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pospichal",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1966-11-06-roma-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1966-11-06",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Roma",
+      "num": 1599,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "turra-faustino": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "turra-faustino",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-11-13-napoli-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1966-11-13",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1600,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "muccini-manlio",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-11-20-fiorentina-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1966-11-20",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1601,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brugnera",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brizi",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "muccini-manlio",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-11-27-sparta-praga-coppa-delle-fiere",
+      "season": "1966/67",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Secondo turno - Ritorno",
+        "stage": "r32",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1966-11-27",
+      "home": "Bologna",
+      "away": "Sparta Praga",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1602,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jurkanin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1966-12-04-inter-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1966-12-04",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1603,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "muccini-manlio": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corso",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzola",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "muccini-manlio",
+          "furlanis-carlo",
+          "turra-faustino",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-12-11-juventus-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1966-12-11",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Torino",
+      "num": 1604,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Menichelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Salvadore",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "turra-faustino",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-12-18-brescia-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1966-12-18",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1605,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "turra-faustino": 90,
+        "ardizzon-mario": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "turra-faustino",
+          "ardizzon-mario",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-12-24-atalanta-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1966-12-24",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bergamo",
+      "num": 1606,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 90,
+        "muccini-manlio": 90,
+        "ardizzon-mario": 90,
+        "turra-faustino": 90,
+        "vastola-giovanni": 90,
+        "fogli-romano": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Danova",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "muccini-manlio",
+          "ardizzon-mario",
+          "turra-faustino",
+          "vastola-giovanni",
+          "fogli-romano",
+          "nielsen-harald",
+          "haller-helmut",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-12-31-venezia-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1966-12-31",
+      "home": "Bologna",
+      "away": "Venezia",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1607,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "muccini-manlio": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "fogli-romano": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "muccini-manlio",
+          "turra-faustino",
+          "perani-marino",
+          "fogli-romano",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-01-08-lazio-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1967-01-08",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Roma",
+      "num": 1608,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "turra-faustino": 90,
+        "muccini-manlio": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "haller-helmut": 90,
+        "vastola-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dolso",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morrone",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "turra-faustino",
+          "muccini-manlio",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "haller-helmut",
+          "vastola-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-01-15-milan-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1967-01-15",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Milano",
+      "num": 1609,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Saltutti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-01-22-vicenza-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1967-01-22",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1610,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "galli-aurelio": 90,
+        "ardizzon-mario": 90,
+        "turra-faustino": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "galli-aurelio",
+          "ardizzon-mario",
+          "turra-faustino",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-01-29-mantova-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1967-01-29",
+      "home": "Bologna",
+      "away": "Mantova",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1611,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "turra-faustino": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Salvemini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "turra-faustino",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-02-01-west-bromwich-albion-coppa-delle-fiere",
+      "season": "1966/67",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Terzo turno - Andata",
+        "stage": "r16",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1967-02-01",
+      "home": "Bologna",
+      "away": "West Bromwich Albion",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1612,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1967-02-05-foggia-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1967-02-05",
+      "home": "Foggia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Foggia",
+      "num": 1613,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "haller-helmut": 90,
+        "paganini-luciano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "janich-francesco",
+          "fogli-romano",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "haller-helmut",
+          "paganini-luciano"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-02-12-cagliari-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1967-02-12",
+      "home": "Bologna",
+      "away": "Cagliari",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1614,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "paganini-luciano": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "janich-francesco",
+          "fogli-romano",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "paganini-luciano",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-02-19-torino-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1967-02-19",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Torino",
+      "num": 1615,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "paganini-luciano": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Meroni",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "paganini-luciano",
+          "turra-faustino",
+          "pace-bruno",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-02-26-spal-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1967-02-26",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1616,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-03-05-lecco-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1967-03-05",
+      "home": "Lecco",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Lecco",
+      "num": 1617,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bonfanti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-03-08-west-bromwich-albion-coppa-delle-fiere",
+      "season": "1966/67",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Terzo turno - Ritorno",
+        "stage": "r16",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1967-03-08",
+      "home": "West Bromwich Albion",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "West Bromwich",
+      "num": 1618,
+      "country": "Inghilterra",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fairfax",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1967-03-12-roma-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1967-03-12",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1619,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-03-19-napoli-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1967-03-19",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Napoli",
+      "num": 1620,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "turra-faustino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cane",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Orlando",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "turra-faustino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-03-22-leeds-united-coppa-delle-fiere",
+      "season": "1966/67",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Quarti di finale - Andata",
+        "stage": "qf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1967-03-22",
+      "home": "Bologna",
+      "away": "Leeds United",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1621,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1967-04-02-fiorentina-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1967-04-02",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Firenze",
+      "num": 1622,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cosma",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "turra-faustino",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-04-09-inter-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1967-04-09",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Milano",
+      "num": 1623,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Burgnich",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "turra-faustino",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-04-16-juventus-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1967-04-16",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1624,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "haller-helmut": 90,
+        "turra-faustino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "haller-helmut",
+          "turra-faustino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-04-19-leeds-united-coppa-delle-fiere",
+      "season": "1966/67",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Quarti di finale - Ritorno",
+        "stage": "qf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1967-04-19",
+      "home": "Leeds United",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Leeds",
+      "num": 1625,
+      "country": "Inghilterra",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Giles",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ]
+    },
+    {
+      "id": "1967-04-23-brescia-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1967-04-23",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Brescia",
+      "num": 1626,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "vastola-giovanni": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "tumburus-paride",
+          "janich-francesco",
+          "furlanis-carlo",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "vastola-giovanni",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-04-30-atalanta-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1967-04-30",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1627,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Milan",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-05-07-venezia-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1967-05-07",
+      "home": "Venezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Venezia",
+      "num": 1628,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vastola-giovanni": 90,
+        "fogli-romano": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzola F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vastola-giovanni",
+          "fogli-romano",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-05-14-lazio-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1967-05-14",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1629,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vastola-giovanni": 90,
+        "fogli-romano": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vastola-giovanni",
+          "fogli-romano",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-05-21-milan-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1967-05-21",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1630,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "furlanis-carlo": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vastola-giovanni": 90,
+        "turra-faustino": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "tumburus-paride",
+          "janich-francesco",
+          "furlanis-carlo",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vastola-giovanni",
+          "turra-faustino",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-06-01-vicenza-serie-a",
+      "season": "1966/67",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1967-06-01",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Vicenza",
+      "num": 1631,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vastola-giovanni": 90,
+        "fogli-romano": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vastola-giovanni",
+          "fogli-romano",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-06-04-juventus-coppa-italia",
+      "season": "1966/67",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Quarti di finale",
+        "stage": "qf",
+        "number": null,
+        "leg": null
+      },
+      "date": "1967-06-04",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": [
+          4,
+          5
+        ]
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1632,
+      "shootout_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zigoni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    }
+  ]
+}

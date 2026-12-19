@@ -179,6 +179,15 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1966/67
+- Numerazione bolognafc.it (1590-1632) ricavata dall'ordine cronologico, senza leggere la pagina della stagione.
+- Vicenza-Bologna (34ª giornata): 1/6/1967 secondo Transfermarkt; historical-lineups chiude le giornate al 28/5.
+- Bologna-Fiorentina (9ª giornata): Brugnera 7' e autorete di Brizi 28' (Transfermarkt); il PDF historical-lineups li attribuisce in modo poco chiaro.
+- Coppa Italia, quarti con la Juventus 1-1 (rigori 4-5, 4/6/1967): sequenza dei rigori non nota; non è chiaro se siano stati giocati i supplementari.
+- Coppa delle Fiere, quarti col Leeds: ritorno 0-1 (Giles su rigore al 9') con supplementari e sorteggio secondo Wikipedia.
+- Espulsioni di Bulgarelli (12ª) e Fogli (32ª) senza minuto. Nessuna formazione per le 9 gare di coppa.
+- Giocatori nuovi: Rado, Muccini, Nielsen, Paganini, Galli (date di nascita da historical-lineups).
+
 ## 1967/68
 - Allenatori (Transfermarkt per singola gara): Carniglia fino al 31/12/1967 e nelle coppe fino al 13/12/1967; Cervellati in campionato dalla 14ª giornata; Viani nelle coppe dal 17/1/1968. federossoblu.com: Viani da gennaio, Cervellati da giugno.
 - Numerazione bolognafc.it (1633-1680) ricavata dall'ordine cronologico: la pagina storico-stagione/1967-68 non era leggibile.

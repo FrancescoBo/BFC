@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 2479 (arricchite: 2379, solo seed: 100)
+- partite: 2522 (arricchite: 2413, solo seed: 109)
 - errori: 0
-- avvisi: 1562
+- avvisi: 1596
 - differenze di minuti Excel vs ricostruiti: 1 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1966-09-18-mantova-serie-a: id diretta mancante
+- 1966-09-25-foggia-serie-a: id diretta mancante
+- 1966-10-02-cagliari-serie-a: id diretta mancante
+- 1966-10-09-torino-serie-a: id diretta mancante
+- 1966-10-16-spal-serie-a: id diretta mancante
+- 1966-10-23-lecco-serie-a: id diretta mancante
+- 1966-11-06-roma-serie-a: id diretta mancante
+- 1966-11-13-napoli-serie-a: id diretta mancante
+- 1966-11-20-fiorentina-serie-a: id diretta mancante
+- 1966-12-04-inter-serie-a: id diretta mancante
+- 1966-12-11-juventus-serie-a: id diretta mancante
+- 1966-12-18-brescia-serie-a: id diretta mancante
+- 1966-12-24-atalanta-serie-a: id diretta mancante
+- 1966-12-31-venezia-serie-a: id diretta mancante
+- 1967-01-08-lazio-serie-a: id diretta mancante
+- 1967-01-15-milan-serie-a: id diretta mancante
+- 1967-01-22-vicenza-serie-a: id diretta mancante
+- 1967-01-29-mantova-serie-a: id diretta mancante
+- 1967-02-05-foggia-serie-a: id diretta mancante
+- 1967-02-12-cagliari-serie-a: id diretta mancante
+- 1967-02-19-torino-serie-a: id diretta mancante
+- 1967-02-26-spal-serie-a: id diretta mancante
+- 1967-03-05-lecco-serie-a: id diretta mancante
+- 1967-03-12-roma-serie-a: id diretta mancante
+- 1967-03-19-napoli-serie-a: id diretta mancante
+- 1967-04-02-fiorentina-serie-a: id diretta mancante
+- 1967-04-09-inter-serie-a: id diretta mancante
+- 1967-04-16-juventus-serie-a: id diretta mancante
+- 1967-04-23-brescia-serie-a: id diretta mancante
+- 1967-04-30-atalanta-serie-a: id diretta mancante
+- 1967-05-07-venezia-serie-a: id diretta mancante
+- 1967-05-14-lazio-serie-a: id diretta mancante
+- 1967-05-21-milan-serie-a: id diretta mancante
+- 1967-06-01-vicenza-serie-a: id diretta mancante
 - 1967-09-24-sampdoria-serie-a: id diretta mancante
 - 1967-10-01-cagliari-serie-a: id diretta mancante
 - 1967-10-08-brescia-serie-a: id diretta mancante
