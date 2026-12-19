@@ -1,0 +1,3115 @@
+{
+  "season": "1965/66",
+  "matches": [
+    {
+      "id": "1965-08-29-modena-coppa-italia",
+      "season": "1965/66",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Primo turno",
+        "stage": "r64",
+        "number": null,
+        "leg": null
+      },
+      "date": "1965-08-29",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Modena",
+      "num": 1555,
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": null,
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1965-09-05-cagliari-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1965-09-05",
+      "home": "Bologna",
+      "away": "Cagliari",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1556,
+      "mins": {
+        "negri-william": 90,
+        "roversi-tazio": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "vastola-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "roversi-tazio",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "vastola-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-09-12-varese-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1965-09-12",
+      "home": "Varese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Varese",
+      "num": 1557,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "vastola-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boninsegna",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "vastola-giovanni",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-09-19-foggia-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1965-09-19",
+      "home": "Foggia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Foggia",
+      "num": 1558,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "vastola-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Capra",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lazzotti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "vastola-giovanni",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-09-26-napoli-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1965-09-26",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1559,
+      "mins": {
+        "negri-william": 90,
+        "muccini-manlio": 90,
+        "furlanis-carlo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "vastola-giovanni": 90,
+        "turra-faustino": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "tumburus-paride",
+          "player_name": "Tumburus P.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "muccini-manlio",
+          "furlanis-carlo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "vastola-giovanni",
+          "turra-faustino",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-10-03-lazio-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1965-10-03",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Roma",
+      "num": 1560,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "vastola-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bartu",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "vastola-giovanni",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-10-10-spal-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1965-10-10",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1561,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "vastola-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muzzio",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bagnoli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muzzio",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "vastola-giovanni",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-10-17-sampdoria-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1965-10-17",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Genova",
+      "num": 1562,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vastola-giovanni": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "micelli-romano",
+          "player_name": "Micelli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vastola-giovanni",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-10-24-catania-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1965-10-24",
+      "home": "Catania",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Catania",
+      "num": 1563,
+      "mins": {
+        "negri-william": 90,
+        "roversi-tazio": 90,
+        "micelli-romano": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "fogli-romano": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Artico",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "roversi-tazio",
+          "micelli-romano",
+          "furlanis-carlo",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "fogli-romano",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-11-14-roma-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1965-11-14",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1564,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "janich-francesco",
+          "player_name": "Janich F.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-11-21-fiorentina-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1965-11-21",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1565,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brugnera",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brugnera",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-11-28-atalanta-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1965-11-28",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bergamo",
+      "num": 1566,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nova",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nova",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Danova",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Danova",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "tumburus-paride",
+          "player_name": "Tumburus P.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-12-12-milan-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1965-12-12",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1567,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rivera",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "micelli-romano",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-12-19-torino-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1965-12-19",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Torino",
+      "num": 1568,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "fara-mario": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Orlando",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "furlanis-carlo",
+          "player_name": "Furlanis C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "micelli-romano",
+          "player_name": "Micelli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Meroni",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "micelli-romano",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "fara-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-12-26-inter-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1965-12-26",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Milano",
+      "num": 1569,
+      "mins": {
+        "negri-william": 90,
+        "muccini-manlio": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "turra-faustino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "muccini-manlio",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "turra-faustino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-01-02-brescia-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1966-01-02",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1570,
+      "mins": {
+        "negri-william": 90,
+        "tumburus-paride": 90,
+        "micelli-romano": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "De Paoli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "tumburus-paride",
+          "micelli-romano",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-01-09-juventus-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1966-01-09",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1571,
+      "mins": {
+        "negri-william": 90,
+        "muccini-manlio": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cinesinho",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "muccini-manlio",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-01-16-vicenza-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1966-01-16",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Vicenza",
+      "num": 1572,
+      "mins": {
+        "negri-william": 90,
+        "roversi-tazio": 90,
+        "micelli-romano": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "perani-marino": 90,
+        "fogli-romano": 90,
+        "nielsen-harald": 90,
+        "fara-mario": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tiberi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "roversi-tazio",
+          "micelli-romano",
+          "muccini-manlio",
+          "janich-francesco",
+          "tumburus-paride",
+          "perani-marino",
+          "fogli-romano",
+          "nielsen-harald",
+          "fara-mario",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-01-23-cagliari-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1966-01-23",
+      "home": "Cagliari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1573,
+      "mins": {
+        "negri-william": 90,
+        "roversi-tazio": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "fogli-romano": 90,
+        "fara-mario": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "micelli-romano",
+          "player_name": "Micelli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "roversi-tazio",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "fogli-romano",
+          "fara-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-01-30-varese-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1966-01-30",
+      "home": "Bologna",
+      "away": "Varese",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1574,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "roversi-tazio": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "fogli-romano": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bagatti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Magnaghi",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "roversi-tazio",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "fogli-romano",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-02-06-foggia-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1966-02-06",
+      "home": "Bologna",
+      "away": "Foggia",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1575,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "turra-faustino": 90,
+        "furlanis-carlo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 90,
+        "fara-mario": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Micheli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "turra-faustino",
+          "furlanis-carlo",
+          "tumburus-paride",
+          "janich-francesco",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "fara-mario",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-02-13-napoli-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1966-02-13",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Napoli",
+      "num": 1576,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "vastola-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cane",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "vastola-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-02-20-lazio-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1966-02-20",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1577,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "vastola-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gasperi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "vastola-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-02-27-spal-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1966-02-27",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Ferrara",
+      "num": 1578,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "vastola-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "vastola-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-03-06-sampdoria-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1966-03-06",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1579,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "vastola-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Salvi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "vastola-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-03-13-catania-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1966-03-13",
+      "home": "Bologna",
+      "away": "Catania",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1580,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "vastola-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "fara-mario": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "vastola-giovanni",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "fara-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-03-27-roma-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1966-03-27",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Roma",
+      "num": 1581,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "vastola-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Spanio",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Leonardi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barison",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "vastola-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-04-03-fiorentina-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1966-04-03",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Firenze",
+      "num": 1582,
+      "mins": {
+        "negri-william": 35,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "vastola-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "paganini-luciano": 90,
+        "haller-helmut": 90,
+        "turra-faustino": 90,
+        "spalazzi-giuseppe": 55
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morrone",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "paganini-luciano",
+          "player_name": "Paganini L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "vastola-giovanni",
+          "bulgarelli-giacomo",
+          "paganini-luciano",
+          "haller-helmut",
+          "turra-faustino"
+        ],
+        "bench": [
+          "spalazzi-giuseppe"
+        ]
+      },
+      "subs": [
+        {
+          "min": 35,
+          "extra": null,
+          "out": "negri-william",
+          "in": "spalazzi-giuseppe"
+        }
+      ]
+    },
+    {
+      "id": "1966-04-10-atalanta-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1966-04-10",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1583,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "vastola-giovanni": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "vastola-giovanni",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-04-17-milan-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1966-04-17",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Milano",
+      "num": 1584,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "vastola-giovanni": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sormani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "vastola-giovanni",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-04-24-torino-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1966-04-24",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1585,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vastola-giovanni": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vastola-giovanni",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-05-01-inter-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1966-05-01",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1586,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "turra-faustino": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bedin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "turra-faustino",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-05-08-brescia-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1966-05-08",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Brescia",
+      "num": 1587,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-05-15-juventus-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1966-05-15",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Torino",
+      "num": 1588,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "perani-marino": 90,
+        "fogli-romano": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "micelli-romano",
+          "muccini-manlio",
+          "janich-francesco",
+          "tumburus-paride",
+          "perani-marino",
+          "fogli-romano",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1966-05-22-vicenza-serie-a",
+      "season": "1965/66",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1966-05-22",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1589,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "micelli-romano": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "vastola-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vinicio",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vinicio",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vinicio",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "micelli-romano",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "vastola-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

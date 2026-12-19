@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 2522 (arricchite: 2413, solo seed: 109)
+- partite: 2557 (arricchite: 2447, solo seed: 110)
 - errori: 0
-- avvisi: 1596
-- differenze di minuti Excel vs ricostruiti: 1 (vedi minutes_diff.csv)
+- avvisi: 1630
+- differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1965-09-05-cagliari-serie-a: id diretta mancante
+- 1965-09-12-varese-serie-a: id diretta mancante
+- 1965-09-19-foggia-serie-a: id diretta mancante
+- 1965-09-26-napoli-serie-a: id diretta mancante
+- 1965-10-03-lazio-serie-a: id diretta mancante
+- 1965-10-10-spal-serie-a: id diretta mancante
+- 1965-10-17-sampdoria-serie-a: id diretta mancante
+- 1965-10-24-catania-serie-a: id diretta mancante
+- 1965-11-14-roma-serie-a: id diretta mancante
+- 1965-11-21-fiorentina-serie-a: id diretta mancante
+- 1965-11-28-atalanta-serie-a: id diretta mancante
+- 1965-12-12-milan-serie-a: id diretta mancante
+- 1965-12-19-torino-serie-a: id diretta mancante
+- 1965-12-26-inter-serie-a: id diretta mancante
+- 1966-01-02-brescia-serie-a: id diretta mancante
+- 1966-01-09-juventus-serie-a: id diretta mancante
+- 1966-01-16-vicenza-serie-a: id diretta mancante
+- 1966-01-23-cagliari-serie-a: id diretta mancante
+- 1966-01-30-varese-serie-a: id diretta mancante
+- 1966-02-06-foggia-serie-a: id diretta mancante
+- 1966-02-13-napoli-serie-a: id diretta mancante
+- 1966-02-20-lazio-serie-a: id diretta mancante
+- 1966-02-27-spal-serie-a: id diretta mancante
+- 1966-03-06-sampdoria-serie-a: id diretta mancante
+- 1966-03-13-catania-serie-a: id diretta mancante
+- 1966-03-27-roma-serie-a: id diretta mancante
+- 1966-04-03-fiorentina-serie-a: id diretta mancante
+- 1966-04-10-atalanta-serie-a: id diretta mancante
+- 1966-04-17-milan-serie-a: id diretta mancante
+- 1966-04-24-torino-serie-a: id diretta mancante
+- 1966-05-01-inter-serie-a: id diretta mancante
+- 1966-05-08-brescia-serie-a: id diretta mancante
+- 1966-05-15-juventus-serie-a: id diretta mancante
+- 1966-05-22-vicenza-serie-a: id diretta mancante
 - 1966-09-18-mantova-serie-a: id diretta mancante
 - 1966-09-25-foggia-serie-a: id diretta mancante
 - 1966-10-02-cagliari-serie-a: id diretta mancante

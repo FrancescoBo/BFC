@@ -179,6 +179,15 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1965/66
+- Numerazione bolognafc.it (1555-1589) ricavata dall'ordine cronologico, senza leggere la pagina della stagione.
+- Bologna-Cagliari (1ª giornata): 5/9/1965 per RSSSF e historical-lineups, 6/9/1965 per Transfermarkt.
+- Cagliari-Bologna (18ª giornata, 23/1/1966): campo del Bologna secondo RSSSF; nel database è registrata come trasferta.
+- Coppa Italia, Modena-Bologna 0-1 (29/8/1965): marcatore e minuto del gol non trovati.
+- Espulsioni di Tumburus (2), Bulgarelli, Haller e Turra senza minuto. Nessuna formazione per la gara di Coppa Italia.
+- Firenze (27ª giornata): Spalazzi per Negri al 35'; il file Excel dà 55 minuti a Spalazzi (differenza di 1 minuto).
+- Giocatori nuovi: Negri, Micelli, Pavinato, Fara (date di nascita da historical-lineups).
+
 ## 1966/67
 - Numerazione bolognafc.it (1590-1632) ricavata dall'ordine cronologico, senza leggere la pagina della stagione.
 - Vicenza-Bologna (34ª giornata): 1/6/1967 secondo Transfermarkt; historical-lineups chiude le giornate al 28/5.
