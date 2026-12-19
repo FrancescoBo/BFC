@@ -1,13 +1,43 @@
 # Report controlli
 
-- partite: 2347 (arricchite: 2289, solo seed: 58)
+- partite: 2389 (arricchite: 2319, solo seed: 70)
 - errori: 0
-- avvisi: 1472
+- avvisi: 1502
 - differenze di minuti Excel vs ricostruiti: 1 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1969-09-14-inter-serie-a: id diretta mancante
+- 1969-09-21-lazio-serie-a: id diretta mancante
+- 1969-09-28-juventus-serie-a: id diretta mancante
+- 1969-10-05-palermo-serie-a: id diretta mancante
+- 1969-10-12-verona-serie-a: id diretta mancante
+- 1969-10-19-bari-serie-a: id diretta mancante
+- 1969-11-09-fiorentina-serie-a: id diretta mancante
+- 1969-11-16-brescia-serie-a: id diretta mancante
+- 1969-11-30-vicenza-serie-a: id diretta mancante
+- 1969-12-07-cagliari-serie-a: id diretta mancante
+- 1969-12-10-milan-serie-a: id diretta mancante
+- 1969-12-14-napoli-serie-a: id diretta mancante
+- 1969-12-21-torino-serie-a: id diretta mancante
+- 1969-12-28-sampdoria-serie-a: id diretta mancante
+- 1970-01-04-roma-serie-a: id diretta mancante
+- 1970-01-11-inter-serie-a: id diretta mancante
+- 1970-01-18-lazio-serie-a: id diretta mancante
+- 1970-01-25-juventus-serie-a: id diretta mancante
+- 1970-02-01-palermo-serie-a: id diretta mancante
+- 1970-02-08-verona-serie-a: id diretta mancante
+- 1970-02-15-bari-serie-a: id diretta mancante
+- 1970-03-01-milan-serie-a: id diretta mancante
+- 1970-03-08-fiorentina-serie-a: id diretta mancante
+- 1970-03-15-brescia-serie-a: id diretta mancante
+- 1970-03-22-vicenza-serie-a: id diretta mancante
+- 1970-03-29-cagliari-serie-a: id diretta mancante
+- 1970-04-05-napoli-serie-a: id diretta mancante
+- 1970-04-12-torino-serie-a: id diretta mancante
+- 1970-04-19-sampdoria-serie-a: id diretta mancante
+- 1970-04-26-roma-serie-a: id diretta mancante
 - 1970-09-27-vicenza-serie-a: id diretta mancante
 - 1970-10-04-juventus-serie-a: id diretta mancante
 - 1970-10-11-inter-serie-a: id diretta mancante

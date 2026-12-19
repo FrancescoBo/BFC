@@ -1,0 +1,3095 @@
+{
+  "season": "1969/70",
+  "matches": [
+    {
+      "id": "1969-08-31-reggiana-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 9",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1969-08-31",
+      "home": "Bologna",
+      "away": "Reggiana",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1723,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1969-09-03-cesena-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 9",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1969-09-03",
+      "home": "Cesena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Cesena",
+      "num": 1724,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marmo C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1969-09-07-modena-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 9",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1969-09-07",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Modena",
+      "num": 1725,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1969-09-14-inter-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1969-09-14",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Milano",
+      "num": 1726,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 46,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boninsegna R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1969-09-21-lazio-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1969-09-21",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1727,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 46,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1969-09-28-juventus-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1969-09-28",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Torino",
+      "num": 1728,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 58,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "prini-roberto": 90,
+        "turra-faustino": 90,
+        "muiesan-lucio": 90,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90,
+        "perani-marino": 33
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vieri L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "scala-augusto",
+          "player_name": "Scala A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "prini-roberto",
+          "turra-faustino",
+          "muiesan-lucio",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "perani-marino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 58,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "ardizzon-mario"
+        }
+      ]
+    },
+    {
+      "id": "1969-10-05-palermo-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1969-10-05",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1729,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "turra-faustino": 90,
+        "muiesan-lucio": 90,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Troja G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "turra-faustino",
+          "muiesan-lucio",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1969-10-12-verona-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1969-10-12",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Verona",
+      "num": 1730,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 2,
+        "gregori-ivan": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90,
+        "perani-marino": 89
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "muiesan-lucio",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "perani-marino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 2,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "janich-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1969-10-19-bari-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1969-10-19",
+      "home": "Bologna",
+      "away": "Bari",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1731,
+      "mins": {
+        "adani-amos": 90,
+        "prini-roberto": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 67,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90,
+        "pace-bruno": 24
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Spadetto D.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "prini-roberto",
+          "ardizzon-mario",
+          "cresci-franco",
+          "roversi-tazio",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pace-bruno"
+        ]
+      },
+      "subs": [
+        {
+          "min": 67,
+          "extra": null,
+          "in": "pace-bruno",
+          "out": "muiesan-lucio"
+        }
+      ]
+    },
+    {
+      "id": "1969-11-09-fiorentina-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1969-11-09",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1732,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maraschi M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chiarugi L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "roversi-tazio",
+          "player_name": "Roversi T.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1969-11-16-brescia-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1969-11-16",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Brescia",
+      "num": 1733,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Menichelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1969-11-30-vicenza-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1969-11-30",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1734,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vitali A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1969-12-07-cagliari-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1969-12-07",
+      "home": "Cagliari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Cagliari",
+      "num": 1735,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "turra-faustino": 74,
+        "muiesan-lucio": 90,
+        "righi-federico": 90,
+        "savoldi-giuseppe": 90,
+        "pace-bruno": 17
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "turra-faustino",
+          "muiesan-lucio",
+          "righi-federico",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pace-bruno"
+        ]
+      },
+      "subs": [
+        {
+          "min": 74,
+          "extra": null,
+          "in": "pace-bruno",
+          "out": "turra-faustino"
+        }
+      ]
+    },
+    {
+      "id": "1969-12-10-milan-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1969-12-10",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Milano",
+      "num": 1736,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 36,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "righi-federico": 90,
+        "perani-marino": 90,
+        "scala-augusto": 90,
+        "muiesan-lucio": 90,
+        "gregori-ivan": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 55
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "righi-federico",
+          "perani-marino",
+          "scala-augusto",
+          "muiesan-lucio",
+          "gregori-ivan",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 36,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "ardizzon-mario"
+        }
+      ]
+    },
+    {
+      "id": "1969-12-14-napoli-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1969-12-14",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1737,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "righi-federico": 90,
+        "perani-marino": 90,
+        "turra-faustino": 46,
+        "muiesan-lucio": 90,
+        "gregori-ivan": 90,
+        "savoldi-giuseppe": 90,
+        "pace-bruno": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini J.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "battisodo-franco",
+          "righi-federico",
+          "perani-marino",
+          "turra-faustino",
+          "muiesan-lucio",
+          "gregori-ivan",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pace-bruno"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pace-bruno",
+          "out": "turra-faustino"
+        }
+      ]
+    },
+    {
+      "id": "1969-12-21-torino-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1969-12-21",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1738,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 46,
+        "gregori-ivan": 90,
+        "savoldi-giuseppe": 90,
+        "pace-bruno": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puia G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "battisodo-franco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "gregori-ivan",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pace-bruno"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pace-bruno",
+          "out": "muiesan-lucio"
+        }
+      ]
+    },
+    {
+      "id": "1969-12-28-sampdoria-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1969-12-28",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Genova",
+      "num": 1739,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "righi-federico": 90,
+        "muiesan-lucio": 90,
+        "gennari-giorgio": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "righi-federico",
+          "muiesan-lucio",
+          "gennari-giorgio",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1970-01-04-roma-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1970-01-04",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1740,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "scala-augusto": 90,
+        "muiesan-lucio": 90,
+        "lambrugo-pierluigi": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cappellini R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "scala-augusto",
+          "muiesan-lucio",
+          "lambrugo-pierluigi",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1970-01-11-inter-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1970-01-11",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1741,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boninsegna R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1970-01-14-juventus-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Quarti di finale - Andata",
+        "stage": "qf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1970-01-14",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Torino",
+      "num": 1742,
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1970-01-18-lazio-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1970-01-18",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Roma",
+      "num": 1743,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chinaglia G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "cresci-franco",
+          "player_name": "Cresci F.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1970-01-25-juventus-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1970-01-25",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1744,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "scala-augusto": 22,
+        "savoldi-giuseppe": 90,
+        "righi-federico": 69
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "righi-federico"
+        ]
+      },
+      "subs": [
+        {
+          "min": 22,
+          "extra": null,
+          "in": "righi-federico",
+          "out": "scala-augusto"
+        }
+      ]
+    },
+    {
+      "id": "1970-02-01-palermo-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1970-02-01",
+      "home": "Palermo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Palermo",
+      "num": 1745,
+      "mins": {
+        "adani-amos": 90,
+        "prini-roberto": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 61,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "lambrugo-pierluigi": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 30
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Troja G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "prini-roberto",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "lambrugo-pierluigi",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 61,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "gregori-ivan"
+        }
+      ]
+    },
+    {
+      "id": "1970-02-08-verona-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1970-02-08",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1746,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 68,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "lambrugo-pierluigi": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 23
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "lambrugo-pierluigi",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 68,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "prini-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1970-02-15-bari-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1970-02-15",
+      "home": "Bari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bari",
+      "num": 1747,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "lambrugo-pierluigi": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "lambrugo-pierluigi",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1970-02-25-juventus-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Quarti di finale - Ritorno",
+        "stage": "qf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1970-02-25",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1748,
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1970-03-01-milan-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1970-03-01",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1749,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prati P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1970-03-08-fiorentina-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1970-03-08",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Firenze",
+      "num": 1750,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 59,
+        "lambrugo-pierluigi": 90,
+        "savoldi-giuseppe": 90,
+        "perani-marino": 32
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "turra-faustino",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "lambrugo-pierluigi",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "perani-marino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 59,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "muiesan-lucio"
+        }
+      ]
+    },
+    {
+      "id": "1970-03-15-brescia-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1970-03-15",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1751,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 46,
+        "perani-marino": 90,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90,
+        "lambrugo-pierluigi": 90,
+        "pace-bruno": 90,
+        "gregori-ivan": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Menichelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "D'Alessi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Menichelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "scala-augusto",
+          "savoldi-giuseppe",
+          "lambrugo-pierluigi",
+          "pace-bruno"
+        ],
+        "bench": [
+          "gregori-ivan"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "gregori-ivan",
+          "out": "turra-faustino"
+        }
+      ]
+    },
+    {
+      "id": "1970-03-22-vicenza-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1970-03-22",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Vicenza",
+      "num": 1752,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "lambrugo-pierluigi": 65,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 26
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vitali A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "lambrugo-pierluigi",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 65,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "lambrugo-pierluigi"
+        }
+      ]
+    },
+    {
+      "id": "1970-03-29-cagliari-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1970-03-29",
+      "home": "Bologna",
+      "away": "Cagliari",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1753,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90,
+        "lambrugo-pierluigi": 77,
+        "ciacci-vinicio": 90,
+        "turra-faustino": 14
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "scala-augusto",
+          "savoldi-giuseppe",
+          "lambrugo-pierluigi",
+          "ciacci-vinicio"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 77,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "lambrugo-pierluigi"
+        }
+      ]
+    },
+    {
+      "id": "1970-04-05-napoli-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1970-04-05",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Napoli",
+      "num": 1754,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 81,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 90,
+        "ciacci-vinicio": 90,
+        "scala-augusto": 10
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "turra-faustino",
+          "ciacci-vinicio"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 81,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1970-04-09-juventus-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Quarti di finale - Spareggio",
+        "stage": "qf",
+        "number": null,
+        "leg": 3
+      },
+      "date": "1970-04-09",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1755,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1970-04-12-torino-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1970-04-12",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Torino",
+      "num": 1756,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 70,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90,
+        "scala-augusto": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Poletti",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Carelli A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1970-04-19-sampdoria-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1970-04-19",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1757,
+      "mins": {
+        "di-carlo-dino": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "turra-faustino": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "gennari-giorgio": 60,
+        "savoldi-giuseppe": 90,
+        "ardizzon-mario": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Francesconi F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "di-carlo-dino",
+          "roversi-tazio",
+          "prini-roberto",
+          "turra-faustino",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "gennari-giorgio",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "ardizzon-mario"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "ardizzon-mario",
+          "out": "gennari-giorgio"
+        }
+      ]
+    },
+    {
+      "id": "1970-04-26-roma-serie-a",
+      "season": "1969/70",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1970-04-26",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Roma",
+      "num": 1758,
+      "mins": {
+        "di-carlo-dino": 46,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 46,
+        "scala-augusto": 90,
+        "savoldi-giuseppe": 90,
+        "vavassori-giuseppe": 45,
+        "perani-marino": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Salvori E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "di-carlo-dino",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "turra-faustino",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "scala-augusto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "vavassori-giuseppe",
+          "perani-marino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "vavassori-giuseppe",
+          "out": "di-carlo-dino"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "muiesan-lucio"
+        }
+      ]
+    },
+    {
+      "id": "1970-05-07-varese-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1970-05-07",
+      "home": "Varese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Varese",
+      "num": 1759,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "gregori-ivan",
+          "player_name": "Gregori I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1970-05-13-cagliari-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1970-05-13",
+      "home": "Bologna",
+      "away": "Cagliari",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1760,
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1970-05-20-torino-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1970-05-20",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Torino",
+      "num": 1761,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mondonico E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1970-05-27-varese-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1970-05-27",
+      "home": "Bologna",
+      "away": "Varese",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1762,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "gregori-ivan",
+          "player_name": "Gregori I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nuti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1970-06-02-cagliari-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1970-06-02",
+      "home": "Cagliari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Cagliari",
+      "num": 1763,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nené",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1970-06-10-torino-coppa-italia",
+      "season": "1969/70",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1970-06-10",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1764,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    }
+  ]
+}

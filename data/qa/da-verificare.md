@@ -179,6 +179,13 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1969/70
+- Coppa Italia, andata dei quarti con la Juventus: bolognafc.it e RSSSF danno il 14/1/1970, Transfermarkt il 31/12/1969 (usata la prima).
+- Gol di Muiesan contro la Fiorentina (8ª giornata): 76' (Transfermarkt, historical-lineups) o 75' (RSSSF); usato il 76'.
+- historical-lineups.com riporta «N. Scala» alla 22ª e 24ª giornata: interpretato come Augusto Scala (unico Scala in rosa).
+- Espulsioni di Bulgarelli (2ª), Cresci (17ª) e Muiesan (25ª): minuti non noti (Transfermarkt non li riporta in modo leggibile); registrate senza minuto e senza riduzione dei minuti giocati.
+- Nessuna formazione per le 12 gare di Coppa Italia (solo risultato e marcatori); sedi degli spareggi e del girone finale da Transfermarkt/bolognafc.it.
+
 ## 1970/71
 - Coppa delle Coppe, ritorno col Vorwärts Berlino: bolognafc.it indica il 30/9/1970, Transfermarkt il 23/9 (usata la data di bolognafc.it).
 - Coppa Italia, Vicenza-Bologna 1-3: bolognafc.it la scrive come gara in casa, Transfermarkt e RSSSF in trasferta (usata la trasferta).
