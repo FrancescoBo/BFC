@@ -1,13 +1,43 @@
 # Report controlli
 
-- partite: 2305 (arricchite: 2259, solo seed: 46)
+- partite: 2347 (arricchite: 2289, solo seed: 58)
 - errori: 0
-- avvisi: 1442
+- avvisi: 1472
 - differenze di minuti Excel vs ricostruiti: 1 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1970-09-27-vicenza-serie-a: id diretta mancante
+- 1970-10-04-juventus-serie-a: id diretta mancante
+- 1970-10-11-inter-serie-a: id diretta mancante
+- 1970-10-25-foggia-serie-a: id diretta mancante
+- 1970-11-08-lazio-serie-a: id diretta mancante
+- 1970-11-15-varese-serie-a: id diretta mancante
+- 1970-11-22-sampdoria-serie-a: id diretta mancante
+- 1970-11-29-fiorentina-serie-a: id diretta mancante
+- 1970-12-13-catania-serie-a: id diretta mancante
+- 1970-12-20-cagliari-serie-a: id diretta mancante
+- 1970-12-27-roma-serie-a: id diretta mancante
+- 1971-01-03-verona-serie-a: id diretta mancante
+- 1971-01-10-milan-serie-a: id diretta mancante
+- 1971-01-17-napoli-serie-a: id diretta mancante
+- 1971-01-24-torino-serie-a: id diretta mancante
+- 1971-01-31-vicenza-serie-a: id diretta mancante
+- 1971-02-07-juventus-serie-a: id diretta mancante
+- 1971-02-14-inter-serie-a: id diretta mancante
+- 1971-02-28-foggia-serie-a: id diretta mancante
+- 1971-03-07-lazio-serie-a: id diretta mancante
+- 1971-03-14-varese-serie-a: id diretta mancante
+- 1971-03-21-sampdoria-serie-a: id diretta mancante
+- 1971-03-28-fiorentina-serie-a: id diretta mancante
+- 1971-04-04-catania-serie-a: id diretta mancante
+- 1971-04-11-cagliari-serie-a: id diretta mancante
+- 1971-04-18-roma-serie-a: id diretta mancante
+- 1971-04-25-verona-serie-a: id diretta mancante
+- 1971-05-02-milan-serie-a: id diretta mancante
+- 1971-05-16-napoli-serie-a: id diretta mancante
+- 1971-05-23-torino-serie-a: id diretta mancante
 - 1971-10-03-sampdoria-serie-a: id diretta mancante
 - 1971-10-17-varese-serie-a: id diretta mancante
 - 1971-10-24-mantova-serie-a: id diretta mancante

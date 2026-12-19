@@ -179,6 +179,13 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1970/71
+- Coppa delle Coppe, ritorno col Vorwärts Berlino: bolognafc.it indica il 30/9/1970, Transfermarkt il 23/9 (usata la data di bolognafc.it).
+- Coppa Italia, Vicenza-Bologna 1-3: bolognafc.it la scrive come gara in casa, Transfermarkt e RSSSF in trasferta (usata la trasferta).
+- Bologna-Sampdoria (7ª giornata): cambio Vastola-Pace al 46' (historical-lineups) o al 64' (Transfermarkt); usato il 46'.
+- Gare col Manchester City e Coppa Anglo-Italiana (girone): minuti dei gol non noti; nessuna formazione per le 12 gare non di campionato.
+- Napoli-Milan (10ª giornata) assegnata 0-2 a tavolino: motivo non verificato.
+
 ## 1971/72
 - Allenatori: Edmondo Fabbri fino a Bologna-Mantova del 13/2/1972, Cesarino Cervellati da Vicenza-Bologna del 20/2/1972 (historical-lineups.com: «from 20 February 1972»; Oronzo Pugliese collaboratore). Transfermarkt indica «Pesaola» per Bologna-Lazio del 1/7/1972 (ultima gara di Coppa Italia): usato Cervellati. Nuovo allenatore nel database: Edmondo Fabbri (nato il 16/11/1921 secondo historical-lineups.com; non va confuso con Giovan Battista Fabbri, 1986/87).
 - Serie A: formazioni iniziali da historical-lineups.com, cambi e marcatori da Transfermarkt; i due insiemi coincidono su tutte le 30 partite. Bologna-Atalanta (7/5/1972, 66'): Transfermarkt «ribattuta dopo rigore», bolognafc.it «rigore»: registrato come rigore.

@@ -1,0 +1,3226 @@
+{
+  "season": "1970/71",
+  "matches": [
+    {
+      "id": "1970-08-29-cesena-coppa-italia",
+      "season": "1970/71",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 2",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1970-08-29",
+      "home": "Bologna",
+      "away": "Cesena",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1765,
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1970-09-02-manchester-city-coppa-di-lega-italo-inglese",
+      "season": "1970/71",
+      "competition": "Coppa di Lega Italo-Inglese",
+      "round": {
+        "label": "Andata",
+        "stage": "final",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1970-09-02",
+      "home": "Bologna",
+      "away": "Manchester City",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1766,
+      "country": "Inghilterra",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rizzo-francesco",
+          "player_name": "Rizzo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1970-09-06-modena-coppa-italia",
+      "season": "1970/71",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 2",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1970-09-06",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Modena",
+      "num": 1767,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Merighi R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1970-09-12-vicenza-coppa-italia",
+      "season": "1970/71",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 2",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1970-09-12",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Vicenza",
+      "num": 1768,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maraschi M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1970-09-16-vorwarts-berlino-coppa-delle-coppe",
+      "season": "1970/71",
+      "competition": "Coppa delle Coppe",
+      "round": {
+        "label": "Primo turno - Andata",
+        "stage": "r32",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1970-09-16",
+      "home": "Vorwarts Berlino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Francoforte sull'Oder",
+      "num": 1769,
+      "country": "Germania Est",
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1970-09-23-manchester-city-coppa-di-lega-italo-inglese",
+      "season": "1970/71",
+      "competition": "Coppa di Lega Italo-Inglese",
+      "round": {
+        "label": "Ritorno",
+        "stage": "final",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1970-09-23",
+      "home": "Manchester City",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Manchester",
+      "num": 1770,
+      "country": "Inghilterra",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lee F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Heslop G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1970-09-27-vicenza-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1970-09-27",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1771,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 46,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "liguori-francesco": 90,
+        "pace-bruno": 90,
+        "scala-augusto": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "rizzo-francesco",
+          "player_name": "Rizzo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "liguori-francesco",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1970-09-30-vorwarts-berlino-coppa-delle-coppe",
+      "season": "1970/71",
+      "competition": "Coppa delle Coppe",
+      "round": {
+        "label": "Primo turno - Ritorno",
+        "stage": "r32",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1970-09-30",
+      "home": "Bologna",
+      "away": "Vorwarts Berlino",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": [
+          1,
+          1
+        ],
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1772,
+      "country": "Germania Est",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 106,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 112,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Begerad H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1970-10-04-juventus-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1970-10-04",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Torino",
+      "num": 1773,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "liguori-francesco": 90,
+        "scala-augusto": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "liguori-francesco",
+          "scala-augusto",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1970-10-11-inter-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1970-10-11",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1774,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "liguori-francesco": 90,
+        "scala-augusto": 71,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "gregori-ivan": 20
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Facchetti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Frustalupi M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "liguori-francesco",
+          "scala-augusto",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "gregori-ivan"
+        ]
+      },
+      "subs": [
+        {
+          "min": 71,
+          "extra": null,
+          "in": "gregori-ivan",
+          "out": "scala-augusto"
+        }
+      ]
+    },
+    {
+      "id": "1970-10-25-foggia-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1970-10-25",
+      "home": "Foggia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Foggia",
+      "num": 1775,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "liguori-francesco": 90,
+        "gregori-ivan": 90,
+        "rizzo-francesco": 71,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "scala-augusto": 20
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedele-adriano",
+          "player_name": "Fedele A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Garzelli P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "liguori-francesco",
+          "gregori-ivan",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 71,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "rizzo-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1970-11-08-lazio-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1970-11-08",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1776,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "liguori-francesco": 90,
+        "scala-augusto": 64,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "gregori-ivan": 27
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "liguori-francesco",
+          "scala-augusto",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "gregori-ivan"
+        ]
+      },
+      "subs": [
+        {
+          "min": 64,
+          "extra": null,
+          "in": "gregori-ivan",
+          "out": "scala-augusto"
+        }
+      ]
+    },
+    {
+      "id": "1970-11-15-varese-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1970-11-15",
+      "home": "Varese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Varese",
+      "num": 1777,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "liguori-francesco": 90,
+        "gregori-ivan": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "liguori-francesco",
+          "gregori-ivan",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1970-11-22-sampdoria-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1970-11-22",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1778,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "scala-augusto": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 46,
+        "vastola-giovanni": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fotia R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "scala-augusto",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "vastola-giovanni"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "vastola-giovanni",
+          "out": "pace-bruno"
+        }
+      ]
+    },
+    {
+      "id": "1970-11-29-fiorentina-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1970-11-29",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Firenze",
+      "num": 1779,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "liguori-francesco": 90,
+        "perani-marino": 46,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "gregori-ivan": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "rizzo-francesco",
+          "player_name": "Rizzo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "De Sisti G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "liguori-francesco",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "gregori-ivan"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "gregori-ivan",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1970-12-13-catania-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1970-12-13",
+      "home": "Bologna",
+      "away": "Catania",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1780,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "liguori-francesco": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "gregori-ivan",
+          "cresci-franco",
+          "battisodo-franco",
+          "liguori-francesco",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1970-12-20-cagliari-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1970-12-20",
+      "home": "Cagliari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Cagliari",
+      "num": 1781,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "liguori-francesco": 77,
+        "gregori-ivan": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "scala-augusto": 14
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Domenghini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Domenghini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "liguori-francesco",
+          "gregori-ivan",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 77,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "liguori-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1970-12-27-roma-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1970-12-27",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Roma",
+      "num": 1782,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "liguori-francesco": 90,
+        "gregori-ivan": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Amarildo",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "liguori-francesco",
+          "gregori-ivan",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1971-01-03-verona-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1971-01-03",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1783,
+      "mins": {
+        "adani-amos": 46,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "liguori-francesco": 90,
+        "scala-augusto": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "vastola-giovanni": 46,
+        "pace-bruno": 45,
+        "vavassori-giuseppe": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bergamaschi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "liguori-francesco",
+          "scala-augusto",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "vastola-giovanni"
+        ],
+        "bench": [
+          "pace-bruno",
+          "vavassori-giuseppe"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pace-bruno",
+          "out": "vastola-giovanni"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "vavassori-giuseppe",
+          "out": "adani-amos"
+        }
+      ]
+    },
+    {
+      "id": "1971-01-10-milan-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1971-01-10",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Milano",
+      "num": 1784,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "liguori-francesco": 15,
+        "prini-roberto": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "perani-marino": 76
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prati P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rognoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "liguori-francesco",
+          "prini-roberto",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "perani-marino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 15,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "liguori-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1971-01-17-napoli-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1971-01-17",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1785,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "fedele-adriano": 90,
+        "perani-marino": 71,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "scala-augusto": 20
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zurlini",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "fedele-adriano",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 71,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1971-01-24-torino-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1971-01-24",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Torino",
+      "num": 1786,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "fedele-adriano": 90,
+        "perani-marino": 70,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "scala-augusto": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bui G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "fedele-adriano",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1971-01-31-vicenza-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1971-01-31",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Vicenza",
+      "num": 1787,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1971-02-07-juventus-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1971-02-07",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1788,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 61,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "scala-augusto": 30
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 61,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1971-02-14-inter-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1971-02-14",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Milano",
+      "num": 1789,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "scala-augusto": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boninsegna R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "scala-augusto",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1971-02-28-foggia-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1971-02-28",
+      "home": "Bologna",
+      "away": "Foggia",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1790,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "scala-augusto": 90,
+        "rizzo-francesco": 90,
+        "vastola-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "BOL",
+          "player": "vastola-giovanni",
+          "player_name": "Vastola G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Saltutti N.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Saltutti N.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "scala-augusto",
+          "rizzo-francesco",
+          "vastola-giovanni",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1971-03-07-lazio-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1971-03-07",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Roma",
+      "num": 1791,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "scala-augusto": 90,
+        "ghetti-pierino": 55,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "vastola-giovanni": 36
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tomy",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chinaglia G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "gregori-ivan",
+          "player_name": "Gregori I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "scala-augusto",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "vastola-giovanni"
+        ]
+      },
+      "subs": [
+        {
+          "min": 55,
+          "extra": null,
+          "in": "vastola-giovanni",
+          "out": "ghetti-pierino"
+        }
+      ]
+    },
+    {
+      "id": "1971-03-14-varese-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1971-03-14",
+      "home": "Bologna",
+      "away": "Varese",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1792,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "prini-roberto": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 66,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "scala-augusto": 25
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "prini-roberto",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 66,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1971-03-21-sampdoria-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1971-03-21",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Genova",
+      "num": 1793,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 62,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "scala-augusto": 29
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedele-adriano",
+          "player_name": "Fedele A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Suárez L.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 62,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "roversi-tazio"
+        }
+      ]
+    },
+    {
+      "id": "1971-03-28-fiorentina-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1971-03-28",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1794,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "prini-roberto": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "vastola-giovanni": 75,
+        "scala-augusto": 16
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "prini-roberto",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "vastola-giovanni"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "vastola-giovanni"
+        }
+      ]
+    },
+    {
+      "id": "1971-04-04-catania-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1971-04-04",
+      "home": "Catania",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Catania",
+      "num": 1795,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "prini-roberto": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "prini-roberto",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1971-04-11-cagliari-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1971-04-11",
+      "home": "Bologna",
+      "away": "Cagliari",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1796,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "prini-roberto": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "prini-roberto",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1971-04-18-roma-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1971-04-18",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1797,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "prini-roberto": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 63,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "scala-augusto": 28
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "prini-roberto",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 63,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1971-04-25-verona-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1971-04-25",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Verona",
+      "num": 1798,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 72,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "scala-augusto": 19
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 72,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "rizzo-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1971-05-02-milan-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1971-05-02",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1799,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 85,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "scala-augusto": 6
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Villa S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Villa S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedele-adriano",
+          "player_name": "Fedele A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rosato",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 85,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "fedele-adriano"
+        }
+      ]
+    },
+    {
+      "id": "1971-05-16-napoli-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1971-05-16",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Napoli",
+      "num": 1800,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "scala-augusto": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Improta G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bianchi O.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "scala-augusto",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1971-05-23-torino-serie-a",
+      "season": "1970/71",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1971-05-23",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1801,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "scala-augusto": 90,
+        "vastola-giovanni": 60,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "ghetti-pierino": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "scala-augusto",
+          "vastola-giovanni",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "ghetti-pierino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "ghetti-pierino",
+          "out": "vastola-giovanni"
+        }
+      ]
+    },
+    {
+      "id": "1971-05-26-swindon-town-coppa-anglo-italiana",
+      "season": "1970/71",
+      "competition": "Coppa Anglo-Italiana",
+      "round": {
+        "label": "Fase a gironi",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1971-05-26",
+      "home": "Swindon Town",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Swindon",
+      "num": 1802,
+      "country": "Inghilterra",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Noble",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gough",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "prini-roberto",
+          "player_name": "Prini R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1971-05-29-huddersfield-town-coppa-anglo-italiana",
+      "season": "1970/71",
+      "competition": "Coppa Anglo-Italiana",
+      "round": {
+        "label": "Fase a gironi",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1971-05-29",
+      "home": "Huddersfield Town",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Huddersfield",
+      "num": 1803,
+      "country": "Inghilterra",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cherry",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Smith",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1971-06-01-swindon-town-coppa-anglo-italiana",
+      "season": "1970/71",
+      "competition": "Coppa Anglo-Italiana",
+      "round": {
+        "label": "Fase a gironi",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1971-06-01",
+      "home": "Bologna",
+      "away": "Swindon Town",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1804,
+      "country": "Inghilterra",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rizzo-francesco",
+          "player_name": "Rizzo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Noble",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "cresci-franco",
+          "player_name": "Cresci F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1971-06-04-huddersfield-town-coppa-anglo-italiana",
+      "season": "1970/71",
+      "competition": "Coppa Anglo-Italiana",
+      "round": {
+        "label": "Fase a gironi",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1971-06-04",
+      "home": "Bologna",
+      "away": "Huddersfield Town",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1805,
+      "country": "Inghilterra",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rizzo-francesco",
+          "player_name": "Rizzo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1971-06-12-blackpool-coppa-anglo-italiana",
+      "season": "1970/71",
+      "competition": "Coppa Anglo-Italiana",
+      "round": {
+        "label": "Finale",
+        "stage": "final",
+        "number": null,
+        "leg": null
+      },
+      "date": "1971-06-12",
+      "home": "Bologna",
+      "away": "Blackpool",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": [
+          1,
+          2
+        ],
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "fabbri-edmondo",
+      "city": "Bologna",
+      "num": 1806,
+      "country": "Inghilterra",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Craven J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 99,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Burns M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    }
+  ]
+}
