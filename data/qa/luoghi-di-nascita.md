@@ -6,4 +6,6 @@ Fonte: Wikipedia in italiano (ricerca della voce) e Wikidata (luogo di nascita, 
 
 Da rivedere: Rowe ("Inghilterra") e Hickey ("Scozia") hanno come luogo solo la nazione costitutiva; Aebischer senza luogo (Wikidata indica solo la nazione).
 
-Non trovati su Wikipedia/Wikidata o senza data coincidente: 175 persone, in gran parte giocatori recenti o del vivaio, senza voce. Fonte proposta per questi: Transfermarkt (campo «Luogo di nascita» sulle schede).
+Integrazione: per chi non aveva voce su Wikipedia in italiano è stata provata prima Wikipedia in inglese (+ Wikidata, 28 persone), poi Transfermarkt (128 persone: città e paese dalla scheda, abbinamento solo se la data di nascita coincide; la provincia italiana è stata ricavata da Wikidata o sistemata a mano). Totale con luogo: 761 su 780.
+
+Ancora senza luogo (19), per assenza di scheda o data non coincidente: Riccardo Gnudi (scheda senza luogo), Cataldi (Transfermarkt indica «Boca Pietri», luogo non identificabile), Badori, Danilo, Torosidis, Marchignoli, Amoroso, Rossi Paolo (2 omonimi), Lorusso (1983), Martelli, Di Sarno, Marcomini, Treggia, Salice, Di Donato, Lippi Bruni, Franco Mancini (data diversa), Stefano Cumani (senza data).
