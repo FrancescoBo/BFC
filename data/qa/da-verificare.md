@@ -179,6 +179,17 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1971/72
+- Allenatori: Edmondo Fabbri fino a Bologna-Mantova del 13/2/1972, Cesarino Cervellati da Vicenza-Bologna del 20/2/1972 (historical-lineups.com: «from 20 February 1972»; Oronzo Pugliese collaboratore). Transfermarkt indica «Pesaola» per Bologna-Lazio del 1/7/1972 (ultima gara di Coppa Italia): usato Cervellati. Nuovo allenatore nel database: Edmondo Fabbri (nato il 16/11/1921 secondo historical-lineups.com; non va confuso con Giovan Battista Fabbri, 1986/87).
+- Serie A: formazioni iniziali da historical-lineups.com, cambi e marcatori da Transfermarkt; i due insiemi coincidono su tutte le 30 partite. Bologna-Atalanta (7/5/1972, 66'): Transfermarkt «ribattuta dopo rigore», bolognafc.it «rigore»: registrato come rigore.
+- Roma-Bologna (26/12/1971): Transfermarkt riporta due gialli (Roversi, Prini) a 121', minuto non valido; i gialli non sono registrati per l'epoca.
+- Coppa Italia e Coppa UEFA: 14 partite solo seed (nessuna formazione trovata): quattro del girone 5, sei del girone B della seconda fase e quattro di Coppa UEFA; marcatori e minuti da Transfermarkt, numerazione e date da bolognafc.it. A Željezničar-Bologna (20/10/1971) il rigore avversario è di Bukal per Transfermarkt, «Burak» per bolognafc.it: usato Bukal.
+- Date: usate quelle di bolognafc.it. Lazio-Bologna di Coppa Italia: 14/6/1972 (bolognafc.it), 11/6 per Transfermarkt e RSSSF. Verona-Bologna del 20/12/1971 recuperata (giornata 10).
+- Autoreti a favore del Bologna: Stefanello (Reggiana-Bologna, 87'), Ceccarelli (Cesena-Bologna, 84') e Niccolai (Bologna-Cagliari, 50').
+- Classifica calcolata dai 240 risultati di RSSSF: coincide con la tabella finale di RSSSF/Wikipedia (Milan secondo sul Torino a pari punti, Napoli ottavo sulla Sampdoria: ordine delle fonti). Capocannoniere: Boninsegna 22 (Savoldi 11).
+- Rizzo F.: nascita 30/3/1943 (Transfermarkt), 30/5/1943 per national-football-teams.com.
+- Coppa Italia 1971/72: gironi del primo turno da Wikipedia (en); la finale del 5/7/1972 (Milan-Napoli 2-0) da RSSSF.
+
 ## 1972/73
 - Allenatore: Pesaola per tutta la stagione (Transfermarkt; la pagina di Cagliari-Bologna cita Fabbri come allenatore del Cagliari).
 - Serie A: formazioni iniziali da historical-lineups.com, cambi e marcatori da Transfermarkt. Unica discordanza: Milan-Bologna (13/5/1973), historical-lineups indica l'uscita di Novellini al 63', Transfermarkt quella di Roversi: usato Transfermarkt. Atalanta-Bologna (18/3/1973): Transfermarkt non riporta il gol (Pellizzaro per bolognafc.it), minuto ignoto. Giornata 1: gol di Anastasi al 70' per Transfermarkt, 80' per RSSSF.

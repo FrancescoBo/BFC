@@ -1,13 +1,43 @@
 # Report controlli
 
-- partite: 2261 (arricchite: 2229, solo seed: 32)
+- partite: 2305 (arricchite: 2259, solo seed: 46)
 - errori: 0
-- avvisi: 1412
+- avvisi: 1442
 - differenze di minuti Excel vs ricostruiti: 1 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1971-10-03-sampdoria-serie-a: id diretta mancante
+- 1971-10-17-varese-serie-a: id diretta mancante
+- 1971-10-24-mantova-serie-a: id diretta mancante
+- 1971-10-31-vicenza-serie-a: id diretta mancante
+- 1971-11-07-fiorentina-serie-a: id diretta mancante
+- 1971-11-14-juventus-serie-a: id diretta mancante
+- 1971-11-28-cagliari-serie-a: id diretta mancante
+- 1971-12-05-inter-serie-a: id diretta mancante
+- 1971-12-12-milan-serie-a: id diretta mancante
+- 1971-12-20-verona-serie-a: id diretta mancante
+- 1971-12-26-roma-serie-a: id diretta mancante
+- 1972-01-02-catanzaro-serie-a: id diretta mancante
+- 1972-01-09-atalanta-serie-a: id diretta mancante
+- 1972-01-16-napoli-serie-a: id diretta mancante
+- 1972-01-23-torino-serie-a: id diretta mancante
+- 1972-01-30-sampdoria-serie-a: id diretta mancante
+- 1972-02-06-varese-serie-a: id diretta mancante
+- 1972-02-13-mantova-serie-a: id diretta mancante
+- 1972-02-20-vicenza-serie-a: id diretta mancante
+- 1972-02-27-fiorentina-serie-a: id diretta mancante
+- 1972-03-12-juventus-serie-a: id diretta mancante
+- 1972-03-19-cagliari-serie-a: id diretta mancante
+- 1972-03-26-inter-serie-a: id diretta mancante
+- 1972-04-02-milan-serie-a: id diretta mancante
+- 1972-04-09-verona-serie-a: id diretta mancante
+- 1972-04-16-roma-serie-a: id diretta mancante
+- 1972-04-23-catanzaro-serie-a: id diretta mancante
+- 1972-05-07-atalanta-serie-a: id diretta mancante
+- 1972-05-21-napoli-serie-a: id diretta mancante
+- 1972-05-28-torino-serie-a: id diretta mancante
 - 1972-09-03-bari-coppa-italia: id diretta mancante
 - 1972-09-10-fiorentina-coppa-italia: id diretta mancante
 - 1972-09-24-juventus-serie-a: id diretta mancante
