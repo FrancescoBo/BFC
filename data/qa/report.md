@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 2211 (arricchite: 2195, solo seed: 16)
+- partite: 2261 (arricchite: 2229, solo seed: 32)
 - errori: 0
-- avvisi: 1378
-- differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
+- avvisi: 1412
+- differenze di minuti Excel vs ricostruiti: 1 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1972-09-03-bari-coppa-italia: id diretta mancante
+- 1972-09-10-fiorentina-coppa-italia: id diretta mancante
+- 1972-09-24-juventus-serie-a: id diretta mancante
+- 1972-10-01-inter-serie-a: id diretta mancante
+- 1972-10-15-roma-serie-a: id diretta mancante
+- 1972-10-29-ternana-serie-a: id diretta mancante
+- 1972-11-05-palermo-serie-a: id diretta mancante
+- 1972-11-12-vicenza-serie-a: id diretta mancante
+- 1972-11-19-atalanta-serie-a: id diretta mancante
+- 1972-11-26-fiorentina-serie-a: id diretta mancante
+- 1972-12-03-torino-serie-a: id diretta mancante
+- 1972-12-10-verona-serie-a: id diretta mancante
+- 1972-12-17-napoli-serie-a: id diretta mancante
+- 1972-12-24-sampdoria-serie-a: id diretta mancante
+- 1972-12-30-lazio-serie-a: id diretta mancante
+- 1973-01-07-milan-serie-a: id diretta mancante
+- 1973-01-21-cagliari-serie-a: id diretta mancante
+- 1973-01-28-juventus-serie-a: id diretta mancante
+- 1973-02-04-inter-serie-a: id diretta mancante
+- 1973-02-11-roma-serie-a: id diretta mancante
+- 1973-02-18-ternana-serie-a: id diretta mancante
+- 1973-03-04-palermo-serie-a: id diretta mancante
+- 1973-03-11-vicenza-serie-a: id diretta mancante
+- 1973-03-18-atalanta-serie-a: id diretta mancante
+- 1973-03-25-fiorentina-serie-a: id diretta mancante
+- 1973-04-08-torino-serie-a: id diretta mancante
+- 1973-04-15-verona-serie-a: id diretta mancante
+- 1973-04-22-napoli-serie-a: id diretta mancante
+- 1973-04-29-sampdoria-serie-a: id diretta mancante
+- 1973-05-06-lazio-serie-a: id diretta mancante
+- 1973-05-13-milan-serie-a: id diretta mancante
+- 1973-05-20-cagliari-serie-a: id diretta mancante
+- 1973-05-27-inter-coppa-italia: id diretta mancante
+- 1973-06-03-juventus-coppa-italia: id diretta mancante
 - 1973-08-29-genoa-coppa-italia: id diretta mancante
 - 1973-09-30-napoli-coppa-italia: id diretta mancante
 - 1973-09-16-avellino-coppa-italia: id diretta mancante

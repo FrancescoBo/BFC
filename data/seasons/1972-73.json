@@ -1,0 +1,3868 @@
+{
+  "season": "1972/73",
+  "matches": [
+    {
+      "id": "1972-08-30-monza-coppa-italia",
+      "season": "1972/73",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 5",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1972-08-30",
+      "home": "Monza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Monza",
+      "num": 1851,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Blasig G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "vieri-roberto",
+          "player_name": "Vieri R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1972-09-03-bari-coppa-italia",
+      "season": "1972/73",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 5",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1972-09-03",
+      "home": "Bologna",
+      "away": "Bari",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1852,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "filippi-roberto": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "filippi-roberto",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1972-09-06-cesena-coppa-italia",
+      "season": "1972/73",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 5",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1972-09-06",
+      "home": "Bologna",
+      "away": "Cesena",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1853,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1972-09-10-fiorentina-coppa-italia",
+      "season": "1972/73",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 5",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1972-09-10",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Firenze",
+      "num": 1854,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "filippi-roberto": 90,
+        "vieri-roberto": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "De Sisti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "filippi-roberto",
+          "vieri-roberto",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1972-09-24-juventus-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1972-09-24",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1855,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "filippi-roberto": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Causio F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Anastasi P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "filippi-roberto",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1972-10-01-inter-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1972-10-01",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Milano",
+      "num": 1856,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "caporale-vittorio": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "lancini-carlo": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "caporale-vittorio",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "lancini-carlo",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1972-10-15-roma-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1972-10-15",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1857,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "filippi-roberto": 90,
+        "bulgarelli-giacomo": 23,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90,
+        "caporale-vittorio": 68
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mujesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Spadoni V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mujesan L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "filippi-roberto",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": [
+          "caporale-vittorio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 23,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1972-10-25-dinamo-zagabria-coppa-mitropa",
+      "season": "1972/73",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone B",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1972-10-25",
+      "home": "Bologna",
+      "away": "Dinamo Zagabria",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1858,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kovačić S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedele-adriano",
+          "player_name": "Fedele A.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedele-adriano",
+          "player_name": "Fedele A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1972-10-29-ternana-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1972-10-29",
+      "home": "Ternana",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Terni",
+      "num": 1859,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "caporale-vittorio": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 90,
+        "filippi-roberto": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "gregori-ivan": 90,
+        "landini-fausto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Beatrice B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Luchitta R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "caporale-vittorio",
+          "scorsa-francesco",
+          "cresci-franco",
+          "fedele-adriano",
+          "filippi-roberto",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "gregori-ivan",
+          "landini-fausto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1972-11-05-palermo-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1972-11-05",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1860,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 73,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "novellini-adriano": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90,
+        "caporale-vittorio": 18
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "novellini-adriano",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": [
+          "caporale-vittorio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 73,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "fedele-adriano"
+        }
+      ]
+    },
+    {
+      "id": "1972-11-12-vicenza-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1972-11-12",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Vicenza",
+      "num": 1861,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "novellini-adriano": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "liguori-francesco": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "novellini-adriano",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "liguori-francesco"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1972-11-19-atalanta-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1972-11-19",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1862,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "novellini-adriano": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 46,
+        "liguori-francesco": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bianchi O.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "novellini-adriano",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": [
+          "liguori-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "liguori-francesco",
+          "out": "landini-fausto"
+        }
+      ]
+    },
+    {
+      "id": "1972-11-26-fiorentina-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1972-11-26",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Firenze",
+      "num": 1863,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "novellini-adriano": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "liguori-francesco": 17,
+        "maldera-aldo": 74
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "novellini-adriano",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "liguori-francesco"
+        ],
+        "bench": [
+          "maldera-aldo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 17,
+          "extra": null,
+          "in": "maldera-aldo",
+          "out": "liguori-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1972-11-29-tatabanya-coppa-mitropa",
+      "season": "1972/73",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone B",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1972-11-29",
+      "home": "Tatabánya",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Tatabánya",
+      "num": 1864,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Göröcs J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Takács L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Takács L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1972-12-03-torino-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1972-12-03",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1865,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "novellini-adriano": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "ghetti-pierino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "novellini-adriano",
+          "player_name": "Novellini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "novellini-adriano",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "ghetti-pierino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1972-12-10-verona-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1972-12-10",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Verona",
+      "num": 1866,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "novellini-adriano": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "ghetti-pierino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "novellini-adriano",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "ghetti-pierino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1972-12-17-napoli-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1972-12-17",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1867,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 28,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "ghetti-pierino": 90,
+        "novellini-adriano": 90,
+        "liguori-francesco": 63
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "ghetti-pierino",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "liguori-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 28,
+          "extra": null,
+          "in": "liguori-francesco",
+          "out": "fedele-adriano"
+        }
+      ]
+    },
+    {
+      "id": "1972-12-24-sampdoria-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1972-12-24",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Genova",
+      "num": 1868,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "lancini-carlo": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 66,
+        "savoldi-giuseppe": 90,
+        "ghetti-pierino": 90,
+        "novellini-adriano": 90,
+        "liguori-francesco": 25
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Salvi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Spadetto D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "lancini-carlo",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "ghetti-pierino",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "liguori-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 66,
+          "extra": null,
+          "in": "liguori-francesco",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1972-12-30-lazio-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1972-12-30",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Roma",
+      "num": 1869,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "mei-giovanni": 67,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "novellini-adriano": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "liguori-francesco": 90,
+        "maldera-aldo": 24
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "mei-giovanni",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "novellini-adriano",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "liguori-francesco"
+        ],
+        "bench": [
+          "maldera-aldo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 67,
+          "extra": null,
+          "in": "maldera-aldo",
+          "out": "mei-giovanni"
+        }
+      ]
+    },
+    {
+      "id": "1973-01-07-milan-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1973-01-07",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1870,
+      "mins": {
+        "battara-pietro": 28,
+        "roversi-tazio": 90,
+        "caporale-vittorio": 90,
+        "bulgarelli-giacomo": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "novellini-adriano": 90,
+        "adani-amos": 63
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "novellini-adriano",
+          "player_name": "Novellini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rivera G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chiarugi L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "caporale-vittorio",
+          "bulgarelli-giacomo",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "adani-amos"
+        ]
+      },
+      "subs": [
+        {
+          "min": 28,
+          "extra": null,
+          "in": "adani-amos",
+          "out": "battara-pietro"
+        }
+      ]
+    },
+    {
+      "id": "1973-01-21-cagliari-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1973-01-21",
+      "home": "Cagliari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Cagliari",
+      "num": 1871,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "mei-giovanni": 58,
+        "scorsa-francesco": 90,
+        "caporale-vittorio": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "vieri-roberto": 33
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brugnera M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "mei-giovanni",
+          "scorsa-francesco",
+          "caporale-vittorio",
+          "gregori-ivan",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "vieri-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 58,
+          "extra": null,
+          "in": "vieri-roberto",
+          "out": "mei-giovanni"
+        }
+      ]
+    },
+    {
+      "id": "1973-01-28-juventus-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1973-01-28",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Torino",
+      "num": 1872,
+      "mins": {
+        "battara-pietro": 15,
+        "roversi-tazio": 90,
+        "caporale-vittorio": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90,
+        "adani-amos": 76
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Anastasi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Anastasi P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "caporale-vittorio",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": [
+          "adani-amos"
+        ]
+      },
+      "subs": [
+        {
+          "min": 15,
+          "extra": null,
+          "in": "adani-amos",
+          "out": "battara-pietro"
+        }
+      ]
+    },
+    {
+      "id": "1973-02-04-inter-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1973-02-04",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1873,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "lancini-carlo": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "lancini-carlo",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1973-02-11-roma-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1973-02-11",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Roma",
+      "num": 1874,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Peccenini F.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1973-02-18-ternana-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1973-02-18",
+      "home": "Bologna",
+      "away": "Ternana",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1875,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 72,
+        "landini-fausto": 19
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 72,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "novellini-adriano"
+        }
+      ]
+    },
+    {
+      "id": "1973-03-04-palermo-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1973-03-04",
+      "home": "Palermo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Palermo",
+      "num": 1876,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Landri F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1973-03-07-oxford-united-coppa-anglo-italiana",
+      "season": "1972/73",
+      "competition": "Coppa Anglo-Italiana",
+      "round": {
+        "label": "Girone B",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1973-03-07",
+      "home": "Bologna",
+      "away": "Oxford United",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1877,
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1973-03-11-vicenza-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1973-03-11",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1878,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1973-03-18-atalanta-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1973-03-18",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bergamo",
+      "num": 1879,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "lancini-carlo": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "ghetti-pierino": 57,
+        "landini-fausto": 34
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pellizzaro",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "lancini-carlo",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "ghetti-pierino"
+        ],
+        "bench": [
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 57,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "ghetti-pierino"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1973-03-21-newcastle-united-coppa-anglo-italiana",
+      "season": "1972/73",
+      "competition": "Coppa Anglo-Italiana",
+      "round": {
+        "label": "Girone B",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1973-03-21",
+      "home": "Newcastle United",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Newcastle upon Tyne",
+      "num": 1880,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gibb",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1973-03-25-fiorentina-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1973-03-25",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1881,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 75,
+        "perani-marino": 90,
+        "liguori-francesco": 16
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto",
+          "perani-marino"
+        ],
+        "bench": [
+          "liguori-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "liguori-francesco",
+          "out": "landini-fausto"
+        }
+      ]
+    },
+    {
+      "id": "1973-03-28-dinamo-zagabria-coppa-mitropa",
+      "season": "1972/73",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone B",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1973-03-28",
+      "home": "Dinamo Zagabria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Zagabria",
+      "num": 1882,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vabec D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lalic J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "maldera-aldo",
+          "player_name": "Maldera A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vabec D.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1973-04-04-blackpool-coppa-anglo-italiana",
+      "season": "1972/73",
+      "competition": "Coppa Anglo-Italiana",
+      "round": {
+        "label": "Girone B",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1973-04-04",
+      "home": "Bologna",
+      "away": "Blackpool",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1883,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rafferty",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1973-04-08-torino-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1973-04-08",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Torino",
+      "num": 1884,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "lancini-carlo": 59,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "maldera-aldo": 32
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pulici P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rampanti R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sala C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "lancini-carlo",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "maldera-aldo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 59,
+          "extra": null,
+          "in": "maldera-aldo",
+          "out": "lancini-carlo"
+        }
+      ]
+    },
+    {
+      "id": "1973-04-15-verona-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1973-04-15",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1885,
+      "mins": {
+        "adani-amos": 90,
+        "mei-giovanni": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "vieri-roberto": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zigoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedele-adriano",
+          "player_name": "Fedele A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "mei-giovanni",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "roversi-tazio",
+          "gregori-ivan",
+          "perani-marino",
+          "vieri-roberto",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1973-04-22-napoli-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1973-04-22",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Napoli",
+      "num": 1886,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "vieri-roberto": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vavassori G.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mariani G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "vieri-roberto",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1973-04-29-sampdoria-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1973-04-29",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1887,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "vieri-roberto": 73,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "ghetti-pierino": 18
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Salvi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "vieri-roberto",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "ghetti-pierino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 73,
+          "extra": null,
+          "in": "ghetti-pierino",
+          "out": "vieri-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1973-05-02-fulham-coppa-anglo-italiana",
+      "season": "1972/73",
+      "competition": "Coppa Anglo-Italiana",
+      "round": {
+        "label": "Girone B",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1973-05-02",
+      "home": "Fulham",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Londra",
+      "num": 1888,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conway",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "vieri-roberto",
+          "player_name": "Vieri R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1973-05-06-lazio-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1973-05-06",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1889,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "vieri-roberto": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nanni F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "vieri-roberto",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1973-05-09-tatabanya-coppa-mitropa",
+      "season": "1972/73",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone B",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1973-05-09",
+      "home": "Bologna",
+      "away": "Tatabánya",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1890,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Szabó G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "landini-fausto",
+          "player_name": "Landini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Takács L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1973-05-13-milan-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1973-05-13",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Milano",
+      "num": 1891,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 63,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "vieri-roberto": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "scorsa-francesco": 28
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sogliano R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sabadini G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bigon A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zignoli G.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "vieri-roberto",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "scorsa-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 63,
+          "extra": null,
+          "in": "scorsa-francesco",
+          "out": "roversi-tazio"
+        }
+      ]
+    },
+    {
+      "id": "1973-05-17-fiorentina-coppa-anglo-italiana",
+      "season": "1972/73",
+      "competition": "Coppa Anglo-Italiana",
+      "round": {
+        "label": "Semifinale - Andata",
+        "stage": "sf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1973-05-17",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Firenze",
+      "num": 1892,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Scala",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1973-05-20-cagliari-serie-a",
+      "season": "1972/73",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1973-05-20",
+      "home": "Bologna",
+      "away": "Cagliari",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1893,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "vieri-roberto": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 65,
+        "ghetti-pierino": 90,
+        "landini-fausto": 26
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "vieri-roberto",
+          "player_name": "Vieri R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedele-adriano",
+          "player_name": "Fedele A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maraschi M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "vieri-roberto",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "ghetti-pierino"
+        ],
+        "bench": [
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 65,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1973-05-23-fiorentina-coppa-anglo-italiana",
+      "season": "1972/73",
+      "competition": "Coppa Anglo-Italiana",
+      "round": {
+        "label": "Semifinale - Ritorno",
+        "stage": "sf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1973-05-23",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1894,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Caso",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1973-05-27-inter-coppa-italia",
+      "season": "1972/73",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1973-05-27",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Milano",
+      "num": 1895,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 46,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "novellini-adriano": 90,
+        "maldera-aldo": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzola S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boninsegna R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Moro A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "maldera-aldo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "maldera-aldo",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1973-06-03-juventus-coppa-italia",
+      "season": "1972/73",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1973-06-03",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1896,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "novellini-adriano": 46,
+        "liguori-francesco": 66,
+        "scorsa-francesco": 25
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "caporale-vittorio",
+          "cresci-franco",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "liguori-francesco",
+          "scorsa-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "liguori-francesco",
+          "out": "novellini-adriano"
+        },
+        {
+          "min": 66,
+          "extra": null,
+          "in": "scorsa-francesco",
+          "out": "liguori-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1973-06-13-reggiana-coppa-italia",
+      "season": "1972/73",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1973-06-13",
+      "home": "Bologna",
+      "away": "Reggiana",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1897,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Donina I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Spagnolo G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedele-adriano",
+          "player_name": "Fedele A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1973-06-20-inter-coppa-italia",
+      "season": "1972/73",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1973-06-20",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1898,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1973-06-24-juventus-coppa-italia",
+      "season": "1972/73",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1973-06-24",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Torino",
+      "num": 1899,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "vieri-roberto",
+          "player_name": "Vieri R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zoff D.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Capello F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Savoldi G.L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1973-06-27-reggiana-coppa-italia",
+      "season": "1972/73",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1973-06-27",
+      "home": "Reggiana",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pesaola-bruno",
+      "city": "Reggio Emilia",
+      "num": 1900,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "landini-fausto",
+          "player_name": "Landini F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    }
+  ]
+}

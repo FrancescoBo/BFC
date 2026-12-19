@@ -179,6 +179,16 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1972/73
+- Allenatore: Pesaola per tutta la stagione (Transfermarkt; la pagina di Cagliari-Bologna cita Fabbri come allenatore del Cagliari).
+- Serie A: formazioni iniziali da historical-lineups.com, cambi e marcatori da Transfermarkt. Unica discordanza: Milan-Bologna (13/5/1973), historical-lineups indica l'uscita di Novellini al 63', Transfermarkt quella di Roversi: usato Transfermarkt. Atalanta-Bologna (18/3/1973): Transfermarkt non riporta il gol (Pellizzaro per bolognafc.it), minuto ignoto. Giornata 1: gol di Anastasi al 70' per Transfermarkt, 80' per RSSSF.
+- Coppa Italia: formazioni da L'Unità solo per Bologna-Bari, Fiorentina-Bologna (OCR incerto: Adani letto come Antonioli), Inter-Bologna del 27/5 e Bologna-Juventus del 3/6. In Bologna-Juventus L'Unità fa entrare Liguori per Perani, Transfermarkt per Novellini (usato Transfermarkt, coerente con i minuti Excel): Liguori resta 21 minuti nel nostro dato contro 66 nel file Excel (unica differenza in minutes_diff.csv). Fiorentina-Bologna: secondo gol di Savoldi, De Sisti 17' e Clerici 53' come Transfermarkt; L'Unità dà Savoldi 28' (primo tempo) contro 38'.
+- 16 partite solo seed (nessuna formazione trovata): Monza, Cesena (girone 5), Reggiana x2, Inter 20/6, Juventus 24/6 (girone A), quattro di Coppa Mitropa (da L'Unità del 26/10/1972 p.12 si legge una formazione con OCR troppo incerto per Bologna-Dinamo Zagabria) e sei di Coppa Anglo-Italiana (assenti da Transfermarkt; marcatori da bolognafc.it senza minuti; classifiche e risultati dei gironi da RSSSF e Wikipedia, nessuna pagina dedicata nel sito).
+- Date: usate quelle di bolognafc.it. Transfermarkt e RSSSF: Ternana-Bologna 20/10 (bolognafc.it e historical-lineups 29/10), Inter-Bologna di coppa 26/5 (27/5), Bologna-Reggiana 17/6 (13/6).
+- Autoreti: Bulgarelli (Fiorentina-Bologna 59') e Fedele (Bologna-Dinamo Zagabria 52') a favore dell'avversario; Peccenini (Roma), Vavassori (Napoli), Zignoli (Milan) e Zoff (Juventus, coppa) a favore del Bologna.
+- Finale di Coppa Italia 1/7/1973: rigori 5-2 per Wikipedia; RSSSF e il sito del Milan indicano 6-3 (somma con l'1-1).
+- Classifica calcolata dai 240 risultati di RSSSF e coincide con la tabella finale; Roma-Inter (17/12/1972) 0-2 a tavolino. Capocannoniere: Savoldi, Pulici e Rivera 17 (Savoldi 17 nei nostri dati).
+
 ## 1973/74
 - Allenatore: Pesaola per tutta la stagione (Transfermarkt, historical-lineups.com).
 - Serie A: formazioni iniziali da historical-lineups.com e cambi (con minuto) da Transfermarkt; i due insiemi coincidono su tutte le 30 partite (marcatori e subentrati verificati). Transfermarkt per questa stagione non ha formazioni, solo gol, cambi e pochi cartellini; i gialli non sono registrati (a Lazio-Bologna, Bulgarelli, Mei, Ghetti e Vieri ammoniti, minuti ignoti; i minuti dei cartellini di quella gara su Transfermarkt sono errati).
