@@ -124,11 +124,25 @@
    },
    "excel_score": null,
    "diretta": null,
-   "status": "seed",
+   "status": "enriched",
    "coach": "pesaola-bruno",
    "city": "Napoli",
    "num": 1902,
-   "mins": {},
+   "mins": {
+    "battara-pietro": 90,
+    "roversi-tazio": 90,
+    "rimbano-angelo": 90,
+    "battisodo-franco": 90,
+    "cresci-franco": 78,
+    "gregori-ivan": 90,
+    "ghetti-pierino": 90,
+    "massimelli-lionello": 90,
+    "savoldi-giuseppe": 90,
+    "bulgarelli-giacomo": 46,
+    "sartori-carlo": 90,
+    "caporale-vittorio": 45,
+    "mei-giovanni": 13
+   },
    "events": [
     {
      "type": "goal",
@@ -159,6 +173,39 @@
      "player_name": "Juliano A.",
      "assist": null,
      "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "battara-pietro",
+     "roversi-tazio",
+     "rimbano-angelo",
+     "battisodo-franco",
+     "cresci-franco",
+     "gregori-ivan",
+     "ghetti-pierino",
+     "massimelli-lionello",
+     "savoldi-giuseppe",
+     "bulgarelli-giacomo",
+     "sartori-carlo"
+    ],
+    "bench": [
+     "caporale-vittorio",
+     "mei-giovanni"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "caporale-vittorio",
+     "out": "bulgarelli-giacomo"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "in": "mei-giovanni",
+     "out": "cresci-franco"
     }
    ]
   },

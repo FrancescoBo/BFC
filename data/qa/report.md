@@ -1,14 +1,15 @@
 # Report controlli
 
-- partite: 2211 (arricchite: 2194, solo seed: 17)
+- partite: 2211 (arricchite: 2195, solo seed: 16)
 - errori: 0
-- avvisi: 1377
+- avvisi: 1378
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
 - 1973-08-29-genoa-coppa-italia: id diretta mancante
+- 1973-09-30-napoli-coppa-italia: id diretta mancante
 - 1973-09-16-avellino-coppa-italia: id diretta mancante
 - 1973-09-23-reggiana-coppa-italia: id diretta mancante
 - 1973-10-07-roma-serie-a: id diretta mancante
