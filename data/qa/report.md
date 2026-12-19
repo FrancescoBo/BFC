@@ -1,13 +1,43 @@
 # Report controlli
 
-- partite: 2431 (arricchite: 2349, solo seed: 82)
+- partite: 2479 (arricchite: 2379, solo seed: 100)
 - errori: 0
-- avvisi: 1532
+- avvisi: 1562
 - differenze di minuti Excel vs ricostruiti: 1 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1967-09-24-sampdoria-serie-a: id diretta mancante
+- 1967-10-01-cagliari-serie-a: id diretta mancante
+- 1967-10-08-brescia-serie-a: id diretta mancante
+- 1967-10-15-juventus-serie-a: id diretta mancante
+- 1967-10-22-vicenza-serie-a: id diretta mancante
+- 1967-10-29-fiorentina-serie-a: id diretta mancante
+- 1967-11-05-inter-serie-a: id diretta mancante
+- 1967-11-12-spal-serie-a: id diretta mancante
+- 1967-11-26-napoli-serie-a: id diretta mancante
+- 1967-12-03-torino-serie-a: id diretta mancante
+- 1967-12-10-varese-serie-a: id diretta mancante
+- 1967-12-17-roma-serie-a: id diretta mancante
+- 1967-12-31-milan-serie-a: id diretta mancante
+- 1968-01-07-atalanta-serie-a: id diretta mancante
+- 1968-01-14-mantova-serie-a: id diretta mancante
+- 1968-01-21-sampdoria-serie-a: id diretta mancante
+- 1968-01-28-cagliari-serie-a: id diretta mancante
+- 1968-02-04-brescia-serie-a: id diretta mancante
+- 1968-02-11-juventus-serie-a: id diretta mancante
+- 1968-02-18-vicenza-serie-a: id diretta mancante
+- 1968-02-25-fiorentina-serie-a: id diretta mancante
+- 1968-03-03-inter-serie-a: id diretta mancante
+- 1968-03-10-spal-serie-a: id diretta mancante
+- 1968-03-17-napoli-serie-a: id diretta mancante
+- 1968-03-24-torino-serie-a: id diretta mancante
+- 1968-03-31-varese-serie-a: id diretta mancante
+- 1968-04-14-roma-serie-a: id diretta mancante
+- 1968-04-28-milan-serie-a: id diretta mancante
+- 1968-05-05-atalanta-serie-a: id diretta mancante
+- 1968-05-12-mantova-serie-a: id diretta mancante
 - 1968-09-29-varese-serie-a: id diretta mancante
 - 1968-10-06-vicenza-serie-a: id diretta mancante
 - 1968-10-13-verona-serie-a: id diretta mancante

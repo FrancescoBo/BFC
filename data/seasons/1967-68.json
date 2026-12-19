@@ -1,0 +1,3436 @@
+{
+  "season": "1967/68",
+  "matches": [
+    {
+      "id": "1967-09-10-mantova-coppa-italia",
+      "season": "1967/68",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Primo turno",
+        "stage": "r64",
+        "number": null,
+        "leg": null
+      },
+      "date": "1967-09-10",
+      "home": "Mantova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Mantova",
+      "num": 1633,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1967-09-19-lyn-coppa-delle-fiere",
+      "season": "1967/68",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Primo turno - Andata",
+        "stage": "r64",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1967-09-19",
+      "home": "Bologna",
+      "away": "Lyn",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1634,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1967-09-24-sampdoria-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1967-09-24",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Genova",
+      "num": 1635,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90,
+        "fogli-romano": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Francesconi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "turra-faustino",
+          "pace-bruno",
+          "fogli-romano",
+          "clerici-sergio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-10-01-cagliari-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1967-10-01",
+      "home": "Bologna",
+      "away": "Cagliari",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1636,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90,
+        "fogli-romano": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rizzo",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "turra-faustino",
+          "pace-bruno",
+          "fogli-romano",
+          "clerici-sergio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-10-04-lyn-coppa-delle-fiere",
+      "season": "1967/68",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Primo turno - Ritorno",
+        "stage": "r64",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1967-10-04",
+      "home": "Lyn",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Oslo",
+      "num": 1637,
+      "country": "Norvegia",
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1967-10-08-brescia-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1967-10-08",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Brescia",
+      "num": 1638,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90,
+        "fogli-romano": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "turra-faustino",
+          "pace-bruno",
+          "fogli-romano",
+          "clerici-sergio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-10-15-juventus-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1967-10-15",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1639,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90,
+        "fogli-romano": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "pace-bruno",
+          "fogli-romano",
+          "clerici-sergio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-10-22-vicenza-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1967-10-22",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Vicenza",
+      "num": 1640,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90,
+        "fogli-romano": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gori",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "turra-faustino",
+          "pace-bruno",
+          "fogli-romano",
+          "clerici-sergio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-10-29-fiorentina-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1967-10-29",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1641,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "turra-faustino": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "tumburus-paride": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "pace-bruno": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rogora",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "turra-faustino",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "tumburus-paride",
+          "fogli-romano",
+          "perani-marino",
+          "pace-bruno",
+          "clerici-sergio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-11-05-inter-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1967-11-05",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Milano",
+      "num": 1642,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "roversi-tazio": 90,
+        "tentorio-marcello": 90,
+        "pace-bruno": 90,
+        "turra-faustino": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Suarez",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "roversi-tazio",
+          "tentorio-marcello",
+          "pace-bruno",
+          "turra-faustino",
+          "clerici-sergio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-11-08-fiorentina-coppa-italia",
+      "season": "1967/68",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Terzo turno",
+        "stage": "r32",
+        "number": null,
+        "leg": null
+      },
+      "date": "1967-11-08",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1643,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "tentorio-marcello",
+          "player_name": "Tentorio M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Merlo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1967-11-12-spal-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1967-11-12",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1644,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "tentorio-marcello": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "fogli-romano": 90,
+        "ferrario-paolo": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Parola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "tentorio-marcello",
+          "player_name": "Tentorio M.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Parola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brenna",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "tentorio-marcello",
+          "turra-faustino",
+          "perani-marino",
+          "fogli-romano",
+          "ferrario-paolo",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-11-15-dinamo-zagabria-coppa-delle-fiere",
+      "season": "1967/68",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Secondo turno - Andata",
+        "stage": "r32",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1967-11-15",
+      "home": "Bologna",
+      "away": "Dinamo Zagabria",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1645,
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1967-11-22-dinamo-zagabria-coppa-delle-fiere",
+      "season": "1967/68",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Secondo turno - Ritorno",
+        "stage": "r32",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1967-11-22",
+      "home": "Dinamo Zagabria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Zagabria",
+      "num": 1646,
+      "country": "Croazia",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Belin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1967-11-26-napoli-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1967-11-26",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1647,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "roversi-tazio": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "turra-faustino": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pogliana",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "ardizzon-mario",
+          "player_name": "Ardizzon M.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "roversi-tazio",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "turra-faustino",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-12-03-torino-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1967-12-03",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Torino",
+      "num": 1648,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "tentorio-marcello": 90,
+        "pace-bruno": 90,
+        "fogli-romano": 90,
+        "clerici-sergio": 90,
+        "turra-faustino": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "guarneri-aristide",
+          "janich-francesco",
+          "tentorio-marcello",
+          "pace-bruno",
+          "fogli-romano",
+          "clerici-sergio",
+          "turra-faustino",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-12-10-varese-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1967-12-10",
+      "home": "Bologna",
+      "away": "Varese",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Bologna",
+      "num": 1649,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90,
+        "fogli-romano": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Picchi",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "turra-faustino",
+          "pace-bruno",
+          "fogli-romano",
+          "clerici-sergio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-12-13-reggina-coppa-italia",
+      "season": "1967/68",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Quarti di finale - Andata",
+        "stage": "qf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1967-12-13",
+      "home": "Reggina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "carniglia-luis",
+      "city": "Reggio Calabria",
+      "num": 1650,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vallongo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "tentorio-marcello",
+          "player_name": "Tentorio M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "janich-francesco",
+          "player_name": "Janich F.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "ardizzon-mario",
+          "player_name": "Ardizzon M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1967-12-17-roma-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1967-12-17",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Roma",
+      "num": 1651,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90,
+        "tentorio-marcello": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "turra-faustino",
+          "pace-bruno",
+          "tentorio-marcello",
+          "clerici-sergio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1967-12-31-milan-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1967-12-31",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carniglia-luis",
+      "city": "Milano",
+      "num": 1652,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "tentorio-marcello": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rivera",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sormani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prati",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prati",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "tentorio-marcello",
+          "player_name": "Tentorio M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "tentorio-marcello",
+          "turra-faustino",
+          "fogli-romano",
+          "clerici-sergio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-01-07-atalanta-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1968-01-07",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1653,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "tentorio-marcello": 90,
+        "perani-marino": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90,
+        "fogli-romano": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "tentorio-marcello",
+          "player_name": "Tentorio M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "guarneri-aristide",
+          "janich-francesco",
+          "tentorio-marcello",
+          "perani-marino",
+          "turra-faustino",
+          "pace-bruno",
+          "fogli-romano",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-01-14-mantova-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1968-01-14",
+      "home": "Mantova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Mantova",
+      "num": 1654,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "guarneri-aristide": 90,
+        "tentorio-marcello": 90,
+        "perani-marino": 90,
+        "fogli-romano": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pace-bruno": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "guarneri-aristide",
+          "tentorio-marcello",
+          "perani-marino",
+          "fogli-romano",
+          "clerici-sergio",
+          "haller-helmut",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-01-17-reggina-coppa-italia",
+      "season": "1967/68",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Quarti di finale - Ritorno",
+        "stage": "qf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1968-01-17",
+      "home": "Bologna",
+      "away": "Reggina",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1655,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "carminati-italo",
+          "player_name": "Carminati I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "carminati-italo",
+          "player_name": "Carminati I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-01-21-sampdoria-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1968-01-21",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1656,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "perani-marino": 90,
+        "fogli-romano": 90,
+        "pace-bruno": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "tumburus-paride",
+          "perani-marino",
+          "fogli-romano",
+          "pace-bruno",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-01-28-cagliari-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1968-01-28",
+      "home": "Cagliari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Cagliari",
+      "num": 1657,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "guarneri-aristide": 90,
+        "pace-bruno": 90,
+        "fogli-romano": 90,
+        "clerici-sergio": 90,
+        "ferrario-paolo": 90,
+        "turra-faustino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "ferrario-paolo",
+          "player_name": "Ferrario P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Martiradonna",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "tumburus-paride",
+          "janich-francesco",
+          "guarneri-aristide",
+          "pace-bruno",
+          "fogli-romano",
+          "clerici-sergio",
+          "ferrario-paolo",
+          "turra-faustino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-02-04-brescia-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1968-02-04",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1658,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "turra-faustino": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzia",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vitali",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Troja",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "turra-faustino",
+          "clerici-sergio",
+          "haller-helmut",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-02-11-juventus-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1968-02-11",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Torino",
+      "num": 1659,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "clerici-sergio": 90,
+        "ferrario-paolo": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "fogli-romano",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "clerici-sergio",
+          "ferrario-paolo",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-02-18-vicenza-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1968-02-18",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1660,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "tentorio-marcello": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "clerici-sergio": 90,
+        "ferrario-paolo": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "ferrario-paolo",
+          "player_name": "Ferrario P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "tentorio-marcello",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "fogli-romano",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "clerici-sergio",
+          "ferrario-paolo",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-02-25-fiorentina-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1968-02-25",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Firenze",
+      "num": 1661,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "carminati-italo": 90,
+        "bulgarelli-giacomo": 90,
+        "clerici-sergio": 90,
+        "ferrario-paolo": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maraschi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "fogli-romano",
+          "carminati-italo",
+          "bulgarelli-giacomo",
+          "clerici-sergio",
+          "ferrario-paolo",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-03-03-inter-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1968-03-03",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1662,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "ferrario-paolo": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Domenghini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "turra-faustino",
+          "guarneri-aristide",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "ferrario-paolo",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-03-10-spal-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1968-03-10",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Ferrara",
+      "num": 1663,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "roversi-tazio",
+          "player_name": "Roversi T.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brenna",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-03-17-napoli-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1968-03-17",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Napoli",
+      "num": 1664,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "fogli-romano",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-03-24-torino-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1968-03-24",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1665,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "tentorio-marcello": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "clerici-sergio": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "tentorio-marcello",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "clerici-sergio",
+          "turra-faustino",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-03-27-vojvodina-coppa-delle-fiere",
+      "season": "1967/68",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Quarti di finale - Andata",
+        "stage": "qf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1968-03-27",
+      "home": "Bologna",
+      "away": "Vojvodina",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1666,
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1968-03-31-varese-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1968-03-31",
+      "home": "Varese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Varese",
+      "num": 1667,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pace-bruno": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "fogli-romano",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "clerici-sergio",
+          "haller-helmut",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-04-09-vojvodina-coppa-delle-fiere",
+      "season": "1967/68",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Quarti di finale - Ritorno",
+        "stage": "qf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1968-04-09",
+      "home": "Vojvodina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "viani-giuseppe",
+      "city": "Novi Sad",
+      "num": 1668,
+      "country": "Serbia",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-04-14-roma-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1968-04-14",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1669,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "clerici-sergio",
+          "haller-helmut",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-04-28-milan-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1968-04-28",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1670,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "turra-faustino": 90,
+        "haller-helmut": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sormani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "guarneri-aristide",
+          "player_name": "Guarneri A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "turra-faustino",
+          "haller-helmut"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-05-05-atalanta-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1968-05-05",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bergamo",
+      "num": 1671,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "furlanis-carlo": 90,
+        "ardizzon-mario": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "tentorio-marcello": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "clerici-sergio": 90,
+        "fogli-romano": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Milani",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "furlanis-carlo",
+          "ardizzon-mario",
+          "guarneri-aristide",
+          "janich-francesco",
+          "tentorio-marcello",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "clerici-sergio",
+          "fogli-romano",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-05-12-mantova-serie-a",
+      "season": "1967/68",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1968-05-12",
+      "home": "Bologna",
+      "away": "Mantova",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1672,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "prini-roberto": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "clerici-sergio": 90,
+        "haller-helmut": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "prini-roberto",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "clerici-sergio",
+          "haller-helmut",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-05-22-ferencvaros-coppa-delle-fiere",
+      "season": "1967/68",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Semifinale - Andata",
+        "stage": "sf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1968-05-22",
+      "home": "Ferencváros",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "viani-giuseppe",
+      "city": "Budapest",
+      "num": 1673,
+      "country": "Ungheria",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Branikovits",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Branikovits",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Varga",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-05-27-ferencvaros-coppa-delle-fiere",
+      "season": "1967/68",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Semifinale - Ritorno",
+        "stage": "sf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1968-05-27",
+      "home": "Bologna",
+      "away": "Ferencváros",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1674,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Varga",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "tentorio-marcello",
+          "player_name": "Tentorio M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Havasi",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-06-13-inter-coppa-italia",
+      "season": "1967/68",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1968-06-13",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "viani-giuseppe",
+      "city": "Milano",
+      "num": 1675,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "tentorio-marcello",
+          "player_name": "Tentorio M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "ardizzon-mario",
+          "player_name": "Ardizzon M.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cappellini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bedin",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-06-16-torino-coppa-italia",
+      "season": "1967/68",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1968-06-16",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1676,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "janich-francesco",
+          "player_name": "Janich F.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-06-19-milan-coppa-italia",
+      "season": "1967/68",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1968-06-19",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "viani-giuseppe",
+      "city": "Milano",
+      "num": 1677,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prati",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sormani",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-06-23-inter-coppa-italia",
+      "season": "1967/68",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1968-06-23",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1678,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Suarez",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Facchetti",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-06-26-torino-coppa-italia",
+      "season": "1967/68",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1968-06-26",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "viani-giuseppe",
+      "city": "Torino",
+      "num": 1679,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Facchin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Combin",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-06-30-milan-coppa-italia",
+      "season": "1967/68",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone finale",
+        "stage": "group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1968-06-30",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1680,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Schnellinger",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prati",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    }
+  ]
+}

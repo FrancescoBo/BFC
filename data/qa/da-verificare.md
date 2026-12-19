@@ -179,6 +179,16 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1967/68
+- Allenatori (Transfermarkt per singola gara): Carniglia fino al 31/12/1967 e nelle coppe fino al 13/12/1967; Cervellati in campionato dalla 14ª giornata; Viani nelle coppe dal 17/1/1968. federossoblu.com: Viani da gennaio, Cervellati da giugno.
+- Numerazione bolognafc.it (1633-1680) ricavata dall'ordine cronologico: la pagina storico-stagione/1967-68 non era leggibile.
+- Bologna-Fiorentina (6ª giornata): in casa secondo RSSSF e Transfermarkt, in trasferta secondo historical-lineups.
+- Coppa Italia, quarti Reggina-Bologna: Wikipedia riporta 0-2 a tavolino all'andata, Transfermarkt il 2-3 giocato.
+- Girone finale Coppa Italia: Bologna 7 gol fatti e 13 subiti dai risultati, 6 e 12 su Wikipedia.
+- Coppa delle Fiere: Dundee-DWS (punteggi parziali incoerenti con il totale 4-2).
+- Espulsioni di Fogli, Haller e Ardizzon senza minuto. Nessuna formazione per le 18 gare di coppa.
+- Classifica: Bologna e Inter a pari punti (33), 5° ex aequo secondo RSSSF; qui Bologna 6°.
+
 ## 1968/69
 - Verona-Bologna (18ª giornata): 16/2/1969 secondo Transfermarkt, worldfootball e footballdatabase; bolognafc.it e historical-lineups.com indicano il 15/2 (usato il 16/2).
 - Coppa delle Fiere, andata col Basilea: quarto gol del Bologna al 68' di Pascutti (Transfermarkt), Savoldi secondo bolognafc.it (usato Transfermarkt).
