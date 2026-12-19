@@ -179,6 +179,14 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1968/69
+- Verona-Bologna (18ª giornata): 16/2/1969 secondo Transfermarkt, worldfootball e footballdatabase; bolognafc.it e historical-lineups.com indicano il 15/2 (usato il 16/2).
+- Coppa delle Fiere, andata col Basilea: quarto gol del Bologna al 68' di Pascutti (Transfermarkt), Savoldi secondo bolognafc.it (usato Transfermarkt).
+- Allenatore: Cervellati fino alla 15ª giornata, Pugliese dalla 16ª (Transfermarkt); per la Coppa delle Alpi 1969 (non su Transfermarkt) assunto Pugliese.
+- Coppa delle Alpi: minuti dei gol non noti; autorete di Vavassori a Losanna; marcatori di Zurigo-Bologna 0-3 da bolognafc.it (Savoldi 2, Scala); Alemannia-Bologna 24/6 (bolognafc.it) o 25/6 (RSSSF, Wikipedia); finale: Hauser, Kiefer, Sundermann (RSSSF).
+- Espulsione di Ardizzon (2ª giornata): minuto non noto. Nessuna formazione per le 12 gare non di campionato.
+- Atalanta-Roma (14ª) e Palermo-Napoli (22ª) assegnate 0-2 a tavolino: motivo non verificato.
+
 ## 1969/70
 - Coppa Italia, andata dei quarti con la Juventus: bolognafc.it e RSSSF danno il 14/1/1970, Transfermarkt il 31/12/1969 (usata la prima).
 - Gol di Muiesan contro la Fiorentina (8ª giornata): 76' (Transfermarkt, historical-lineups) o 75' (RSSSF); usato il 76'.

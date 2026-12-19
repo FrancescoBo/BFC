@@ -1,0 +1,3334 @@
+{
+  "season": "1968/69",
+  "matches": [
+    {
+      "id": "1968-09-08-spal-coppa-italia",
+      "season": "1968/69",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1968-09-08",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "cervellati-cesarino",
+      "city": "Ferrara",
+      "num": 1681,
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1968-09-15-lazio-coppa-italia",
+      "season": "1968/69",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1968-09-15",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "cervellati-cesarino",
+      "city": "Roma",
+      "num": 1682,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ghio",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ]
+    },
+    {
+      "id": "1968-09-18-basilea-coppa-delle-fiere",
+      "season": "1968/69",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Primo turno - Andata",
+        "stage": "r64",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1968-09-18",
+      "home": "Bologna",
+      "away": "Basilea",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1683,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Konrad",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "cresci-franco",
+          "player_name": "Cresci F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-09-22-roma-coppa-italia",
+      "season": "1968/69",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1968-09-22",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1684,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Peiro",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Peiro",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cordova",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-09-29-varese-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1968-09-29",
+      "home": "Bologna",
+      "away": "Varese",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1685,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "janich-francesco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-10-02-basilea-coppa-delle-fiere",
+      "season": "1968/69",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Primo turno - Ritorno",
+        "stage": "r64",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1968-10-02",
+      "home": "Basilea",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "cervellati-cesarino",
+      "city": "Basilea",
+      "num": 1686,
+      "country": "Svizzera",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hauser",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-10-06-vicenza-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1968-10-06",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Vicenza",
+      "num": 1687,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 46,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 90,
+        "quadalti-roberto": 90,
+        "battisodo-franco": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tumburus",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "ardizzon-mario",
+          "player_name": "Ardizzon M.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "janich-francesco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "turra-faustino",
+          "quadalti-roberto"
+        ],
+        "bench": [
+          "battisodo-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "battisodo-franco",
+          "out": "janich-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1968-10-13-verona-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1968-10-13",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1688,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 62,
+        "pascutti-ezio": 90,
+        "quadalti-roberto": 29
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "cresci-franco",
+          "player_name": "Cresci F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Traspedini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "turra-faustino",
+          "pascutti-ezio"
+        ],
+        "bench": [
+          "quadalti-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 62,
+          "extra": null,
+          "in": "quadalti-roberto",
+          "out": "turra-faustino"
+        }
+      ]
+    },
+    {
+      "id": "1968-10-27-juventus-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1968-10-27",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Torino",
+      "num": 1689,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 60,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90,
+        "battisodo-franco": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Anastasi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "battisodo-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "battisodo-franco",
+          "out": "furlanis-carlo"
+        }
+      ]
+    },
+    {
+      "id": "1968-11-03-fiorentina-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1968-11-03",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Firenze",
+      "num": 1690,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maraschi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-11-06-ofk-belgrado-coppa-delle-fiere",
+      "season": "1968/69",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Secondo turno - Andata",
+        "stage": "r32",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1968-11-06",
+      "home": "OFK Belgrado",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "cervellati-cesarino",
+      "city": "Belgrado",
+      "num": 1691,
+      "country": "Serbia",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santrac",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-11-10-napoli-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1968-11-10",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1692,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 54,
+        "battisodo-franco": 37
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nielsen",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "battisodo-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 54,
+          "extra": null,
+          "in": "battisodo-franco",
+          "out": "savoldi-giuseppe"
+        }
+      ]
+    },
+    {
+      "id": "1968-11-17-atalanta-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1968-11-17",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bergamo",
+      "num": 1693,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "battisodo-franco": 61,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "gregori-ivan": 90,
+        "turra-faustino": 90,
+        "prini-roberto": 30
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nastasio",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "battisodo-franco",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "gregori-ivan",
+          "turra-faustino"
+        ],
+        "bench": [
+          "prini-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 61,
+          "extra": null,
+          "in": "prini-roberto",
+          "out": "battisodo-franco"
+        }
+      ]
+    },
+    {
+      "id": "1968-11-20-ofk-belgrado-coppa-delle-fiere",
+      "season": "1968/69",
+      "competition": "Coppa delle Fiere",
+      "round": {
+        "label": "Secondo turno - Ritorno",
+        "stage": "r32",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1968-11-20",
+      "home": "Bologna",
+      "away": "OFK Belgrado",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1694,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santrac",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1968-11-24-milan-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1968-11-24",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1695,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "pascutti-ezio": 60,
+        "scala-augusto": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "pascutti-ezio"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "pascutti-ezio"
+        }
+      ]
+    },
+    {
+      "id": "1968-12-01-roma-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1968-12-01",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Roma",
+      "num": 1696,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 8,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90,
+        "battisodo-franco": 83
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Taccola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Scaratti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "battisodo-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 8,
+          "extra": null,
+          "in": "battisodo-franco",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1968-12-08-cagliari-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1968-12-08",
+      "home": "Cagliari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Cagliari",
+      "num": 1697,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "furlanis-carlo": 90,
+        "pace-bruno": 90,
+        "gregori-ivan": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brugnera",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "furlanis-carlo",
+          "pace-bruno",
+          "gregori-ivan",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1968-12-15-sampdoria-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1968-12-15",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1698,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "turra-faustino": 90,
+        "muiesan-lucio": 90,
+        "pace-bruno": 90,
+        "savoldi-giuseppe": 75,
+        "scala-augusto": 16
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "turra-faustino",
+          "muiesan-lucio",
+          "pace-bruno",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "savoldi-giuseppe"
+        }
+      ]
+    },
+    {
+      "id": "1968-12-22-pisa-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1968-12-22",
+      "home": "Bologna",
+      "away": "Pisa",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1699,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "turra-faustino": 90,
+        "muiesan-lucio": 90,
+        "pace-bruno": 58,
+        "savoldi-giuseppe": 90,
+        "scala-augusto": 33
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "turra-faustino",
+          "muiesan-lucio",
+          "pace-bruno",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 58,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "pace-bruno"
+        }
+      ]
+    },
+    {
+      "id": "1969-01-12-torino-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1969-01-12",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Torino",
+      "num": 1700,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "prini-roberto": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "scala-augusto": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Combin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Combin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Facchin",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "prini-roberto",
+          "cresci-franco",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "scala-augusto",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1969-01-19-palermo-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1969-01-19",
+      "home": "Palermo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Palermo",
+      "num": 1701,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "scala-augusto": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrari",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pellizzaro",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "scala-augusto",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1969-01-26-inter-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1969-01-26",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 1702,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "pace-bruno": 72,
+        "scala-augusto": 19
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vastola",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "battisodo-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 72,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "pace-bruno"
+        }
+      ]
+    },
+    {
+      "id": "1969-02-02-varese-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1969-02-02",
+      "home": "Varese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Varese",
+      "num": 1703,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 75,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 90,
+        "cresci-franco": 16
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tamborini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "battisodo-franco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "savoldi-giuseppe",
+          "turra-faustino"
+        ],
+        "bench": [
+          "cresci-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "cresci-franco",
+          "out": "pace-bruno"
+        }
+      ]
+    },
+    {
+      "id": "1969-02-09-vicenza-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1969-02-09",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Bologna",
+      "num": 1704,
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "pace-bruno",
+          "player_name": "Pace B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "battisodo-franco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1969-02-16-verona-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1969-02-16",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Verona",
+      "num": 1705,
+      "mins": {
+        "adani-amos": 33,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90,
+        "vavassori-giuseppe": 58
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Petrelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bui",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vanello",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Traspedini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bui",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tanello",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "pace-bruno",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "vavassori-giuseppe"
+        ]
+      },
+      "subs": [
+        {
+          "min": 33,
+          "extra": null,
+          "in": "vavassori-giuseppe",
+          "out": "adani-amos"
+        }
+      ]
+    },
+    {
+      "id": "1969-02-23-juventus-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1969-02-23",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Bologna",
+      "num": 1706,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 58,
+        "prini-roberto": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90,
+        "pasqualini-mauro": 33
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Anastasi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "pace-bruno",
+          "prini-roberto",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pasqualini-mauro"
+        ]
+      },
+      "subs": [
+        {
+          "min": 58,
+          "extra": null,
+          "in": "pasqualini-mauro",
+          "out": "pace-bruno"
+        }
+      ]
+    },
+    {
+      "id": "1969-03-02-fiorentina-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1969-03-02",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Bologna",
+      "num": 1707,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "prini-roberto": 90,
+        "roversi-tazio": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "perani-marino": 74,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pasqualini-mauro": 90,
+        "quadalti-roberto": 17
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "prini-roberto",
+          "roversi-tazio",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pasqualini-mauro"
+        ],
+        "bench": [
+          "quadalti-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 74,
+          "extra": null,
+          "in": "quadalti-roberto",
+          "out": "perani-marino"
+        }
+      ]
+    },
+    {
+      "id": "1969-03-09-napoli-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1969-03-09",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Napoli",
+      "num": 1708,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "pasqualini-mauro": 54,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "perani-marino": 90,
+        "savoldi-giuseppe": 90,
+        "prini-roberto": 37
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "pasqualini-mauro",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "prini-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 54,
+          "extra": null,
+          "in": "prini-roberto",
+          "out": "pasqualini-mauro"
+        }
+      ]
+    },
+    {
+      "id": "1969-03-16-atalanta-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1969-03-16",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Bologna",
+      "num": 1709,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 18,
+        "pasqualini-mauro": 90,
+        "prini-roberto": 73
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "turra-faustino",
+          "pasqualini-mauro"
+        ],
+        "bench": [
+          "prini-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 18,
+          "extra": null,
+          "in": "prini-roberto",
+          "out": "turra-faustino"
+        }
+      ]
+    },
+    {
+      "id": "1969-03-23-milan-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1969-03-23",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Milano",
+      "num": 1710,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "gregori-ivan": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 43,
+        "savoldi-giuseppe": 90,
+        "prini-roberto": 90,
+        "pasqualini-mauro": 90,
+        "gennari-giorgio": 48
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fogli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prati",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prati",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prati",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "gregori-ivan",
+          "battisodo-franco",
+          "cresci-franco",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "prini-roberto",
+          "pasqualini-mauro"
+        ],
+        "bench": [
+          "gennari-giorgio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 43,
+          "extra": null,
+          "in": "gennari-giorgio",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1969-04-06-roma-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1969-04-06",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Bologna",
+      "num": 1711,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "prini-roberto": 69,
+        "pasqualini-mauro": 90,
+        "perani-marino": 90,
+        "muiesan-lucio": 90,
+        "gregori-ivan": 90,
+        "savoldi-giuseppe": 90,
+        "scala-augusto": 22
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "prini-roberto",
+          "pasqualini-mauro",
+          "perani-marino",
+          "muiesan-lucio",
+          "gregori-ivan",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 69,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "prini-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1969-04-13-cagliari-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1969-04-13",
+      "home": "Bologna",
+      "away": "Cagliari",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Bologna",
+      "num": 1712,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 90,
+        "perani-marino": 90,
+        "turra-faustino": 90,
+        "muiesan-lucio": 90,
+        "gregori-ivan": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brugnera",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "prini-roberto",
+          "perani-marino",
+          "turra-faustino",
+          "muiesan-lucio",
+          "gregori-ivan",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1969-04-20-sampdoria-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1969-04-20",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Genova",
+      "num": 1713,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 76,
+        "muiesan-lucio": 90,
+        "gregori-ivan": 90,
+        "savoldi-giuseppe": 90,
+        "pasqualini-mauro": 15
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "prini-roberto",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "gregori-ivan",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pasqualini-mauro"
+        ]
+      },
+      "subs": [
+        {
+          "min": 76,
+          "extra": null,
+          "in": "pasqualini-mauro",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1969-04-27-pisa-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1969-04-27",
+      "home": "Pisa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Pisa",
+      "num": 1714,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "gregori-ivan": 68,
+        "savoldi-giuseppe": 90,
+        "pasqualini-mauro": 23
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "prini-roberto",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "gregori-ivan",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pasqualini-mauro"
+        ]
+      },
+      "subs": [
+        {
+          "min": 68,
+          "extra": null,
+          "in": "pasqualini-mauro",
+          "out": "gregori-ivan"
+        }
+      ]
+    },
+    {
+      "id": "1969-05-04-torino-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1969-05-04",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Bologna",
+      "num": 1715,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "furlanis-carlo": 57,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "gregori-ivan": 90,
+        "savoldi-giuseppe": 90,
+        "righi-federico": 34
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "muiesan-lucio",
+          "player_name": "Muiesan L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "furlanis-carlo",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "gregori-ivan",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "righi-federico"
+        ]
+      },
+      "subs": [
+        {
+          "min": 57,
+          "extra": null,
+          "in": "righi-federico",
+          "out": "furlanis-carlo"
+        }
+      ]
+    },
+    {
+      "id": "1969-05-11-palermo-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1969-05-11",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Bologna",
+      "num": 1716,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "gregori-ivan": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "prini-roberto",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "gregori-ivan",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1969-05-18-inter-serie-a",
+      "season": "1968/69",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1969-05-18",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pugliese-oronzo",
+      "city": "Milano",
+      "num": 1717,
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "muiesan-lucio": 90,
+        "gregori-ivan": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vastola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corso",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vastola",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "prini-roberto",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "muiesan-lucio",
+          "gregori-ivan",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1969-06-14-losanna-coppa-delle-alpi",
+      "season": "1968/69",
+      "competition": "Coppa delle Alpi",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1969-06-14",
+      "home": "Losanna",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pugliese-oronzo",
+      "city": "Losanna",
+      "num": 1718,
+      "country": "Svizzera",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "vavassori-giuseppe",
+          "player_name": "Vavassori G.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1969-06-17-zurigo-coppa-delle-alpi",
+      "season": "1968/69",
+      "competition": "Coppa delle Alpi",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1969-06-17",
+      "home": "Zurigo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pugliese-oronzo",
+      "city": "Zurigo",
+      "num": 1719,
+      "country": "Svizzera",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "scala-augusto",
+          "player_name": "Scala A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1969-06-21-bayern-hof-coppa-delle-alpi",
+      "season": "1968/69",
+      "competition": "Coppa delle Alpi",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1969-06-21",
+      "home": "Bayern Hof",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pugliese-oronzo",
+      "city": "Hof",
+      "num": 1720,
+      "country": "Germania Ovest",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Schonauer",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1969-06-24-alemannia-aquisgrana-coppa-delle-alpi",
+      "season": "1968/69",
+      "competition": "Coppa delle Alpi",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1969-06-24",
+      "home": "Alemannia Aquisgrana",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pugliese-oronzo",
+      "city": "Aquisgrana",
+      "num": 1721,
+      "country": "Germania Ovest",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hoffmann",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1969-06-27-basilea-coppa-delle-alpi",
+      "season": "1968/69",
+      "competition": "Coppa delle Alpi",
+      "round": {
+        "label": "Finale",
+        "stage": "final",
+        "number": null,
+        "leg": null
+      },
+      "date": "1969-06-27",
+      "home": "Basilea",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "pugliese-oronzo",
+      "city": "Basilea",
+      "num": 1722,
+      "country": "Svizzera",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hauser",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kiefer",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sundermann",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "ciacci-vinicio",
+          "player_name": "Ciacci V.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
+    }
+  ]
+}
