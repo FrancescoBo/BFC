@@ -1,13 +1,52 @@
 # Report controlli
 
-- partite: 2170 (arricchite: 2155, solo seed: 15)
+- partite: 2211 (arricchite: 2194, solo seed: 17)
 - errori: 0
-- avvisi: 1338
+- avvisi: 1377
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1973-08-29-genoa-coppa-italia: id diretta mancante
+- 1973-09-16-avellino-coppa-italia: id diretta mancante
+- 1973-09-23-reggiana-coppa-italia: id diretta mancante
+- 1973-10-07-roma-serie-a: id diretta mancante
+- 1973-10-14-vicenza-serie-a: id diretta mancante
+- 1973-10-28-sampdoria-serie-a: id diretta mancante
+- 1973-11-04-juventus-serie-a: id diretta mancante
+- 1973-11-18-cagliari-serie-a: id diretta mancante
+- 1973-11-25-cesena-serie-a: id diretta mancante
+- 1973-12-02-fiorentina-serie-a: id diretta mancante
+- 1973-12-09-inter-serie-a: id diretta mancante
+- 1973-12-12-milan-coppa-italia: id diretta mancante
+- 1973-12-16-torino-serie-a: id diretta mancante
+- 1973-12-23-genoa-serie-a: id diretta mancante
+- 1973-12-30-foggia-serie-a: id diretta mancante
+- 1974-01-06-verona-serie-a: id diretta mancante
+- 1974-01-13-napoli-serie-a: id diretta mancante
+- 1974-01-20-milan-serie-a: id diretta mancante
+- 1974-01-23-atalanta-coppa-italia: id diretta mancante
+- 1974-01-27-lazio-serie-a: id diretta mancante
+- 1974-02-03-roma-serie-a: id diretta mancante
+- 1974-02-07-inter-coppa-italia: id diretta mancante
+- 1974-02-10-vicenza-serie-a: id diretta mancante
+- 1974-02-17-sampdoria-serie-a: id diretta mancante
+- 1974-02-20-inter-coppa-italia: id diretta mancante
+- 1974-03-03-juventus-serie-a: id diretta mancante
+- 1974-03-10-cagliari-serie-a: id diretta mancante
+- 1974-03-17-cesena-serie-a: id diretta mancante
+- 1974-03-24-fiorentina-serie-a: id diretta mancante
+- 1974-03-27-milan-coppa-italia: id diretta mancante
+- 1974-03-31-inter-serie-a: id diretta mancante
+- 1974-04-07-torino-serie-a: id diretta mancante
+- 1974-04-14-genoa-serie-a: id diretta mancante
+- 1974-04-21-foggia-serie-a: id diretta mancante
+- 1974-04-28-verona-serie-a: id diretta mancante
+- 1974-05-05-napoli-serie-a: id diretta mancante
+- 1974-05-12-milan-serie-a: id diretta mancante
+- 1974-05-19-lazio-serie-a: id diretta mancante
+- 1974-05-23-palermo-coppa-italia: id diretta mancante
 - 1974-09-18-gwardia-varsavia-coppa-delle-coppe: id diretta mancante
 - 1974-10-02-gwardia-varsavia-coppa-delle-coppe: id diretta mancante
 - 1974-10-06-juventus-serie-a: id diretta mancante
