@@ -588,7 +588,7 @@ function viewPlayer(v){
   const all=D.matches.filter(m=>m.mins&&m.mins[p.id]>0).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
   const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `<a class="mlink" data-gm="${esc(m.id)}" title="Apri la partita">${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})</a>`; };
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(p)}),
-    h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(p.nat),p.b?`nato il ${fd(p.b)}`:null,ROLES[p.role]||p.role].filter(Boolean).join(' · ')}),
+    h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(p.nat),(p.b||p.birthplace)?`${p.b?'nato il '+fd(p.b):'nato'}${p.birthplace?' a '+esc(p.birthplace):''}`:null,ROLES[p.role]||p.role].filter(Boolean).join(' · ')}),
     (()=>{ const cm=D.matches.filter(m=>m.coach===p.id).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1), dual=cm.length>0&&(D.coaches||[]).some(x=>x.id===p.id);
       return h('div',{style:dual?'display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;margin:6px 0 0':'margin:6px 0 0'},
         h('div',{class:'note',style:'margin:0',html:`Prima partita${dual?' da giocatore':''}: <b>${mdesc(all[0],p.b)}</b><br>Ultima partita${dual?' da giocatore':''}: <b>${mdesc(all[all.length-1],p.b)}</b>`}),
@@ -678,7 +678,7 @@ function viewCoach(v){
   const all=D.matches.filter(m=>m.coach===c.id).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
   const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `<a class="mlink" data-gm="${esc(m.id)}" title="Apri la partita">${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})</a>`; };
   v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(c)}),
-    h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(c.nat),c.b?`nato il ${fd(c.b)}`:null,'Allenatore'].filter(Boolean).join(' · ')}),
+    h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(c.nat),(c.b||c.birthplace)?`${c.b?'nato il '+fd(c.b):'nato'}${c.birthplace?' a '+esc(c.birthplace):''}`:null,'Allenatore'].filter(Boolean).join(' · ')}),
     (()=>{ const pm=D.matches.filter(m=>m.mins&&m.mins[c.id]>0).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1), dual=pm.length>0&&!!byId[c.id];
       return h('div',{style:dual?'display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;margin:6px 0 0':'margin:6px 0 0'},
         h('div',{class:'note',style:'margin:0',html:`Prima partita${dual?' da allenatore':''}: <b>${mdesc(all[0],c.b)}</b><br>Ultima partita${dual?' da allenatore':''}: <b>${mdesc(all[all.length-1],c.b)}</b>`}),
