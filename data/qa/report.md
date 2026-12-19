@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 2132 (arricchite: 2117, solo seed: 15)
+- partite: 2170 (arricchite: 2155, solo seed: 15)
 - errori: 0
-- avvisi: 1300
+- avvisi: 1338
 - differenze di minuti Excel vs ricostruiti: 0 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1974-09-18-gwardia-varsavia-coppa-delle-coppe: id diretta mancante
+- 1974-10-02-gwardia-varsavia-coppa-delle-coppe: id diretta mancante
+- 1974-10-06-juventus-serie-a: id diretta mancante
+- 1974-10-13-fiorentina-serie-a: id diretta mancante
+- 1974-10-20-roma-serie-a: id diretta mancante
+- 1974-10-27-inter-serie-a: id diretta mancante
+- 1974-11-04-cagliari-serie-a: id diretta mancante
+- 1974-11-10-vicenza-serie-a: id diretta mancante
+- 1974-11-24-torino-serie-a: id diretta mancante
+- 1974-12-01-ternana-serie-a: id diretta mancante
+- 1974-12-08-lazio-serie-a: id diretta mancante
+- 1974-12-15-varese-serie-a: id diretta mancante
+- 1974-12-23-milan-serie-a: id diretta mancante
+- 1975-01-05-sampdoria-serie-a: id diretta mancante
+- 1975-01-12-ascoli-serie-a: id diretta mancante
+- 1975-01-19-napoli-serie-a: id diretta mancante
+- 1975-01-26-cesena-serie-a: id diretta mancante
+- 1975-02-02-juventus-serie-a: id diretta mancante
+- 1975-02-09-fiorentina-serie-a: id diretta mancante
+- 1975-02-16-roma-serie-a: id diretta mancante
+- 1975-02-23-inter-serie-a: id diretta mancante
+- 1975-03-02-cagliari-serie-a: id diretta mancante
+- 1975-03-09-vicenza-serie-a: id diretta mancante
+- 1975-03-16-torino-serie-a: id diretta mancante
+- 1975-03-23-ternana-serie-a: id diretta mancante
+- 1975-03-31-lazio-serie-a: id diretta mancante
+- 1975-04-06-varese-serie-a: id diretta mancante
+- 1975-04-13-milan-serie-a: id diretta mancante
+- 1975-04-27-sampdoria-serie-a: id diretta mancante
+- 1975-05-04-ascoli-serie-a: id diretta mancante
+- 1975-05-11-napoli-serie-a: id diretta mancante
+- 1975-05-18-cesena-serie-a: id diretta mancante
+- 1975-05-25-juventus-coppa-italia: id diretta mancante
+- 1975-05-29-milan-coppa-italia: id diretta mancante
+- 1975-06-12-inter-coppa-italia: id diretta mancante
+- 1975-06-15-juventus-coppa-italia: id diretta mancante
+- 1975-06-19-milan-coppa-italia: id diretta mancante
+- 1975-06-22-inter-coppa-italia: id diretta mancante
 - 1975-08-27-genoa-coppa-italia: id diretta mancante
 - 1975-08-31-como-coppa-italia: id diretta mancante
 - 1975-09-07-modena-coppa-italia: id diretta mancante

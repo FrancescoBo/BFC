@@ -1,0 +1,3532 @@
+{
+ "season": "1974/75",
+ "matches": [
+  {
+   "id": "1974-09-18-gwardia-varsavia-coppa-delle-coppe",
+   "season": "1974/75",
+   "competition": "Coppa delle Coppe",
+   "round": {
+    "label": "Primo turno - Andata",
+    "stage": "r32",
+    "number": null,
+    "leg": 1
+   },
+   "date": "1974-09-18",
+   "home": "Gwardia Varsavia",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Varsavia",
+   "num": 1942,
+   "mins": {
+    "buso-sergio": 90,
+    "battisodo-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 69,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90,
+    "vieri-roberto": 22
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 42,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 47,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Sroka J.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Kraska J.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "vieri-roberto"
+    ]
+   },
+   "subs": [
+    {
+     "min": 69,
+     "extra": null,
+     "in": "vieri-roberto",
+     "out": "massimelli-lionello"
+    }
+   ]
+  },
+  {
+   "id": "1974-10-02-gwardia-varsavia-coppa-delle-coppe",
+   "season": "1974/75",
+   "competition": "Coppa delle Coppe",
+   "round": {
+    "label": "Primo turno - Ritorno",
+    "stage": "r32",
+    "number": null,
+    "leg": 2
+   },
+   "date": "1974-10-02",
+   "home": "Bologna",
+   "away": "Gwardia Varsavia",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": [
+     2,
+     1
+    ],
+    "pens": [
+     3,
+     5
+    ]
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1943,
+   "mins": {
+    "buso-sergio": 120,
+    "battisodo-franco": 120,
+    "bellugi-mauro": 77,
+    "cresci-franco": 120,
+    "roversi-tazio": 120,
+    "maselli-claudio": 120,
+    "massimelli-lionello": 120,
+    "ghetti-pierino": 120,
+    "landini-fausto": 120,
+    "brugnera-mario": 40,
+    "savoldi-giuseppe": 120,
+    "pecci-eraldo": 81,
+    "caporale-vittorio": 44
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 8,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 20,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Terlecki S.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 43,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "landini-fausto",
+     "brugnera-mario",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "pecci-eraldo",
+     "caporale-vittorio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 40,
+     "extra": null,
+     "in": "pecci-eraldo",
+     "out": "brugnera-mario"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "in": "caporale-vittorio",
+     "out": "bellugi-mauro"
+    }
+   ],
+   "shootout_unknown": true
+  },
+  {
+   "id": "1974-10-06-juventus-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "1",
+    "stage": "matchday",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1974-10-06",
+   "home": "Bologna",
+   "away": "Juventus",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1944,
+   "mins": {
+    "buso-sergio": 90,
+    "battisodo-franco": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "paris-adelmo": 87,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 21,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 22,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Anastasi P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 72,
+     "extra": null,
+     "team": "BOL",
+     "player": "cresci-franco",
+     "player_name": "Cresci F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 87,
+     "extra": null,
+     "team": "BOL",
+     "player": "paris-adelmo",
+     "player_name": "Paris A.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "cresci-franco",
+     "roversi-tazio",
+     "paris-adelmo",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1974-10-13-fiorentina-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "2",
+    "stage": "matchday",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1974-10-13",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Firenze",
+   "num": 1945,
+   "mins": {
+    "buso-sergio": 90,
+    "battisodo-franco": 90,
+    "cresci-franco": 90,
+    "rimbano-angelo": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 60,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Casarsa G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "cresci-franco",
+     "rimbano-angelo",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1974-10-20-roma-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "3",
+    "stage": "matchday",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1974-10-20",
+   "home": "Bologna",
+   "away": "Roma",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1946,
+   "mins": {
+    "buso-sergio": 90,
+    "battisodo-franco": 90,
+    "cresci-franco": 90,
+    "rimbano-angelo": 90,
+    "roversi-tazio": 45,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 40,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 45,
+     "extra": null,
+     "team": "BOL",
+     "player": "roversi-tazio",
+     "player_name": "Roversi T.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "cresci-franco",
+     "rimbano-angelo",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1974-10-27-inter-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "4",
+    "stage": "matchday",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1974-10-27",
+   "home": "Inter",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Milano",
+   "num": 1947,
+   "mins": {
+    "buso-sergio": 90,
+    "battisodo-franco": 90,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "rimbano-angelo": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 16,
+     "extra": null,
+     "team": "BOL",
+     "player": "massimelli-lionello",
+     "player_name": "Massimelli L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 61,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Moro A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "caporale-vittorio",
+     "cresci-franco",
+     "rimbano-angelo",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1974-11-04-cagliari-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "5",
+    "stage": "matchday",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1974-11-04",
+   "home": "Bologna",
+   "away": "Cagliari",
+   "score": {
+    "ft": [
+     2,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1948,
+   "mins": {
+    "buso-sergio": 90,
+    "battisodo-franco": 90,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "rimbano-angelo": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 65,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90,
+    "brugnera-mario": 26
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 72,
+     "extra": null,
+     "team": "BOL",
+     "player": "landini-fausto",
+     "player_name": "Landini F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 86,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "caporale-vittorio",
+     "cresci-franco",
+     "rimbano-angelo",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "brugnera-mario"
+    ]
+   },
+   "subs": [
+    {
+     "min": 65,
+     "extra": null,
+     "in": "brugnera-mario",
+     "out": "ghetti-pierino"
+    }
+   ]
+  },
+  {
+   "id": "1974-11-10-vicenza-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "6",
+    "stage": "matchday",
+    "number": 6,
+    "leg": null
+   },
+   "date": "1974-11-10",
+   "home": "Vicenza",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Vicenza",
+   "num": 1949,
+   "mins": {
+    "buso-sergio": 90,
+    "battisodo-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 90,
+    "pecci-eraldo": 90,
+    "ferrara-giorgio": 70,
+    "savoldi-giuseppe": 90,
+    "paris-adelmo": 21
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 84,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "pecci-eraldo",
+     "ferrara-giorgio",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "paris-adelmo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 70,
+     "extra": null,
+     "in": "paris-adelmo",
+     "out": "ferrara-giorgio"
+    }
+   ]
+  },
+  {
+   "id": "1974-11-24-torino-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "7",
+    "stage": "matchday",
+    "number": 7,
+    "leg": null
+   },
+   "date": "1974-11-24",
+   "home": "Bologna",
+   "away": "Torino",
+   "score": {
+    "ft": [
+     1,
+     3
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1950,
+   "mins": {
+    "buso-sergio": 90,
+    "battisodo-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 10,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Graziani F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 56,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pulici P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pulici P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 89,
+     "extra": null,
+     "team": "BOL",
+     "player": "landini-fausto",
+     "player_name": "Landini F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1974-12-01-ternana-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "8",
+    "stage": "matchday",
+    "number": 8,
+    "leg": null
+   },
+   "date": "1974-12-01",
+   "home": "Bologna",
+   "away": "Ternana",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1951,
+   "mins": {
+    "buso-sergio": 90,
+    "battisodo-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 79,
+    "pecci-eraldo": 90,
+    "colomba-franco": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90,
+    "paris-adelmo": 12
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 10,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Masiello G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "pecci-eraldo",
+     "colomba-franco",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "paris-adelmo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 79,
+     "extra": null,
+     "in": "paris-adelmo",
+     "out": "massimelli-lionello"
+    }
+   ]
+  },
+  {
+   "id": "1974-12-08-lazio-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "9",
+    "stage": "matchday",
+    "number": 9,
+    "leg": null
+   },
+   "date": "1974-12-08",
+   "home": "Lazio",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Roma",
+   "num": 1952,
+   "mins": {
+    "buso-sergio": 90,
+    "bellugi-mauro": 90,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 90,
+    "pecci-eraldo": 90,
+    "brugnera-mario": 46,
+    "savoldi-giuseppe": 90,
+    "colomba-franco": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 61,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Franzoni P.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "bellugi-mauro",
+     "caporale-vittorio",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "pecci-eraldo",
+     "brugnera-mario",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "colomba-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "colomba-franco",
+     "out": "brugnera-mario"
+    }
+   ]
+  },
+  {
+   "id": "1974-12-15-varese-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "10",
+    "stage": "matchday",
+    "number": 10,
+    "leg": null
+   },
+   "date": "1974-12-15",
+   "home": "Bologna",
+   "away": "Varese",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1953,
+   "mins": {
+    "buso-sergio": 90,
+    "bellugi-mauro": 90,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "paris-adelmo": 90,
+    "trevisanello-carlo": 90,
+    "bulgarelli-giacomo": 90,
+    "brugnera-mario": 61,
+    "savoldi-giuseppe": 90,
+    "colomba-franco": 30
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 51,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Valmassoi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 76,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mayer B.",
+     "assist": null,
+     "kind": "own_goal"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "bellugi-mauro",
+     "caporale-vittorio",
+     "cresci-franco",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "paris-adelmo",
+     "trevisanello-carlo",
+     "bulgarelli-giacomo",
+     "brugnera-mario",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "colomba-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 61,
+     "extra": null,
+     "in": "colomba-franco",
+     "out": "brugnera-mario"
+    }
+   ]
+  },
+  {
+   "id": "1974-12-23-milan-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "11",
+    "stage": "matchday",
+    "number": 11,
+    "leg": null
+   },
+   "date": "1974-12-23",
+   "home": "Milan",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     3,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Milano",
+   "num": 1954,
+   "mins": {
+    "buso-sergio": 90,
+    "bellugi-mauro": 90,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "paris-adelmo": 34,
+    "trevisanello-carlo": 90,
+    "bulgarelli-giacomo": 90,
+    "savoldi-giuseppe": 90,
+    "brugnera-mario": 57
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 29,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Rivera G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 47,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Biasiolo G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bigon A.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "bellugi-mauro",
+     "caporale-vittorio",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "paris-adelmo",
+     "trevisanello-carlo",
+     "bulgarelli-giacomo",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "brugnera-mario"
+    ]
+   },
+   "subs": [
+    {
+     "min": 34,
+     "extra": null,
+     "in": "brugnera-mario",
+     "out": "paris-adelmo"
+    }
+   ]
+  },
+  {
+   "id": "1975-01-05-sampdoria-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "12",
+    "stage": "matchday",
+    "number": 12,
+    "leg": null
+   },
+   "date": "1975-01-05",
+   "home": "Bologna",
+   "away": "Sampdoria",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1955,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "BOL",
+     "player": "ghetti-pierino",
+     "player_name": "Ghetti P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 65,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 70,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Maraschi M.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 85,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Magistrelli S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1975-01-12-ascoli-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "13",
+    "stage": "matchday",
+    "number": 13,
+    "leg": null
+   },
+   "date": "1975-01-12",
+   "home": "Ascoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     3
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Ascoli",
+   "num": 1956,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 88,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90,
+    "battisodo-franco": 3
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 5,
+     "extra": null,
+     "team": "BOL",
+     "player": "landini-fausto",
+     "player_name": "Landini F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 34,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Zandoli F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 40,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "battisodo-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 88,
+     "extra": null,
+     "in": "battisodo-franco",
+     "out": "massimelli-lionello"
+    }
+   ]
+  },
+  {
+   "id": "1975-01-19-napoli-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "14",
+    "stage": "matchday",
+    "number": 14,
+    "leg": null
+   },
+   "date": "1975-01-19",
+   "home": "Bologna",
+   "away": "Napoli",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1957,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 78,
+    "savoldi-giuseppe": 90,
+    "colomba-franco": 13
+   },
+   "events": [
+    {
+     "type": "card",
+     "card": "red",
+     "min": 53,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Orlandini",
+     "reason": null
+    },
+    {
+     "type": "goal",
+     "min": 65,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 89,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Rampanti R.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "colomba-franco"
+    ]
+   },
+   "subs": [
+    {
+     "min": 78,
+     "extra": null,
+     "in": "colomba-franco",
+     "out": "landini-fausto"
+    }
+   ]
+  },
+  {
+   "id": "1975-01-26-cesena-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "15",
+    "stage": "matchday",
+    "number": 15,
+    "leg": null
+   },
+   "date": "1975-01-26",
+   "home": "Cesena",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Cesena",
+   "num": 1958,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 88,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90,
+    "caporale-vittorio": 3
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 24,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 50,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Urban G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 57,
+     "extra": null,
+     "team": "BOL",
+     "player": "pecci-eraldo",
+     "player_name": "Pecci E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 59,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Urban G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "caporale-vittorio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 88,
+     "extra": null,
+     "in": "caporale-vittorio",
+     "out": "massimelli-lionello"
+    }
+   ]
+  },
+  {
+   "id": "1975-02-02-juventus-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "16",
+    "stage": "matchday",
+    "number": 16,
+    "leg": null
+   },
+   "date": "1975-02-02",
+   "home": "Juventus",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Torino",
+   "num": 1959,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "paris-adelmo": 90,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "paris-adelmo",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1975-02-09-fiorentina-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "17",
+    "stage": "matchday",
+    "number": 17,
+    "leg": null
+   },
+   "date": "1975-02-09",
+   "home": "Bologna",
+   "away": "Fiorentina",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1960,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "paris-adelmo": 90,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 55,
+    "savoldi-giuseppe": 90,
+    "fiorini-giuliano": 36
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 74,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "paris-adelmo",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "fiorini-giuliano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 55,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "landini-fausto"
+    }
+   ]
+  },
+  {
+   "id": "1975-02-16-roma-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "18",
+    "stage": "matchday",
+    "number": 18,
+    "leg": null
+   },
+   "date": "1975-02-16",
+   "home": "Roma",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Roma",
+   "num": 1961,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 49,
+    "savoldi-giuseppe": 90,
+    "fiorini-giuliano": 42
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 14,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Prati P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 32,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Prati P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 66,
+     "extra": null,
+     "team": "BOL",
+     "player": "ghetti-pierino",
+     "player_name": "Ghetti P.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "fiorini-giuliano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 49,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "landini-fausto"
+    }
+   ]
+  },
+  {
+   "id": "1975-02-23-inter-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "19",
+    "stage": "matchday",
+    "number": 19,
+    "leg": null
+   },
+   "date": "1975-02-23",
+   "home": "Bologna",
+   "away": "Inter",
+   "score": {
+    "ft": [
+     2,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1962,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "paris-adelmo": 90,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 21,
+     "extra": null,
+     "team": "BOL",
+     "player": "cresci-franco",
+     "player_name": "Cresci F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 23,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Mazzola S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "paris-adelmo",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1975-03-02-cagliari-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "20",
+    "stage": "matchday",
+    "number": 20,
+    "leg": null
+   },
+   "date": "1975-03-02",
+   "home": "Cagliari",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Cagliari",
+   "num": 1963,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 34,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90,
+    "paris-adelmo": 57
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 43,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 79,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Niccolai C.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "paris-adelmo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 34,
+     "extra": null,
+     "in": "paris-adelmo",
+     "out": "massimelli-lionello"
+    }
+   ]
+  },
+  {
+   "id": "1975-03-09-vicenza-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "21",
+    "stage": "matchday",
+    "number": 21,
+    "leg": null
+   },
+   "date": "1975-03-09",
+   "home": "Bologna",
+   "away": "Vicenza",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1964,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "paris-adelmo": 90,
+    "ghetti-pierino": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 64,
+    "savoldi-giuseppe": 90,
+    "fiorini-giuliano": 27
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 21,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Galuppi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 89,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "caporale-vittorio",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "paris-adelmo",
+     "ghetti-pierino",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "fiorini-giuliano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 64,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "landini-fausto"
+    }
+   ]
+  },
+  {
+   "id": "1975-03-16-torino-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "22",
+    "stage": "matchday",
+    "number": 22,
+    "leg": null
+   },
+   "date": "1975-03-16",
+   "home": "Torino",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     3,
+     3
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Torino",
+   "num": 1965,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "paris-adelmo": 90,
+    "ghetti-pierino": 65,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90,
+    "trevisanello-carlo": 26
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 12,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pulici P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 32,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 50,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pulici P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 56,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Pulici P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 74,
+     "extra": null,
+     "team": "BOL",
+     "player": "landini-fausto",
+     "player_name": "Landini F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 83,
+     "extra": null,
+     "team": "BOL",
+     "player": "landini-fausto",
+     "player_name": "Landini F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "paris-adelmo",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "trevisanello-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 65,
+     "extra": null,
+     "in": "trevisanello-carlo",
+     "out": "ghetti-pierino"
+    }
+   ]
+  },
+  {
+   "id": "1975-03-23-ternana-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "23",
+    "stage": "matchday",
+    "number": 23,
+    "leg": null
+   },
+   "date": "1975-03-23",
+   "home": "Ternana",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Terni",
+   "num": 1966,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "paris-adelmo": 90,
+    "ghetti-pierino": 67,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90,
+    "trevisanello-carlo": 24
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "paris-adelmo",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "trevisanello-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 67,
+     "extra": null,
+     "in": "trevisanello-carlo",
+     "out": "ghetti-pierino"
+    }
+   ]
+  },
+  {
+   "id": "1975-03-31-lazio-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "24",
+    "stage": "matchday",
+    "number": 24,
+    "leg": null
+   },
+   "date": "1975-03-31",
+   "home": "Bologna",
+   "away": "Lazio",
+   "score": {
+    "ft": [
+     1,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1967,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "paris-adelmo": 90,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 62,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90,
+    "trevisanello-carlo": 29
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 3,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Wilson G.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Chinaglia G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 52,
+     "extra": null,
+     "team": "BOL",
+     "player": "bellugi-mauro",
+     "player_name": "Bellugi M.",
+     "assist": null,
+     "kind": "own_goal"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "paris-adelmo",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "trevisanello-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 62,
+     "extra": null,
+     "in": "trevisanello-carlo",
+     "out": "bulgarelli-giacomo"
+    }
+   ]
+  },
+  {
+   "id": "1975-04-06-varese-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "25",
+    "stage": "matchday",
+    "number": 25,
+    "leg": null
+   },
+   "date": "1975-04-06",
+   "home": "Varese",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     4
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Varese",
+   "num": 1968,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 55,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 90,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90,
+    "paris-adelmo": 36
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 8,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Dal Fiume P.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 77,
+     "extra": null,
+     "team": "BOL",
+     "player": "bulgarelli-giacomo",
+     "player_name": "Bulgarelli G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 78,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Libera G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 82,
+     "extra": null,
+     "team": "BOL",
+     "player": "cresci-franco",
+     "player_name": "Cresci F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 87,
+     "extra": null,
+     "team": "BOL",
+     "player": "landini-fausto",
+     "player_name": "Landini F.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "paris-adelmo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 55,
+     "extra": null,
+     "in": "paris-adelmo",
+     "out": "massimelli-lionello"
+    }
+   ]
+  },
+  {
+   "id": "1975-04-13-milan-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "26",
+    "stage": "matchday",
+    "number": 26,
+    "leg": null
+   },
+   "date": "1975-04-13",
+   "home": "Bologna",
+   "away": "Milan",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1969,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "pecci-eraldo": 67,
+    "landini-fausto": 90,
+    "savoldi-giuseppe": 90,
+    "paris-adelmo": 24
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "pecci-eraldo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "paris-adelmo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 67,
+     "extra": null,
+     "in": "paris-adelmo",
+     "out": "pecci-eraldo"
+    }
+   ]
+  },
+  {
+   "id": "1975-04-27-sampdoria-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "27",
+    "stage": "matchday",
+    "number": 27,
+    "leg": null
+   },
+   "date": "1975-04-27",
+   "home": "Sampdoria",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Genova",
+   "num": 1970,
+   "mins": {
+    "adani-amos": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "paris-adelmo": 90,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "landini-fausto": 46,
+    "savoldi-giuseppe": 90,
+    "vieri-roberto": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 68,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Maraschi M.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "paris-adelmo",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "landini-fausto",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "vieri-roberto"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "vieri-roberto",
+     "out": "landini-fausto"
+    }
+   ]
+  },
+  {
+   "id": "1975-05-04-ascoli-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "28",
+    "stage": "matchday",
+    "number": 28,
+    "leg": null
+   },
+   "date": "1975-05-04",
+   "home": "Bologna",
+   "away": "Ascoli",
+   "score": {
+    "ft": [
+     1,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1971,
+   "mins": {
+    "adani-amos": 90,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "vieri-roberto": 90,
+    "ghetti-pierino": 90,
+    "bulgarelli-giacomo": 90,
+    "ferrara-giorgio": 65,
+    "savoldi-giuseppe": 57,
+    "paris-adelmo": 26
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 6,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Perico E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 12,
+     "extra": null,
+     "team": "BOL",
+     "player": "ferrara-giorgio",
+     "player_name": "Ferrara G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "card",
+     "card": "red",
+     "min": 57,
+     "extra": null,
+     "team": "BOL",
+     "player": "savoldi-giuseppe",
+     "player_name": "Savoldi G.",
+     "reason": null
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "caporale-vittorio",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "vieri-roberto",
+     "ghetti-pierino",
+     "bulgarelli-giacomo",
+     "ferrara-giorgio",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "paris-adelmo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 65,
+     "extra": null,
+     "in": "paris-adelmo",
+     "out": "ferrara-giorgio"
+    }
+   ]
+  },
+  {
+   "id": "1975-05-11-napoli-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "29",
+    "stage": "matchday",
+    "number": 29,
+    "leg": null
+   },
+   "date": "1975-05-11",
+   "home": "Napoli",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Napoli",
+   "num": 1972,
+   "mins": {
+    "adani-amos": 90,
+    "battisodo-franco": 90,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "paris-adelmo": 90,
+    "trevisanello-carlo": 90,
+    "ghetti-pierino": 90,
+    "colomba-franco": 68,
+    "ferrara-giorgio": 90,
+    "brugnera-mario": 23
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 12,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Clerici S.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "battisodo-franco",
+     "caporale-vittorio",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "paris-adelmo",
+     "trevisanello-carlo",
+     "ghetti-pierino",
+     "colomba-franco",
+     "ferrara-giorgio"
+    ],
+    "bench": [
+     "brugnera-mario"
+    ]
+   },
+   "subs": [
+    {
+     "min": 68,
+     "extra": null,
+     "in": "brugnera-mario",
+     "out": "colomba-franco"
+    }
+   ]
+  },
+  {
+   "id": "1975-05-18-cesena-serie-a",
+   "season": "1974/75",
+   "competition": "Serie A",
+   "round": {
+    "label": "30",
+    "stage": "matchday",
+    "number": 30,
+    "leg": null
+   },
+   "date": "1975-05-18",
+   "home": "Bologna",
+   "away": "Cesena",
+   "score": {
+    "ft": [
+     3,
+     2
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1973,
+   "mins": {
+    "adani-amos": 90,
+    "battisodo-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "paris-adelmo": 90,
+    "trevisanello-carlo": 90,
+    "colomba-franco": 90,
+    "ferrara-giorgio": 90,
+    "fiorini-giuliano": 90
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 17,
+     "extra": null,
+     "team": "BOL",
+     "player": "trevisanello-carlo",
+     "player_name": "Trevisanello C.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 32,
+     "extra": null,
+     "team": "BOL",
+     "player": "fiorini-giuliano",
+     "player_name": "Fiorini G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 51,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bertarelli G.",
+     "assist": null,
+     "kind": "penalty"
+    },
+    {
+     "type": "goal",
+     "min": 74,
+     "extra": null,
+     "team": "BOL",
+     "player": "colomba-franco",
+     "player_name": "Colomba F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Rognoni G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "battisodo-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "paris-adelmo",
+     "trevisanello-carlo",
+     "colomba-franco",
+     "ferrara-giorgio",
+     "fiorini-giuliano"
+    ],
+    "bench": []
+   },
+   "subs": []
+  },
+  {
+   "id": "1975-05-25-juventus-coppa-italia",
+   "season": "1974/75",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone B",
+    "stage": "group",
+    "number": 1,
+    "leg": null
+   },
+   "date": "1975-05-25",
+   "home": "Bologna",
+   "away": "Juventus",
+   "score": {
+    "ft": [
+     0,
+     5
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1974,
+   "mins": {
+    "adani-amos": 90,
+    "battisodo-franco": 90,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "paris-adelmo": 90,
+    "trevisanello-carlo": 90,
+    "ghetti-pierino": 50,
+    "pecci-eraldo": 90,
+    "colomba-franco": 90,
+    "fiorini-giuliano": 41
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 9,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Anastasi P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 10,
+     "extra": null,
+     "team": "BOL",
+     "player": "cresci-franco",
+     "player_name": "Cresci F.",
+     "assist": null,
+     "kind": "own_goal"
+    },
+    {
+     "type": "goal",
+     "min": 45,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Anastasi P.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 75,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Viola F.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 81,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Anastasi P.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "adani-amos",
+     "battisodo-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "paris-adelmo",
+     "trevisanello-carlo",
+     "ghetti-pierino",
+     "pecci-eraldo",
+     "colomba-franco"
+    ],
+    "bench": [
+     "fiorini-giuliano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 50,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "ghetti-pierino"
+    }
+   ]
+  },
+  {
+   "id": "1975-05-29-milan-coppa-italia",
+   "season": "1974/75",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone B",
+    "stage": "group",
+    "number": 2,
+    "leg": null
+   },
+   "date": "1975-05-29",
+   "home": "Milan",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Milano",
+   "num": 1975,
+   "mins": {
+    "buso-sergio": 90,
+    "battisodo-franco": 50,
+    "bellugi-mauro": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 46,
+    "paris-adelmo": 90,
+    "pecci-eraldo": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "trevisanello-carlo": 45,
+    "caporale-vittorio": 41
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 55,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Calloni E.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "bellugi-mauro",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "paris-adelmo",
+     "pecci-eraldo",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "trevisanello-carlo",
+     "caporale-vittorio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "trevisanello-carlo",
+     "out": "massimelli-lionello"
+    },
+    {
+     "min": 50,
+     "extra": null,
+     "in": "caporale-vittorio",
+     "out": "battisodo-franco"
+    }
+   ]
+  },
+  {
+   "id": "1975-06-12-inter-coppa-italia",
+   "season": "1974/75",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone B",
+    "stage": "group",
+    "number": 3,
+    "leg": null
+   },
+   "date": "1975-06-12",
+   "home": "Bologna",
+   "away": "Inter",
+   "score": {
+    "ft": [
+     0,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1976,
+   "mins": {
+    "buso-sergio": 90,
+    "bellugi-mauro": 90,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "roversi-tazio": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 70,
+    "paris-adelmo": 90,
+    "pecci-eraldo": 90,
+    "colomba-franco": 90,
+    "savoldi-giuseppe": 90,
+    "trevisanello-carlo": 21
+   },
+   "events": [],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "bellugi-mauro",
+     "caporale-vittorio",
+     "cresci-franco",
+     "roversi-tazio",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "paris-adelmo",
+     "pecci-eraldo",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "trevisanello-carlo"
+    ]
+   },
+   "subs": [
+    {
+     "min": 70,
+     "extra": null,
+     "in": "trevisanello-carlo",
+     "out": "massimelli-lionello"
+    }
+   ]
+  },
+  {
+   "id": "1975-06-15-juventus-coppa-italia",
+   "season": "1974/75",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone B",
+    "stage": "group",
+    "number": 4,
+    "leg": null
+   },
+   "date": "1975-06-15",
+   "home": "Juventus",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     1,
+     0
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Torino",
+   "num": 1977,
+   "mins": {
+    "buso-sergio": 90,
+    "bellugi-mauro": 90,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "paris-adelmo": 90,
+    "trevisanello-carlo": 90,
+    "pecci-eraldo": 90,
+    "colomba-franco": 65,
+    "savoldi-giuseppe": 90,
+    "ferrara-giorgio": 26
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 60,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Bettega R.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "bellugi-mauro",
+     "caporale-vittorio",
+     "cresci-franco",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "paris-adelmo",
+     "trevisanello-carlo",
+     "pecci-eraldo",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "ferrara-giorgio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 65,
+     "extra": null,
+     "in": "ferrara-giorgio",
+     "out": "colomba-franco"
+    }
+   ]
+  },
+  {
+   "id": "1975-06-19-milan-coppa-italia",
+   "season": "1974/75",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone B",
+    "stage": "group",
+    "number": 5,
+    "leg": null
+   },
+   "date": "1975-06-19",
+   "home": "Bologna",
+   "away": "Milan",
+   "score": {
+    "ft": [
+     1,
+     4
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Bologna",
+   "num": 1978,
+   "mins": {
+    "buso-sergio": 90,
+    "bellugi-mauro": 72,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "paris-adelmo": 90,
+    "trevisanello-carlo": 90,
+    "pecci-eraldo": 90,
+    "colomba-franco": 46,
+    "savoldi-giuseppe": 90,
+    "ferrara-giorgio": 45,
+    "fiorini-giuliano": 19
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 33,
+     "extra": null,
+     "team": "BOL",
+     "player": "massimelli-lionello",
+     "player_name": "Massimelli L.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 35,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Calloni E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 58,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Biasiolo G.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 71,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Calloni E.",
+     "assist": null,
+     "kind": "open"
+    },
+    {
+     "type": "goal",
+     "min": 80,
+     "extra": null,
+     "team": "OPP",
+     "player": null,
+     "player_name": "Chiarugi L.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "bellugi-mauro",
+     "caporale-vittorio",
+     "cresci-franco",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "paris-adelmo",
+     "trevisanello-carlo",
+     "pecci-eraldo",
+     "colomba-franco",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "ferrara-giorgio",
+     "fiorini-giuliano"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "ferrara-giorgio",
+     "out": "colomba-franco"
+    },
+    {
+     "min": 72,
+     "extra": null,
+     "in": "fiorini-giuliano",
+     "out": "bellugi-mauro"
+    }
+   ]
+  },
+  {
+   "id": "1975-06-22-inter-coppa-italia",
+   "season": "1974/75",
+   "competition": "Coppa Italia",
+   "round": {
+    "label": "Girone B",
+    "stage": "group",
+    "number": 6,
+    "leg": null
+   },
+   "date": "1975-06-22",
+   "home": "Inter",
+   "away": "Bologna",
+   "score": {
+    "ft": [
+     0,
+     1
+    ],
+    "aet": null,
+    "pens": null
+   },
+   "excel_score": null,
+   "diretta": null,
+   "status": "enriched",
+   "coach": "pesaola-bruno",
+   "city": "Milano",
+   "num": 1979,
+   "mins": {
+    "buso-sergio": 90,
+    "battisodo-franco": 90,
+    "caporale-vittorio": 90,
+    "cresci-franco": 90,
+    "maselli-claudio": 90,
+    "massimelli-lionello": 90,
+    "paris-adelmo": 90,
+    "trevisanello-carlo": 46,
+    "vieri-roberto": 90,
+    "brugnera-mario": 90,
+    "savoldi-giuseppe": 90,
+    "ferrara-giorgio": 45
+   },
+   "events": [
+    {
+     "type": "goal",
+     "min": 85,
+     "extra": null,
+     "team": "BOL",
+     "player": "ferrara-giorgio",
+     "player_name": "Ferrara G.",
+     "assist": null,
+     "kind": "open"
+    }
+   ],
+   "lineups": {
+    "starters": [
+     "buso-sergio",
+     "battisodo-franco",
+     "caporale-vittorio",
+     "cresci-franco",
+     "maselli-claudio",
+     "massimelli-lionello",
+     "paris-adelmo",
+     "trevisanello-carlo",
+     "vieri-roberto",
+     "brugnera-mario",
+     "savoldi-giuseppe"
+    ],
+    "bench": [
+     "ferrara-giorgio"
+    ]
+   },
+   "subs": [
+    {
+     "min": 46,
+     "extra": null,
+     "in": "ferrara-giorgio",
+     "out": "trevisanello-carlo"
+    }
+   ]
+  }
+ ]
+}
