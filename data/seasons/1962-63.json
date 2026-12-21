@@ -1,0 +1,3182 @@
+{
+  "season": "1962/63",
+  "matches": [
+    {
+      "id": "1962-09-09-sambenedettese-coppa-italia",
+      "season": "1962/63",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Primo turno",
+        "stage": "r64",
+        "number": null,
+        "leg": null
+      },
+      "date": "1962-09-09",
+      "home": "Sambenedettese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "San Benedetto del Tronto",
+      "num": 1436,
+      "goals_unknown": true,
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1962-09-16-vicenza-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1962-09-16",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1437,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "lorenzini-edmondo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "franzini-bruno": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puia",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "capra-bruno",
+          "player_name": "Capra B.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "lorenzini-edmondo",
+          "tumburus-paride",
+          "janich-francesco",
+          "franzini-bruno",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-09-23-venezia-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1962-09-23",
+      "home": "Venezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Venezia",
+      "num": 1438,
+      "mins": {
+        "santarelli-attilio": 90,
+        "lorenzini-edmondo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "lorenzini-edmondo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-09-30-palermo-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1962-09-30",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1439,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-10-07-juventus-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1962-10-07",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Torino",
+      "num": 1440,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Crippa",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Siciliano",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-10-14-modena-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1962-10-14",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          7,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1441,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Goldoni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-10-21-atalanta-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1962-10-21",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bergamo",
+      "num": 1442,
+      "mins": {
+        "santarelli-attilio": 90,
+        "lorenzini-edmondo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mereghetti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "lorenzini-edmondo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-10-28-spal-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1962-10-28",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1443,
+      "mins": {
+        "santarelli-attilio": 90,
+        "lorenzini-edmondo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "franzini-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "De Souza",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "lorenzini-edmondo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "franzini-bruno",
+          "bulgarelli-giacomo",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-11-01-milan-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1962-11-01",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Milano",
+      "num": 1444,
+      "mins": {
+        "santarelli-attilio": 90,
+        "lorenzini-edmondo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "franzini-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Del Vecchio",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rivera",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "lorenzini-edmondo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "franzini-bruno",
+          "bulgarelli-giacomo",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-11-04-roma-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1962-11-04",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Roma",
+      "num": 1445,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "franzini-bruno": 90,
+        "bulgarelli-giacomo": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Orlando",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Orlando",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Charles",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "franzini-bruno",
+          "bulgarelli-giacomo",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-11-18-torino-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1962-11-18",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1446,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "renna-antonio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "renna-antonio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-11-25-sampdoria-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1962-11-25",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Genova",
+      "num": 1447,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "demarco-hector": 90,
+        "haller-helmut": 90,
+        "perani-marino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Da Silva",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "renna-antonio",
+          "player_name": "Renna A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vincenzi",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "demarco-hector",
+          "haller-helmut",
+          "perani-marino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-12-05-torino-coppa-italia",
+      "season": "1962/63",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Terzo turno",
+        "stage": "r16",
+        "number": null,
+        "leg": null
+      },
+      "date": "1962-12-05",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": [
+          2,
+          2
+        ],
+        "pens": [
+          5,
+          6
+        ]
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1448,
+      "goals_unknown": true,
+      "shootout_unknown": true,
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1962-12-09-catania-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1962-12-09",
+      "home": "Bologna",
+      "away": "Catania",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1449,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "lorenzini-edmondo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "perani-marino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "lorenzini-edmondo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "perani-marino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-12-16-inter-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1962-12-16",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          0,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1450,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "capra-bruno": 90,
+        "lorenzini-edmondo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "perani-marino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jair",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jair",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maschio",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corso",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "lorenzini-edmondo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "perani-marino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-12-23-fiorentina-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1962-12-23",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Firenze",
+      "num": 1451,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "marini-franco": 90,
+        "lorenzini-edmondo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "franzini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Seminario",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Petris",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hamrin",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "marini-franco",
+          "lorenzini-edmondo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "franzini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1962-12-30-napoli-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1962-12-30",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1452,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "furlanis-carlo": 90,
+        "lorenzini-edmondo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "perani-marino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fanello",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "furlanis-carlo",
+          "lorenzini-edmondo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "perani-marino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-01-06-mantova-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1963-01-06",
+      "home": "Mantova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Mantova",
+      "num": 1453,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "furlanis-carlo": 90,
+        "lorenzini-edmondo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "perani-marino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "lorenzini-edmondo",
+          "player_name": "Lorenzini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "lorenzini-edmondo",
+          "player_name": "Lorenzini E.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "furlanis-carlo",
+          "lorenzini-edmondo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "perani-marino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-01-14-genoa-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1963-01-14",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1454,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "furlanis-carlo": 90,
+        "lorenzini-edmondo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Firmani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "tumburus-paride",
+          "player_name": "Tumburus P.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "furlanis-carlo",
+          "lorenzini-edmondo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-01-20-vicenza-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1963-01-20",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Vicenza",
+      "num": 1455,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "lorenzini-edmondo": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "franzini-bruno": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "lorenzini-edmondo",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "franzini-bruno",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-01-27-venezia-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1963-01-27",
+      "home": "Bologna",
+      "away": "Venezia",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1456,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "lorenzini-edmondo": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "franzini-bruno": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "perani-marino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "lorenzini-edmondo",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "franzini-bruno",
+          "nielsen-harald",
+          "haller-helmut",
+          "perani-marino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-02-03-palermo-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1963-02-03",
+      "home": "Palermo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Palermo",
+      "num": 1457,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "furlanis-carlo": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "furlanis-carlo",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-02-10-juventus-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1963-02-10",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1458,
+      "mins": {
+        "cimpiel-paolo": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Del Sol",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Miranda",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-02-17-modena-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1963-02-17",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Modena",
+      "num": 1459,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "furlanis-carlo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "furlanis-carlo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-02-24-atalanta-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1963-02-24",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1460,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-03-03-spal-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1963-03-03",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Ferrara",
+      "num": 1461,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-03-10-milan-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1963-03-10",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1462,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rivera",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-03-17-roma-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1963-03-17",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1463,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "lorenzini-edmondo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "furlanis-carlo": 90,
+        "bulgarelli-giacomo": 90,
+        "franzini-bruno": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "renna-antonio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "lorenzini-edmondo",
+          "tumburus-paride",
+          "janich-francesco",
+          "furlanis-carlo",
+          "bulgarelli-giacomo",
+          "franzini-bruno",
+          "nielsen-harald",
+          "haller-helmut",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-03-31-torino-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1963-03-31",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Torino",
+      "num": 1464,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "lorenzini-edmondo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "franzini-bruno": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "perani-marino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "lorenzini-edmondo",
+          "tumburus-paride",
+          "janich-francesco",
+          "franzini-bruno",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "perani-marino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-04-07-sampdoria-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1963-04-07",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1465,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "furlanis-carlo": 90,
+        "tumburus-paride": 90,
+        "lorenzini-edmondo": 90,
+        "franzini-bruno": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "perani-marino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "franzini-bruno",
+          "player_name": "Franzini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brighenti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "furlanis-carlo",
+          "tumburus-paride",
+          "lorenzini-edmondo",
+          "franzini-bruno",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "perani-marino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-04-14-catania-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1963-04-14",
+      "home": "Catania",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Catania",
+      "num": 1466,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "lorenzini-edmondo": 90,
+        "franzini-bruno": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "perani-marino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Benaglia",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "lorenzini-edmondo",
+          "franzini-bruno",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "perani-marino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-04-21-inter-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1963-04-21",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Milano",
+      "num": 1467,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "furlanis-carlo": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "franzini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zaglio",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Suarez",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jair",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Di Giacomo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jair",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "furlanis-carlo",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "franzini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-04-28-fiorentina-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1963-04-28",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1468,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "franzini-bruno": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "renna-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marchesi",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rimbaldo",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "capra-bruno",
+          "player_name": "Capra B.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "franzini-bruno",
+          "nielsen-harald",
+          "haller-helmut",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-05-05-napoli-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1963-05-05",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bari",
+      "num": 1469,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "franzini-bruno": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "renna-antonio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "franzini-bruno",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-05-19-mantova-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1963-05-19",
+      "home": "Bologna",
+      "away": "Mantova",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1470,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "lorenzini-edmondo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "renna-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sormani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Giagnoni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "renna-antonio",
+          "player_name": "Renna A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "lorenzini-edmondo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-05-26-genoa-serie-a",
+      "season": "1962/63",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1963-05-26",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Genova",
+      "num": 1471,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "furlanis-carlo": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "franzini-bruno": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "renna-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "furlanis-carlo",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "franzini-bruno",
+          "nielsen-harald",
+          "haller-helmut",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1963-05-29-mtk-budapest-coppa-mitropa",
+      "season": "1962/63",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Quarti di finale - Andata",
+        "stage": "qf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1963-05-29",
+      "home": "MTK Budapest",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Budapest",
+      "num": 1472,
+      "country": "Ungheria",
+      "goals_unknown": true,
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1963-06-05-mtk-budapest-coppa-mitropa",
+      "season": "1962/63",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Quarti di finale - Ritorno",
+        "stage": "qf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1963-06-05",
+      "home": "Bologna",
+      "away": "MTK Budapest",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1473,
+      "goals_unknown": true,
+      "mins": {},
+      "events": []
+    }
+  ]
+}

@@ -179,6 +179,17 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1962/63
+- Numerazione bolognafc.it (1436-1473) ricavata a ritroso dall'ordine cronologico, senza leggere la pagina della stagione.
+- Serie A: nell'estrazione di RSSSF risultava Napoli-Palermo 3-0; corretto in 3-1 per far coincidere gol fatti e subiti di Napoli e Palermo con la classifica ufficiale. Da verificare.
+- Venezia-Milan 0-2 (18ª) e Napoli-Modena 0-2 (31ª) sono assegnate a tavolino; Bologna-Genoa (17ª) giocata lunedì 14/1/1963.
+- Inter-Bologna (30ª): 21/4/1963 per RSSSF, 28/4 per historical-lineups (stessa data di Bologna-Fiorentina, quindi probabile errore). Napoli-Bologna (32ª) giocata a Bari.
+- Espulsioni di Capra (1ª e 31ª), Lorenzini (16ª) e Tumburus (17ª): da RSSSF e historical-lineups, senza minuto; la 16ª e la 17ª risultano in un solo elenco.
+- Gol del Bologna a Inter e Fiorentina: autoreti avversarie (Zaglio, Rimbaldo), da RSSSF; il testo di RSSSF per Zaglio è ambiguo.
+- Coppa Italia: Sambenedettese-Bologna 9/9/1962; Bologna-Torino (3° turno) data indicativa 5/12/1962 (RSSSF indica 5-9 dicembre); rigori 5-6 per RSSSF, 3-4 per Wikipedia. Marcatori e formazioni del Bologna non trovati.
+- Coppa Mitropa 1963: date 29/5 e 5/6/1963 (RSSSF indica solo i turni); ritorno a Bologna dedotto dall'ordine dei risultati. Marcatori e formazioni non trovati. La Mitropa 1962 (finale persa col Vasas) appartiene alla stagione 1961/62, non ancora inserita.
+- Giocatori nuovi: Santarelli, Cimpiel, F. Marini (date di nascita da historical-lineups).
+
 ## 1963/64
 - Numerazione bolognafc.it (1474-1516) ricavata a ritroso dall'ordine cronologico, senza leggere la pagina della stagione.
 - Serie A: nell'estrazione di RSSSF risultavano Messina-Vicenza 0-2 e Bari-Genoa 1-2; corretti in 2-0 e 0-2 per far coincidere la classifica con quella ufficiale (Wikipedia, Tuttomercatoweb). Da verificare Bari-Genoa.

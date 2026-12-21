@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 2638 (arricchite: 2516, solo seed: 122)
+- partite: 2676 (arricchite: 2550, solo seed: 126)
 - errori: 0
-- avvisi: 1699
+- avvisi: 1733
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1962-09-16-vicenza-serie-a: id diretta mancante
+- 1962-09-23-venezia-serie-a: id diretta mancante
+- 1962-09-30-palermo-serie-a: id diretta mancante
+- 1962-10-07-juventus-serie-a: id diretta mancante
+- 1962-10-14-modena-serie-a: id diretta mancante
+- 1962-10-21-atalanta-serie-a: id diretta mancante
+- 1962-10-28-spal-serie-a: id diretta mancante
+- 1962-11-01-milan-serie-a: id diretta mancante
+- 1962-11-04-roma-serie-a: id diretta mancante
+- 1962-11-18-torino-serie-a: id diretta mancante
+- 1962-11-25-sampdoria-serie-a: id diretta mancante
+- 1962-12-09-catania-serie-a: id diretta mancante
+- 1962-12-16-inter-serie-a: id diretta mancante
+- 1962-12-23-fiorentina-serie-a: id diretta mancante
+- 1962-12-30-napoli-serie-a: id diretta mancante
+- 1963-01-06-mantova-serie-a: id diretta mancante
+- 1963-01-14-genoa-serie-a: id diretta mancante
+- 1963-01-20-vicenza-serie-a: id diretta mancante
+- 1963-01-27-venezia-serie-a: id diretta mancante
+- 1963-02-03-palermo-serie-a: id diretta mancante
+- 1963-02-10-juventus-serie-a: id diretta mancante
+- 1963-02-17-modena-serie-a: id diretta mancante
+- 1963-02-24-atalanta-serie-a: id diretta mancante
+- 1963-03-03-spal-serie-a: id diretta mancante
+- 1963-03-10-milan-serie-a: id diretta mancante
+- 1963-03-17-roma-serie-a: id diretta mancante
+- 1963-03-31-torino-serie-a: id diretta mancante
+- 1963-04-07-sampdoria-serie-a: id diretta mancante
+- 1963-04-14-catania-serie-a: id diretta mancante
+- 1963-04-21-inter-serie-a: id diretta mancante
+- 1963-04-28-fiorentina-serie-a: id diretta mancante
+- 1963-05-05-napoli-serie-a: id diretta mancante
+- 1963-05-19-mantova-serie-a: id diretta mancante
+- 1963-05-26-genoa-serie-a: id diretta mancante
 - 1963-09-15-genoa-serie-a: id diretta mancante
 - 1963-09-22-torino-serie-a: id diretta mancante
 - 1963-09-25-atalanta-serie-a: id diretta mancante
