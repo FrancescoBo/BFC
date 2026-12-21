@@ -179,6 +179,16 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1958/59
+- Nessuna formazione trovata: tutte le 36 partite sono 'seed' con marcatori, senza presenze né minuti.
+- Allenatore: Alfredo Foni (it.wikipedia, federossoblu, goal.com); worldfootball.net indica Ljubo Benčić per il 1958-59 e it.wikipedia lo elenca come allenatore insieme a Foni (direttore tecnico). Da chiarire il ruolo di ciascuno.
+- Numerazione 1274-1309 ricavata a ritroso dal numero della prima gara 1959/60 (1310) e dall'ordine cronologico: non letta su bolognafc.it.
+- Sampdoria-Bologna (33ª) giocata il 31/5/1959 (nota di RSSSF: la giornata è datata 2/6); Roma-Alessandria (14ª) assegnata a tavolino 0-2.
+- Coppa Italia 1958-59: Bologna-Milan 3-2 il 10/5/1959 (marcatori dalla pagina del Milan su Wikipedia); Genoa-Bologna 2-1 il 14/6/1959 (it.wikipedia; marcatori Maccacaro, Pascutti, Barison da digilander/mikyegenny). Finale Juventus-Inter 4-1 (Wikipedia en e Juventus), mentre un riepilogo di RSSSF riporta 3-1: usato 4-1. Date degli altri ottavi e quarti non riportate.
+- La Coppa Italia 1958 (giugno-novembre 1958, vinta dalla Lazio, con il Bologna eliminato in semifinale dalla Fiorentina) è stata assegnata alla stagione 1957/58, non inserita.
+- Luigi Bodi: data di nascita non trovata. Humberto Maschio: 20/2/1933 (Commons, enciclopediadelcalcio; it.wikipedia riporta il 10/2).
+- Giocatori nuovi: Maschio, Bodi. Nuovo allenatore: Foni (Udine, 20/1/1911).
+
 ## 1959/60
 - Nessuna formazione trovata (historical-lineups.com non copre la stagione): tutte le 38 partite sono 'seed' con marcatori, senza presenze né minuti. Formazioni note ma non inserite, per non avere presenze solo in due gare: Bologna-Lazio 20/9/1959 (Giorcelli, Rota, Pavinato, Mialich, Greco, Fogli, Pascutti, Demarco, Pivatelli, Campana, Fascetti) e Bologna-Lazio di Coppa Italia 8/6/1960 (Giorcelli, Rota, Marini, Tumburus, Mialich, Bulgarelli, Renna, Demarco, Pivatelli, Campana, Fascetti), da laziostories.com.
 - Numerazione 1310-1347 ricavata a ritroso dal numero della prima gara 1960/61 (1348) e dall'ordine cronologico, compreso il Mitropa 1960: non letta su bolognafc.it.
