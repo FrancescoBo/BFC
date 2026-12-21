@@ -1,0 +1,3095 @@
+{
+  "season": "1964/65",
+  "matches": [
+    {
+      "id": "1964-09-09-anderlecht-coppa-dei-campioni",
+      "season": "1964/65",
+      "competition": "Coppa dei Campioni",
+      "round": {
+        "label": "Primo turno - Andata",
+        "stage": "r32",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1964-09-09",
+      "home": "Anderlecht",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bruxelles",
+      "num": 1517,
+      "country": "Belgio",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Van Himst",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1964-09-13-atalanta-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1964-09-13",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bergamo",
+      "num": 1518,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "muccini-manlio": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mereghetti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nova",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "muccini-manlio",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-09-20-vicenza-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1964-09-20",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1519,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-09-27-genoa-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1964-09-27",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Genova",
+      "num": 1520,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-10-04-messina-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1964-10-04",
+      "home": "Bologna",
+      "away": "Messina",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1521,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "muccini-manlio": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "turra-faustino": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "maraschi-mario": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "muccini-manlio",
+          "fogli-romano",
+          "perani-marino",
+          "turra-faustino",
+          "nielsen-harald",
+          "haller-helmut",
+          "maraschi-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-10-07-anderlecht-coppa-dei-campioni",
+      "season": "1964/65",
+      "competition": "Coppa dei Campioni",
+      "round": {
+        "label": "Primo turno - Ritorno",
+        "stage": "r32",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1964-10-07",
+      "home": "Bologna",
+      "away": "Anderlecht",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1522,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stockman",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1964-10-11-sampdoria-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1964-10-11",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1523,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "corradi-sidio": 90,
+        "bulgarelli-giacomo": 90,
+        "bui-gianni": 90,
+        "turra-faustino": 90,
+        "maraschi-mario": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barison",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "corradi-sidio",
+          "bulgarelli-giacomo",
+          "bui-gianni",
+          "turra-faustino",
+          "maraschi-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-10-14-anderlecht-coppa-dei-campioni",
+      "season": "1964/65",
+      "competition": "Coppa dei Campioni",
+      "round": {
+        "label": "Primo turno - Spareggio",
+        "stage": "r32",
+        "number": null,
+        "leg": 3
+      },
+      "date": "1964-10-14",
+      "home": "Anderlecht",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": [
+          0,
+          0
+        ],
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Barcellona",
+      "num": 1524,
+      "country": "Spagna",
+      "mins": {},
+      "events": []
+    },
+    {
+      "id": "1964-10-18-juventus-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1964-10-18",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Torino",
+      "num": 1525,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "bui-gianni": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bercellino",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "bui-gianni",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-10-25-lazio-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1964-10-25",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1526,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-11-08-roma-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1964-11-08",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Roma",
+      "num": 1527,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nicolè",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-11-15-fiorentina-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1964-11-15",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Firenze",
+      "num": 1528,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "maraschi-mario": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pirovano",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "maraschi-mario",
+          "player_name": "Maraschi M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maschio",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "maraschi-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-11-22-inter-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1964-11-22",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1529,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "maraschi-mario": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "maraschi-mario",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-11-29-mantova-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1964-11-29",
+      "home": "Mantova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Mantova",
+      "num": 1530,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "maraschi-mario": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "maraschi-mario",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-12-13-foggia-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1964-12-13",
+      "home": "Bologna",
+      "away": "Foggia",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1531,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Favalli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nocera",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-12-20-milan-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1964-12-20",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Milano",
+      "num": 1532,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rivera",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Amarildo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lodetti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1964-12-27-varese-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1964-12-27",
+      "home": "Bologna",
+      "away": "Varese",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1533,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "maraschi-mario": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "maraschi-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-01-03-torino-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1965-01-03",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1534,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "maraschi-mario": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "maraschi-mario",
+          "player_name": "Maraschi M.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "maraschi-mario",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-01-10-cagliari-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1965-01-10",
+      "home": "Cagliari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Cagliari",
+      "num": 1535,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "tentorio-marcello": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "janich-francesco",
+          "tentorio-marcello",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-01-17-catania-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1965-01-17",
+      "home": "Bologna",
+      "away": "Catania",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1536,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "muccini-manlio": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "maraschi-mario": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "muccini-manlio",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "maraschi-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-01-24-atalanta-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1965-01-24",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1537,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Petroni",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-01-31-vicenza-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1965-01-31",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Vicenza",
+      "num": 1538,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "maraschi-mario": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fontana",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "maraschi-mario",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-02-07-genoa-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1965-02-07",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1539,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "maraschi-mario": 90,
+        "turra-faustino": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "turra-faustino",
+          "player_name": "Turra F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bicicli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "maraschi-mario",
+          "turra-faustino",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-02-14-messina-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1965-02-14",
+      "home": "Messina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Messina",
+      "num": 1540,
+      "mins": {
+        "rado-rino": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "maraschi-mario": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "muccini-manlio": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Schultz",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "tumburus-paride",
+          "player_name": "Tumburus P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Schultz",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "maraschi-mario",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "muccini-manlio",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-02-21-sampdoria-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1965-02-21",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Genova",
+      "num": 1541,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "corradi-sidio": 90,
+        "bulgarelli-giacomo": 90,
+        "tentorio-marcello": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "corradi-sidio",
+          "bulgarelli-giacomo",
+          "tentorio-marcello",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-02-28-juventus-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1965-02-28",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1542,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "maraschi-mario": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stacchini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "maraschi-mario",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-03-07-lazio-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1965-03-07",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Roma",
+      "num": 1543,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "maraschi-mario": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mari",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "maraschi-mario",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-03-21-roma-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1965-03-21",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1544,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "maraschi-mario": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tamborini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nicolè",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "maraschi-mario",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-03-28-fiorentina-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1965-03-28",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1545,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "tumburus-paride": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hamrin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "tumburus-paride",
+          "player_name": "Tumburus P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "tumburus-paride",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-04-04-inter-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1965-04-04",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Milano",
+      "num": 1546,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "muccini-manlio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corso",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bedin",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "muccini-manlio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-04-11-mantova-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1965-04-11",
+      "home": "Bologna",
+      "away": "Mantova",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1547,
+      "mins": {
+        "negri-william": 90,
+        "roversi-tazio": 90,
+        "muccini-manlio": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ciccolo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "roversi-tazio",
+          "muccini-manlio",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-04-16-juventus-coppa-italia",
+      "season": "1964/65",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Quarti di finale",
+        "stage": "qf",
+        "number": null,
+        "leg": null
+      },
+      "date": "1965-04-16",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": [
+          0,
+          0
+        ],
+        "pens": [
+          4,
+          5
+        ]
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1548,
+      "shootout_unknown": true,
+      "mins": {},
+      "events": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1965-04-25-foggia-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1965-04-25",
+      "home": "Foggia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Foggia",
+      "num": 1549,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "fogli-romano": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "furlanis-carlo",
+          "player_name": "Furlanis C.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nocera",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "fogli-romano",
+          "muccini-manlio",
+          "janich-francesco",
+          "tumburus-paride",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-05-09-milan-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1965-05-09",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1550,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "maraschi-mario": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrario",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrario",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "maraschi-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-05-16-varese-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1965-05-16",
+      "home": "Varese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Varese",
+      "num": 1551,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "tentorio-marcello": 90,
+        "turra-faustino": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "bui-gianni": 90,
+        "maraschi-mario": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "tentorio-marcello",
+          "turra-faustino",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "bui-gianni",
+          "maraschi-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-05-23-torino-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1965-05-23",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Torino",
+      "num": 1552,
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "tentorio-marcello": 90,
+        "turra-faustino": 90,
+        "maraschi-mario": 90,
+        "perani-marino": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hitchens",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Simoni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Simoni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hitchens",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Meroni",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "capra-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "tentorio-marcello",
+          "turra-faustino",
+          "maraschi-mario",
+          "perani-marino",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-05-30-cagliari-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1965-05-30",
+      "home": "Bologna",
+      "away": "Cagliari",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1553,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "muccini-manlio": 90,
+        "tentorio-marcello": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nenè",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rizzo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nenè",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "muccini-manlio",
+          "tentorio-marcello",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1965-06-06-catania-serie-a",
+      "season": "1964/65",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1965-06-06",
+      "home": "Catania",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Catania",
+      "num": 1554,
+      "mins": {
+        "negri-william": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "turra-faustino": 90,
+        "nielsen-harald": 90,
+        "fara-mario": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Danova",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Danova",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Calvanese",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Facchin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "capra-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "turra-faustino",
+          "nielsen-harald",
+          "fara-mario",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

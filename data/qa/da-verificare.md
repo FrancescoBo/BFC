@@ -179,6 +179,14 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1964/65
+- Numerazione bolognafc.it (1517-1554) ricavata dall'ordine cronologico, senza leggere la pagina della stagione.
+- Coppa dei Campioni, primo turno con l'Anderlecht: spareggio a Barcellona il 14/10/1964 (0-0 dopo i supplementari, qualificazione per sorteggio); squadra di casa indicata: Anderlecht. Nessuna formazione per le tre gare europee né per la Coppa Italia.
+- Coppa Italia, Bologna-Juventus 0-0 ai quarti (16/4/1965): rigori 4-5, rigoristi e marcatori non rilevati.
+- Espulsioni di Pascutti (Milan-Bologna), Maraschi (Bologna-Torino) e Nielsen (Catania-Bologna) senza minuto.
+- Tabellone Coppa dei Campioni: campo e date delle sfide non del Bologna dedotti dall'ordine della fonte (RSSSF), non verificati.
+- Giocatori nuovi: Capra, Maraschi, Corradi, Bui (date di nascita da historical-lineups); allenatore Bernardini (data e luogo di nascita da fonti generali).
+
 ## 1965/66
 - Numerazione bolognafc.it (1555-1589) ricavata dall'ordine cronologico, senza leggere la pagina della stagione.
 - Bologna-Cagliari (1ª giornata): 5/9/1965 per RSSSF e historical-lineups, 6/9/1965 per Transfermarkt.

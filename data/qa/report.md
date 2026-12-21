@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 2557 (arricchite: 2447, solo seed: 110)
+- partite: 2595 (arricchite: 2481, solo seed: 114)
 - errori: 0
-- avvisi: 1630
+- avvisi: 1664
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1964-09-13-atalanta-serie-a: id diretta mancante
+- 1964-09-20-vicenza-serie-a: id diretta mancante
+- 1964-09-27-genoa-serie-a: id diretta mancante
+- 1964-10-04-messina-serie-a: id diretta mancante
+- 1964-10-11-sampdoria-serie-a: id diretta mancante
+- 1964-10-18-juventus-serie-a: id diretta mancante
+- 1964-10-25-lazio-serie-a: id diretta mancante
+- 1964-11-08-roma-serie-a: id diretta mancante
+- 1964-11-15-fiorentina-serie-a: id diretta mancante
+- 1964-11-22-inter-serie-a: id diretta mancante
+- 1964-11-29-mantova-serie-a: id diretta mancante
+- 1964-12-13-foggia-serie-a: id diretta mancante
+- 1964-12-20-milan-serie-a: id diretta mancante
+- 1964-12-27-varese-serie-a: id diretta mancante
+- 1965-01-03-torino-serie-a: id diretta mancante
+- 1965-01-10-cagliari-serie-a: id diretta mancante
+- 1965-01-17-catania-serie-a: id diretta mancante
+- 1965-01-24-atalanta-serie-a: id diretta mancante
+- 1965-01-31-vicenza-serie-a: id diretta mancante
+- 1965-02-07-genoa-serie-a: id diretta mancante
+- 1965-02-14-messina-serie-a: id diretta mancante
+- 1965-02-21-sampdoria-serie-a: id diretta mancante
+- 1965-02-28-juventus-serie-a: id diretta mancante
+- 1965-03-07-lazio-serie-a: id diretta mancante
+- 1965-03-21-roma-serie-a: id diretta mancante
+- 1965-03-28-fiorentina-serie-a: id diretta mancante
+- 1965-04-04-inter-serie-a: id diretta mancante
+- 1965-04-11-mantova-serie-a: id diretta mancante
+- 1965-04-25-foggia-serie-a: id diretta mancante
+- 1965-05-09-milan-serie-a: id diretta mancante
+- 1965-05-16-varese-serie-a: id diretta mancante
+- 1965-05-23-torino-serie-a: id diretta mancante
+- 1965-05-30-cagliari-serie-a: id diretta mancante
+- 1965-06-06-catania-serie-a: id diretta mancante
 - 1965-09-05-cagliari-serie-a: id diretta mancante
 - 1965-09-12-varese-serie-a: id diretta mancante
 - 1965-09-19-foggia-serie-a: id diretta mancante
