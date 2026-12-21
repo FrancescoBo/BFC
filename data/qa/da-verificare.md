@@ -179,13 +179,22 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1960/61
+- Numerazione ufficiale da bolognafc.it (1348-1383 e Mitropa 1384-1386, 1399, 1401, 1419, 1423).
+- Udinese-Bologna (11ª): 4/1/1961 per bolognafc.it e historical-lineups; RSSSF indica il 18/1/1961. SPAL-Bologna (24ª): 19/3/1961 (historical-lineups scrive 12/3).
+- Bologna-Atalanta (9ª): RSSSF cita quattro gol del Bologna ma il risultato è 3-1: il primo gol è un'autorete di Santarelli.
+- Allenatore Federico Allasio per campionato e Coppa Italia; per le tre gare del girone Mitropa (giugno-luglio 1961) attribuito a Bernardini senza verifica.
+- Coppa Italia: Bologna-Lecco 4-2 dopo i supplementari, punteggio al 90' non noto (registrato 4-2 anche dopo i 90'); minuti dei gol non noti. Bologna-Roma 0-3 (8/3/1961).
+- Mitropa 1961: tabelle dei gironi da Wikipedia (en); RSSSF riporta Sampdoria-Spartak Stalingrad 1-1 (Sampdoria 2 punti, Spartak 1). Il Kladno risulta qualificato con 3 punti mentre Austria Vienna e ČH Bratislava ne hanno 4: da verificare la regola di qualificazione o le tabelle. Marcatori Stalingrad-Bologna: Demarco e Veronesi 2 (bolognafc.it), Wikipedia cita solo «Gualtieri». Ritorno col Kladno: Franzini 70' (Wikipedia), Rossini per bolognafc.it. Minuti dei gol noti solo per semifinale e finale; formazioni non inserite.
+- Espulsioni (Perani, Cervellati, Pascutti) senza minuto. Quarti e semifinali di Coppa Italia senza date.
+- Giocatori nuovi: Giorcelli, Rota, Cappa, Greco (Fedele), Burelli, Campana (Sergio), Bonafin; allenatore nuovo: Allasio.
+
 ## 1961/62
-- Numerazione bolognafc.it (1397-1435) ricavata a ritroso dall'ordine cronologico, senza leggere la pagina della stagione.
-- Date delle partite recuperate (RSSSF): Bologna-Lecco 17/1/1962 (historical-lineups: 31/12/1961), Udinese-Bologna 18/4/1962; Bologna-Fiorentina 10/9/1961 (historical-lineups la data come 3/9).
-- Espulsioni di Vinicio (23ª) e Franzini (28ª) senza minuto. Inter-Bologna 4-6: elenco dei marcatori nerazzurri da ricontrollare (RSSSF cita anche Corso e Suarez nel testo).
-- Coppa Italia: Bologna-Catanzaro 1-1 (rigori 6-7 per Wikipedia; RSSSF riporta 7-8), data 15/10/1961 = turno secondo la it.wikipedia; campo e marcatori non trovati.
-- Coppa Mitropa 1961: semifinale col Kladno datata 1 e 15 novembre 1961 (RSSSF indica solo i turni); finale 14/3 e 4/4/1962 (Wikipedia); marcatori e formazioni non inseriti. Gironi del giugno 1961 non inseriti (stagione 1960/61).
-- Coppa Mitropa 1962 (gironi da maggio a giugno 1962, semifinale con la Dinamo Zagabria, finale persa con il Vasas 5-1 e 2-1): non inserita perché mancano le date di semifinale e finale; de.wikipedia e RSSSF discordano sui campi delle gare con l'Honvéd.
+- Numerazione ufficiale da bolognafc.it (1387-1425, Mitropa 1426-1433, 1437, 1441; 1399, 1401, 1419, 1423 appartengono alla Mitropa 1961 in 1960/61). Udinese-Bologna (34ª): 15/4/1962.
+- Date partite recuperate: Bologna-Lecco 17/1/1962 (historical-lineups: 31/12/1961), Bologna-Fiorentina 10/9/1961 (historical-lineups la data come 3/9).
+- Espulsioni di Vinicio (23ª) e Franzini (28ª) senza minuto. Inter-Bologna 4-6: elenco dei marcatori nerazzurri da ricontrollare.
+- Coppa Italia: Bologna-Catanzaro 1-1, rigori 7-8 (bolognafc.it e RSSSF; altre fonti 6-7); marcatori Vinicio e Mascalaito senza minuto.
+- Mitropa 1962: gironi e semifinali da RSSSF e de.wikipedia (che discordano sui campi di alcune gare dei gironi); minuti dei gol noti solo per le prime due gare; date delle semifinali Atalanta-Vasas non note. Formazioni non inserite. Associata alla stagione 1961/62 per scelta del progetto (finali a settembre-ottobre 1962).
 - Giocatori nuovi: Vinicio (Luis de Menezes, 28/2/1932, Brasile), Cervellati (Cesarino, 15/2/1930), Taverna (Bruno, 9/9/1941), Veronesi (Claudio, 5/7/1943).
 
 ## 1962/63

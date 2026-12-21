@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 2715 (arricchite: 2584, solo seed: 131)
+- partite: 2764 (arricchite: 2618, solo seed: 146)
 - errori: 0
-- avvisi: 1767
+- avvisi: 1801
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1960-09-25-lazio-serie-a: id diretta mancante
+- 1960-10-02-vicenza-serie-a: id diretta mancante
+- 1960-10-09-milan-serie-a: id diretta mancante
+- 1960-10-16-napoli-serie-a: id diretta mancante
+- 1960-10-23-catania-serie-a: id diretta mancante
+- 1960-11-06-bari-serie-a: id diretta mancante
+- 1960-11-13-spal-serie-a: id diretta mancante
+- 1960-11-20-juventus-serie-a: id diretta mancante
+- 1960-11-27-atalanta-serie-a: id diretta mancante
+- 1960-12-04-inter-serie-a: id diretta mancante
+- 1960-12-25-torino-serie-a: id diretta mancante
+- 1961-01-01-roma-serie-a: id diretta mancante
+- 1961-01-04-udinese-serie-a: id diretta mancante
+- 1961-01-08-padova-serie-a: id diretta mancante
+- 1961-01-15-fiorentina-serie-a: id diretta mancante
+- 1961-01-22-lecco-serie-a: id diretta mancante
+- 1961-01-29-sampdoria-serie-a: id diretta mancante
+- 1961-02-05-lazio-serie-a: id diretta mancante
+- 1961-02-12-vicenza-serie-a: id diretta mancante
+- 1961-02-19-milan-serie-a: id diretta mancante
+- 1961-02-26-napoli-serie-a: id diretta mancante
+- 1961-03-05-catania-serie-a: id diretta mancante
+- 1961-03-12-bari-serie-a: id diretta mancante
+- 1961-03-19-spal-serie-a: id diretta mancante
+- 1961-03-26-juventus-serie-a: id diretta mancante
+- 1961-04-02-atalanta-serie-a: id diretta mancante
+- 1961-04-09-inter-serie-a: id diretta mancante
+- 1961-04-16-udinese-serie-a: id diretta mancante
+- 1961-04-30-torino-serie-a: id diretta mancante
+- 1961-05-07-roma-serie-a: id diretta mancante
+- 1961-05-14-padova-serie-a: id diretta mancante
+- 1961-05-21-fiorentina-serie-a: id diretta mancante
+- 1961-05-30-lecco-serie-a: id diretta mancante
+- 1961-06-04-sampdoria-serie-a: id diretta mancante
 - 1961-08-27-palermo-serie-a: id diretta mancante
 - 1961-09-03-lecco-serie-a: id diretta mancante
 - 1961-09-10-fiorentina-serie-a: id diretta mancante
@@ -41,7 +75,7 @@
 - 1962-03-25-roma-serie-a: id diretta mancante
 - 1962-04-01-inter-serie-a: id diretta mancante
 - 1962-04-08-sampdoria-serie-a: id diretta mancante
-- 1962-04-18-udinese-serie-a: id diretta mancante
+- 1962-04-15-udinese-serie-a: id diretta mancante
 - 1962-09-16-vicenza-serie-a: id diretta mancante
 - 1962-09-23-venezia-serie-a: id diretta mancante
 - 1962-09-30-palermo-serie-a: id diretta mancante

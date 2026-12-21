@@ -1,0 +1,3602 @@
+{
+  "season": "1960/61",
+  "matches": [
+    {
+      "id": "1960-09-18-lecco-coppa-italia",
+      "season": "1960/61",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Secondo turno",
+        "stage": "r32",
+        "number": null,
+        "leg": null
+      },
+      "date": "1960-09-18",
+      "home": "Bologna",
+      "away": "Lecco",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": [
+          4,
+          2
+        ],
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1348,
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bonacchi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cardarelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1960-09-25-lazio-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1960-09-25",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Roma",
+      "num": 1349,
+      "mins": {
+        "santarelli-attilio": 90,
+        "rota-giambattista": 90,
+        "pavinato-mirko": 90,
+        "cappa-lorenzo": 90,
+        "tumburus-paride": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "renna-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mattei",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "campana-sergio",
+          "player_name": "Campana S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "campana-sergio",
+          "player_name": "Campana S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "rota-giambattista",
+          "pavinato-mirko",
+          "cappa-lorenzo",
+          "tumburus-paride",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "campana-sergio",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1960-10-02-vicenza-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1960-10-02",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1350,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "rota-giambattista": 90,
+        "pavinato-mirko": 90,
+        "cappa-lorenzo": 90,
+        "tumburus-paride": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "renna-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "campana-sergio",
+          "player_name": "Campana S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Savoini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "rota-giambattista",
+          "pavinato-mirko",
+          "cappa-lorenzo",
+          "tumburus-paride",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "campana-sergio",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1960-10-09-milan-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1960-10-09",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Milano",
+      "num": 1351,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "rota-giambattista": 90,
+        "pavinato-mirko": 90,
+        "cappa-lorenzo": 90,
+        "tumburus-paride": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "renna-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vernazza",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Liedholm",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vernazza",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "rota-giambattista",
+          "pavinato-mirko",
+          "cappa-lorenzo",
+          "tumburus-paride",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "campana-sergio",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1960-10-16-napoli-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1960-10-16",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1352,
+      "mins": {
+        "santarelli-attilio": 90,
+        "rota-giambattista": 90,
+        "pavinato-mirko": 90,
+        "cappa-lorenzo": 90,
+        "tumburus-paride": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tacchi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gratton",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "rota-giambattista",
+          "pavinato-mirko",
+          "cappa-lorenzo",
+          "tumburus-paride",
+          "fogli-romano",
+          "perani-marino",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1960-10-23-catania-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1960-10-23",
+      "home": "Bologna",
+      "away": "Catania",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1353,
+      "mins": {
+        "santarelli-attilio": 90,
+        "rota-giambattista": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "greco-fedele": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "renna-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prenna",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "rota-giambattista",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "greco-fedele",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1960-11-06-bari-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1960-11-06",
+      "home": "Bari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bari",
+      "num": 1354,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "cappa-lorenzo": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "renna-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "campana-sergio",
+          "player_name": "Campana S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "campana-sergio",
+          "player_name": "Campana S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossano",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "cappa-lorenzo",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "perani-marino",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1960-11-13-spal-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1960-11-13",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1355,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "cappa-lorenzo": 90,
+        "burelli-guglielmo": 90,
+        "furlanis-carlo": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "renna-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "campana-sergio",
+          "player_name": "Campana S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Taccola",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "cappa-lorenzo",
+          "burelli-guglielmo",
+          "furlanis-carlo",
+          "perani-marino",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1960-11-20-juventus-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1960-11-20",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Torino",
+      "num": 1356,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "cappa-lorenzo": 90,
+        "burelli-guglielmo": 90,
+        "furlanis-carlo": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "renna-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nicolè",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Charles",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Charles",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "cappa-lorenzo",
+          "burelli-guglielmo",
+          "furlanis-carlo",
+          "perani-marino",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1960-11-27-atalanta-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1960-11-27",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1357,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "burelli-guglielmo": 90,
+        "tumburus-paride": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "santarelli-attilio",
+          "player_name": "Santarelli A.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "campana-sergio",
+          "player_name": "Campana S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "burelli-guglielmo",
+          "tumburus-paride",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "campana-sergio",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1960-12-04-inter-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1960-12-04",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1358,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lindskog",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "campana-sergio",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1960-12-25-torino-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1960-12-25",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1359,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tomeazzi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "campana-sergio",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-01-01-roma-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1961-01-01",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1360,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "campana-sergio",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-01-04-udinese-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1961-01-04",
+      "home": "Udinese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Udine",
+      "num": 1361,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "campana-sergio",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-01-08-padova-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1961-01-08",
+      "home": "Padova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Padova",
+      "num": 1362,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "furlanis-carlo": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Milani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "furlanis-carlo",
+          "player_name": "Furlanis C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Crippa",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "furlanis-carlo",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "campana-sergio",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-01-15-fiorentina-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1961-01-15",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Firenze",
+      "num": 1363,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "marini-franco": 90,
+        "tumburus-paride": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "demarco-hector": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Benetti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Milan",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Micheli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "marini-franco",
+          "tumburus-paride",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "demarco-hector",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-01-22-lecco-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1961-01-22",
+      "home": "Bologna",
+      "away": "Lecco",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1364,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "marini-franco": 90,
+        "tumburus-paride": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "bonafin-giulio": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "marini-franco",
+          "tumburus-paride",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "bonafin-giulio",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-01-29-sampdoria-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1961-01-29",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Genova",
+      "num": 1365,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "cappa-lorenzo": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ocwirk",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "tumburus-paride",
+          "player_name": "Tumburus P.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "cappa-lorenzo",
+          "fogli-romano",
+          "perani-marino",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-02-05-lazio-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1961-02-05",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1366,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "cappa-lorenzo": 90,
+        "furlanis-carlo": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "bonafin-giulio": 90,
+        "campana-sergio": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Franzini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "cappa-lorenzo",
+          "furlanis-carlo",
+          "perani-marino",
+          "demarco-hector",
+          "bonafin-giulio",
+          "campana-sergio",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-02-12-vicenza-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1961-02-12",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Vicenza",
+      "num": 1367,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "greco-fedele": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "bonafin-giulio": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fusato",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Siciliano",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "greco-fedele",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "bonafin-giulio",
+          "demarco-hector",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-02-19-milan-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1961-02-19",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1368,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "greco-fedele": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "bonafin-giulio": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "greco-fedele",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "bonafin-giulio",
+          "demarco-hector",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-02-26-napoli-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1961-02-26",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Napoli",
+      "num": 1369,
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "capra-bruno": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "campana-sergio": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gratton",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "campana-sergio",
+          "player_name": "Campana S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "capra-bruno",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "campana-sergio",
+          "demarco-hector",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-03-05-catania-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1961-03-05",
+      "home": "Catania",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Catania",
+      "num": 1370,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "pavinato-mirko": 90,
+        "marini-franco": 90,
+        "tumburus-paride": 90,
+        "capra-bruno": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prenna",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "pavinato-mirko",
+          "marini-franco",
+          "tumburus-paride",
+          "capra-bruno",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "campana-sergio",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-03-08-roma-coppa-italia",
+      "season": "1960/61",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Terzo turno",
+        "stage": "r16",
+        "number": null,
+        "leg": null
+      },
+      "date": "1961-03-08",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "allasio-federico",
+      "city": "Roma",
+      "num": 1371,
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Manfredini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Manfredini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "De Sisti",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1961-03-12-bari-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1961-03-12",
+      "home": "Bologna",
+      "away": "Bari",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1372,
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "capra-bruno": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "capra-bruno",
+          "fogli-romano",
+          "perani-marino",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-03-19-spal-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1961-03-19",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Ferrara",
+      "num": 1373,
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "capra-bruno": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "capra-bruno",
+          "fogli-romano",
+          "perani-marino",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-03-26-juventus-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1961-03-26",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          2,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1374,
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "capra-bruno": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sivori",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mora",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sivori",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sivori",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "capra-bruno",
+          "fogli-romano",
+          "perani-marino",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-04-02-atalanta-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1961-04-02",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bergamo",
+      "num": 1375,
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "capra-bruno": 90,
+        "tumburus-paride": 90,
+        "renna-antonio": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "perani-marino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nova",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "capra-bruno",
+          "tumburus-paride",
+          "renna-antonio",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "perani-marino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-04-09-inter-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1961-04-09",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Milano",
+      "num": 1376,
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "capra-bruno": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "capra-bruno",
+          "fogli-romano",
+          "perani-marino",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-04-16-udinese-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1961-04-16",
+      "home": "Bologna",
+      "away": "Udinese",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1377,
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "pavinato-mirko": 90,
+        "demarco-hector": 90,
+        "greco-fedele": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "cervellati-cesarino": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bettini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "pavinato-mirko",
+          "demarco-hector",
+          "greco-fedele",
+          "fogli-romano",
+          "perani-marino",
+          "cervellati-cesarino",
+          "vinicio-luis",
+          "campana-sergio",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-04-30-torino-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1961-04-30",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Torino",
+      "num": 1378,
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "capra-bruno": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Danova",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "capra-bruno",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "demarco-hector",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-05-07-roma-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1961-05-07",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Roma",
+      "num": 1379,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "vinicio-luis": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Manfredini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "demarco-hector",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-05-14-padova-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1961-05-14",
+      "home": "Bologna",
+      "away": "Padova",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1380,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "cervellati-cesarino": 90,
+        "vinicio-luis": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "renna-antonio",
+          "player_name": "Renna A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rosa",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "renna-antonio",
+          "cervellati-cesarino",
+          "vinicio-luis",
+          "demarco-hector",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-05-21-fiorentina-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1961-05-21",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1381,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "cervellati-cesarino": 90,
+        "vinicio-luis": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Milan",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hamrin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hamrin",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "renna-antonio",
+          "cervellati-cesarino",
+          "vinicio-luis",
+          "demarco-hector",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-05-30-lecco-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1961-05-30",
+      "home": "Lecco",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Lecco",
+      "num": 1382,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "burelli-guglielmo": 90,
+        "tumburus-paride": 90,
+        "renna-antonio": 90,
+        "cervellati-cesarino": 90,
+        "vinicio-luis": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galbiati",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Clerici",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "burelli-guglielmo",
+          "tumburus-paride",
+          "renna-antonio",
+          "cervellati-cesarino",
+          "vinicio-luis",
+          "demarco-hector",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-06-04-sampdoria-serie-a",
+      "season": "1960/61",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1961-06-04",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          4,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "allasio-federico",
+      "city": "Bologna",
+      "num": 1383,
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "burelli-guglielmo": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "cervellati-cesarino": 90,
+        "vinicio-luis": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brighenti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "renna-antonio",
+          "player_name": "Renna A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cucchiaroni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Skoglund",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brighenti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "burelli-guglielmo",
+          "fogli-romano",
+          "renna-antonio",
+          "cervellati-cesarino",
+          "vinicio-luis",
+          "demarco-hector",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1961-06-18-sampdoria-coppa-mitropa",
+      "season": "1960/61",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone 1",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1961-06-18",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Genova",
+      "num": 1384,
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Skoglund",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1961-06-25-spartak-stalingrad-coppa-mitropa",
+      "season": "1960/61",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone 1",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1961-06-25",
+      "home": "Spartak Stalingrad",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Praga",
+      "num": 1385,
+      "country": "Repubblica Ceca",
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "veronesi-claudio",
+          "player_name": "Veronesi C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "veronesi-claudio",
+          "player_name": "Veronesi C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Koura",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1961-07-02-austria-vienna-coppa-mitropa",
+      "season": "1960/61",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone 1",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1961-07-02",
+      "home": "Bologna",
+      "away": "Austria Vienna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1386,
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nemec",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1961-11-01-kladno-coppa-mitropa",
+      "season": "1960/61",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Semifinale - Andata",
+        "stage": "sf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1961-11-01",
+      "home": "Kladno",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Kladno",
+      "num": 1399,
+      "country": "Repubblica Ceca",
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "renna-antonio",
+          "player_name": "Renna A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kadraba",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1961-11-15-kladno-coppa-mitropa",
+      "season": "1960/61",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Semifinale - Ritorno",
+        "stage": "sf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1961-11-15",
+      "home": "Bologna",
+      "away": "Kladno",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1401,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "franzini-bruno",
+          "player_name": "Franzini B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1962-03-14-slovan-nitra-coppa-mitropa",
+      "season": "1960/61",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Finale - Andata",
+        "stage": "final",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1962-03-14",
+      "home": "Slovan Nitra",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Nitra",
+      "num": 1419,
+      "country": "Slovacchia",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bachraty",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hrncar",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ]
+    },
+    {
+      "id": "1962-04-04-slovan-nitra-coppa-mitropa",
+      "season": "1960/61",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Finale - Ritorno",
+        "stage": "final",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1962-04-04",
+      "home": "Bologna",
+      "away": "Slovan Nitra",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1423,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    }
+  ]
+}

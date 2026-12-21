@@ -27,7 +27,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1397,
+      "num": 1387,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -97,7 +97,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Lecco",
-      "num": 1398,
+      "num": 1388,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -197,7 +197,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1399,
+      "num": 1389,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -287,7 +287,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Padova",
-      "num": 1400,
+      "num": 1390,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -377,7 +377,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1401,
+      "num": 1391,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -447,7 +447,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Torino",
-      "num": 1402,
+      "num": 1392,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -537,7 +537,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Ferrara",
-      "num": 1403,
+      "num": 1393,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -627,7 +627,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1404,
+      "num": 1394,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -686,7 +686,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1405,
+      "num": 1395,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -763,8 +763,8 @@
           1
         ],
         "pens": [
-          6,
-          7
+          7,
+          8
         ]
       },
       "excel_score": null,
@@ -772,11 +772,32 @@
       "status": "seed",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1406,
-      "goals_unknown": true,
+      "num": 1396,
       "shootout_unknown": true,
+      "goal_minutes_unknown": true,
       "mins": {},
-      "events": []
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mascalaito",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
     },
     {
       "id": "1961-10-22-catania-serie-a",
@@ -804,7 +825,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Catania",
-      "num": 1407,
+      "num": 1397,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -884,7 +905,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1408,
+      "num": 1398,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -959,38 +980,6 @@
       "subs": []
     },
     {
-      "id": "1961-11-01-kladno-coppa-mitropa",
-      "season": "1961/62",
-      "competition": "Coppa Mitropa",
-      "round": {
-        "label": "Semifinale - Andata",
-        "stage": "sf",
-        "number": null,
-        "leg": 1
-      },
-      "date": "1961-11-01",
-      "home": "Kladno",
-      "away": "Bologna",
-      "score": {
-        "ft": [
-          1,
-          2
-        ],
-        "aet": null,
-        "pens": null
-      },
-      "excel_score": null,
-      "diretta": null,
-      "status": "seed",
-      "coach": "bernardini-fulvio",
-      "city": "Kladno",
-      "num": 1409,
-      "country": "Repubblica Ceca",
-      "goals_unknown": true,
-      "mins": {},
-      "events": []
-    },
-    {
       "id": "1961-11-12-mantova-serie-a",
       "season": "1961/62",
       "competition": "Serie A",
@@ -1016,7 +1005,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Mantova",
-      "num": 1410,
+      "num": 1400,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -1121,37 +1110,6 @@
       "subs": []
     },
     {
-      "id": "1961-11-15-kladno-coppa-mitropa",
-      "season": "1961/62",
-      "competition": "Coppa Mitropa",
-      "round": {
-        "label": "Semifinale - Ritorno",
-        "stage": "sf",
-        "number": null,
-        "leg": 2
-      },
-      "date": "1961-11-15",
-      "home": "Bologna",
-      "away": "Kladno",
-      "score": {
-        "ft": [
-          1,
-          0
-        ],
-        "aet": null,
-        "pens": null
-      },
-      "excel_score": null,
-      "diretta": null,
-      "status": "seed",
-      "coach": "bernardini-fulvio",
-      "city": "Bologna",
-      "num": 1411,
-      "goals_unknown": true,
-      "mins": {},
-      "events": []
-    },
-    {
       "id": "1961-11-19-venezia-serie-a",
       "season": "1961/62",
       "competition": "Serie A",
@@ -1177,7 +1135,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1412,
+      "num": 1402,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -1257,7 +1215,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1413,
+      "num": 1403,
       "mins": {
         "santarelli-attilio": 90,
         "lorenzini-edmondo": 90,
@@ -1357,7 +1315,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Milano",
-      "num": 1414,
+      "num": 1404,
       "mins": {
         "santarelli-attilio": 90,
         "lorenzini-edmondo": 90,
@@ -1517,7 +1475,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Genova",
-      "num": 1415,
+      "num": 1405,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -1597,7 +1555,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1416,
+      "num": 1406,
       "mins": {
         "rado-rino": 90,
         "capra-bruno": 90,
@@ -1687,7 +1645,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Palermo",
-      "num": 1417,
+      "num": 1407,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -1757,7 +1715,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Firenze",
-      "num": 1418,
+      "num": 1408,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -1827,7 +1785,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1419,
+      "num": 1409,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -1937,7 +1895,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1420,
+      "num": 1410,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -2007,7 +1965,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Milano",
-      "num": 1421,
+      "num": 1411,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -2097,7 +2055,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1422,
+      "num": 1412,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -2197,7 +2155,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1423,
+      "num": 1413,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -2277,7 +2235,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bergamo",
-      "num": 1424,
+      "num": 1414,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -2367,7 +2325,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Vicenza",
-      "num": 1425,
+      "num": 1415,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -2437,7 +2395,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1426,
+      "num": 1416,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -2537,7 +2495,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Torino",
-      "num": 1427,
+      "num": 1417,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -2657,7 +2615,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1428,
+      "num": 1418,
       "mins": {
         "santarelli-attilio": 90,
         "lorenzini-edmondo": 90,
@@ -2722,38 +2680,6 @@
       "subs": []
     },
     {
-      "id": "1962-03-14-slovan-nitra-coppa-mitropa",
-      "season": "1961/62",
-      "competition": "Coppa Mitropa",
-      "round": {
-        "label": "Finale - Andata",
-        "stage": "final",
-        "number": null,
-        "leg": 1
-      },
-      "date": "1962-03-14",
-      "home": "Slovan Nitra",
-      "away": "Bologna",
-      "score": {
-        "ft": [
-          2,
-          2
-        ],
-        "aet": null,
-        "pens": null
-      },
-      "excel_score": null,
-      "diretta": null,
-      "status": "seed",
-      "coach": "bernardini-fulvio",
-      "city": "Nitra",
-      "num": 1429,
-      "country": "Slovacchia",
-      "goals_unknown": true,
-      "mins": {},
-      "events": []
-    },
-    {
       "id": "1962-03-18-venezia-serie-a",
       "season": "1961/62",
       "competition": "Serie A",
@@ -2779,7 +2705,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Venezia",
-      "num": 1430,
+      "num": 1420,
       "mins": {
         "santarelli-attilio": 90,
         "lorenzini-edmondo": 90,
@@ -2859,7 +2785,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Roma",
-      "num": 1431,
+      "num": 1421,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -2949,7 +2875,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1432,
+      "num": 1422,
       "mins": {
         "rado-rino": 90,
         "lorenzini-edmondo": 90,
@@ -3004,37 +2930,6 @@
       "subs": []
     },
     {
-      "id": "1962-04-04-slovan-nitra-coppa-mitropa",
-      "season": "1961/62",
-      "competition": "Coppa Mitropa",
-      "round": {
-        "label": "Finale - Ritorno",
-        "stage": "final",
-        "number": null,
-        "leg": 2
-      },
-      "date": "1962-04-04",
-      "home": "Bologna",
-      "away": "Slovan Nitra",
-      "score": {
-        "ft": [
-          3,
-          0
-        ],
-        "aet": null,
-        "pens": null
-      },
-      "excel_score": null,
-      "diretta": null,
-      "status": "seed",
-      "coach": "bernardini-fulvio",
-      "city": "Bologna",
-      "num": 1433,
-      "goals_unknown": true,
-      "mins": {},
-      "events": []
-    },
-    {
       "id": "1962-04-08-sampdoria-serie-a",
       "season": "1961/62",
       "competition": "Serie A",
@@ -3060,7 +2955,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
-      "num": 1434,
+      "num": 1424,
       "mins": {
         "santarelli-attilio": 90,
         "marini-franco": 90,
@@ -3125,7 +3020,7 @@
       "subs": []
     },
     {
-      "id": "1962-04-18-udinese-serie-a",
+      "id": "1962-04-15-udinese-serie-a",
       "season": "1961/62",
       "competition": "Serie A",
       "round": {
@@ -3134,7 +3029,7 @@
         "number": 34,
         "leg": null
       },
-      "date": "1962-04-18",
+      "date": "1962-04-15",
       "home": "Udinese",
       "away": "Bologna",
       "score": {
@@ -3150,7 +3045,7 @@
       "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Udine",
-      "num": 1435,
+      "num": 1425,
       "mins": {
         "santarelli-attilio": 90,
         "lorenzini-edmondo": 90,
@@ -3203,6 +3098,709 @@
         "bench": []
       },
       "subs": []
+    },
+    {
+      "id": "1962-05-13-stella-rossa-coppa-mitropa",
+      "season": "1961/62",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone 3",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1962-05-13",
+      "home": "Bologna",
+      "away": "Stella Rossa",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1426,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maravic",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1962-05-20-stella-rossa-coppa-mitropa",
+      "season": "1961/62",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone 3",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1962-05-20",
+      "home": "Stella Rossa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Belgrado",
+      "num": 1427,
+      "country": "Serbia",
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stipic",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Samardzic",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Samardzic",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prljincevic",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1962-05-27-slovan-bratislava-coppa-mitropa",
+      "season": "1961/62",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone 3",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1962-05-27",
+      "home": "Bologna",
+      "away": "Slovan Bratislava",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1428,
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "vinicio-luis",
+          "player_name": "Vinicio L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1962-06-03-slovan-bratislava-coppa-mitropa",
+      "season": "1961/62",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone 3",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1962-06-03",
+      "home": "Slovan Bratislava",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bratislava",
+      "num": 1429,
+      "country": "Slovacchia",
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Billy",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Veleki",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1962-06-10-honved-coppa-mitropa",
+      "season": "1961/62",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone 3",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1962-06-10",
+      "home": "Honvéd",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Budapest",
+      "num": 1430,
+      "country": "Ungheria",
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tackas",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1962-06-17-honved-coppa-mitropa",
+      "season": "1961/62",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Girone 3",
+        "stage": "group",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1962-06-17",
+      "home": "Bologna",
+      "away": "Honvéd",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1431,
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Balogh",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "demarco-hector",
+          "player_name": "Demarco H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1962-06-24-dinamo-zagabria-coppa-mitropa",
+      "season": "1961/62",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Semifinale - Andata",
+        "stage": "sf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1962-06-24",
+      "home": "Dinamo Zagabria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Zagabria",
+      "num": 1432,
+      "country": "Croazia",
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zambata",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1962-07-01-dinamo-zagabria-coppa-mitropa",
+      "season": "1961/62",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Semifinale - Ritorno",
+        "stage": "sf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1962-07-01",
+      "home": "Bologna",
+      "away": "Dinamo Zagabria",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1433,
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "renna-antonio",
+          "player_name": "Renna A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jerkovic",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1962-09-26-vasas-coppa-mitropa",
+      "season": "1961/62",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Finale - Andata",
+        "stage": "final",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1962-09-26",
+      "home": "Vasas",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Budapest",
+      "num": 1437,
+      "country": "Ungheria",
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bundzsak",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bundzsak",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bundzsak",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bundzsak",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Machos",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1962-10-17-vasas-coppa-mitropa",
+      "season": "1961/62",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Finale - Ritorno",
+        "stage": "final",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1962-10-17",
+      "home": "Bologna",
+      "away": "Vasas",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1441,
+      "goal_minutes_unknown": true,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pal",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
     }
   ]
 }
