@@ -179,6 +179,15 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1959/60
+- Nessuna formazione trovata (historical-lineups.com non copre la stagione): tutte le 38 partite sono 'seed' con marcatori, senza presenze né minuti. Formazioni note ma non inserite, per non avere presenze solo in due gare: Bologna-Lazio 20/9/1959 (Giorcelli, Rota, Pavinato, Mialich, Greco, Fogli, Pascutti, Demarco, Pivatelli, Campana, Fascetti) e Bologna-Lazio di Coppa Italia 8/6/1960 (Giorcelli, Rota, Marini, Tumburus, Mialich, Bulgarelli, Renna, Demarco, Pivatelli, Campana, Fascetti), da laziostories.com.
+- Numerazione 1310-1347 ricavata a ritroso dal numero della prima gara 1960/61 (1348) e dall'ordine cronologico, compreso il Mitropa 1960: non letta su bolognafc.it.
+- Date: Bologna-Vicenza (11ª) giocata il 1/1/1960; Napoli-Genoa assegnata a tavolino 0-2. Genoa penalizzato di 18 punti: la classifica riporta i punti sul campo (18), RSSSF 0.
+- Autoreti: Mialich (Bologna) nella 1ª e nella 18ª giornata (RSSSF indica «aut. Mialich» in entrambi i casi; laziostories conferma la 1ª), Beltrandi (Napoli) nella 14ª.
+- Coppa Italia: ottavi con il Napoli 1-0 il 4/11/1959 (marcatore non noto; napolissimo.it lo segna con †); quarti con la Lazio 8/6/1960: 2-2 dopo 90' e 2-3 dopo i supplementari (marcatori da laziostories.com; Opta di bolognafc.it cita una data 7/4/1960 per il primo confronto Lazio-Bologna in Coppa Italia: non verificata). Espulsi laziali: Carradori e Carosi, non registrati. Venezia-SPAL degli ottavi: 2-1 per it.wikipedia, 1-0 per RSSSF. Atalanta-Juventus 2-2, qualificata la Juventus a sorteggio.
+- Mitropa 1960: sfida con lo Hajduk Spalato il 3/7/1960 a Bologna (1-3) e il 10/7/1960 a Spalato (0-1) secondo it.wikipedia e hajduk.hr; RSSSF scrive «3 e 4 luglio». Minuti dei gol noti solo per la gara di andata (Papec 32' e 54', Cervellati 43', Šenauer 77'); marcatore del ritorno Ognjanović senza minuto. Non è stata inserita la Coppa dell'Amicizia, citata da it.wikipedia come competizione 'per Lega'.
+- Giocatori nuovi: Pivatelli (Gino, 27/3/1933), Fascetti (Eugenio, 23/10/1938), Mialich (Giovanni, 17/2/1934).
+
 ## 1960/61
 - Numerazione ufficiale da bolognafc.it (1348-1383 e Mitropa 1384-1386, 1399, 1401, 1419, 1423).
 - Udinese-Bologna (11ª): 4/1/1961 per bolognafc.it e historical-lineups; RSSSF indica il 18/1/1961. SPAL-Bologna (24ª): 19/3/1961 (historical-lineups scrive 12/3).
