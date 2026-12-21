@@ -179,6 +179,15 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1961/62
+- Numerazione bolognafc.it (1397-1435) ricavata a ritroso dall'ordine cronologico, senza leggere la pagina della stagione.
+- Date delle partite recuperate (RSSSF): Bologna-Lecco 17/1/1962 (historical-lineups: 31/12/1961), Udinese-Bologna 18/4/1962; Bologna-Fiorentina 10/9/1961 (historical-lineups la data come 3/9).
+- Espulsioni di Vinicio (23ª) e Franzini (28ª) senza minuto. Inter-Bologna 4-6: elenco dei marcatori nerazzurri da ricontrollare (RSSSF cita anche Corso e Suarez nel testo).
+- Coppa Italia: Bologna-Catanzaro 1-1 (rigori 6-7 per Wikipedia; RSSSF riporta 7-8), data 15/10/1961 = turno secondo la it.wikipedia; campo e marcatori non trovati.
+- Coppa Mitropa 1961: semifinale col Kladno datata 1 e 15 novembre 1961 (RSSSF indica solo i turni); finale 14/3 e 4/4/1962 (Wikipedia); marcatori e formazioni non inseriti. Gironi del giugno 1961 non inseriti (stagione 1960/61).
+- Coppa Mitropa 1962 (gironi da maggio a giugno 1962, semifinale con la Dinamo Zagabria, finale persa con il Vasas 5-1 e 2-1): non inserita perché mancano le date di semifinale e finale; de.wikipedia e RSSSF discordano sui campi delle gare con l'Honvéd.
+- Giocatori nuovi: Vinicio (Luis de Menezes, 28/2/1932, Brasile), Cervellati (Cesarino, 15/2/1930), Taverna (Bruno, 9/9/1941), Veronesi (Claudio, 5/7/1943).
+
 ## 1962/63
 - Numerazione bolognafc.it (1436-1473) ricavata a ritroso dall'ordine cronologico, senza leggere la pagina della stagione.
 - Serie A: nell'estrazione di RSSSF risultava Napoli-Palermo 3-0; corretto in 3-1 per far coincidere gol fatti e subiti di Napoli e Palermo con la classifica ufficiale. Da verificare.

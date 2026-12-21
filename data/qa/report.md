@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 2676 (arricchite: 2550, solo seed: 126)
+- partite: 2715 (arricchite: 2584, solo seed: 131)
 - errori: 0
-- avvisi: 1733
+- avvisi: 1767
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1961-08-27-palermo-serie-a: id diretta mancante
+- 1961-09-03-lecco-serie-a: id diretta mancante
+- 1961-09-10-fiorentina-serie-a: id diretta mancante
+- 1961-09-13-padova-serie-a: id diretta mancante
+- 1961-09-17-milan-serie-a: id diretta mancante
+- 1961-09-24-torino-serie-a: id diretta mancante
+- 1961-10-01-spal-serie-a: id diretta mancante
+- 1961-10-04-atalanta-serie-a: id diretta mancante
+- 1961-10-08-vicenza-serie-a: id diretta mancante
+- 1961-10-22-catania-serie-a: id diretta mancante
+- 1961-10-29-juventus-serie-a: id diretta mancante
+- 1961-11-12-mantova-serie-a: id diretta mancante
+- 1961-11-19-venezia-serie-a: id diretta mancante
+- 1961-11-26-roma-serie-a: id diretta mancante
+- 1961-12-03-inter-serie-a: id diretta mancante
+- 1961-12-10-sampdoria-serie-a: id diretta mancante
+- 1961-12-17-udinese-serie-a: id diretta mancante
+- 1961-12-24-palermo-serie-a: id diretta mancante
+- 1962-01-07-fiorentina-serie-a: id diretta mancante
+- 1962-01-14-padova-serie-a: id diretta mancante
+- 1962-01-17-lecco-serie-a: id diretta mancante
+- 1962-01-21-milan-serie-a: id diretta mancante
+- 1962-01-28-torino-serie-a: id diretta mancante
+- 1962-02-04-spal-serie-a: id diretta mancante
+- 1962-02-11-atalanta-serie-a: id diretta mancante
+- 1962-02-18-vicenza-serie-a: id diretta mancante
+- 1962-02-25-catania-serie-a: id diretta mancante
+- 1962-03-04-juventus-serie-a: id diretta mancante
+- 1962-03-11-mantova-serie-a: id diretta mancante
+- 1962-03-18-venezia-serie-a: id diretta mancante
+- 1962-03-25-roma-serie-a: id diretta mancante
+- 1962-04-01-inter-serie-a: id diretta mancante
+- 1962-04-08-sampdoria-serie-a: id diretta mancante
+- 1962-04-18-udinese-serie-a: id diretta mancante
 - 1962-09-16-vicenza-serie-a: id diretta mancante
 - 1962-09-23-venezia-serie-a: id diretta mancante
 - 1962-09-30-palermo-serie-a: id diretta mancante
