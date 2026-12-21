@@ -180,23 +180,23 @@ Da segnalare:
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
 ## 1958/59
-- Nessuna formazione trovata: tutte le 36 partite sono 'seed' con marcatori, senza presenze né minuti.
+- Formazioni da Transfermarkt (11 titolari per gara, nessun cambio; minuti a 90 per tutti, 120 per i supplementari). Transfermarkt non riporta i minuti dei gol (restano quelli di RSSSF/Wikipedia). Transfermarkt data Sampdoria-Bologna (33ª) 2/6/1959, mentre RSSSF riporta il 31/5 (data mantenuta). Presenze di controllo: Pascutti 33 (altre fonti: 31), Maschio 16 (15).
 - Allenatore: Alfredo Foni (it.wikipedia, federossoblu, goal.com); worldfootball.net indica Ljubo Benčić per il 1958-59 e it.wikipedia lo elenca come allenatore insieme a Foni (direttore tecnico). Da chiarire il ruolo di ciascuno.
 - Numerazione 1274-1309 ricavata a ritroso dal numero della prima gara 1959/60 (1310) e dall'ordine cronologico: non letta su bolognafc.it.
 - Sampdoria-Bologna (33ª) giocata il 31/5/1959 (nota di RSSSF: la giornata è datata 2/6); Roma-Alessandria (14ª) assegnata a tavolino 0-2.
 - Coppa Italia 1958-59: Bologna-Milan 3-2 il 10/5/1959 (marcatori dalla pagina del Milan su Wikipedia); Genoa-Bologna 2-1 il 14/6/1959 (it.wikipedia; marcatori Maccacaro, Pascutti, Barison da digilander/mikyegenny). Finale Juventus-Inter 4-1 (Wikipedia en e Juventus), mentre un riepilogo di RSSSF riporta 3-1: usato 4-1. Date degli altri ottavi e quarti non riportate.
 - La Coppa Italia 1958 (giugno-novembre 1958, vinta dalla Lazio, con il Bologna eliminato in semifinale dalla Fiorentina) è stata assegnata alla stagione 1957/58, non inserita.
 - Luigi Bodi: data di nascita non trovata. Humberto Maschio: 20/2/1933 (Commons, enciclopediadelcalcio; it.wikipedia riporta il 10/2).
-- Giocatori nuovi: Maschio, Bodi. Nuovo allenatore: Foni (Udine, 20/1/1911).
+- Giocatori nuovi: Maschio, Bodi (nato a Pola il 28/2/1934 per Transfermarkt), Vukas (1/5/1927), Pilmark (23/11/1925), Randon (23/11/1925 per Transfermarkt: stessa data di Pilmark, da ricontrollare), Palmieri (18/9/1938). Nuovo allenatore: Foni (Udine, 20/1/1911).
 
 ## 1959/60
-- Nessuna formazione trovata (historical-lineups.com non copre la stagione): tutte le 38 partite sono 'seed' con marcatori, senza presenze né minuti. Formazioni note ma non inserite, per non avere presenze solo in due gare: Bologna-Lazio 20/9/1959 (Giorcelli, Rota, Pavinato, Mialich, Greco, Fogli, Pascutti, Demarco, Pivatelli, Campana, Fascetti) e Bologna-Lazio di Coppa Italia 8/6/1960 (Giorcelli, Rota, Marini, Tumburus, Mialich, Bulgarelli, Renna, Demarco, Pivatelli, Campana, Fascetti), da laziostories.com.
+- Formazioni da Transfermarkt (11 titolari per gara, nessun cambio; minuti a 90, 120 per i supplementari di Bologna-Lazio di Coppa Italia), comprese le due gare di Mitropa. Transfermarkt data Bologna-Vicenza 13/12/1959 (data originale del rinvio), mentre la gara fu recuperata il 1/1/1960 (data mantenuta).
 - Numerazione 1310-1347 ricavata a ritroso dal numero della prima gara 1960/61 (1348) e dall'ordine cronologico, compreso il Mitropa 1960: non letta su bolognafc.it.
 - Date: Bologna-Vicenza (11ª) giocata il 1/1/1960; Napoli-Genoa assegnata a tavolino 0-2. Genoa penalizzato di 18 punti: la classifica riporta i punti sul campo (18), RSSSF 0.
 - Autoreti: Mialich (Bologna) nella 1ª e nella 18ª giornata (RSSSF indica «aut. Mialich» in entrambi i casi; laziostories conferma la 1ª), Beltrandi (Napoli) nella 14ª.
 - Coppa Italia: ottavi con il Napoli 1-0 il 4/11/1959 (marcatore non noto; napolissimo.it lo segna con †); quarti con la Lazio 8/6/1960: 2-2 dopo 90' e 2-3 dopo i supplementari (marcatori da laziostories.com; Opta di bolognafc.it cita una data 7/4/1960 per il primo confronto Lazio-Bologna in Coppa Italia: non verificata). Espulsi laziali: Carradori e Carosi, non registrati. Venezia-SPAL degli ottavi: 2-1 per it.wikipedia, 1-0 per RSSSF. Atalanta-Juventus 2-2, qualificata la Juventus a sorteggio.
 - Mitropa 1960: sfida con lo Hajduk Spalato il 3/7/1960 a Bologna (1-3) e il 10/7/1960 a Spalato (0-1) secondo it.wikipedia e hajduk.hr; RSSSF scrive «3 e 4 luglio». Minuti dei gol noti solo per la gara di andata (Papec 32' e 54', Cervellati 43', Šenauer 77'); marcatore del ritorno Ognjanović senza minuto. Non è stata inserita la Coppa dell'Amicizia, citata da it.wikipedia come competizione 'per Lega'.
-- Giocatori nuovi: Pivatelli (Gino, 27/3/1933), Fascetti (Eugenio, 23/10/1938), Mialich (Giovanni, 17/2/1934).
+- Giocatori nuovi: Pivatelli (Gino, 27/3/1933), Fascetti (Eugenio, 23/10/1938), Mialich (Giovanni, 17/2/1934); dalle formazioni di Transfermarkt anche Bonfada (8/4/1942), Rossini Mario (19/7/1942), Nardi Bruno (12/1/1939).
 
 ## 1960/61
 - Numerazione ufficiale da bolognafc.it (1348-1383 e Mitropa 1384-1386, 1399, 1401, 1419, 1423).

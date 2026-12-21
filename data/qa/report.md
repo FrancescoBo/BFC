@@ -1,13 +1,87 @@
 # Report controlli
 
-- partite: 2838 (arricchite: 2618, solo seed: 220)
+- partite: 2838 (arricchite: 2692, solo seed: 146)
 - errori: 0
-- avvisi: 1801
+- avvisi: 1875
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1958-09-21-bari-serie-a: id diretta mancante
+- 1958-09-28-genoa-serie-a: id diretta mancante
+- 1958-10-05-udinese-serie-a: id diretta mancante
+- 1958-10-12-roma-serie-a: id diretta mancante
+- 1958-10-19-padova-serie-a: id diretta mancante
+- 1958-10-26-spal-serie-a: id diretta mancante
+- 1958-11-02-torino-serie-a: id diretta mancante
+- 1958-11-16-triestina-serie-a: id diretta mancante
+- 1958-11-23-fiorentina-serie-a: id diretta mancante
+- 1958-11-30-inter-serie-a: id diretta mancante
+- 1958-12-07-vicenza-serie-a: id diretta mancante
+- 1958-12-21-lazio-serie-a: id diretta mancante
+- 1958-12-28-napoli-serie-a: id diretta mancante
+- 1959-01-04-juventus-serie-a: id diretta mancante
+- 1959-01-11-alessandria-serie-a: id diretta mancante
+- 1959-01-18-sampdoria-serie-a: id diretta mancante
+- 1959-01-25-milan-serie-a: id diretta mancante
+- 1959-02-01-bari-serie-a: id diretta mancante
+- 1959-02-08-genoa-serie-a: id diretta mancante
+- 1959-02-15-udinese-serie-a: id diretta mancante
+- 1959-02-22-roma-serie-a: id diretta mancante
+- 1959-03-02-padova-serie-a: id diretta mancante
+- 1959-03-15-spal-serie-a: id diretta mancante
+- 1959-03-22-torino-serie-a: id diretta mancante
+- 1959-03-29-triestina-serie-a: id diretta mancante
+- 1959-04-05-fiorentina-serie-a: id diretta mancante
+- 1959-04-12-inter-serie-a: id diretta mancante
+- 1959-04-19-vicenza-serie-a: id diretta mancante
+- 1959-04-26-lazio-serie-a: id diretta mancante
+- 1959-05-10-milan-coppa-italia: id diretta mancante
+- 1959-05-17-napoli-serie-a: id diretta mancante
+- 1959-05-24-juventus-serie-a: id diretta mancante
+- 1959-05-28-alessandria-serie-a: id diretta mancante
+- 1959-05-31-sampdoria-serie-a: id diretta mancante
+- 1959-06-07-milan-serie-a: id diretta mancante
+- 1959-06-14-genoa-coppa-italia: id diretta mancante
+- 1959-09-20-lazio-serie-a: id diretta mancante
+- 1959-09-27-genoa-serie-a: id diretta mancante
+- 1959-10-04-fiorentina-serie-a: id diretta mancante
+- 1959-10-11-alessandria-serie-a: id diretta mancante
+- 1959-10-18-bari-serie-a: id diretta mancante
+- 1959-10-25-spal-serie-a: id diretta mancante
+- 1959-11-04-napoli-coppa-italia: id diretta mancante
+- 1959-11-08-palermo-serie-a: id diretta mancante
+- 1959-11-15-juventus-serie-a: id diretta mancante
+- 1959-11-22-sampdoria-serie-a: id diretta mancante
+- 1959-12-06-inter-serie-a: id diretta mancante
+- 1959-12-20-roma-serie-a: id diretta mancante
+- 1959-12-27-udinese-serie-a: id diretta mancante
+- 1960-01-01-vicenza-serie-a: id diretta mancante
+- 1960-01-10-napoli-serie-a: id diretta mancante
+- 1960-01-17-milan-serie-a: id diretta mancante
+- 1960-01-24-atalanta-serie-a: id diretta mancante
+- 1960-01-31-padova-serie-a: id diretta mancante
+- 1960-02-07-lazio-serie-a: id diretta mancante
+- 1960-02-14-genoa-serie-a: id diretta mancante
+- 1960-02-21-fiorentina-serie-a: id diretta mancante
+- 1960-02-28-alessandria-serie-a: id diretta mancante
+- 1960-03-06-bari-serie-a: id diretta mancante
+- 1960-03-20-spal-serie-a: id diretta mancante
+- 1960-03-27-palermo-serie-a: id diretta mancante
+- 1960-04-03-juventus-serie-a: id diretta mancante
+- 1960-04-10-sampdoria-serie-a: id diretta mancante
+- 1960-04-17-inter-serie-a: id diretta mancante
+- 1960-04-24-vicenza-serie-a: id diretta mancante
+- 1960-05-01-roma-serie-a: id diretta mancante
+- 1960-05-08-udinese-serie-a: id diretta mancante
+- 1960-05-15-napoli-serie-a: id diretta mancante
+- 1960-05-22-milan-serie-a: id diretta mancante
+- 1960-05-29-atalanta-serie-a: id diretta mancante
+- 1960-06-05-padova-serie-a: id diretta mancante
+- 1960-06-08-lazio-coppa-italia: id diretta mancante
+- 1960-07-03-hajduk-spalato-coppa-mitropa: id diretta mancante
+- 1960-07-10-hajduk-spalato-coppa-mitropa: id diretta mancante
 - 1960-09-25-lazio-serie-a: id diretta mancante
 - 1960-10-02-vicenza-serie-a: id diretta mancante
 - 1960-10-09-milan-serie-a: id diretta mancante

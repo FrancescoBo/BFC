@@ -24,11 +24,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1310,
-      "mins": {},
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "fascetti-eugenio": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -50,7 +62,24 @@
           "assist": null,
           "kind": "own_goal"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "fascetti-eugenio",
+          "demarco-hector",
+          "pascutti-ezio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-09-27-genoa-serie-a",
@@ -75,11 +104,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Genova",
       "num": 1311,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -101,7 +142,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-10-04-fiorentina-serie-a",
@@ -126,11 +184,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1312,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -172,7 +242,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-10-11-alessandria-serie-a",
@@ -197,11 +284,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Alessandria",
       "num": 1313,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "fascetti-eugenio": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -223,7 +322,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "fascetti-eugenio",
+          "demarco-hector",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-10-18-bari-serie-a",
@@ -248,11 +364,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1314,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -274,7 +402,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-10-25-spal-serie-a",
@@ -299,12 +444,41 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Ferrara",
       "num": 1315,
-      "mins": {},
-      "events": []
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "fascetti-eugenio": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "fascetti-eugenio",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-11-04-napoli-coppa-italia",
@@ -329,13 +503,42 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1316,
       "goals_unknown": true,
-      "mins": {},
-      "events": []
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "fascetti-eugenio": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "fascetti-eugenio",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-11-08-palermo-serie-a",
@@ -360,11 +563,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1317,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -406,7 +621,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-11-15-juventus-serie-a",
@@ -431,11 +663,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1318,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -487,7 +731,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-11-22-sampdoria-serie-a",
@@ -512,11 +773,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Genova",
       "num": 1319,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -528,7 +801,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-12-06-inter-serie-a",
@@ -553,11 +843,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Milano",
       "num": 1320,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "marini-franco": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -589,7 +891,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "marini-franco",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-12-20-roma-serie-a",
@@ -614,11 +933,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Roma",
       "num": 1321,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -650,7 +981,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "pascutti-ezio",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1959-12-27-udinese-serie-a",
@@ -675,11 +1023,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Udine",
       "num": 1322,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -691,7 +1051,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "pascutti-ezio",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-01-01-vicenza-serie-a",
@@ -716,11 +1093,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1323,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -732,7 +1121,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "demarco-hector",
+          "pascutti-ezio",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-01-10-napoli-serie-a",
@@ -757,11 +1163,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1324,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "fascetti-eugenio": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -813,7 +1231,24 @@
           "assist": null,
           "kind": "own_goal"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "fascetti-eugenio",
+          "demarco-hector",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-01-17-milan-serie-a",
@@ -838,11 +1273,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1325,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "fascetti-eugenio": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "renna-antonio": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -874,7 +1321,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "fascetti-eugenio",
+          "demarco-hector",
+          "pascutti-ezio",
+          "renna-antonio",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-01-24-atalanta-serie-a",
@@ -899,11 +1363,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bergamo",
       "num": 1326,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -935,7 +1411,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "demarco-hector",
+          "pascutti-ezio",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-01-31-padova-serie-a",
@@ -960,11 +1453,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Padova",
       "num": 1327,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "fascetti-eugenio": 90,
+        "demarco-hector": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -986,7 +1491,24 @@
           "assist": null,
           "kind": "penalty"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "fascetti-eugenio",
+          "demarco-hector",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-02-07-lazio-serie-a",
@@ -1011,11 +1533,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Roma",
       "num": 1328,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1057,7 +1591,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-02-14-genoa-serie-a",
@@ -1082,11 +1633,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1329,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1128,7 +1691,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-02-21-fiorentina-serie-a",
@@ -1153,11 +1733,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Firenze",
       "num": 1330,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1189,7 +1781,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-02-28-alessandria-serie-a",
@@ -1214,11 +1823,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1331,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1250,7 +1871,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-03-06-bari-serie-a",
@@ -1275,11 +1913,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bari",
       "num": 1332,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1301,7 +1951,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-03-20-spal-serie-a",
@@ -1326,11 +1993,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1333,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1382,7 +2061,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "demarco-hector",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-03-27-palermo-serie-a",
@@ -1407,12 +2103,41 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Palermo",
       "num": 1334,
-      "mins": {},
-      "events": []
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-04-03-juventus-serie-a",
@@ -1437,11 +2162,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Torino",
       "num": 1335,
-      "mins": {},
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "fascetti-eugenio": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1473,7 +2210,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "fascetti-eugenio",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-04-10-sampdoria-serie-a",
@@ -1498,11 +2252,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1336,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "fascetti-eugenio": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1514,7 +2280,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "fascetti-eugenio",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-04-17-inter-serie-a",
@@ -1539,11 +2322,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1337,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1555,7 +2350,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-04-24-vicenza-serie-a",
@@ -1580,11 +2392,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Vicenza",
       "num": 1338,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1606,7 +2430,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "fogli-romano",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-05-01-roma-serie-a",
@@ -1631,11 +2472,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1339,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1677,7 +2530,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-05-08-udinese-serie-a",
@@ -1702,11 +2572,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1340,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1728,7 +2610,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-05-15-napoli-serie-a",
@@ -1753,11 +2652,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Napoli",
       "num": 1341,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1779,7 +2690,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-05-22-milan-serie-a",
@@ -1804,11 +2732,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Milano",
       "num": 1342,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1850,7 +2790,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-05-29-atalanta-serie-a",
@@ -1875,11 +2832,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1343,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "tumburus-paride": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "fascetti-eugenio": 90,
+        "demarco-hector": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1931,7 +2900,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "tumburus-paride",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "fascetti-eugenio",
+          "demarco-hector",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-06-05-padova-serie-a",
@@ -1956,11 +2942,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1344,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "tumburus-paride": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "bulgarelli-giacomo": 90,
+        "fascetti-eugenio": 90,
+        "demarco-hector": 90,
+        "renna-antonio": 90,
+        "pivatelli-gino": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -2002,7 +3000,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "tumburus-paride",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "fascetti-eugenio",
+          "demarco-hector",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-06-08-lazio-coppa-italia",
@@ -2030,11 +3045,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1345,
-      "mins": {},
+      "mins": {
+        "giorcelli-anselmo": 120,
+        "marini-franco": 120,
+        "tumburus-paride": 120,
+        "rota-giambattista": 120,
+        "mialich-giovanni": 120,
+        "bulgarelli-giacomo": 120,
+        "fascetti-eugenio": 120,
+        "demarco-hector": 120,
+        "renna-antonio": 120,
+        "pivatelli-gino": 120,
+        "campana-sergio": 120
+      },
       "events": [
         {
           "type": "goal",
@@ -2086,7 +3113,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "marini-franco",
+          "tumburus-paride",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "bulgarelli-giacomo",
+          "fascetti-eugenio",
+          "demarco-hector",
+          "renna-antonio",
+          "pivatelli-gino",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-07-03-hajduk-spalato-coppa-mitropa",
@@ -2111,11 +3155,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1346,
-      "mins": {},
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "furlanis-carlo": 90,
+        "fascetti-eugenio": 90,
+        "veronesi-claudio": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "nardi-bruno": 90,
+        "campana-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -2157,7 +3213,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "furlanis-carlo",
+          "fascetti-eugenio",
+          "veronesi-claudio",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "nardi-bruno",
+          "campana-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1960-07-10-hajduk-spalato-coppa-mitropa",
@@ -2182,13 +3255,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Spalato",
       "num": 1347,
       "country": "Croazia",
       "goal_minutes_unknown": true,
-      "mins": {},
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "rota-giambattista": 90,
+        "rossini-mario": 90,
+        "fascetti-eugenio": 90,
+        "veronesi-claudio": 90,
+        "bonfada-luciano": 90,
+        "nardi-bruno": 90,
+        "renna-antonio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -2200,7 +3285,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "rota-giambattista",
+          "rossini-mario",
+          "fascetti-eugenio",
+          "veronesi-claudio",
+          "bonfada-luciano",
+          "nardi-bruno",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
     }
   ]
 }
