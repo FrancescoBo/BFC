@@ -1,3818 +1,3857 @@
 {
- "season": "1973/74",
- "matches": [
-  {
-   "id": "1973-08-29-genoa-coppa-italia",
-   "season": "1973/74",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 6",
-    "stage": "group",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1973-08-29",
-   "home": "Bologna",
-   "away": "Genoa",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1901,
-   "mins": {
-    "battara-pietro": 90,
-    "caporale-vittorio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "scala-augusto": 46,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "sartori-carlo": 90,
-    "perani-marino": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 39,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 58,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Corso M.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "BOL",
-     "player": "massimelli-lionello",
-     "player_name": "Massimelli L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "battara-pietro",
-     "caporale-vittorio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "scala-augusto",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "sartori-carlo"
-    ],
-    "bench": [
-     "perani-marino"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "perani-marino",
-     "out": "scala-augusto"
-    }
-   ]
-  },
-  {
-   "id": "1973-09-30-napoli-coppa-italia",
-   "season": "1973/74",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 6",
-    "stage": "group",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1973-09-30",
-   "home": "Napoli",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Napoli",
-   "num": 1902,
-   "mins": {
-    "battara-pietro": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 78,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 46,
-    "sartori-carlo": 90,
-    "caporale-vittorio": 45,
-    "mei-giovanni": 13
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 25,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 52,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 67,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Juliano A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "battara-pietro",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "sartori-carlo"
-    ],
-    "bench": [
-     "caporale-vittorio",
-     "mei-giovanni"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "caporale-vittorio",
-     "out": "bulgarelli-giacomo"
-    },
-    {
-     "min": 78,
-     "extra": null,
-     "in": "mei-giovanni",
-     "out": "cresci-franco"
-    }
-   ]
-  },
-  {
-   "id": "1973-09-16-avellino-coppa-italia",
-   "season": "1973/74",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 6",
-    "stage": "group",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1973-09-16",
-   "home": "Bologna",
-   "away": "Avellino",
-   "score": {
-    "ft": [
-     3,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1903,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 89,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 37,
-    "scala-augusto": 54,
-    "caporale-vittorio": 2
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 59,
-     "extra": null,
-     "team": "BOL",
-     "player": "ghetti-pierino",
-     "player_name": "Ghetti P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 82,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 85,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Zucchini V.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 88,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "scala-augusto",
-     "caporale-vittorio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 37,
-     "extra": null,
-     "in": "scala-augusto",
-     "out": "novellini-adriano"
-    },
-    {
-     "min": 89,
-     "extra": null,
-     "in": "caporale-vittorio",
-     "out": "cresci-franco"
-    }
-   ]
-  },
-  {
-   "id": "1973-09-23-reggiana-coppa-italia",
-   "season": "1973/74",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 6",
-    "stage": "group",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1973-09-23",
-   "home": "Reggiana",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Reggio Emilia",
-   "num": 1904,
-   "mins": {
-    "battara-pietro": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "scala-augusto": 46,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "ghetti-pierino": 90,
-    "landini-fausto": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 50,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "BOL",
-     "player": "landini-fausto",
-     "player_name": "Landini F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 79,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Zandoli F.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 82,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Monari M.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "battara-pietro",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "scala-augusto",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "ghetti-pierino"
-    ],
-    "bench": [
-     "landini-fausto"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "landini-fausto",
-     "out": "scala-augusto"
-    }
-   ]
-  },
-  {
-   "id": "1973-10-07-roma-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "1",
-    "stage": "matchday",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1973-10-07",
-   "home": "Roma",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Roma",
-   "num": 1905,
-   "mins": {
-    "battara-pietro": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 73,
-    "perani-marino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "ghetti-pierino": 90,
-    "sartori-carlo": 18
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 16,
-     "extra": null,
-     "team": "BOL",
-     "player": "ghetti-pierino",
-     "player_name": "Ghetti P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 48,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Prati P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 72,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Di Bartolomei A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "battara-pietro",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "perani-marino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "ghetti-pierino"
-    ],
-    "bench": [
-     "sartori-carlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 73,
-     "extra": null,
-     "in": "sartori-carlo",
-     "out": "gregori-ivan"
-    }
-   ]
-  },
-  {
-   "id": "1973-10-14-vicenza-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "2",
-    "stage": "matchday",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1973-10-14",
-   "home": "Bologna",
-   "away": "Vicenza",
-   "score": {
-    "ft": [
-     4,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1906,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 25,
-    "landini-fausto": 90,
-    "novellini-adriano": 66
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 9,
-     "extra": null,
-     "team": "BOL",
-     "player": "landini-fausto",
-     "player_name": "Landini F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 34,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 70,
-     "extra": null,
-     "team": "BOL",
-     "player": "landini-fausto",
-     "player_name": "Landini F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 89,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "landini-fausto"
-    ],
-    "bench": [
-     "novellini-adriano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 25,
-     "extra": null,
-     "in": "novellini-adriano",
-     "out": "bulgarelli-giacomo"
-    }
-   ]
-  },
-  {
-   "id": "1973-10-28-sampdoria-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "3",
-    "stage": "matchday",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1973-10-28",
-   "home": "Sampdoria",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Genova",
-   "num": 1907,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "massimelli-lionello": 67,
-    "perani-marino": 90,
-    "ghetti-pierino": 90,
-    "savoldi-giuseppe": 90,
-    "vieri-roberto": 90,
-    "landini-fausto": 90,
-    "caporale-vittorio": 24
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "massimelli-lionello",
-     "perani-marino",
-     "ghetti-pierino",
-     "savoldi-giuseppe",
-     "vieri-roberto",
-     "landini-fausto"
-    ],
-    "bench": [
-     "caporale-vittorio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 67,
-     "extra": null,
-     "in": "caporale-vittorio",
-     "out": "massimelli-lionello"
-    }
-   ]
-  },
-  {
-   "id": "1973-11-04-juventus-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "4",
-    "stage": "matchday",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1973-11-04",
-   "home": "Bologna",
-   "away": "Juventus",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1908,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "massimelli-lionello": 90,
-    "perani-marino": 90,
-    "ghetti-pierino": 90,
-    "savoldi-giuseppe": 90,
-    "vieri-roberto": 90,
-    "landini-fausto": 90
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "massimelli-lionello",
-     "perani-marino",
-     "ghetti-pierino",
-     "savoldi-giuseppe",
-     "vieri-roberto",
-     "landini-fausto"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1973-11-18-cagliari-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "5",
-    "stage": "matchday",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1973-11-18",
-   "home": "Cagliari",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Cagliari",
-   "num": 1909,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "perani-marino": 90,
-    "massimelli-lionello": 62,
-    "savoldi-giuseppe": 90,
-    "ghetti-pierino": 90,
-    "landini-fausto": 90,
-    "vieri-roberto": 29
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "perani-marino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "ghetti-pierino",
-     "landini-fausto"
-    ],
-    "bench": [
-     "vieri-roberto"
-    ]
-   },
-   "subs": [
-    {
-     "min": 62,
-     "extra": null,
-     "in": "vieri-roberto",
-     "out": "massimelli-lionello"
-    }
-   ]
-  },
-  {
-   "id": "1973-11-25-cesena-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "6",
-    "stage": "matchday",
-    "number": 6,
-    "leg": null
-   },
-   "date": "1973-11-25",
-   "home": "Bologna",
-   "away": "Cesena",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1910,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 40,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "perani-marino": 90,
-    "ghetti-pierino": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "landini-fausto": 90,
-    "caporale-vittorio": 51
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 7,
-     "extra": null,
-     "team": "BOL",
-     "player": "landini-fausto",
-     "player_name": "Landini F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 15,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bertarelli G.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "perani-marino",
-     "ghetti-pierino",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "landini-fausto"
-    ],
-    "bench": [
-     "caporale-vittorio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 40,
-     "extra": null,
-     "in": "caporale-vittorio",
-     "out": "battisodo-franco"
-    }
-   ]
-  },
-  {
-   "id": "1973-12-02-fiorentina-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "7",
-    "stage": "matchday",
-    "number": 7,
-    "leg": null
-   },
-   "date": "1973-12-02",
-   "home": "Fiorentina",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Firenze",
-   "num": 1911,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "caporale-vittorio": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "bulgarelli-giacomo": 90,
-    "savoldi-giuseppe": 90,
-    "vieri-roberto": 90,
-    "landini-fausto": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 60,
-     "extra": null,
-     "team": "BOL",
-     "player": "roversi-tazio",
-     "player_name": "Roversi T.",
-     "assist": null,
-     "kind": "own_goal"
-    },
-    {
-     "type": "goal",
-     "min": 64,
-     "extra": null,
-     "team": "BOL",
-     "player": "vieri-roberto",
-     "player_name": "Vieri R.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "caporale-vittorio",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "bulgarelli-giacomo",
-     "savoldi-giuseppe",
-     "vieri-roberto",
-     "landini-fausto"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1973-12-09-inter-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "8",
-    "stage": "matchday",
-    "number": 8,
-    "leg": null
-   },
-   "date": "1973-12-09",
-   "home": "Bologna",
-   "away": "Inter",
-   "score": {
-    "ft": [
-     3,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1912,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 83,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "bulgarelli-giacomo": 90,
-    "savoldi-giuseppe": 90,
-    "vieri-roberto": 90,
-    "landini-fausto": 90,
-    "caporale-vittorio": 8
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 21,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 32,
-     "extra": null,
-     "team": "BOL",
-     "player": "landini-fausto",
-     "player_name": "Landini F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 77,
-     "extra": null,
-     "team": "BOL",
-     "player": "ghetti-pierino",
-     "player_name": "Ghetti P.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "bulgarelli-giacomo",
-     "savoldi-giuseppe",
-     "vieri-roberto",
-     "landini-fausto"
-    ],
-    "bench": [
-     "caporale-vittorio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 83,
-     "extra": null,
-     "in": "caporale-vittorio",
-     "out": "roversi-tazio"
-    }
-   ]
-  },
-  {
-   "id": "1973-12-12-milan-coppa-italia",
-   "season": "1973/74",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1973-12-12",
-   "home": "Bologna",
-   "away": "Milan",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1913,
-   "mins": {
-    "buso-sergio": 90,
-    "caporale-vittorio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "vieri-roberto": 90,
-    "novellini-adriano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 69,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "caporale-vittorio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "vieri-roberto",
-     "novellini-adriano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1973-12-16-torino-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "9",
-    "stage": "matchday",
-    "number": 9,
-    "leg": null
-   },
-   "date": "1973-12-16",
-   "home": "Bologna",
-   "away": "Torino",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1914,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 46,
-    "ghetti-pierino": 90,
-    "bulgarelli-giacomo": 90,
-    "savoldi-giuseppe": 90,
-    "vieri-roberto": 90,
-    "landini-fausto": 90,
-    "massimelli-lionello": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 16,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Graziani F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 28,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Salvadori R.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 85,
-     "extra": null,
-     "team": "BOL",
-     "player": "massimelli-lionello",
-     "player_name": "Massimelli L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "bulgarelli-giacomo",
-     "savoldi-giuseppe",
-     "vieri-roberto",
-     "landini-fausto"
-    ],
-    "bench": [
-     "massimelli-lionello"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "massimelli-lionello",
-     "out": "gregori-ivan"
-    }
-   ]
-  },
-  {
-   "id": "1973-12-23-genoa-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "10",
-    "stage": "matchday",
-    "number": 10,
-    "leg": null
-   },
-   "date": "1973-12-23",
-   "home": "Genoa",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Genova",
-   "num": 1915,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "massimelli-lionello": 90,
-    "ghetti-pierino": 90,
-    "bulgarelli-giacomo": 70,
-    "savoldi-giuseppe": 90,
-    "vieri-roberto": 90,
-    "landini-fausto": 90,
-    "caporale-vittorio": 21
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 17,
-     "extra": null,
-     "team": "BOL",
-     "player": "ghetti-pierino",
-     "player_name": "Ghetti P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 39,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Corradi S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "massimelli-lionello",
-     "ghetti-pierino",
-     "bulgarelli-giacomo",
-     "savoldi-giuseppe",
-     "vieri-roberto",
-     "landini-fausto"
-    ],
-    "bench": [
-     "caporale-vittorio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 70,
-     "extra": null,
-     "in": "caporale-vittorio",
-     "out": "bulgarelli-giacomo"
-    }
-   ]
-  },
-  {
-   "id": "1973-12-30-foggia-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "11",
-    "stage": "matchday",
-    "number": 11,
-    "leg": null
-   },
-   "date": "1973-12-30",
-   "home": "Bologna",
-   "away": "Foggia",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1916,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "massimelli-lionello": 90,
-    "vieri-roberto": 90,
-    "ghetti-pierino": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 90
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "massimelli-lionello",
-     "vieri-roberto",
-     "ghetti-pierino",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1974-01-06-verona-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "12",
-    "stage": "matchday",
-    "number": 12,
-    "leg": null
-   },
-   "date": "1974-01-06",
-   "home": "Verona",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Verona",
-   "num": 1917,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "massimelli-lionello": 90,
-    "vieri-roberto": 74,
-    "ghetti-pierino": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 90,
-    "sartori-carlo": 17
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 74,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Busatta P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 81,
-     "extra": null,
-     "team": "BOL",
-     "player": "bulgarelli-giacomo",
-     "player_name": "Bulgarelli G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "massimelli-lionello",
-     "vieri-roberto",
-     "ghetti-pierino",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "sartori-carlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 74,
-     "extra": null,
-     "in": "sartori-carlo",
-     "out": "vieri-roberto"
-    }
-   ]
-  },
-  {
-   "id": "1974-01-13-napoli-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "13",
-    "stage": "matchday",
-    "number": 13,
-    "leg": null
-   },
-   "date": "1974-01-13",
-   "home": "Napoli",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Napoli",
-   "num": 1918,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "caporale-vittorio": 57,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "landini-fausto": 90,
-    "vieri-roberto": 34
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 67,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 77,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "caporale-vittorio",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "landini-fausto"
-    ],
-    "bench": [
-     "vieri-roberto"
-    ]
-   },
-   "subs": [
-    {
-     "min": 57,
-     "extra": null,
-     "in": "vieri-roberto",
-     "out": "caporale-vittorio"
-    }
-   ]
-  },
-  {
-   "id": "1974-01-20-milan-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "14",
-    "stage": "matchday",
-    "number": 14,
-    "leg": null
-   },
-   "date": "1974-01-20",
-   "home": "Bologna",
-   "away": "Milan",
-   "score": {
-    "ft": [
-     3,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1919,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "caporale-vittorio": 90,
-    "gregori-ivan": 36,
-    "vieri-roberto": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "ghetti-pierino": 90,
-    "novellini-adriano": 55
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 32,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rivera G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 42,
-     "extra": null,
-     "team": "BOL",
-     "player": "massimelli-lionello",
-     "player_name": "Massimelli L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 44,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Chiarugi L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 49,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 74,
-     "extra": null,
-     "team": "BOL",
-     "player": "novellini-adriano",
-     "player_name": "Novellini A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "caporale-vittorio",
-     "gregori-ivan",
-     "vieri-roberto",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "ghetti-pierino"
-    ],
-    "bench": [
-     "novellini-adriano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 36,
-     "extra": null,
-     "in": "novellini-adriano",
-     "out": "gregori-ivan"
-    }
-   ]
-  },
-  {
-   "id": "1974-01-23-atalanta-coppa-italia",
-   "season": "1973/74",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1974-01-23",
-   "home": "Atalanta",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bergamo",
-   "num": 1920,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "caporale-vittorio": 26,
-    "massimelli-lionello": 90,
-    "sartori-carlo": 90,
-    "ghetti-pierino": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 46,
-    "novellini-adriano": 90,
-    "mei-giovanni": 65,
-    "perani-marino": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 58,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Carelli A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 81,
-     "extra": null,
-     "team": "BOL",
-     "player": "ghetti-pierino",
-     "player_name": "Ghetti P.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "caporale-vittorio",
-     "massimelli-lionello",
-     "sartori-carlo",
-     "ghetti-pierino",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "mei-giovanni",
-     "perani-marino"
-    ]
-   },
-   "subs": [
-    {
-     "min": 26,
-     "extra": null,
-     "in": "mei-giovanni",
-     "out": "caporale-vittorio"
-    },
-    {
-     "min": 46,
-     "extra": null,
-     "in": "perani-marino",
-     "out": "bulgarelli-giacomo"
-    }
-   ]
-  },
-  {
-   "id": "1974-01-27-lazio-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "15",
-    "stage": "matchday",
-    "number": 15,
-    "leg": null
-   },
-   "date": "1974-01-27",
-   "home": "Lazio",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     4,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Roma",
-   "num": 1921,
-   "mins": {
-    "buso-sergio": 90,
-    "mei-giovanni": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "massimelli-lionello": 90,
-    "ghetti-pierino": 90,
-    "vieri-roberto": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "landini-fausto": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 4,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Garlaschelli R.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 60,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "D'Amico V.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 75,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Chinaglia G.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 89,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Chinaglia G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "mei-giovanni",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "massimelli-lionello",
-     "ghetti-pierino",
-     "vieri-roberto",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "landini-fausto"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1974-02-03-roma-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "16",
-    "stage": "matchday",
-    "number": 16,
-    "leg": null
-   },
-   "date": "1974-02-03",
-   "home": "Bologna",
-   "away": "Roma",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1922,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 17,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "vieri-roberto": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "landini-fausto": 90,
-    "caporale-vittorio": 74
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "vieri-roberto",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "landini-fausto"
-    ],
-    "bench": [
-     "caporale-vittorio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 17,
-     "extra": null,
-     "in": "caporale-vittorio",
-     "out": "roversi-tazio"
-    }
-   ]
-  },
-  {
-   "id": "1974-02-07-inter-coppa-italia",
-   "season": "1973/74",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1974-02-07",
-   "home": "Bologna",
-   "away": "Inter",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1923,
-   "mins": {
-    "buso-sergio": 90,
-    "mei-giovanni": 90,
-    "rimbano-angelo": 90,
-    "caporale-vittorio": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 43,
-     "extra": null,
-     "team": "BOL",
-     "player": "massimelli-lionello",
-     "player_name": "Massimelli L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 89,
-     "extra": null,
-     "team": "BOL",
-     "player": "ghetti-pierino",
-     "player_name": "Ghetti P.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "mei-giovanni",
-     "rimbano-angelo",
-     "caporale-vittorio",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1974-02-10-vicenza-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "17",
-    "stage": "matchday",
-    "number": 17,
-    "leg": null
-   },
-   "date": "1974-02-10",
-   "home": "Vicenza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Vicenza",
-   "num": 1924,
-   "mins": {
-    "buso-sergio": 90,
-    "mei-giovanni": 30,
-    "rimbano-angelo": 90,
-    "caporale-vittorio": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 90,
-    "paris-adelmo": 61
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 31,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Fontana D.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 51,
-     "extra": null,
-     "team": "BOL",
-     "player": "massimelli-lionello",
-     "player_name": "Massimelli L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 66,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bernardis G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "mei-giovanni",
-     "rimbano-angelo",
-     "caporale-vittorio",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "paris-adelmo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 30,
-     "extra": null,
-     "in": "paris-adelmo",
-     "out": "mei-giovanni"
-    }
-   ]
-  },
-  {
-   "id": "1974-02-17-sampdoria-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "18",
-    "stage": "matchday",
-    "number": 18,
-    "leg": null
-   },
-   "date": "1974-02-17",
-   "home": "Bologna",
-   "away": "Sampdoria",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1925,
-   "mins": {
-    "buso-sergio": 90,
-    "caporale-vittorio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 22,
-     "extra": null,
-     "team": "BOL",
-     "player": "novellini-adriano",
-     "player_name": "Novellini A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 85,
-     "extra": null,
-     "team": "BOL",
-     "player": "ghetti-pierino",
-     "player_name": "Ghetti P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 89,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Boni L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "caporale-vittorio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1974-02-20-inter-coppa-italia",
-   "season": "1973/74",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1974-02-20",
-   "home": "Inter",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Milano",
-   "num": 1926,
-   "mins": {
-    "buso-sergio": 90,
-    "caporale-vittorio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 53,
-    "novellini-adriano": 72,
-    "perani-marino": 38,
-    "sartori-carlo": 19
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 3,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 68,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bertini M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 79,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Boninsegna R.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "caporale-vittorio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "perani-marino",
-     "sartori-carlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 53,
-     "extra": null,
-     "in": "perani-marino",
-     "out": "bulgarelli-giacomo"
-    },
-    {
-     "min": 72,
-     "extra": null,
-     "in": "sartori-carlo",
-     "out": "novellini-adriano"
-    }
-   ]
-  },
-  {
-   "id": "1974-03-03-juventus-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "19",
-    "stage": "matchday",
-    "number": 19,
-    "leg": null
-   },
-   "date": "1974-03-03",
-   "home": "Juventus",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Torino",
-   "num": 1927,
-   "mins": {
-    "buso-sergio": 90,
-    "caporale-vittorio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "colomba-franco": 90,
-    "pecci-eraldo": 89,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 90,
-    "perani-marino": 2
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 58,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Cuccureddu A.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 81,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "caporale-vittorio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "colomba-franco",
-     "pecci-eraldo",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "perani-marino"
-    ]
-   },
-   "subs": [
-    {
-     "min": 89,
-     "extra": null,
-     "in": "perani-marino",
-     "out": "pecci-eraldo"
-    }
-   ]
-  },
-  {
-   "id": "1974-03-10-cagliari-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "20",
-    "stage": "matchday",
-    "number": 20,
-    "leg": null
-   },
-   "date": "1974-03-10",
-   "home": "Bologna",
-   "away": "Cagliari",
-   "score": {
-    "ft": [
-     3,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1928,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 85,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "pecci-eraldo": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 90,
-    "caporale-vittorio": 6
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 11,
-     "extra": null,
-     "team": "BOL",
-     "player": "novellini-adriano",
-     "player_name": "Novellini A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 63,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Riva L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 66,
-     "extra": null,
-     "team": "BOL",
-     "player": "rimbano-angelo",
-     "player_name": "Rimbano A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 79,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "pecci-eraldo",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "caporale-vittorio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 85,
-     "extra": null,
-     "in": "caporale-vittorio",
-     "out": "rimbano-angelo"
-    }
-   ]
-  },
-  {
-   "id": "1974-03-17-cesena-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "21",
-    "stage": "matchday",
-    "number": 21,
-    "leg": null
-   },
-   "date": "1974-03-17",
-   "home": "Cesena",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Cesena",
-   "num": 1929,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "pecci-eraldo": 47,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 90,
-    "landini-fausto": 44
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 35,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Ammoniaci P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 64,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Orlandi M.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 75,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bertarelli G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "pecci-eraldo",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "landini-fausto"
-    ]
-   },
-   "subs": [
-    {
-     "min": 47,
-     "extra": null,
-     "in": "landini-fausto",
-     "out": "pecci-eraldo"
-    }
-   ]
-  },
-  {
-   "id": "1974-03-24-fiorentina-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "22",
-    "stage": "matchday",
-    "number": 22,
-    "leg": null
-   },
-   "date": "1974-03-24",
-   "home": "Bologna",
-   "away": "Fiorentina",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1930,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "caporale-vittorio": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 60,
-    "massimelli-lionello": 90,
-    "pecci-eraldo": 90,
-    "ghetti-pierino": 90,
-    "savoldi-giuseppe": 90,
-    "vieri-roberto": 90,
-    "novellini-adriano": 90,
-    "paris-adelmo": 31
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 39,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Della Martira M.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "caporale-vittorio",
-     "battisodo-franco",
-     "cresci-franco",
-     "massimelli-lionello",
-     "pecci-eraldo",
-     "ghetti-pierino",
-     "savoldi-giuseppe",
-     "vieri-roberto",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "paris-adelmo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "paris-adelmo",
-     "out": "cresci-franco"
-    }
-   ]
-  },
-  {
-   "id": "1974-03-27-milan-coppa-italia",
-   "season": "1973/74",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1974-03-27",
-   "home": "Milan",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Milano",
-   "num": 1931,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "massimelli-lionello": 90,
-    "pecci-eraldo": 90,
-    "ghetti-pierino": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 71,
-    "caporale-vittorio": 20
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 14,
-     "extra": null,
-     "team": "BOL",
-     "player": "novellini-adriano",
-     "player_name": "Novellini A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 28,
-     "extra": null,
-     "team": "BOL",
-     "player": "cresci-franco",
-     "player_name": "Cresci F.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "massimelli-lionello",
-     "pecci-eraldo",
-     "ghetti-pierino",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "caporale-vittorio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 71,
-     "extra": null,
-     "in": "caporale-vittorio",
-     "out": "novellini-adriano"
-    }
-   ]
-  },
-  {
-   "id": "1974-03-31-inter-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "23",
-    "stage": "matchday",
-    "number": 23,
-    "leg": null
-   },
-   "date": "1974-03-31",
-   "home": "Inter",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Milano",
-   "num": 1932,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 46,
-    "ghetti-pierino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 90,
-    "landini-fausto": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 33,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Boninsegna R.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 76,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Oriali G.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "landini-fausto"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "landini-fausto",
-     "out": "gregori-ivan"
-    }
-   ]
-  },
-  {
-   "id": "1974-04-07-torino-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "24",
-    "stage": "matchday",
-    "number": 24,
-    "leg": null
-   },
-   "date": "1974-04-07",
-   "home": "Torino",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Torino",
-   "num": 1933,
-   "mins": {
-    "buso-sergio": 90,
-    "caporale-vittorio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "massimelli-lionello": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 46,
-    "novellini-adriano": 90,
-    "pecci-eraldo": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 37,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pulici P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 69,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pulici P.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "caporale-vittorio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "massimelli-lionello",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": [
-     "pecci-eraldo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "pecci-eraldo",
-     "out": "bulgarelli-giacomo"
-    }
-   ]
-  },
-  {
-   "id": "1974-04-14-genoa-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "25",
-    "stage": "matchday",
-    "number": 25,
-    "leg": null
-   },
-   "date": "1974-04-14",
-   "home": "Bologna",
-   "away": "Genoa",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1934,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "cresci-franco": 90,
-    "battisodo-franco": 90,
-    "gregori-ivan": 90,
-    "pecci-eraldo": 90,
-    "ghetti-pierino": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "landini-fausto": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 19,
-     "extra": null,
-     "team": "BOL",
-     "player": "rimbano-angelo",
-     "player_name": "Rimbano A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 37,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "cresci-franco",
-     "battisodo-franco",
-     "gregori-ivan",
-     "pecci-eraldo",
-     "ghetti-pierino",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "landini-fausto"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1974-04-21-foggia-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "26",
-    "stage": "matchday",
-    "number": 26,
-    "leg": null
-   },
-   "date": "1974-04-21",
-   "home": "Foggia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Foggia",
-   "num": 1935,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "caporale-vittorio": 59,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "rimbano-angelo": 90,
-    "pecci-eraldo": 90,
-    "ghetti-pierino": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "landini-fausto": 90,
-    "colomba-franco": 32
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 12,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pavone G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 68,
-     "extra": null,
-     "team": "BOL",
-     "player": "colomba-franco",
-     "player_name": "Colomba F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "caporale-vittorio",
-     "battisodo-franco",
-     "cresci-franco",
-     "rimbano-angelo",
-     "pecci-eraldo",
-     "ghetti-pierino",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "landini-fausto"
-    ],
-    "bench": [
-     "colomba-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 59,
-     "extra": null,
-     "in": "colomba-franco",
-     "out": "caporale-vittorio"
-    }
-   ]
-  },
-  {
-   "id": "1974-04-28-verona-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "27",
-    "stage": "matchday",
-    "number": 27,
-    "leg": null
-   },
-   "date": "1974-04-28",
-   "home": "Bologna",
-   "away": "Verona",
-   "score": {
-    "ft": [
-     1,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1936,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "massimelli-lionello": 90,
-    "ghetti-pierino": 90,
-    "vieri-roberto": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 66,
-    "landini-fausto": 90,
-    "pecci-eraldo": 25
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 25,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Luppi L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 71,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Maddè S.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "massimelli-lionello",
-     "ghetti-pierino",
-     "vieri-roberto",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "landini-fausto"
-    ],
-    "bench": [
-     "pecci-eraldo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 66,
-     "extra": null,
-     "in": "pecci-eraldo",
-     "out": "bulgarelli-giacomo"
-    }
-   ]
-  },
-  {
-   "id": "1974-05-01-atalanta-coppa-italia",
-   "season": "1973/74",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 6,
-    "leg": null
-   },
-   "date": "1974-05-01",
-   "home": "Bologna",
-   "away": "Atalanta",
-   "score": {
-    "ft": [
-     3,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "seed",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1937,
-   "mins": {},
-   "events": [
-    {
-     "type": "goal",
-     "min": 22,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Vignando G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 46,
-     "extra": null,
-     "team": "BOL",
-     "player": "ghetti-pierino",
-     "player_name": "Ghetti P.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 51,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 76,
-     "extra": null,
-     "team": "BOL",
-     "player": "massimelli-lionello",
-     "player_name": "Massimelli L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ]
-  },
-  {
-   "id": "1974-05-05-napoli-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "28",
-    "stage": "matchday",
-    "number": 28,
-    "leg": null
-   },
-   "date": "1974-05-05",
-   "home": "Bologna",
-   "away": "Napoli",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1938,
-   "mins": {
-    "buso-sergio": 90,
-    "caporale-vittorio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "colomba-franco": 46,
-    "savoldi-giuseppe": 90,
-    "pecci-eraldo": 90,
-    "landini-fausto": 90,
-    "vieri-roberto": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 22,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 50,
-     "extra": null,
-     "team": "BOL",
-     "player": "vieri-roberto",
-     "player_name": "Vieri R.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 76,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Cané",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "caporale-vittorio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "colomba-franco",
-     "savoldi-giuseppe",
-     "pecci-eraldo",
-     "landini-fausto"
-    ],
-    "bench": [
-     "vieri-roberto"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "vieri-roberto",
-     "out": "colomba-franco"
-    }
-   ]
-  },
-  {
-   "id": "1974-05-12-milan-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "29",
-    "stage": "matchday",
-    "number": 29,
-    "leg": null
-   },
-   "date": "1974-05-12",
-   "home": "Milan",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Milano",
-   "num": 1939,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "rimbano-angelo": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "ghetti-pierino": 90,
-    "vieri-roberto": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 90,
-    "novellini-adriano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 2,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bigon A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 55,
-     "extra": null,
-     "team": "BOL",
-     "player": "novellini-adriano",
-     "player_name": "Novellini A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "rimbano-angelo",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "ghetti-pierino",
-     "vieri-roberto",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "novellini-adriano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1974-05-19-lazio-serie-a",
-   "season": "1973/74",
-   "competition": "Serie A",
-   "round": {
-    "label": "30",
-    "stage": "matchday",
-    "number": 30,
-    "leg": null
-   },
-   "date": "1974-05-19",
-   "home": "Bologna",
-   "away": "Lazio",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 1940,
-   "mins": {
-    "buso-sergio": 90,
-    "roversi-tazio": 90,
-    "caporale-vittorio": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "gregori-ivan": 90,
-    "pecci-eraldo": 90,
-    "vieri-roberto": 90,
-    "savoldi-giuseppe": 90,
-    "bulgarelli-giacomo": 46,
-    "landini-fausto": 90,
-    "ghetti-pierino": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 7,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Petrelli S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 19,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "BOL",
-     "player": "pecci-eraldo",
-     "player_name": "Pecci E.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 48,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Chinaglia G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "roversi-tazio",
-     "caporale-vittorio",
-     "battisodo-franco",
-     "cresci-franco",
-     "gregori-ivan",
-     "pecci-eraldo",
-     "vieri-roberto",
-     "savoldi-giuseppe",
-     "bulgarelli-giacomo",
-     "landini-fausto"
-    ],
-    "bench": [
-     "ghetti-pierino"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "ghetti-pierino",
-     "out": "bulgarelli-giacomo"
-    }
-   ]
-  },
-  {
-   "id": "1974-05-23-palermo-coppa-italia",
-   "season": "1973/74",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Finale",
-    "stage": "final",
-    "number": null,
-    "leg": null
-   },
-   "date": "1974-05-23",
-   "home": "Bologna",
-   "away": "Palermo",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": [
-     1,
-     1
-    ],
-    "pens": [
-     5,
-     4
-    ]
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Roma",
-   "num": 1941,
-   "shootout_unknown": true,
-   "mins": {
-    "buso-sergio": 120,
-    "battisodo-franco": 120,
-    "cresci-franco": 120,
-    "rimbano-angelo": 76,
-    "roversi-tazio": 120,
-    "bulgarelli-giacomo": 120,
-    "ghetti-pierino": 120,
-    "gregori-ivan": 46,
-    "vieri-roberto": 77,
-    "landini-fausto": 120,
-    "savoldi-giuseppe": 120,
-    "novellini-adriano": 75,
-    "pecci-eraldo": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 32,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Magistrelli S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 77,
-     "extra": null,
-     "team": "BOL",
-     "player": "vieri-roberto",
-     "player_name": "Vieri R.",
-     "reason": "Proteste"
-    },
-    {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "BOL",
-     "player": "savoldi-giuseppe",
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "buso-sergio",
-     "battisodo-franco",
-     "cresci-franco",
-     "rimbano-angelo",
-     "roversi-tazio",
-     "bulgarelli-giacomo",
-     "ghetti-pierino",
-     "gregori-ivan",
-     "vieri-roberto",
-     "landini-fausto",
-     "savoldi-giuseppe"
-    ],
-    "bench": [
-     "novellini-adriano",
-     "pecci-eraldo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "novellini-adriano",
-     "out": "gregori-ivan"
-    },
-    {
-     "min": 76,
-     "extra": null,
-     "in": "pecci-eraldo",
-     "out": "rimbano-angelo"
-    }
-   ]
-  }
- ]
+  "season": "1973/74",
+  "matches": [
+    {
+      "id": "1973-08-29-genoa-coppa-italia",
+      "season": "1973/74",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1973-08-29",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1901,
+      "mins": {
+        "battara-pietro": 90,
+        "caporale-vittorio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "scala-augusto": 46,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "sartori-carlo": 90,
+        "perani-marino": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corso M.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "massimelli-lionello",
+          "player_name": "Massimelli L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "caporale-vittorio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "scala-augusto",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "sartori-carlo"
+        ],
+        "bench": [
+          "perani-marino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "scala-augusto"
+        }
+      ]
+    },
+    {
+      "id": "1973-09-30-napoli-coppa-italia",
+      "season": "1973/74",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1973-09-30",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Napoli",
+      "num": 1902,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 78,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 46,
+        "sartori-carlo": 90,
+        "caporale-vittorio": 45,
+        "mei-giovanni": 13
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Juliano A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "sartori-carlo"
+        ],
+        "bench": [
+          "caporale-vittorio",
+          "mei-giovanni"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "bulgarelli-giacomo"
+        },
+        {
+          "min": 78,
+          "extra": null,
+          "in": "mei-giovanni",
+          "out": "cresci-franco"
+        }
+      ]
+    },
+    {
+      "id": "1973-09-16-avellino-coppa-italia",
+      "season": "1973/74",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1973-09-16",
+      "home": "Bologna",
+      "away": "Avellino",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1903,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 89,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 37,
+        "scala-augusto": 54,
+        "caporale-vittorio": 2
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zucchini V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "scala-augusto",
+          "caporale-vittorio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 37,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "novellini-adriano"
+        },
+        {
+          "min": 89,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "cresci-franco"
+        }
+      ]
+    },
+    {
+      "id": "1973-09-23-reggiana-coppa-italia",
+      "season": "1973/74",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1973-09-23",
+      "home": "Reggiana",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Reggio Emilia",
+      "num": 1904,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "scala-augusto": 46,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "ghetti-pierino": 90,
+        "landini-fausto": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "landini-fausto",
+          "player_name": "Landini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zandoli F.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Monari M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "scala-augusto",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "ghetti-pierino"
+        ],
+        "bench": [
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "scala-augusto"
+        }
+      ]
+    },
+    {
+      "id": "1973-10-07-roma-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1973-10-07",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Roma",
+      "num": 1905,
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 73,
+        "perani-marino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "ghetti-pierino": 90,
+        "sartori-carlo": 18
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prati P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Di Bartolomei A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "ghetti-pierino"
+        ],
+        "bench": [
+          "sartori-carlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 73,
+          "extra": null,
+          "in": "sartori-carlo",
+          "out": "gregori-ivan"
+        }
+      ]
+    },
+    {
+      "id": "1973-10-14-vicenza-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1973-10-14",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1906,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 25,
+        "landini-fausto": 90,
+        "novellini-adriano": 66
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "landini-fausto",
+          "player_name": "Landini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "landini-fausto",
+          "player_name": "Landini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": [
+          "novellini-adriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 25,
+          "extra": null,
+          "in": "novellini-adriano",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1973-10-28-sampdoria-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1973-10-28",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Genova",
+      "num": 1907,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "massimelli-lionello": 67,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90,
+        "caporale-vittorio": 24
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "massimelli-lionello",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": [
+          "caporale-vittorio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 67,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "massimelli-lionello"
+        }
+      ]
+    },
+    {
+      "id": "1973-11-04-juventus-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1973-11-04",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1908,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "massimelli-lionello": 90,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "massimelli-lionello",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1973-11-18-cagliari-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1973-11-18",
+      "home": "Cagliari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Cagliari",
+      "num": 1909,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "massimelli-lionello": 62,
+        "savoldi-giuseppe": 90,
+        "ghetti-pierino": 90,
+        "landini-fausto": 90,
+        "vieri-roberto": 29
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "ghetti-pierino",
+          "landini-fausto"
+        ],
+        "bench": [
+          "vieri-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 62,
+          "extra": null,
+          "in": "vieri-roberto",
+          "out": "massimelli-lionello"
+        }
+      ]
+    },
+    {
+      "id": "1973-11-25-cesena-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1973-11-25",
+      "home": "Bologna",
+      "away": "Cesena",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1910,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 40,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90,
+        "caporale-vittorio": 51
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "landini-fausto",
+          "player_name": "Landini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertarelli G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": [
+          "caporale-vittorio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 40,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "battisodo-franco"
+        }
+      ]
+    },
+    {
+      "id": "1973-12-02-fiorentina-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1973-12-02",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Firenze",
+      "num": 1911,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "roversi-tazio",
+          "player_name": "Roversi T.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "vieri-roberto",
+          "player_name": "Vieri R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1973-12-09-inter-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1973-12-09",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1912,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 83,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90,
+        "caporale-vittorio": 8
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "landini-fausto",
+          "player_name": "Landini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": [
+          "caporale-vittorio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 83,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "roversi-tazio"
+        }
+      ]
+    },
+    {
+      "id": "1973-12-12-milan-coppa-italia",
+      "season": "1973/74",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1973-12-12",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1913,
+      "mins": {
+        "buso-sergio": 90,
+        "caporale-vittorio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "novellini-adriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "caporale-vittorio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "novellini-adriano"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1973-12-16-torino-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1973-12-16",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1914,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 46,
+        "ghetti-pierino": 90,
+        "bulgarelli-giacomo": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90,
+        "massimelli-lionello": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Graziani F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Salvadori R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "massimelli-lionello",
+          "player_name": "Massimelli L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": [
+          "massimelli-lionello"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "massimelli-lionello",
+          "out": "gregori-ivan"
+        }
+      ]
+    },
+    {
+      "id": "1973-12-23-genoa-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1973-12-23",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Genova",
+      "num": 1915,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "massimelli-lionello": 90,
+        "ghetti-pierino": 90,
+        "bulgarelli-giacomo": 70,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90,
+        "caporale-vittorio": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corradi S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "massimelli-lionello",
+          "ghetti-pierino",
+          "bulgarelli-giacomo",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": [
+          "caporale-vittorio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1973-12-30-foggia-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1973-12-30",
+      "home": "Bologna",
+      "away": "Foggia",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1916,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "massimelli-lionello": 90,
+        "vieri-roberto": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "massimelli-lionello",
+          "vieri-roberto",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1974-01-06-verona-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1974-01-06",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Verona",
+      "num": 1917,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "massimelli-lionello": 90,
+        "vieri-roberto": 74,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "sartori-carlo": 17
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Busatta P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "massimelli-lionello",
+          "vieri-roberto",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "sartori-carlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 74,
+          "extra": null,
+          "in": "sartori-carlo",
+          "out": "vieri-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1974-01-13-napoli-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1974-01-13",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Napoli",
+      "num": 1918,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "caporale-vittorio": 57,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90,
+        "vieri-roberto": 34
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "caporale-vittorio",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": [
+          "vieri-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 57,
+          "extra": null,
+          "in": "vieri-roberto",
+          "out": "caporale-vittorio"
+        }
+      ]
+    },
+    {
+      "id": "1974-01-20-milan-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1974-01-20",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1919,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "caporale-vittorio": 90,
+        "gregori-ivan": 36,
+        "vieri-roberto": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "ghetti-pierino": 90,
+        "novellini-adriano": 55
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rivera G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "massimelli-lionello",
+          "player_name": "Massimelli L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chiarugi L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "novellini-adriano",
+          "player_name": "Novellini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "caporale-vittorio",
+          "gregori-ivan",
+          "vieri-roberto",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "ghetti-pierino"
+        ],
+        "bench": [
+          "novellini-adriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 36,
+          "extra": null,
+          "in": "novellini-adriano",
+          "out": "gregori-ivan"
+        }
+      ]
+    },
+    {
+      "id": "1974-01-23-atalanta-coppa-italia",
+      "season": "1973/74",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1974-01-23",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bergamo",
+      "num": 1920,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "caporale-vittorio": 26,
+        "massimelli-lionello": 90,
+        "sartori-carlo": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 46,
+        "novellini-adriano": 90,
+        "mei-giovanni": 65,
+        "perani-marino": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Carelli A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "caporale-vittorio",
+          "massimelli-lionello",
+          "sartori-carlo",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "mei-giovanni",
+          "perani-marino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 26,
+          "extra": null,
+          "in": "mei-giovanni",
+          "out": "caporale-vittorio"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1974-01-27-lazio-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1974-01-27",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Roma",
+      "num": 1921,
+      "mins": {
+        "buso-sergio": 90,
+        "mei-giovanni": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "massimelli-lionello": 90,
+        "ghetti-pierino": 90,
+        "vieri-roberto": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Garlaschelli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "D'Amico V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chinaglia G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chinaglia G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "mei-giovanni",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "massimelli-lionello",
+          "ghetti-pierino",
+          "vieri-roberto",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1974-02-03-roma-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1974-02-03",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1922,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 17,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "vieri-roberto": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90,
+        "caporale-vittorio": 74
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "vieri-roberto",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": [
+          "caporale-vittorio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 17,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "roversi-tazio"
+        }
+      ]
+    },
+    {
+      "id": "1974-02-07-inter-coppa-italia",
+      "season": "1973/74",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1974-02-07",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1923,
+      "mins": {
+        "buso-sergio": 90,
+        "mei-giovanni": 90,
+        "rimbano-angelo": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "massimelli-lionello",
+          "player_name": "Massimelli L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "mei-giovanni",
+          "rimbano-angelo",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1974-02-10-vicenza-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1974-02-10",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Vicenza",
+      "num": 1924,
+      "mins": {
+        "buso-sergio": 90,
+        "mei-giovanni": 30,
+        "rimbano-angelo": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "paris-adelmo": 61
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fontana D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "massimelli-lionello",
+          "player_name": "Massimelli L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bernardis G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "mei-giovanni",
+          "rimbano-angelo",
+          "caporale-vittorio",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "paris-adelmo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 30,
+          "extra": null,
+          "in": "paris-adelmo",
+          "out": "mei-giovanni"
+        }
+      ]
+    },
+    {
+      "id": "1974-02-17-sampdoria-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1974-02-17",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1925,
+      "mins": {
+        "buso-sergio": 90,
+        "caporale-vittorio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "novellini-adriano",
+          "player_name": "Novellini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boni L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "caporale-vittorio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1974-02-20-inter-coppa-italia",
+      "season": "1973/74",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1974-02-20",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Milano",
+      "num": 1926,
+      "mins": {
+        "buso-sergio": 90,
+        "caporale-vittorio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 53,
+        "novellini-adriano": 72,
+        "perani-marino": 38,
+        "sartori-carlo": 19
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertini M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boninsegna R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "caporale-vittorio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "perani-marino",
+          "sartori-carlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 53,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "bulgarelli-giacomo"
+        },
+        {
+          "min": 72,
+          "extra": null,
+          "in": "sartori-carlo",
+          "out": "novellini-adriano"
+        }
+      ]
+    },
+    {
+      "id": "1974-03-03-juventus-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1974-03-03",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Torino",
+      "num": 1927,
+      "mins": {
+        "buso-sergio": 90,
+        "caporale-vittorio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "colomba-franco": 90,
+        "pecci-eraldo": 89,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "perani-marino": 2
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cuccureddu A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "caporale-vittorio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "colomba-franco",
+          "pecci-eraldo",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "perani-marino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 89,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "pecci-eraldo"
+        }
+      ]
+    },
+    {
+      "id": "1974-03-10-cagliari-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1974-03-10",
+      "home": "Bologna",
+      "away": "Cagliari",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1928,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 85,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "pecci-eraldo": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "caporale-vittorio": 6
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "novellini-adriano",
+          "player_name": "Novellini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riva L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "rimbano-angelo",
+          "player_name": "Rimbano A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "pecci-eraldo",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "caporale-vittorio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 85,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "rimbano-angelo"
+        }
+      ]
+    },
+    {
+      "id": "1974-03-17-cesena-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1974-03-17",
+      "home": "Cesena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Cesena",
+      "num": 1929,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "pecci-eraldo": 47,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "landini-fausto": 44
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ammoniaci P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Orlandi M.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "pecci-eraldo",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 47,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "pecci-eraldo"
+        }
+      ]
+    },
+    {
+      "id": "1974-03-24-fiorentina-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1974-03-24",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1930,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "caporale-vittorio": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 60,
+        "massimelli-lionello": 90,
+        "pecci-eraldo": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "novellini-adriano": 90,
+        "paris-adelmo": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Della Martira M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "caporale-vittorio",
+          "battisodo-franco",
+          "cresci-franco",
+          "massimelli-lionello",
+          "pecci-eraldo",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "paris-adelmo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "paris-adelmo",
+          "out": "cresci-franco"
+        }
+      ]
+    },
+    {
+      "id": "1974-03-27-milan-coppa-italia",
+      "season": "1973/74",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1974-03-27",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Milano",
+      "num": 1931,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "massimelli-lionello": 90,
+        "pecci-eraldo": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 71,
+        "caporale-vittorio": 20
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "novellini-adriano",
+          "player_name": "Novellini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "cresci-franco",
+          "player_name": "Cresci F.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "massimelli-lionello",
+          "pecci-eraldo",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "caporale-vittorio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 71,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "novellini-adriano"
+        }
+      ]
+    },
+    {
+      "id": "1974-03-31-inter-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1974-03-31",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Milano",
+      "num": 1932,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 46,
+        "ghetti-pierino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "landini-fausto": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boninsegna R.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Oriali G.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "gregori-ivan"
+        }
+      ]
+    },
+    {
+      "id": "1974-04-07-torino-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1974-04-07",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Torino",
+      "num": 1933,
+      "mins": {
+        "buso-sergio": 90,
+        "caporale-vittorio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "massimelli-lionello": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 46,
+        "novellini-adriano": 90,
+        "pecci-eraldo": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pulici P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pulici P.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "caporale-vittorio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "massimelli-lionello",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": [
+          "pecci-eraldo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pecci-eraldo",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1974-04-14-genoa-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1974-04-14",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1934,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "pecci-eraldo": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "rimbano-angelo",
+          "player_name": "Rimbano A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "pecci-eraldo",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1974-04-21-foggia-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1974-04-21",
+      "home": "Foggia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Foggia",
+      "num": 1935,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "caporale-vittorio": 59,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "rimbano-angelo": 90,
+        "pecci-eraldo": 90,
+        "ghetti-pierino": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90,
+        "colomba-franco": 32
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pavone G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "colomba-franco",
+          "player_name": "Colomba F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "caporale-vittorio",
+          "battisodo-franco",
+          "cresci-franco",
+          "rimbano-angelo",
+          "pecci-eraldo",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": [
+          "colomba-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 59,
+          "extra": null,
+          "in": "colomba-franco",
+          "out": "caporale-vittorio"
+        }
+      ]
+    },
+    {
+      "id": "1974-04-28-verona-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1974-04-28",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1936,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "massimelli-lionello": 90,
+        "ghetti-pierino": 90,
+        "vieri-roberto": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 66,
+        "landini-fausto": 90,
+        "pecci-eraldo": 25
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Luppi L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maddè S.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "massimelli-lionello",
+          "ghetti-pierino",
+          "vieri-roberto",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": [
+          "pecci-eraldo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 66,
+          "extra": null,
+          "in": "pecci-eraldo",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1974-05-01-atalanta-coppa-italia",
+      "season": "1973/74",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1974-05-01",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1937,
+      "mins": {
+        "buso-sergio": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "rimbano-angelo": 90,
+        "roversi-tazio": 90,
+        "massimelli-lionello": 90,
+        "ghetti-pierino": 90,
+        "bulgarelli-giacomo": 46,
+        "pecci-eraldo": 90,
+        "landini-fausto": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vignando G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "massimelli-lionello",
+          "player_name": "Massimelli L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "battisodo-franco",
+          "cresci-franco",
+          "rimbano-angelo",
+          "roversi-tazio",
+          "massimelli-lionello",
+          "ghetti-pierino",
+          "bulgarelli-giacomo",
+          "pecci-eraldo",
+          "landini-fausto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "vieri-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "vieri-roberto",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1974-05-05-napoli-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1974-05-05",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1938,
+      "mins": {
+        "buso-sergio": 90,
+        "caporale-vittorio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "colomba-franco": 46,
+        "savoldi-giuseppe": 90,
+        "pecci-eraldo": 90,
+        "landini-fausto": 90,
+        "vieri-roberto": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "vieri-roberto",
+          "player_name": "Vieri R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cané",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "caporale-vittorio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "colomba-franco",
+          "savoldi-giuseppe",
+          "pecci-eraldo",
+          "landini-fausto"
+        ],
+        "bench": [
+          "vieri-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "vieri-roberto",
+          "out": "colomba-franco"
+        }
+      ]
+    },
+    {
+      "id": "1974-05-12-milan-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1974-05-12",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Milano",
+      "num": 1939,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "rimbano-angelo": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "ghetti-pierino": 90,
+        "vieri-roberto": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bigon A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "novellini-adriano",
+          "player_name": "Novellini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "rimbano-angelo",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "ghetti-pierino",
+          "vieri-roberto",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "novellini-adriano"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1974-05-19-lazio-serie-a",
+      "season": "1973/74",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1974-05-19",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 1940,
+      "mins": {
+        "buso-sergio": 90,
+        "roversi-tazio": 90,
+        "caporale-vittorio": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "pecci-eraldo": 90,
+        "vieri-roberto": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 46,
+        "landini-fausto": 90,
+        "ghetti-pierino": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Petrelli S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "pecci-eraldo",
+          "player_name": "Pecci E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chinaglia G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "roversi-tazio",
+          "caporale-vittorio",
+          "battisodo-franco",
+          "cresci-franco",
+          "gregori-ivan",
+          "pecci-eraldo",
+          "vieri-roberto",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "landini-fausto"
+        ],
+        "bench": [
+          "ghetti-pierino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "ghetti-pierino",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1974-05-23-palermo-coppa-italia",
+      "season": "1973/74",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Finale",
+        "stage": "final",
+        "number": null,
+        "leg": null
+      },
+      "date": "1974-05-23",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": [
+          1,
+          1
+        ],
+        "pens": [
+          5,
+          4
+        ]
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Roma",
+      "num": 1941,
+      "shootout_unknown": true,
+      "mins": {
+        "buso-sergio": 120,
+        "battisodo-franco": 120,
+        "cresci-franco": 120,
+        "rimbano-angelo": 76,
+        "roversi-tazio": 120,
+        "bulgarelli-giacomo": 120,
+        "ghetti-pierino": 120,
+        "gregori-ivan": 46,
+        "vieri-roberto": 77,
+        "landini-fausto": 120,
+        "savoldi-giuseppe": 120,
+        "novellini-adriano": 75,
+        "pecci-eraldo": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Magistrelli S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "vieri-roberto",
+          "player_name": "Vieri R.",
+          "reason": "Proteste"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "battisodo-franco",
+          "cresci-franco",
+          "rimbano-angelo",
+          "roversi-tazio",
+          "bulgarelli-giacomo",
+          "ghetti-pierino",
+          "gregori-ivan",
+          "vieri-roberto",
+          "landini-fausto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "novellini-adriano",
+          "pecci-eraldo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "novellini-adriano",
+          "out": "gregori-ivan"
+        },
+        {
+          "min": 76,
+          "extra": null,
+          "in": "pecci-eraldo",
+          "out": "rimbano-angelo"
+        }
+      ]
+    }
+  ]
 }

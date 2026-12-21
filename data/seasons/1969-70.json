@@ -24,11 +24,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1723,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 90,
+        "muiesan-lucio": 90,
+        "savoldi-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -50,7 +62,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "scala-augusto",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1969-09-03-cesena-coppa-italia",
@@ -75,11 +104,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Cesena",
       "num": 1724,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 65,
+        "muiesan-lucio": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 26
+      },
       "events": [
         {
           "type": "goal",
@@ -121,6 +163,32 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "scala-augusto",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 65,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "perani-marino"
+        }
       ]
     },
     {
@@ -146,11 +214,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Modena",
       "num": 1725,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 90,
+        "muiesan-lucio": 71,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 20
+      },
       "events": [
         {
           "type": "goal",
@@ -181,6 +262,32 @@
           "player_name": "Bulgarelli G.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "janich-francesco",
+          "prini-roberto",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "scala-augusto",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 71,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "muiesan-lucio"
         }
       ]
     },
@@ -1952,12 +2059,51 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1748,
-      "mins": {},
-      "events": []
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 46,
+        "muiesan-lucio": 90,
+        "savoldi-giuseppe": 90,
+        "lambrugo-pierluigi": 45
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "prini-roberto",
+          "roversi-tazio",
+          "scala-augusto",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "lambrugo-pierluigi"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "lambrugo-pierluigi",
+          "out": "perani-marino"
+        }
+      ]
     },
     {
       "id": "1970-03-01-milan-serie-a",
@@ -2799,11 +2945,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Varese",
       "num": 1759,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 90,
+        "muiesan-lucio": 61,
+        "savoldi-giuseppe": 90,
+        "scala-augusto": 30
+      },
       "events": [
         {
           "type": "goal",
@@ -2814,6 +2973,32 @@
           "player_name": "Gregori I.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "turra-faustino",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 61,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "muiesan-lucio"
         }
       ]
     },
@@ -2840,12 +3025,41 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1760,
-      "mins": {},
-      "events": []
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 90,
+        "muiesan-lucio": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "turra-faustino",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1970-05-20-torino-coppa-italia",
@@ -2870,11 +3084,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Torino",
       "num": 1761,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "lambrugo-pierluigi": 46,
+        "scala-augusto": 90,
+        "turra-faustino": 90,
+        "gregori-ivan": 90,
+        "pace-bruno": 90,
+        "savoldi-giuseppe": 90,
+        "ciacci-vinicio": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -2885,6 +3112,32 @@
           "player_name": "Mondonico E.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "lambrugo-pierluigi",
+          "scala-augusto",
+          "turra-faustino",
+          "gregori-ivan",
+          "pace-bruno",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "ciacci-vinicio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "ciacci-vinicio",
+          "out": "lambrugo-pierluigi"
         }
       ]
     },
@@ -2911,11 +3164,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1762,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 76,
+        "muiesan-lucio": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 15
+      },
       "events": [
         {
           "type": "goal",
@@ -2967,6 +3233,32 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "scala-augusto",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 76,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "perani-marino"
+        }
       ]
     },
     {
@@ -2992,11 +3284,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Cagliari",
       "num": 1763,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 72,
+        "perani-marino": 90,
+        "savoldi-giuseppe": 90,
+        "scala-augusto": 19
+      },
       "events": [
         {
           "type": "goal",
@@ -3038,6 +3343,32 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "turra-faustino",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 72,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "pace-bruno"
+        }
       ]
     },
     {
@@ -3063,11 +3394,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1764,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "savoldi-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3089,7 +3432,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "scala-augusto",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     }
   ]
 }

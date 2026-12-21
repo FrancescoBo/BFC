@@ -31,12 +31,11 @@
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1348,
-      "goal_minutes_unknown": true,
       "mins": {},
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 13,
           "extra": null,
           "team": "BOL",
           "player": "perani-marino",
@@ -46,7 +45,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 15,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -56,7 +55,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 89,
           "extra": null,
           "team": "BOL",
           "player": "demarco-hector",
@@ -66,7 +65,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 99,
           "extra": null,
           "team": "BOL",
           "player": "demarco-hector",
@@ -76,7 +75,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 90,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -86,7 +85,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 113,
           "extra": null,
           "team": "BOL",
           "player": "vinicio-luis",
@@ -3197,16 +3196,28 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Genova",
       "num": 1384,
-      "goal_minutes_unknown": true,
-      "mins": {},
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "tumburus-paride": 90,
+        "burelli-guglielmo": 46,
+        "furlanis-carlo": 90,
+        "lorenzini-edmondo": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "perani-marino": 90,
+        "bonafin-giulio": 90,
+        "taverna-bruno": 45
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 41,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3216,13 +3227,39 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 71,
           "extra": null,
           "team": "BOL",
           "player": "pascutti-ezio",
           "player_name": "Pascutti E.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "tumburus-paride",
+          "burelli-guglielmo",
+          "furlanis-carlo",
+          "lorenzini-edmondo",
+          "demarco-hector",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "perani-marino",
+          "bonafin-giulio"
+        ],
+        "bench": [
+          "taverna-bruno"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "taverna-bruno",
+          "out": "burelli-guglielmo"
         }
       ]
     },
@@ -3249,17 +3286,28 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Praga",
       "num": 1385,
       "country": "Repubblica Ceca",
-      "goal_minutes_unknown": true,
-      "mins": {},
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "taverna-bruno": 90,
+        "tumburus-paride": 90,
+        "furlanis-carlo": 90,
+        "lorenzini-edmondo": 90,
+        "demarco-hector": 90,
+        "veronesi-claudio": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "bonafin-giulio": 90
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 43,
           "extra": null,
           "team": "BOL",
           "player": "demarco-hector",
@@ -3269,7 +3317,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 52,
           "extra": null,
           "team": "BOL",
           "player": "veronesi-claudio",
@@ -3279,7 +3327,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 53,
           "extra": null,
           "team": "BOL",
           "player": "veronesi-claudio",
@@ -3289,7 +3337,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 75,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3297,7 +3345,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "taverna-bruno",
+          "tumburus-paride",
+          "furlanis-carlo",
+          "lorenzini-edmondo",
+          "demarco-hector",
+          "veronesi-claudio",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1961-07-02-austria-vienna-coppa-mitropa",
@@ -3322,16 +3387,27 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1386,
-      "goal_minutes_unknown": true,
-      "mins": {},
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "marini-franco": 90,
+        "tumburus-paride": 90,
+        "taverna-bruno": 90,
+        "furlanis-carlo": 90,
+        "schlagowski-horst": 90,
+        "demarco-hector": 90,
+        "veronesi-claudio": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 13,
           "extra": null,
           "team": "BOL",
           "player": "demarco-hector",
@@ -3341,7 +3417,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 73,
           "extra": null,
           "team": "BOL",
           "player": "demarco-hector",
@@ -3351,7 +3427,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 74,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3359,7 +3435,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "marini-franco",
+          "tumburus-paride",
+          "taverna-bruno",
+          "furlanis-carlo",
+          "schlagowski-horst",
+          "demarco-hector",
+          "veronesi-claudio",
+          "cervellati-cesarino",
+          "renna-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1961-11-01-kladno-coppa-mitropa",
@@ -3389,7 +3482,6 @@
       "city": "Kladno",
       "num": 1399,
       "country": "Repubblica Ceca",
-      "goal_minutes_unknown": true,
       "mins": {},
       "events": [
         {
@@ -3414,7 +3506,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 12,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3488,12 +3580,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Nitra",
       "num": 1419,
       "country": "Slovacchia",
-      "mins": {},
+      "mins": {
+        "rado-rino": 90,
+        "taverna-bruno": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "rossini-mario": 90,
+        "lorenzini-edmondo": 90,
+        "franzini-bruno": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "perani-marino": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3535,7 +3639,24 @@
           "assist": null,
           "kind": "penalty"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "taverna-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "rossini-mario",
+          "lorenzini-edmondo",
+          "franzini-bruno",
+          "demarco-hector",
+          "pascutti-ezio",
+          "perani-marino",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1962-04-04-slovan-nitra-coppa-mitropa",
@@ -3560,11 +3681,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1423,
-      "mins": {},
+      "mins": {
+        "cimpiel-paolo": 90,
+        "taverna-bruno": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "rossini-mario": 90,
+        "fogli-romano": 90,
+        "lorenzini-edmondo": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "perani-marino": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3596,7 +3729,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "taverna-bruno",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "rossini-mario",
+          "fogli-romano",
+          "lorenzini-edmondo",
+          "demarco-hector",
+          "pascutti-ezio",
+          "perani-marino",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     }
   ]
 }

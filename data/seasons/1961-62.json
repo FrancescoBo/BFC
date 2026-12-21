@@ -774,12 +774,11 @@
       "city": "Bologna",
       "num": 1396,
       "shootout_unknown": true,
-      "goal_minutes_unknown": true,
       "mins": {},
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 54,
           "extra": null,
           "team": "BOL",
           "player": "vinicio-luis",
@@ -789,7 +788,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 63,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3122,11 +3121,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1426,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "fogli-romano": 90,
+        "lorenzini-edmondo": 90,
+        "franzini-bruno": 90,
+        "demarco-hector": 90,
+        "renna-antonio": 90,
+        "nielsen-harald": 90,
+        "vinicio-luis": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3158,7 +3169,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "fogli-romano",
+          "lorenzini-edmondo",
+          "franzini-bruno",
+          "demarco-hector",
+          "renna-antonio",
+          "nielsen-harald",
+          "vinicio-luis"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1962-05-20-stella-rossa-coppa-mitropa",
@@ -3183,12 +3211,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Belgrado",
       "num": 1427,
       "country": "Serbia",
-      "mins": {},
+      "mins": {
+        "cimpiel-paolo": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "fogli-romano": 90,
+        "lorenzini-edmondo": 90,
+        "franzini-bruno": 90,
+        "demarco-hector": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3250,7 +3290,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "fogli-romano",
+          "lorenzini-edmondo",
+          "franzini-bruno",
+          "demarco-hector",
+          "cervellati-cesarino",
+          "renna-antonio",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1962-05-27-slovan-bratislava-coppa-mitropa",
@@ -3279,12 +3336,11 @@
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1428,
-      "goal_minutes_unknown": true,
       "mins": {},
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 1,
           "extra": null,
           "team": "BOL",
           "player": "demarco-hector",
@@ -3294,7 +3350,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 82,
           "extra": null,
           "team": "BOL",
           "player": "demarco-hector",
@@ -3304,7 +3360,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 56,
           "extra": null,
           "team": "BOL",
           "player": "vinicio-luis",
@@ -3342,12 +3398,11 @@
       "city": "Bratislava",
       "num": 1429,
       "country": "Slovacchia",
-      "goal_minutes_unknown": true,
       "mins": {},
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 49,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3357,7 +3412,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 62,
           "extra": null,
           "team": "BOL",
           "player": "nielsen-harald",
@@ -3367,7 +3422,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 74,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3400,17 +3455,28 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Budapest",
       "num": 1430,
       "country": "Ungheria",
-      "goal_minutes_unknown": true,
-      "mins": {},
+      "mins": {
+        "cimpiel-paolo": 90,
+        "capra-bruno": 90,
+        "marini-franco": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "ragonesi-renzo": 90,
+        "fogli-romano": 90,
+        "nonino-lorenzo": 90,
+        "demarco-hector": 90,
+        "renna-antonio": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 3,
           "extra": null,
           "team": "BOL",
           "player": "nielsen-harald",
@@ -3420,7 +3486,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 75,
           "extra": null,
           "team": "BOL",
           "player": "nielsen-harald",
@@ -3430,7 +3496,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 44,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3438,7 +3504,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "marini-franco",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "ragonesi-renzo",
+          "fogli-romano",
+          "nonino-lorenzo",
+          "demarco-hector",
+          "renna-antonio",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1962-06-17-honved-coppa-mitropa",
@@ -3463,12 +3546,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1431,
       "goal_minutes_unknown": true,
-      "mins": {},
+      "mins": {
+        "cimpiel-paolo": 90,
+        "capra-bruno": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "renna-antonio": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3530,7 +3625,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "janich-francesco",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "demarco-hector",
+          "pascutti-ezio",
+          "renna-antonio",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1962-06-24-dinamo-zagabria-coppa-mitropa",
@@ -3670,17 +3782,28 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Budapest",
       "num": 1437,
       "country": "Ungheria",
-      "goal_minutes_unknown": true,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "lorenzini-edmondo": 90,
+        "franzini-bruno": 90,
+        "demarco-hector": 90,
+        "pascutti-ezio": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 30,
           "extra": null,
           "team": "BOL",
           "player": "nielsen-harald",
@@ -3690,7 +3813,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 37,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3700,7 +3823,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 53,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3710,7 +3833,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 58,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3720,7 +3843,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 61,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3730,7 +3853,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 44,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3738,7 +3861,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "janich-francesco",
+          "tumburus-paride",
+          "lorenzini-edmondo",
+          "franzini-bruno",
+          "demarco-hector",
+          "pascutti-ezio",
+          "perani-marino",
+          "haller-helmut",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1962-10-17-vasas-coppa-mitropa",
@@ -3763,16 +3903,27 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1441,
-      "goal_minutes_unknown": true,
-      "mins": {},
+      "mins": {
+        "cimpiel-paolo": 90,
+        "capra-bruno": 90,
+        "janich-francesco": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "franzini-bruno": 90,
+        "perani-marino": 90,
+        "renna-antonio": 90,
+        "haller-helmut": 90
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 48,
           "extra": null,
           "team": "BOL",
           "player": "bulgarelli-giacomo",
@@ -3782,7 +3933,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 65,
           "extra": null,
           "team": "BOL",
           "player": "haller-helmut",
@@ -3792,7 +3943,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 67,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3800,7 +3951,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "janich-francesco",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "franzini-bruno",
+          "perani-marino",
+          "renna-antonio",
+          "haller-helmut"
+        ],
+        "bench": []
+      },
+      "subs": []
     }
   ]
 }

@@ -1,3558 +1,3558 @@
 {
- "season": "1976/77",
- "matches": [
-  {
-   "id": "1976-08-29-avellino-coppa-italia",
-   "season": "1976/77",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 6",
-    "stage": "group",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1976-08-29",
-   "home": "Bologna",
-   "away": "Avellino",
-   "score": {
-    "ft": [
-     3,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Bologna",
-   "num": 2014,
-   "mins": {
-    "adani-amos": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "nanni-franco": 80,
-    "rampanti-rosario": 90,
-    "pozzato-doriano": 51,
-    "fiorini-giuliano": 90,
-    "grop-oriano": 90,
-    "bellugi-mauro": 40,
-    "vanello-sandro": 11
-   },
-   "events": [
+  "season": "1976/77",
+  "matches": [
     {
-     "type": "goal",
-     "min": 3,
-     "extra": null,
-     "team": "BOL",
-     "player": "nanni-franco",
-     "player_name": "Nanni F.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-08-29-avellino-coppa-italia",
+      "season": "1976/77",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1976-08-29",
+      "home": "Bologna",
+      "away": "Avellino",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Bologna",
+      "num": 2014,
+      "mins": {
+        "adani-amos": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "nanni-franco": 80,
+        "rampanti-rosario": 90,
+        "pozzato-doriano": 51,
+        "fiorini-giuliano": 90,
+        "grop-oriano": 90,
+        "bellugi-mauro": 40,
+        "vanello-sandro": 11
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "nanni-franco",
+          "player_name": "Nanni F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "grop-oriano",
+          "player_name": "Grop O.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gritti R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "rampanti-rosario",
+          "player_name": "Rampanti R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Capone A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cereser-angelo",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "nanni-franco",
+          "rampanti-rosario",
+          "pozzato-doriano",
+          "fiorini-giuliano",
+          "grop-oriano"
+        ],
+        "bench": [
+          "bellugi-mauro",
+          "vanello-sandro"
+        ]
+      },
+      "subs": [
+        {
+          "min": 51,
+          "extra": null,
+          "in": "bellugi-mauro",
+          "out": "pozzato-doriano"
+        },
+        {
+          "min": 80,
+          "extra": null,
+          "in": "vanello-sandro",
+          "out": "nanni-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 10,
-     "extra": null,
-     "team": "BOL",
-     "player": "grop-oriano",
-     "player_name": "Grop O.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-09-01-brescia-coppa-italia",
+      "season": "1976/77",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1976-09-01",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Brescia",
+      "num": 2015,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "nanni-franco": 60,
+        "rampanti-rosario": 90,
+        "clerici-sergio": 90,
+        "grop-oriano": 90,
+        "pozzato-doriano": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "cresci-franco",
+          "player_name": "Cresci F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cereser-angelo",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "nanni-franco",
+          "rampanti-rosario",
+          "clerici-sergio",
+          "grop-oriano"
+        ],
+        "bench": [
+          "pozzato-doriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "pozzato-doriano",
+          "out": "nanni-franco"
+        }
+      ],
+      "goal_minutes_unknown": true
     },
     {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Gritti R.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-09-12-rimini-coppa-italia",
+      "season": "1976/77",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1976-09-12",
+      "home": "Bologna",
+      "away": "Rimini",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Bologna",
+      "num": 2016,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "nanni-franco": 75,
+        "rampanti-rosario": 60,
+        "clerici-sergio": 90,
+        "grop-oriano": 90,
+        "pozzato-doriano": 31,
+        "fiorini-giuliano": 16
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "grop-oriano",
+          "player_name": "Grop O.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "nanni-franco",
+          "player_name": "Nanni F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Romano",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cereser-angelo",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "nanni-franco",
+          "rampanti-rosario",
+          "clerici-sergio",
+          "grop-oriano"
+        ],
+        "bench": [
+          "pozzato-doriano",
+          "fiorini-giuliano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "pozzato-doriano",
+          "out": "rampanti-rosario"
+        },
+        {
+          "min": 75,
+          "extra": null,
+          "in": "fiorini-giuliano",
+          "out": "nanni-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 28,
-     "extra": null,
-     "team": "BOL",
-     "player": "rampanti-rosario",
-     "player_name": "Rampanti R.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-09-19-roma-coppa-italia",
+      "season": "1976/77",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1976-09-19",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Roma",
+      "num": 2017,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "rampanti-rosario": 90,
+        "clerici-sergio": 90,
+        "grop-oriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "BOL",
+          "player": "grop-oriano",
+          "player_name": "Grop O.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Di Bartolomei A.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cereser-angelo",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "nanni-franco",
+          "rampanti-rosario",
+          "clerici-sergio",
+          "grop-oriano"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 35,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Capone A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "adani-amos",
-     "cereser-angelo",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "nanni-franco",
-     "rampanti-rosario",
-     "pozzato-doriano",
-     "fiorini-giuliano",
-     "grop-oriano"
-    ],
-    "bench": [
-     "bellugi-mauro",
-     "vanello-sandro"
-    ]
-   },
-   "subs": [
-    {
-     "min": 51,
-     "extra": null,
-     "in": "bellugi-mauro",
-     "out": "pozzato-doriano"
+      "id": "1976-10-03-verona-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1976-10-03",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Verona",
+      "num": 2018,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "cereser-angelo": 90,
+        "roversi-tazio": 90,
+        "paris-adelmo": 90,
+        "maselli-claudio": 90,
+        "nanni-franco": 90,
+        "rampanti-rosario": 90,
+        "clerici-sergio": 90,
+        "grop-oriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "BOL",
+          "player": "grop-oriano",
+          "player_name": "Grop O.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zigoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Moro A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zigoni G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "cereser-angelo",
+          "roversi-tazio",
+          "paris-adelmo",
+          "maselli-claudio",
+          "nanni-franco",
+          "rampanti-rosario",
+          "clerici-sergio",
+          "grop-oriano"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "min": 80,
-     "extra": null,
-     "in": "vanello-sandro",
-     "out": "nanni-franco"
-    }
-   ]
-  },
-  {
-   "id": "1976-09-01-brescia-coppa-italia",
-   "season": "1976/77",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 6",
-    "stage": "group",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1976-09-01",
-   "home": "Brescia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Brescia",
-   "num": 2015,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "nanni-franco": 60,
-    "rampanti-rosario": 90,
-    "clerici-sergio": 90,
-    "grop-oriano": 90,
-    "pozzato-doriano": 31
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "cresci-franco",
-     "player_name": "Cresci F.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-10-10-torino-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1976-10-10",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Bologna",
+      "num": 2019,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 43,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "rampanti-rosario": 90,
+        "pozzato-doriano": 90,
+        "clerici-sergio": 90,
+        "grop-oriano": 90,
+        "valmassoi-giorgio": 48
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Graziani F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Graziani F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Garritano S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "nanni-franco",
+          "rampanti-rosario",
+          "pozzato-doriano",
+          "clerici-sergio",
+          "grop-oriano"
+        ],
+        "bench": [
+          "valmassoi-giorgio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 43,
+          "extra": null,
+          "in": "valmassoi-giorgio",
+          "out": "cereser-angelo"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "clerici-sergio",
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cereser-angelo",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "nanni-franco",
-     "rampanti-rosario",
-     "clerici-sergio",
-     "grop-oriano"
-    ],
-    "bench": [
-     "pozzato-doriano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "pozzato-doriano",
-     "out": "nanni-franco"
-    }
-   ],
-   "goal_minutes_unknown": true
-  },
-  {
-   "id": "1976-09-12-rimini-coppa-italia",
-   "season": "1976/77",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 6",
-    "stage": "group",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1976-09-12",
-   "home": "Bologna",
-   "away": "Rimini",
-   "score": {
-    "ft": [
-     3,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Bologna",
-   "num": 2016,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "nanni-franco": 75,
-    "rampanti-rosario": 60,
-    "clerici-sergio": 90,
-    "grop-oriano": 90,
-    "pozzato-doriano": 31,
-    "fiorini-giuliano": 16
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "BOL",
-     "player": "clerici-sergio",
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-10-24-lazio-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1976-10-24",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Roma",
+      "num": 2020,
+      "mins": {
+        "mancini-franco": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "massimelli-lionello": 90,
+        "nanni-franco": 65,
+        "rampanti-rosario": 90,
+        "clerici-sergio": 90,
+        "grop-oriano": 90,
+        "chiodi-stefano": 26
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Martini L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Badiani R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "D'Amico V.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "battisodo-franco",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "massimelli-lionello",
+          "nanni-franco",
+          "rampanti-rosario",
+          "clerici-sergio",
+          "grop-oriano"
+        ],
+        "bench": [
+          "chiodi-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 65,
+          "extra": null,
+          "in": "chiodi-stefano",
+          "out": "nanni-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "BOL",
-     "player": "grop-oriano",
-     "player_name": "Grop O.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-10-31-foggia-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1976-10-31",
+      "home": "Bologna",
+      "away": "Foggia",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Bologna",
+      "num": 2021,
+      "mins": {
+        "mancini-franco": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "rampanti-rosario": 90,
+        "pozzato-doriano": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "battisodo-franco",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "rampanti-rosario",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "BOL",
-     "player": "nanni-franco",
-     "player_name": "Nanni F.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-11-07-cesena-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1976-11-07",
+      "home": "Cesena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Cesena",
+      "num": 2022,
+      "mins": {
+        "mancini-franco": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 60,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "rampanti-rosario": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90,
+        "valmassoi-giorgio": 31
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "battisodo-franco",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "rampanti-rosario",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "valmassoi-giorgio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "valmassoi-giorgio",
+          "out": "roversi-tazio"
+        }
+      ]
     },
     {
-     "type": "card",
-     "card": "red",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Romano",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cereser-angelo",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "nanni-franco",
-     "rampanti-rosario",
-     "clerici-sergio",
-     "grop-oriano"
-    ],
-    "bench": [
-     "pozzato-doriano",
-     "fiorini-giuliano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "pozzato-doriano",
-     "out": "rampanti-rosario"
+      "id": "1976-11-21-milan-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1976-11-21",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Bologna",
+      "num": 2023,
+      "mins": {
+        "mancini-franco": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 74,
+        "nanni-franco": 90,
+        "rampanti-rosario": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90,
+        "pozzato-doriano": 17
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "chiodi-stefano",
+          "player_name": "Chiodi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "maselli-claudio",
+          "player_name": "Maselli C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Silva M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bigon A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "battisodo-franco",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "nanni-franco",
+          "rampanti-rosario",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "pozzato-doriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 74,
+          "extra": null,
+          "in": "pozzato-doriano",
+          "out": "paris-adelmo"
+        }
+      ]
     },
     {
-     "min": 75,
-     "extra": null,
-     "in": "fiorini-giuliano",
-     "out": "nanni-franco"
-    }
-   ]
-  },
-  {
-   "id": "1976-09-19-roma-coppa-italia",
-   "season": "1976/77",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 6",
-    "stage": "group",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1976-09-19",
-   "home": "Roma",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Roma",
-   "num": 2017,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "rampanti-rosario": 90,
-    "clerici-sergio": 90,
-    "grop-oriano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 1,
-     "extra": null,
-     "team": "BOL",
-     "player": "grop-oriano",
-     "player_name": "Grop O.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-11-28-catanzaro-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1976-11-28",
+      "home": "Catanzaro",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Catanzaro",
+      "num": 2024,
+      "mins": {
+        "mancini-franco": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 46,
+        "rampanti-rosario": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90,
+        "pozzato-doriano": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Banelli A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzato-doriano",
+          "player_name": "Pozzato D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "valmassoi-giorgio",
+          "player_name": "Valmassoi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "battisodo-franco",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "nanni-franco",
+          "rampanti-rosario",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "pozzato-doriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pozzato-doriano",
+          "out": "nanni-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 22,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Di Bartolomei A.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cereser-angelo",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "nanni-franco",
-     "rampanti-rosario",
-     "clerici-sergio",
-     "grop-oriano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1976-10-03-verona-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "1",
-    "stage": "matchday",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1976-10-03",
-   "home": "Verona",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Verona",
-   "num": 2018,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "cereser-angelo": 90,
-    "roversi-tazio": 90,
-    "paris-adelmo": 90,
-    "maselli-claudio": 90,
-    "nanni-franco": 90,
-    "rampanti-rosario": 90,
-    "clerici-sergio": 90,
-    "grop-oriano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 13,
-     "extra": null,
-     "team": "BOL",
-     "player": "grop-oriano",
-     "player_name": "Grop O.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-12-05-genoa-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1976-12-05",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Bologna",
+      "num": 2025,
+      "mins": {
+        "mancini-franco": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "rampanti-rosario": 90,
+        "pozzato-doriano": 75,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90,
+        "nanni-franco": 16
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "battisodo-franco",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "rampanti-rosario",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "nanni-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "nanni-franco",
+          "out": "pozzato-doriano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Zigoni G.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-12-12-perugia-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1976-12-12",
+      "home": "Perugia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Perugia",
+      "num": 2026,
+      "mins": {
+        "mancini-franco": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "rampanti-rosario": 90,
+        "pozzato-doriano": 90,
+        "chiodi-stefano": 71,
+        "clerici-sergio": 90,
+        "grop-oriano": 20
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vannini F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "battisodo-franco",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "rampanti-rosario",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "grop-oriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 71,
+          "extra": null,
+          "in": "grop-oriano",
+          "out": "chiodi-stefano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 49,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Moro A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1976-12-19-juventus-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1976-12-19",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Bologna",
+      "num": 2027,
+      "mins": {
+        "mancini-franco": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "rampanti-rosario": 90,
+        "pozzato-doriano": 90,
+        "chiodi-stefano": 47,
+        "grop-oriano": 90,
+        "vieri-roberto": 44
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Causio F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "battisodo-franco",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "rampanti-rosario",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "grop-oriano"
+        ],
+        "bench": [
+          "vieri-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 47,
+          "extra": null,
+          "in": "vieri-roberto",
+          "out": "chiodi-stefano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 58,
-     "extra": null,
-     "team": "BOL",
-     "player": "clerici-sergio",
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-01-02-fiorentina-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1977-01-02",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Firenze",
+      "num": 2028,
+      "mins": {
+        "mancini-franco": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 46,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "vieri-roberto": 90,
+        "rampanti-rosario": 90,
+        "chiodi-stefano": 90,
+        "grop-oriano": 90,
+        "massimelli-lionello": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Caso D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Desolati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertarelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "battisodo-franco",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "vieri-roberto",
+          "rampanti-rosario",
+          "chiodi-stefano",
+          "grop-oriano"
+        ],
+        "bench": [
+          "massimelli-lionello"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "massimelli-lionello",
+          "out": "valmassoi-giorgio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 75,
-     "extra": null,
-     "team": "BOL",
-     "player": "clerici-sergio",
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-01-09-inter-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1977-01-09",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          1,
+          5
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "giagnoni-gustavo",
+      "city": "Bologna",
+      "num": 2029,
+      "mins": {
+        "adani-amos": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 60,
+        "paris-adelmo": 90,
+        "vieri-roberto": 90,
+        "rampanti-rosario": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90,
+        "grop-oriano": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muraro C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muraro C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fedele A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fedele A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzola S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cereser-angelo",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "vieri-roberto",
+          "rampanti-rosario",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "grop-oriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "grop-oriano",
+          "out": "massimelli-lionello"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Zigoni G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "cereser-angelo",
-     "roversi-tazio",
-     "paris-adelmo",
-     "maselli-claudio",
-     "nanni-franco",
-     "rampanti-rosario",
-     "clerici-sergio",
-     "grop-oriano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1976-10-10-torino-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "2",
-    "stage": "matchday",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1976-10-10",
-   "home": "Bologna",
-   "away": "Torino",
-   "score": {
-    "ft": [
-     0,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Bologna",
-   "num": 2019,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 43,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "rampanti-rosario": 90,
-    "pozzato-doriano": 90,
-    "clerici-sergio": 90,
-    "grop-oriano": 90,
-    "valmassoi-giorgio": 48
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 26,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Graziani F.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-01-16-napoli-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1977-01-16",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2030,
+      "mins": {
+        "adani-amos": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "vieri-roberto": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cereser-angelo",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "vieri-roberto",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 57,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Graziani F.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-01-30-sampdoria-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1977-01-30",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Genova",
+      "num": 2031,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "pozzato-doriano": 90,
+        "chiodi-stefano": 90,
+        "grop-oriano": 75,
+        "nanni-franco": 16
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "grop-oriano"
+        ],
+        "bench": [
+          "nanni-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "nanni-franco",
+          "out": "grop-oriano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 66,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Garritano S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "nanni-franco",
-     "rampanti-rosario",
-     "pozzato-doriano",
-     "clerici-sergio",
-     "grop-oriano"
-    ],
-    "bench": [
-     "valmassoi-giorgio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 43,
-     "extra": null,
-     "in": "valmassoi-giorgio",
-     "out": "cereser-angelo"
-    }
-   ]
-  },
-  {
-   "id": "1976-10-24-lazio-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "3",
-    "stage": "matchday",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1976-10-24",
-   "home": "Lazio",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Roma",
-   "num": 2020,
-   "mins": {
-    "mancini-franco": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "massimelli-lionello": 90,
-    "nanni-franco": 65,
-    "rampanti-rosario": 90,
-    "clerici-sergio": 90,
-    "grop-oriano": 90,
-    "chiodi-stefano": 26
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 4,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Martini L.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-02-06-roma-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1977-02-06",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2032,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "pozzato-doriano": 90,
+        "chiodi-stefano": 90,
+        "grop-oriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Menichini L.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "paris-adelmo",
+          "player_name": "Paris A.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "grop-oriano"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 63,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Badiani R.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-02-13-verona-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1977-02-13",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2033,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "pozzato-doriano": 46,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90,
+        "nanni-franco": 45
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "nanni-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "nanni-franco",
+          "out": "pozzato-doriano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "D'Amico V.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "battisodo-franco",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "massimelli-lionello",
-     "nanni-franco",
-     "rampanti-rosario",
-     "clerici-sergio",
-     "grop-oriano"
-    ],
-    "bench": [
-     "chiodi-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 65,
-     "extra": null,
-     "in": "chiodi-stefano",
-     "out": "nanni-franco"
-    }
-   ]
-  },
-  {
-   "id": "1976-10-31-foggia-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "4",
-    "stage": "matchday",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1976-10-31",
-   "home": "Bologna",
-   "away": "Foggia",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Bologna",
-   "num": 2021,
-   "mins": {
-    "mancini-franco": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "rampanti-rosario": 90,
-    "pozzato-doriano": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "battisodo-franco",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "rampanti-rosario",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1976-11-07-cesena-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "5",
-    "stage": "matchday",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1976-11-07",
-   "home": "Cesena",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Cesena",
-   "num": 2022,
-   "mins": {
-    "mancini-franco": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 60,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "rampanti-rosario": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90,
-    "valmassoi-giorgio": 31
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "battisodo-franco",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "rampanti-rosario",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "valmassoi-giorgio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "valmassoi-giorgio",
-     "out": "roversi-tazio"
-    }
-   ]
-  },
-  {
-   "id": "1976-11-21-milan-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "6",
-    "stage": "matchday",
-    "number": 6,
-    "leg": null
-   },
-   "date": "1976-11-21",
-   "home": "Bologna",
-   "away": "Milan",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Bologna",
-   "num": 2023,
-   "mins": {
-    "mancini-franco": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 74,
-    "nanni-franco": 90,
-    "rampanti-rosario": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90,
-    "pozzato-doriano": 17
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 37,
-     "extra": null,
-     "team": "BOL",
-     "player": "chiodi-stefano",
-     "player_name": "Chiodi S.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-02-21-torino-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1977-02-21",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Torino",
+      "num": 2034,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "nanni-franco": 90,
+        "pozzato-doriano": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Graziani F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "nanni-franco",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 50,
-     "extra": null,
-     "team": "BOL",
-     "player": "maselli-claudio",
-     "player_name": "Maselli C.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-02-28-lazio-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1977-02-28",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2035,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "rampanti-rosario": 60,
+        "clerici-sergio": 90,
+        "grop-oriano": 90,
+        "chiodi-stefano": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pighin D.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "rampanti-rosario",
+          "clerici-sergio",
+          "grop-oriano"
+        ],
+        "bench": [
+          "chiodi-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "chiodi-stefano",
+          "out": "rampanti-rosario"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 72,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Silva M.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-03-06-foggia-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1977-03-06",
+      "home": "Foggia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Foggia",
+      "num": 2036,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "pozzato-doriano": 90,
+        "chiodi-stefano": 90,
+        "grop-oriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ulivieri N.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "grop-oriano"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bigon A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "battisodo-franco",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "nanni-franco",
-     "rampanti-rosario",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "pozzato-doriano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 74,
-     "extra": null,
-     "in": "pozzato-doriano",
-     "out": "paris-adelmo"
-    }
-   ]
-  },
-  {
-   "id": "1976-11-28-catanzaro-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "7",
-    "stage": "matchday",
-    "number": 7,
-    "leg": null
-   },
-   "date": "1976-11-28",
-   "home": "Catanzaro",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Catanzaro",
-   "num": 2024,
-   "mins": {
-    "mancini-franco": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 46,
-    "rampanti-rosario": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90,
-    "pozzato-doriano": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 44,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Banelli A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-03-13-cesena-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1977-03-13",
+      "home": "Bologna",
+      "away": "Cesena",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2037,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "pozzato-doriano": 90,
+        "chiodi-stefano": 90,
+        "grop-oriano": 60,
+        "clerici-sergio": 31
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "grop-oriano"
+        ],
+        "bench": [
+          "clerici-sergio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "clerici-sergio",
+          "out": "grop-oriano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 75,
-     "extra": null,
-     "team": "BOL",
-     "player": "pozzato-doriano",
-     "player_name": "Pozzato D.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-03-20-milan-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1977-03-20",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Milano",
+      "num": 2038,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "pozzato-doriano": 90,
+        "chiodi-stefano": 70,
+        "clerici-sergio": 90,
+        "mastalli-ennio": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "cereser-angelo",
+          "player_name": "Cereser A.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bigon A.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "chiodi-stefano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 80,
-     "extra": null,
-     "team": "BOL",
-     "player": "valmassoi-giorgio",
-     "player_name": "Valmassoi G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "battisodo-franco",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "nanni-franco",
-     "rampanti-rosario",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "pozzato-doriano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "pozzato-doriano",
-     "out": "nanni-franco"
-    }
-   ]
-  },
-  {
-   "id": "1976-12-05-genoa-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "8",
-    "stage": "matchday",
-    "number": 8,
-    "leg": null
-   },
-   "date": "1976-12-05",
-   "home": "Bologna",
-   "away": "Genoa",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Bologna",
-   "num": 2025,
-   "mins": {
-    "mancini-franco": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "rampanti-rosario": 90,
-    "pozzato-doriano": 75,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90,
-    "nanni-franco": 16
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "battisodo-franco",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "rampanti-rosario",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "nanni-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 75,
-     "extra": null,
-     "in": "nanni-franco",
-     "out": "pozzato-doriano"
-    }
-   ]
-  },
-  {
-   "id": "1976-12-12-perugia-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "9",
-    "stage": "matchday",
-    "number": 9,
-    "leg": null
-   },
-   "date": "1976-12-12",
-   "home": "Perugia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Perugia",
-   "num": 2026,
-   "mins": {
-    "mancini-franco": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "rampanti-rosario": 90,
-    "pozzato-doriano": 90,
-    "chiodi-stefano": 71,
-    "clerici-sergio": 90,
-    "grop-oriano": 20
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 39,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Vannini F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "battisodo-franco",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "rampanti-rosario",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "grop-oriano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 71,
-     "extra": null,
-     "in": "grop-oriano",
-     "out": "chiodi-stefano"
-    }
-   ]
-  },
-  {
-   "id": "1976-12-19-juventus-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "10",
-    "stage": "matchday",
-    "number": 10,
-    "leg": null
-   },
-   "date": "1976-12-19",
-   "home": "Bologna",
-   "away": "Juventus",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Bologna",
-   "num": 2027,
-   "mins": {
-    "mancini-franco": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "rampanti-rosario": 90,
-    "pozzato-doriano": 90,
-    "chiodi-stefano": 47,
-    "grop-oriano": 90,
-    "vieri-roberto": 44
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 3,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Causio F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "battisodo-franco",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "rampanti-rosario",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "grop-oriano"
-    ],
-    "bench": [
-     "vieri-roberto"
-    ]
-   },
-   "subs": [
-    {
-     "min": 47,
-     "extra": null,
-     "in": "vieri-roberto",
-     "out": "chiodi-stefano"
-    }
-   ]
-  },
-  {
-   "id": "1977-01-02-fiorentina-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "11",
-    "stage": "matchday",
-    "number": 11,
-    "leg": null
-   },
-   "date": "1977-01-02",
-   "home": "Fiorentina",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Firenze",
-   "num": 2028,
-   "mins": {
-    "mancini-franco": 90,
-    "battisodo-franco": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 46,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "vieri-roberto": 90,
-    "rampanti-rosario": 90,
-    "chiodi-stefano": 90,
-    "grop-oriano": 90,
-    "massimelli-lionello": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 16,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Caso D.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-03-27-catanzaro-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1977-03-27",
+      "home": "Bologna",
+      "away": "Catanzaro",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2039,
+      "mins": {
+        "mancini-franco": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "mastalli-ennio": 60,
+        "pozzato-doriano": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90,
+        "grop-oriano": 31
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "mastalli-ennio",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "grop-oriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "grop-oriano",
+          "out": "mastalli-ennio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 85,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Desolati C.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-04-03-genoa-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1977-04-03",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Genova",
+      "num": 2040,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "rampanti-rosario": 75,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90,
+        "valmassoi-giorgio": 16
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "BOL",
+          "player": "chiodi-stefano",
+          "player_name": "Chiodi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "chiodi-stefano",
+          "player_name": "Chiodi S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "rampanti-rosario",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "valmassoi-giorgio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "valmassoi-giorgio",
+          "out": "rampanti-rosario"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bertarelli G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "battisodo-franco",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "vieri-roberto",
-     "rampanti-rosario",
-     "chiodi-stefano",
-     "grop-oriano"
-    ],
-    "bench": [
-     "massimelli-lionello"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "massimelli-lionello",
-     "out": "valmassoi-giorgio"
-    }
-   ]
-  },
-  {
-   "id": "1977-01-09-inter-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "12",
-    "stage": "matchday",
-    "number": 12,
-    "leg": null
-   },
-   "date": "1977-01-09",
-   "home": "Bologna",
-   "away": "Inter",
-   "score": {
-    "ft": [
-     1,
-     5
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "giagnoni-gustavo",
-   "city": "Bologna",
-   "num": 2029,
-   "mins": {
-    "adani-amos": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 60,
-    "paris-adelmo": 90,
-    "vieri-roberto": 90,
-    "rampanti-rosario": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90,
-    "grop-oriano": 31
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 5,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Muraro C.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-04-10-perugia-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1977-04-10",
+      "home": "Bologna",
+      "away": "Perugia",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2041,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "rampanti-rosario": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "rampanti-rosario",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 26,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Muraro C.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-04-17-juventus-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1977-04-17",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Torino",
+      "num": 2042,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boninsegna R.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bettega R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 37,
-     "extra": null,
-     "team": "BOL",
-     "player": "clerici-sergio",
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "penalty"
+      "id": "1977-04-24-fiorentina-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1977-04-24",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2043,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "clerici-sergio": 90,
+        "grop-oriano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "maselli-claudio",
+          "player_name": "Maselli C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "clerici-sergio",
+          "grop-oriano"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 61,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Fedele A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-05-02-inter-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1977-05-02",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Milano",
+      "num": 2044,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "pozzato-doriano": 70,
+        "clerici-sergio": 90,
+        "valmassoi-giorgio": 21
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "pozzato-doriano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "valmassoi-giorgio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "valmassoi-giorgio",
+          "out": "pozzato-doriano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 70,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Fedele A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-05-08-napoli-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1977-05-08",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Napoli",
+      "num": 2045,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "pozzato-doriano": 90,
+        "clerici-sergio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzato-doriano",
+          "player_name": "Pozzato D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "nanni-franco",
+          "player_name": "Nanni F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Speggiorin W.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "pozzato-doriano",
+          "clerici-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 77,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Mazzola S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "adani-amos",
-     "cereser-angelo",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "vieri-roberto",
-     "rampanti-rosario",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "grop-oriano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "grop-oriano",
-     "out": "massimelli-lionello"
-    }
-   ]
-  },
-  {
-   "id": "1977-01-16-napoli-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "13",
-    "stage": "matchday",
-    "number": 13,
-    "leg": null
-   },
-   "date": "1977-01-16",
-   "home": "Bologna",
-   "away": "Napoli",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2030,
-   "mins": {
-    "adani-amos": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "vieri-roberto": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 80,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "adani-amos",
-     "cereser-angelo",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "vieri-roberto",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1977-01-30-sampdoria-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "14",
-    "stage": "matchday",
-    "number": 14,
-    "leg": null
-   },
-   "date": "1977-01-30",
-   "home": "Sampdoria",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Genova",
-   "num": 2031,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "pozzato-doriano": 90,
-    "chiodi-stefano": 90,
-    "grop-oriano": 75,
-    "nanni-franco": 16
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "grop-oriano"
-    ],
-    "bench": [
-     "nanni-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 75,
-     "extra": null,
-     "in": "nanni-franco",
-     "out": "grop-oriano"
-    }
-   ]
-  },
-  {
-   "id": "1977-02-06-roma-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "15",
-    "stage": "matchday",
-    "number": 15,
-    "leg": null
-   },
-   "date": "1977-02-06",
-   "home": "Bologna",
-   "away": "Roma",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2032,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "pozzato-doriano": 90,
-    "chiodi-stefano": 90,
-    "grop-oriano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 14,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Menichini L.",
-     "assist": null,
-     "kind": "own_goal"
+      "id": "1977-05-15-sampdoria-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1977-05-15",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2046,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "chiodi-stefano": 70,
+        "clerici-sergio": 90,
+        "pozzato-doriano": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "chiodi-stefano",
+          "player_name": "Chiodi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "clerici-sergio",
+          "player_name": "Clerici S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "nanni-franco",
+          "player_name": "Nanni F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "chiodi-stefano",
+          "player_name": "Chiodi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tuttino P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "pozzato-doriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "pozzato-doriano",
+          "out": "chiodi-stefano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 82,
-     "extra": null,
-     "team": "BOL",
-     "player": "paris-adelmo",
-     "player_name": "Paris A.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "grop-oriano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1977-02-13-verona-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "16",
-    "stage": "matchday",
-    "number": 16,
-    "leg": null
-   },
-   "date": "1977-02-13",
-   "home": "Bologna",
-   "away": "Verona",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2033,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "pozzato-doriano": 46,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90,
-    "nanni-franco": 45
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "nanni-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "nanni-franco",
-     "out": "pozzato-doriano"
-    }
-   ]
-  },
-  {
-   "id": "1977-02-21-torino-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "17",
-    "stage": "matchday",
-    "number": 17,
-    "leg": null
-   },
-   "date": "1977-02-21",
-   "home": "Torino",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Torino",
-   "num": 2034,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "nanni-franco": 90,
-    "pozzato-doriano": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 42,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Graziani F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "nanni-franco",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1977-02-28-lazio-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "18",
-    "stage": "matchday",
-    "number": 18,
-    "leg": null
-   },
-   "date": "1977-02-28",
-   "home": "Bologna",
-   "away": "Lazio",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2035,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "rampanti-rosario": 60,
-    "clerici-sergio": 90,
-    "grop-oriano": 90,
-    "chiodi-stefano": 31
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 19,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pighin D.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "rampanti-rosario",
-     "clerici-sergio",
-     "grop-oriano"
-    ],
-    "bench": [
-     "chiodi-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "chiodi-stefano",
-     "out": "rampanti-rosario"
-    }
-   ]
-  },
-  {
-   "id": "1977-03-06-foggia-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "19",
-    "stage": "matchday",
-    "number": 19,
-    "leg": null
-   },
-   "date": "1977-03-06",
-   "home": "Foggia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Foggia",
-   "num": 2036,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "pozzato-doriano": 90,
-    "chiodi-stefano": 90,
-    "grop-oriano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 75,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Ulivieri N.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "grop-oriano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1977-03-13-cesena-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "20",
-    "stage": "matchday",
-    "number": 20,
-    "leg": null
-   },
-   "date": "1977-03-13",
-   "home": "Bologna",
-   "away": "Cesena",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2037,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "pozzato-doriano": 90,
-    "chiodi-stefano": 90,
-    "grop-oriano": 60,
-    "clerici-sergio": 31
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "grop-oriano"
-    ],
-    "bench": [
-     "clerici-sergio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "clerici-sergio",
-     "out": "grop-oriano"
-    }
-   ]
-  },
-  {
-   "id": "1977-03-20-milan-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "21",
-    "stage": "matchday",
-    "number": 21,
-    "leg": null
-   },
-   "date": "1977-03-20",
-   "home": "Milan",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Milano",
-   "num": 2038,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "pozzato-doriano": 90,
-    "chiodi-stefano": 70,
-    "clerici-sergio": 90,
-    "mastalli-ennio": 21
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 32,
-     "extra": null,
-     "team": "BOL",
-     "player": "cereser-angelo",
-     "player_name": "Cereser A.",
-     "assist": null,
-     "kind": "own_goal"
+      "id": "1977-05-22-roma-serie-a",
+      "season": "1976/77",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1977-05-22",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Roma",
+      "num": 2047,
+      "mins": {
+        "mancini-franco": 81,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 60,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "nanni-franco": 90,
+        "rampanti-rosario": 90,
+        "pozzato-doriano": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 90,
+        "bellugi-mauro": 31,
+        "malgioglio-astutillo": 10
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Di Bartolomei A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "nanni-franco",
+          "rampanti-rosario",
+          "pozzato-doriano",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "bellugi-mauro",
+          "malgioglio-astutillo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "bellugi-mauro",
+          "out": "garuti-stefano"
+        },
+        {
+          "min": 81,
+          "extra": null,
+          "in": "malgioglio-astutillo",
+          "out": "mancini-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 34,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bigon A.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 70,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "chiodi-stefano"
-    }
-   ]
-  },
-  {
-   "id": "1977-03-27-catanzaro-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "22",
-    "stage": "matchday",
-    "number": 22,
-    "leg": null
-   },
-   "date": "1977-03-27",
-   "home": "Bologna",
-   "away": "Catanzaro",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2039,
-   "mins": {
-    "mancini-franco": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "mastalli-ennio": 60,
-    "pozzato-doriano": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90,
-    "grop-oriano": 31
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "mastalli-ennio",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "grop-oriano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "grop-oriano",
-     "out": "mastalli-ennio"
-    }
-   ]
-  },
-  {
-   "id": "1977-04-03-genoa-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "23",
-    "stage": "matchday",
-    "number": 23,
-    "leg": null
-   },
-   "date": "1977-04-03",
-   "home": "Genoa",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Genova",
-   "num": 2040,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "rampanti-rosario": 75,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90,
-    "valmassoi-giorgio": 16
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 1,
-     "extra": null,
-     "team": "BOL",
-     "player": "chiodi-stefano",
-     "player_name": "Chiodi S.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-06-01-spal-coppa-italia",
+      "season": "1976/77",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1977-06-01",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2048,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "chiodi-stefano": 90,
+        "clerici-sergio": 70,
+        "grop-oriano": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nanni-franco",
+          "player_name": "Nanni F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "chiodi-stefano",
+          "player_name": "Chiodi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lievore F.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "chiodi-stefano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "grop-oriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "grop-oriano",
+          "out": "clerici-sergio"
+        }
+      ],
+      "goal_minutes_unknown": true
     },
     {
-     "type": "goal",
-     "min": 84,
-     "extra": null,
-     "team": "BOL",
-     "player": "chiodi-stefano",
-     "player_name": "Chiodi S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "rampanti-rosario",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "valmassoi-giorgio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 75,
-     "extra": null,
-     "in": "valmassoi-giorgio",
-     "out": "rampanti-rosario"
-    }
-   ]
-  },
-  {
-   "id": "1977-04-10-perugia-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "24",
-    "stage": "matchday",
-    "number": 24,
-    "leg": null
-   },
-   "date": "1977-04-10",
-   "home": "Bologna",
-   "away": "Perugia",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2041,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "rampanti-rosario": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 11,
-     "extra": null,
-     "team": "BOL",
-     "player": "clerici-sergio",
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "rampanti-rosario",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1977-04-17-juventus-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "25",
-    "stage": "matchday",
-    "number": 25,
-    "leg": null
-   },
-   "date": "1977-04-17",
-   "home": "Juventus",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Torino",
-   "num": 2042,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 10,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Boninsegna R.",
-     "assist": null,
-     "kind": "penalty"
+      "id": "1977-06-09-spal-coppa-italia",
+      "season": "1976/77",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1977-06-09",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Ferrara",
+      "num": 2050,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 60,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "clerici-sergio": 90,
+        "grop-oriano": 70,
+        "pozzato-doriano": 31,
+        "mastalli-ennio": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "paris-adelmo",
+          "player_name": "Paris A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nanni-franco",
+          "player_name": "Nanni F.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "clerici-sergio",
+          "grop-oriano"
+        ],
+        "bench": [
+          "pozzato-doriano",
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "pozzato-doriano",
+          "out": "massimelli-lionello"
+        },
+        {
+          "min": 70,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "grop-oriano"
+        }
+      ],
+      "goal_minutes_unknown": true
     },
     {
-     "type": "goal",
-     "min": 31,
-     "extra": null,
-     "team": "BOL",
-     "player": "clerici-sergio",
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-06-15-milan-coppa-italia",
+      "season": "1976/77",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1977-06-15",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Milano",
+      "num": 2049,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 70,
+        "nanni-franco": 90,
+        "clerici-sergio": 90,
+        "grop-oriano": 60,
+        "mastalli-ennio": 31,
+        "pozzato-doriano": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Braglia G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bigon A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Calloni E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morini G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maldera A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "clerici-sergio",
+          "grop-oriano"
+        ],
+        "bench": [
+          "mastalli-ennio",
+          "pozzato-doriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "grop-oriano"
+        },
+        {
+          "min": 70,
+          "extra": null,
+          "in": "pozzato-doriano",
+          "out": "paris-adelmo"
+        }
+      ],
+      "goal_minutes_unknown": true
     },
     {
-     "type": "goal",
-     "min": 69,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bettega R.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-06-22-napoli-coppa-italia",
+      "season": "1976/77",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1977-06-22",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2051,
+      "mins": {
+        "mancini-franco": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 60,
+        "nanni-franco": 90,
+        "mastalli-ennio": 90,
+        "pozzato-doriano": 90,
+        "clerici-sergio": 90,
+        "paris-adelmo": 31
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "nanni-franco",
+          "mastalli-ennio",
+          "pozzato-doriano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "paris-adelmo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "paris-adelmo",
+          "out": "massimelli-lionello"
+        }
+      ]
+    },
+    {
+      "id": "1977-06-26-milan-coppa-italia",
+      "season": "1976/77",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1977-06-26",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2052,
+      "mins": {
+        "mancini-franco": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 70,
+        "piazza-sergio": 60,
+        "dozzi-maurizio": 90,
+        "nanni-franco": 90,
+        "pozzato-doriano": 90,
+        "clerici-sergio": 90,
+        "soldati-gianclaudio": 31,
+        "balacich-mirko": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Silva M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "cresci-franco",
+          "player_name": "Cresci F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "piazza-sergio",
+          "dozzi-maurizio",
+          "nanni-franco",
+          "pozzato-doriano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "soldati-gianclaudio",
+          "balacich-mirko"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "soldati-gianclaudio",
+          "out": "piazza-sergio"
+        },
+        {
+          "min": 70,
+          "extra": null,
+          "in": "balacich-mirko",
+          "out": "paris-adelmo"
+        }
+      ],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1977-06-29-napoli-coppa-italia",
+      "season": "1976/77",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1977-06-29",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Napoli",
+      "num": 2053,
+      "mins": {
+        "mancini-franco": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 60,
+        "roversi-tazio": 90,
+        "balacich-mirko": 90,
+        "dozzi-maurizio": 90,
+        "paris-adelmo": 90,
+        "soldati-gianclaudio": 70,
+        "nanni-franco": 90,
+        "pozzato-doriano": 90,
+        "clerici-sergio": 90,
+        "piazza-sergio": 31,
+        "cumani-stefano": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Montefusco V.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "balacich-mirko",
+          "dozzi-maurizio",
+          "paris-adelmo",
+          "soldati-gianclaudio",
+          "nanni-franco",
+          "pozzato-doriano",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "piazza-sergio",
+          "cumani-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "piazza-sergio",
+          "out": "valmassoi-giorgio"
+        },
+        {
+          "min": 70,
+          "extra": null,
+          "in": "cumani-stefano",
+          "out": "soldati-gianclaudio"
+        }
+      ],
+      "goal_minutes_unknown": true
     }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1977-04-24-fiorentina-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "26",
-    "stage": "matchday",
-    "number": 26,
-    "leg": null
-   },
-   "date": "1977-04-24",
-   "home": "Bologna",
-   "away": "Fiorentina",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2043,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "clerici-sergio": 90,
-    "grop-oriano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 48,
-     "extra": null,
-     "team": "BOL",
-     "player": "maselli-claudio",
-     "player_name": "Maselli C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 54,
-     "extra": null,
-     "team": "BOL",
-     "player": "clerici-sergio",
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "clerici-sergio",
-     "grop-oriano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1977-05-02-inter-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "27",
-    "stage": "matchday",
-    "number": 27,
-    "leg": null
-   },
-   "date": "1977-05-02",
-   "home": "Inter",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Milano",
-   "num": 2044,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "pozzato-doriano": 70,
-    "clerici-sergio": 90,
-    "valmassoi-giorgio": 21
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "pozzato-doriano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "valmassoi-giorgio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 70,
-     "extra": null,
-     "in": "valmassoi-giorgio",
-     "out": "pozzato-doriano"
-    }
-   ]
-  },
-  {
-   "id": "1977-05-08-napoli-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "28",
-    "stage": "matchday",
-    "number": 28,
-    "leg": null
-   },
-   "date": "1977-05-08",
-   "home": "Napoli",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Napoli",
-   "num": 2045,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "pozzato-doriano": 90,
-    "clerici-sergio": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 10,
-     "extra": null,
-     "team": "BOL",
-     "player": "pozzato-doriano",
-     "player_name": "Pozzato D.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 68,
-     "extra": null,
-     "team": "BOL",
-     "player": "nanni-franco",
-     "player_name": "Nanni F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 86,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Speggiorin W.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "pozzato-doriano",
-     "clerici-sergio"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1977-05-15-sampdoria-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "29",
-    "stage": "matchday",
-    "number": 29,
-    "leg": null
-   },
-   "date": "1977-05-15",
-   "home": "Bologna",
-   "away": "Sampdoria",
-   "score": {
-    "ft": [
-     4,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2046,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "chiodi-stefano": 70,
-    "clerici-sergio": 90,
-    "pozzato-doriano": 21
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 2,
-     "extra": null,
-     "team": "BOL",
-     "player": "chiodi-stefano",
-     "player_name": "Chiodi S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 15,
-     "extra": null,
-     "team": "BOL",
-     "player": "clerici-sergio",
-     "player_name": "Clerici S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 30,
-     "extra": null,
-     "team": "BOL",
-     "player": "nanni-franco",
-     "player_name": "Nanni F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 63,
-     "extra": null,
-     "team": "BOL",
-     "player": "chiodi-stefano",
-     "player_name": "Chiodi S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 85,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Tuttino P.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "pozzato-doriano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 70,
-     "extra": null,
-     "in": "pozzato-doriano",
-     "out": "chiodi-stefano"
-    }
-   ]
-  },
-  {
-   "id": "1977-05-22-roma-serie-a",
-   "season": "1976/77",
-   "competition": "Serie A",
-   "round": {
-    "label": "30",
-    "stage": "matchday",
-    "number": 30,
-    "leg": null
-   },
-   "date": "1977-05-22",
-   "home": "Roma",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Roma",
-   "num": 2047,
-   "mins": {
-    "mancini-franco": 81,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 60,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "nanni-franco": 90,
-    "rampanti-rosario": 90,
-    "pozzato-doriano": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 90,
-    "bellugi-mauro": 31,
-    "malgioglio-astutillo": 10
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 8,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Di Bartolomei A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "nanni-franco",
-     "rampanti-rosario",
-     "pozzato-doriano",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "bellugi-mauro",
-     "malgioglio-astutillo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "bellugi-mauro",
-     "out": "garuti-stefano"
-    },
-    {
-     "min": 81,
-     "extra": null,
-     "in": "malgioglio-astutillo",
-     "out": "mancini-franco"
-    }
-   ]
-  },
-  {
-   "id": "1977-06-01-spal-coppa-italia",
-   "season": "1976/77",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1977-06-01",
-   "home": "Bologna",
-   "away": "SPAL",
-   "score": {
-    "ft": [
-     3,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2048,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "chiodi-stefano": 90,
-    "clerici-sergio": 70,
-    "grop-oriano": 21
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "nanni-franco",
-     "player_name": "Nanni F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "chiodi-stefano",
-     "player_name": "Chiodi S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Lievore F.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "chiodi-stefano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "grop-oriano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 70,
-     "extra": null,
-     "in": "grop-oriano",
-     "out": "clerici-sergio"
-    }
-   ],
-   "goal_minutes_unknown": true
-  },
-  {
-   "id": "1977-06-09-spal-coppa-italia",
-   "season": "1976/77",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1977-06-09",
-   "home": "SPAL",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Ferrara",
-   "num": 2050,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 60,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "clerici-sergio": 90,
-    "grop-oriano": 70,
-    "pozzato-doriano": 31,
-    "mastalli-ennio": 21
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "paris-adelmo",
-     "player_name": "Paris A.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "nanni-franco",
-     "player_name": "Nanni F.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "clerici-sergio",
-     "grop-oriano"
-    ],
-    "bench": [
-     "pozzato-doriano",
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "pozzato-doriano",
-     "out": "massimelli-lionello"
-    },
-    {
-     "min": 70,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "grop-oriano"
-    }
-   ],
-   "goal_minutes_unknown": true
-  },
-  {
-   "id": "1977-06-15-milan-coppa-italia",
-   "season": "1976/77",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1977-06-15",
-   "home": "Milan",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     5,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Milano",
-   "num": 2049,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 70,
-    "nanni-franco": 90,
-    "clerici-sergio": 90,
-    "grop-oriano": 60,
-    "mastalli-ennio": 31,
-    "pozzato-doriano": 21
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Braglia G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bigon A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Calloni E.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Morini G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Maldera A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "clerici-sergio",
-     "grop-oriano"
-    ],
-    "bench": [
-     "mastalli-ennio",
-     "pozzato-doriano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "grop-oriano"
-    },
-    {
-     "min": 70,
-     "extra": null,
-     "in": "pozzato-doriano",
-     "out": "paris-adelmo"
-    }
-   ],
-   "goal_minutes_unknown": true
-  },
-  {
-   "id": "1977-06-22-napoli-coppa-italia",
-   "season": "1976/77",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1977-06-22",
-   "home": "Bologna",
-   "away": "Napoli",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2051,
-   "mins": {
-    "mancini-franco": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 60,
-    "nanni-franco": 90,
-    "mastalli-ennio": 90,
-    "pozzato-doriano": 90,
-    "clerici-sergio": 90,
-    "paris-adelmo": 31
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "nanni-franco",
-     "mastalli-ennio",
-     "pozzato-doriano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "paris-adelmo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "paris-adelmo",
-     "out": "massimelli-lionello"
-    }
-   ]
-  },
-  {
-   "id": "1977-06-26-milan-coppa-italia",
-   "season": "1976/77",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1977-06-26",
-   "home": "Bologna",
-   "away": "Milan",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2052,
-   "mins": {
-    "mancini-franco": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 70,
-    "piazza-sergio": 60,
-    "dozzi-maurizio": 90,
-    "nanni-franco": 90,
-    "pozzato-doriano": 90,
-    "clerici-sergio": 90,
-    "soldati-gianclaudio": 31,
-    "balacich-mirko": 21
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Silva M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "cresci-franco",
-     "player_name": "Cresci F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "piazza-sergio",
-     "dozzi-maurizio",
-     "nanni-franco",
-     "pozzato-doriano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "soldati-gianclaudio",
-     "balacich-mirko"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "soldati-gianclaudio",
-     "out": "piazza-sergio"
-    },
-    {
-     "min": 70,
-     "extra": null,
-     "in": "balacich-mirko",
-     "out": "paris-adelmo"
-    }
-   ],
-   "goal_minutes_unknown": true
-  },
-  {
-   "id": "1977-06-29-napoli-coppa-italia",
-   "season": "1976/77",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone A",
-    "stage": "group",
-    "number": 6,
-    "leg": null
-   },
-   "date": "1977-06-29",
-   "home": "Napoli",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Napoli",
-   "num": 2053,
-   "mins": {
-    "mancini-franco": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 60,
-    "roversi-tazio": 90,
-    "balacich-mirko": 90,
-    "dozzi-maurizio": 90,
-    "paris-adelmo": 90,
-    "soldati-gianclaudio": 70,
-    "nanni-franco": 90,
-    "pozzato-doriano": 90,
-    "clerici-sergio": 90,
-    "piazza-sergio": 31,
-    "cumani-stefano": 21
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Montefusco V.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "balacich-mirko",
-     "dozzi-maurizio",
-     "paris-adelmo",
-     "soldati-gianclaudio",
-     "nanni-franco",
-     "pozzato-doriano",
-     "clerici-sergio"
-    ],
-    "bench": [
-     "piazza-sergio",
-     "cumani-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "piazza-sergio",
-     "out": "valmassoi-giorgio"
-    },
-    {
-     "min": 70,
-     "extra": null,
-     "in": "cumani-stefano",
-     "out": "soldati-gianclaudio"
-    }
-   ],
-   "goal_minutes_unknown": true
-  }
- ]
+  ]
 }

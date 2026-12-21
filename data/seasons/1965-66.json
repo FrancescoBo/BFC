@@ -24,22 +24,60 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Modena",
       "num": 1555,
-      "goal_minutes_unknown": true,
-      "mins": {},
+      "mins": {
+        "negri-william": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "micelli-romano": 46,
+        "furlanis-carlo": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "perani-marino": 90,
+        "vastola-giovanni": 90,
+        "haller-helmut": 90,
+        "roversi-tazio": 45
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 55,
           "extra": null,
           "team": "OPP",
           "player": null,
-          "player_name": null,
+          "player_name": "Rognoni",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "janich-francesco",
+          "tumburus-paride",
+          "micelli-romano",
+          "furlanis-carlo",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "perani-marino",
+          "vastola-giovanni",
+          "haller-helmut"
+        ],
+        "bench": [
+          "roversi-tazio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "roversi-tazio",
+          "out": "micelli-romano"
         }
       ]
     },

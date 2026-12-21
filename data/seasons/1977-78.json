@@ -1,2976 +1,2976 @@
 {
- "season": "1977/78",
- "matches": [
-  {
-   "id": "1977-08-24-ternana-coppa-italia",
-   "season": "1977/78",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 2",
-    "stage": "group",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1977-08-24",
-   "home": "Ternana",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Terni",
-   "num": 2054,
-   "mins": {
-    "mancini-franco": 90,
-    "roversi-tazio": 90,
-    "cresci-franco": 90,
-    "cereser-angelo": 90,
-    "bellugi-mauro": 90,
-    "maselli-claudio": 90,
-    "de-ponti-gianluca": 90,
-    "paris-adelmo": 85,
-    "viola-fernando": 90,
-    "massimelli-lionello": 90,
-    "chiodi-stefano": 59,
-    "nanni-franco": 32,
-    "fiorini-giuliano": 6
-   },
-   "events": [
+  "season": "1977/78",
+  "matches": [
     {
-     "type": "goal",
-     "min": 7,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-08-24-ternana-coppa-italia",
+      "season": "1977/78",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 2",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1977-08-24",
+      "home": "Ternana",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Terni",
+      "num": 2054,
+      "mins": {
+        "mancini-franco": 90,
+        "roversi-tazio": 90,
+        "cresci-franco": 90,
+        "cereser-angelo": 90,
+        "bellugi-mauro": 90,
+        "maselli-claudio": 90,
+        "de-ponti-gianluca": 90,
+        "paris-adelmo": 85,
+        "viola-fernando": 90,
+        "massimelli-lionello": 90,
+        "chiodi-stefano": 59,
+        "nanni-franco": 32,
+        "fiorini-giuliano": 6
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "La Torre T.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Caccia",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "roversi-tazio",
+          "cresci-franco",
+          "cereser-angelo",
+          "bellugi-mauro",
+          "maselli-claudio",
+          "de-ponti-gianluca",
+          "paris-adelmo",
+          "viola-fernando",
+          "massimelli-lionello",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "nanni-franco",
+          "fiorini-giuliano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 59,
+          "extra": null,
+          "in": "nanni-franco",
+          "out": "chiodi-stefano"
+        },
+        {
+          "min": 85,
+          "extra": null,
+          "in": "fiorini-giuliano",
+          "out": "paris-adelmo"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 59,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "La Torre T.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-08-28-lazio-coppa-italia",
+      "season": "1977/78",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 2",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1977-08-28",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2055,
+      "mins": {
+        "mancini-franco": 90,
+        "roversi-tazio": 90,
+        "cresci-franco": 90,
+        "cereser-angelo": 90,
+        "bellugi-mauro": 73,
+        "maselli-claudio": 90,
+        "de-ponti-gianluca": 90,
+        "paris-adelmo": 90,
+        "viola-fernando": 90,
+        "colomba-franco": 60,
+        "chiodi-stefano": 90,
+        "nanni-franco": 31,
+        "garuti-stefano": 18
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "roversi-tazio",
+          "cresci-franco",
+          "cereser-angelo",
+          "bellugi-mauro",
+          "maselli-claudio",
+          "de-ponti-gianluca",
+          "paris-adelmo",
+          "viola-fernando",
+          "colomba-franco",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "nanni-franco",
+          "garuti-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "nanni-franco",
+          "out": "colomba-franco"
+        },
+        {
+          "min": 73,
+          "extra": null,
+          "in": "garuti-stefano",
+          "out": "bellugi-mauro"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 85,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Caccia",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "roversi-tazio",
-     "cresci-franco",
-     "cereser-angelo",
-     "bellugi-mauro",
-     "maselli-claudio",
-     "de-ponti-gianluca",
-     "paris-adelmo",
-     "viola-fernando",
-     "massimelli-lionello",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "nanni-franco",
-     "fiorini-giuliano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 59,
-     "extra": null,
-     "in": "nanni-franco",
-     "out": "chiodi-stefano"
+      "id": "1977-08-31-varese-coppa-italia",
+      "season": "1977/78",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 2",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1977-08-31",
+      "home": "Bologna",
+      "away": "Varese",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2056,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "paris-adelmo",
+          "player_name": "Paris A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bardelli V.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
     },
     {
-     "min": 85,
-     "extra": null,
-     "in": "fiorini-giuliano",
-     "out": "paris-adelmo"
-    }
-   ]
-  },
-  {
-   "id": "1977-08-28-lazio-coppa-italia",
-   "season": "1977/78",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 2",
-    "stage": "group",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1977-08-28",
-   "home": "Bologna",
-   "away": "Lazio",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2055,
-   "mins": {
-    "mancini-franco": 90,
-    "roversi-tazio": 90,
-    "cresci-franco": 90,
-    "cereser-angelo": 90,
-    "bellugi-mauro": 73,
-    "maselli-claudio": 90,
-    "de-ponti-gianluca": 90,
-    "paris-adelmo": 90,
-    "viola-fernando": 90,
-    "colomba-franco": 60,
-    "chiodi-stefano": 90,
-    "nanni-franco": 31,
-    "garuti-stefano": 18
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 19,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "roversi-tazio",
-     "cresci-franco",
-     "cereser-angelo",
-     "bellugi-mauro",
-     "maselli-claudio",
-     "de-ponti-gianluca",
-     "paris-adelmo",
-     "viola-fernando",
-     "colomba-franco",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "nanni-franco",
-     "garuti-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "nanni-franco",
-     "out": "colomba-franco"
+      "id": "1977-09-04-monza-coppa-italia",
+      "season": "1977/78",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 2",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1977-09-04",
+      "home": "Monza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Monza",
+      "num": 2057,
+      "mins": {
+        "mancini-franco": 90,
+        "roversi-tazio": 90,
+        "cresci-franco": 90,
+        "cereser-angelo": 90,
+        "bellugi-mauro": 90,
+        "maselli-claudio": 90,
+        "fiorini-giuliano": 90,
+        "paris-adelmo": 90,
+        "viola-fernando": 90,
+        "colomba-franco": 65,
+        "chiodi-stefano": 90,
+        "mastalli-ennio": 26
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Silva M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "bellugi-mauro",
+          "player_name": "Bellugi M.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "maselli-claudio",
+          "player_name": "Maselli C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "fiorini-giuliano",
+          "player_name": "Fiorini G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cantarutti M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "roversi-tazio",
+          "cresci-franco",
+          "cereser-angelo",
+          "bellugi-mauro",
+          "maselli-claudio",
+          "fiorini-giuliano",
+          "paris-adelmo",
+          "viola-fernando",
+          "colomba-franco",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 65,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "colomba-franco"
+        }
+      ]
     },
     {
-     "min": 73,
-     "extra": null,
-     "in": "garuti-stefano",
-     "out": "bellugi-mauro"
-    }
-   ]
-  },
-  {
-   "id": "1977-08-31-varese-coppa-italia",
-   "season": "1977/78",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 2",
-    "stage": "group",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1977-08-31",
-   "home": "Bologna",
-   "away": "Varese",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "seed",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2056,
-   "mins": {},
-   "events": [
-    {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "paris-adelmo",
-     "player_name": "Paris A.",
-     "assist": null,
-     "kind": "penalty"
+      "id": "1977-09-11-inter-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1977-09-11",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Milano",
+      "num": 2058,
+      "mins": {
+        "mancini-franco": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "cereser-angelo": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "viola-fernando": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 67,
+        "chiodi-stefano": 90,
+        "valmassoi-giorgio": 24
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cresci-franco",
+          "garuti-stefano",
+          "cereser-angelo",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "viola-fernando",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "valmassoi-giorgio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 67,
+          "extra": null,
+          "in": "valmassoi-giorgio",
+          "out": "de-ponti-gianluca"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bardelli V.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "goal_minutes_unknown": true
-  },
-  {
-   "id": "1977-09-04-monza-coppa-italia",
-   "season": "1977/78",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 2",
-    "stage": "group",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1977-09-04",
-   "home": "Monza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Monza",
-   "num": 2057,
-   "mins": {
-    "mancini-franco": 90,
-    "roversi-tazio": 90,
-    "cresci-franco": 90,
-    "cereser-angelo": 90,
-    "bellugi-mauro": 90,
-    "maselli-claudio": 90,
-    "fiorini-giuliano": 90,
-    "paris-adelmo": 90,
-    "viola-fernando": 90,
-    "colomba-franco": 65,
-    "chiodi-stefano": 90,
-    "mastalli-ennio": 26
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 23,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Silva M.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-09-18-atalanta-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1977-09-18",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2059,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 32,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "viola-fernando": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "massimelli-lionello": 59
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "viola-fernando",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "massimelli-lionello"
+        ]
+      },
+      "subs": [
+        {
+          "min": 32,
+          "extra": null,
+          "in": "massimelli-lionello",
+          "out": "cereser-angelo"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 34,
-     "extra": null,
-     "team": "BOL",
-     "player": "bellugi-mauro",
-     "player_name": "Bellugi M.",
-     "assist": null,
-     "kind": "own_goal"
+      "id": "1977-09-25-pescara-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1977-09-25",
+      "home": "Pescara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Pescara",
+      "num": 2060,
+      "mins": {
+        "mancini-franco": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 57,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "viola-fernando": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "mastalli-ennio": 34
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "La Rosa G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zucchini V.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "viola-fernando",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 57,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "valmassoi-giorgio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 60,
-     "extra": null,
-     "team": "BOL",
-     "player": "maselli-claudio",
-     "player_name": "Maselli C.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-10-02-foggia-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1977-10-02",
+      "home": "Foggia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Foggia",
+      "num": 2061,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 76,
+        "viola-fernando": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "valmassoi-giorgio": 15
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gentile C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "viola-fernando",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "valmassoi-giorgio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 76,
+          "extra": null,
+          "in": "valmassoi-giorgio",
+          "out": "paris-adelmo"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 61,
-     "extra": null,
-     "team": "BOL",
-     "player": "fiorini-giuliano",
-     "player_name": "Fiorini G.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-10-23-perugia-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1977-10-23",
+      "home": "Bologna",
+      "away": "Perugia",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2062,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "viola-fernando": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 58,
+        "chiodi-stefano": 90,
+        "mastalli-ennio": 33
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Amenta M.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Speggiorin W.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Amenta M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "viola-fernando",
+          "player_name": "Viola F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "mastalli-ennio",
+          "player_name": "Mastalli E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "viola-fernando",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 58,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "de-ponti-gianluca"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 69,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Cantarutti M.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "roversi-tazio",
-     "cresci-franco",
-     "cereser-angelo",
-     "bellugi-mauro",
-     "maselli-claudio",
-     "fiorini-giuliano",
-     "paris-adelmo",
-     "viola-fernando",
-     "colomba-franco",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 65,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "colomba-franco"
-    }
-   ]
-  },
-  {
-   "id": "1977-09-11-inter-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "1",
-    "stage": "matchday",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1977-09-11",
-   "home": "Inter",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Milano",
-   "num": 2058,
-   "mins": {
-    "mancini-franco": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "cereser-angelo": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "viola-fernando": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 67,
-    "chiodi-stefano": 90,
-    "valmassoi-giorgio": 24
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 38,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cresci-franco",
-     "garuti-stefano",
-     "cereser-angelo",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "viola-fernando",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "valmassoi-giorgio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 67,
-     "extra": null,
-     "in": "valmassoi-giorgio",
-     "out": "de-ponti-gianluca"
-    }
-   ]
-  },
-  {
-   "id": "1977-09-18-atalanta-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "2",
-    "stage": "matchday",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1977-09-18",
-   "home": "Bologna",
-   "away": "Atalanta",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2059,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 32,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "viola-fernando": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "massimelli-lionello": 59
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "viola-fernando",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "massimelli-lionello"
-    ]
-   },
-   "subs": [
-    {
-     "min": 32,
-     "extra": null,
-     "in": "massimelli-lionello",
-     "out": "cereser-angelo"
-    }
-   ]
-  },
-  {
-   "id": "1977-09-25-pescara-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "3",
-    "stage": "matchday",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1977-09-25",
-   "home": "Pescara",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Pescara",
-   "num": 2060,
-   "mins": {
-    "mancini-franco": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 57,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "viola-fernando": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "mastalli-ennio": 34
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 8,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "La Rosa G.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-10-30-verona-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1977-10-30",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Verona",
+      "num": 2063,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "colomba-franco": 57,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "mastalli-ennio": 34
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "bellugi-mauro",
+          "player_name": "Bellugi M.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "chiodi-stefano",
+          "player_name": "Chiodi S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cereser-angelo",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 57,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "colomba-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 23,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-11-06-torino-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1977-11-06",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2064,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 18,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "garuti-stefano": 73
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Graziani F.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pecci E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Graziani F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cereser-angelo",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "garuti-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 18,
+          "extra": null,
+          "in": "garuti-stefano",
+          "out": "bellugi-mauro"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 42,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Zucchini V.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "viola-fernando",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 57,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "valmassoi-giorgio"
-    }
-   ]
-  },
-  {
-   "id": "1977-10-02-foggia-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "4",
-    "stage": "matchday",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1977-10-02",
-   "home": "Foggia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Foggia",
-   "num": 2061,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 76,
-    "viola-fernando": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "valmassoi-giorgio": 15
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 83,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Gentile C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "viola-fernando",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "valmassoi-giorgio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 76,
-     "extra": null,
-     "in": "valmassoi-giorgio",
-     "out": "paris-adelmo"
-    }
-   ]
-  },
-  {
-   "id": "1977-10-23-perugia-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "5",
-    "stage": "matchday",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1977-10-23",
-   "home": "Bologna",
-   "away": "Perugia",
-   "score": {
-    "ft": [
-     2,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2062,
-   "mins": {
-    "mancini-franco": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "viola-fernando": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 58,
-    "chiodi-stefano": 90,
-    "mastalli-ennio": 33
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Amenta M.",
-     "assist": null,
-     "kind": "penalty"
+      "id": "1977-11-20-milan-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1977-11-20",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Milano",
+      "num": 2065,
+      "mins": {
+        "mancini-franco": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 62,
+        "vanello-sandro": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "mastalli-ennio": 29
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rivera G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Buriani A.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "garuti-stefano",
+          "roversi-tazio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "vanello-sandro",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 62,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "nanni-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 73,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Speggiorin W.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-11-27-fiorentina-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1977-11-27",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2066,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 55,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "vanello-sandro": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "fiorini-giuliano": 36
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Orlandini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "vanello-sandro",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "fiorini-giuliano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 55,
+          "extra": null,
+          "in": "fiorini-giuliano",
+          "out": "massimelli-lionello"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 75,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Amenta M.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-12-11-roma-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1977-12-11",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2067,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 89,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "mastalli-ennio": 75,
+        "viola-fernando": 90,
+        "vanello-sandro": 90,
+        "fiorini-giuliano": 90,
+        "de-ponti-gianluca": 16
+      },
+      "events": [
+        {
+          "type": "card",
+          "card": "red",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "cresci-franco",
+          "player_name": "Cresci F.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "mastalli-ennio",
+          "viola-fernando",
+          "vanello-sandro",
+          "fiorini-giuliano"
+        ],
+        "bench": [
+          "de-ponti-gianluca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "de-ponti-gianluca",
+          "out": "mastalli-ennio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "BOL",
-     "player": "viola-fernando",
-     "player_name": "Viola F.",
-     "assist": null,
-     "kind": "open"
+      "id": "1977-12-18-vicenza-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1977-12-18",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Vicenza",
+      "num": 2068,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "viola-fernando": 57,
+        "vanello-sandro": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 34
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Guidetti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "viola-fernando",
+          "vanello-sandro",
+          "de-ponti-gianluca"
+        ],
+        "bench": [
+          "chiodi-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 57,
+          "extra": null,
+          "in": "chiodi-stefano",
+          "out": "viola-fernando"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 88,
-     "extra": null,
-     "team": "BOL",
-     "player": "mastalli-ennio",
-     "player_name": "Mastalli E.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cereser-angelo",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "viola-fernando",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 58,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "de-ponti-gianluca"
-    }
-   ]
-  },
-  {
-   "id": "1977-10-30-verona-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "6",
-    "stage": "matchday",
-    "number": 6,
-    "leg": null
-   },
-   "date": "1977-10-30",
-   "home": "Verona",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Verona",
-   "num": 2063,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "colomba-franco": 57,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "mastalli-ennio": 34
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "BOL",
-     "player": "bellugi-mauro",
-     "player_name": "Bellugi M.",
-     "assist": null,
-     "kind": "own_goal"
+      "id": "1977-12-31-juventus-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1977-12-31",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Torino",
+      "num": 2069,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 78,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "viola-fernando": 90,
+        "de-ponti-gianluca": 90,
+        "fiorini-giuliano": 90,
+        "nanni-franco": 13
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Causio F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "viola-fernando",
+          "de-ponti-gianluca",
+          "fiorini-giuliano"
+        ],
+        "bench": [
+          "nanni-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 78,
+          "extra": null,
+          "in": "nanni-franco",
+          "out": "garuti-stefano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 80,
-     "extra": null,
-     "team": "BOL",
-     "player": "chiodi-stefano",
-     "player_name": "Chiodi S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cereser-angelo",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 57,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "colomba-franco"
-    }
-   ]
-  },
-  {
-   "id": "1977-11-06-torino-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "7",
-    "stage": "matchday",
-    "number": 7,
-    "leg": null
-   },
-   "date": "1977-11-06",
-   "home": "Bologna",
-   "away": "Torino",
-   "score": {
-    "ft": [
-     1,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2064,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 18,
-    "cereser-angelo": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "garuti-stefano": 73
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 22,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Graziani F.",
-     "assist": null,
-     "kind": "penalty"
+      "id": "1978-01-08-genoa-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1978-01-08",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2070,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "viola-fernando": 90,
+        "chiodi-stefano": 65,
+        "fiorini-giuliano": 90,
+        "mastalli-ennio": 26
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "garuti-stefano",
+          "player_name": "Garuti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pruzzo R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "massimelli-lionello",
+          "player_name": "Massimelli L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "viola-fernando",
+          "chiodi-stefano",
+          "fiorini-giuliano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 65,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "chiodi-stefano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 52,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pecci E.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-01-15-napoli-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1978-01-15",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Napoli",
+      "num": 2071,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "viola-fernando": 90,
+        "chiodi-stefano": 90,
+        "fiorini-giuliano": 54,
+        "mastalli-ennio": 37
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "viola-fernando",
+          "chiodi-stefano",
+          "fiorini-giuliano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 54,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "fiorini-giuliano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-01-22-lazio-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1978-01-22",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2072,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "viola-fernando": 90,
+        "de-ponti-gianluca": 90,
+        "fiorini-giuliano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Giordano B.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "viola-fernando",
+          "de-ponti-gianluca",
+          "fiorini-giuliano"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 71,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Graziani F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cereser-angelo",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "garuti-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 18,
-     "extra": null,
-     "in": "garuti-stefano",
-     "out": "bellugi-mauro"
-    }
-   ]
-  },
-  {
-   "id": "1977-11-20-milan-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "8",
-    "stage": "matchday",
-    "number": 8,
-    "leg": null
-   },
-   "date": "1977-11-20",
-   "home": "Milan",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Milano",
-   "num": 2065,
-   "mins": {
-    "mancini-franco": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 62,
-    "vanello-sandro": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "mastalli-ennio": 29
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 50,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rivera G.",
-     "assist": null,
-     "kind": "penalty"
+      "id": "1978-01-29-inter-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1978-01-29",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2073,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 28,
+        "paris-adelmo": 90,
+        "viola-fernando": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "mastalli-ennio": 63
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muraro C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "chiodi-stefano",
+          "player_name": "Chiodi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "viola-fernando",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 28,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "massimelli-lionello"
+        }
+      ]
     },
     {
-     "type": "card",
-     "card": "red",
-     "min": 67,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Buriani A.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "garuti-stefano",
-     "roversi-tazio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "vanello-sandro",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 62,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "nanni-franco"
-    }
-   ]
-  },
-  {
-   "id": "1977-11-27-fiorentina-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "9",
-    "stage": "matchday",
-    "number": 9,
-    "leg": null
-   },
-   "date": "1977-11-27",
-   "home": "Bologna",
-   "away": "Fiorentina",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2066,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 55,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "vanello-sandro": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "fiorini-giuliano": 36
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Orlandini A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "vanello-sandro",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "fiorini-giuliano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 55,
-     "extra": null,
-     "in": "fiorini-giuliano",
-     "out": "massimelli-lionello"
-    }
-   ]
-  },
-  {
-   "id": "1977-12-11-roma-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "10",
-    "stage": "matchday",
-    "number": 10,
-    "leg": null
-   },
-   "date": "1977-12-11",
-   "home": "Bologna",
-   "away": "Roma",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2067,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 89,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "mastalli-ennio": 75,
-    "viola-fernando": 90,
-    "vanello-sandro": 90,
-    "fiorini-giuliano": 90,
-    "de-ponti-gianluca": 16
-   },
-   "events": [
-    {
-     "type": "card",
-     "card": "red",
-     "min": 89,
-     "extra": null,
-     "team": "BOL",
-     "player": "cresci-franco",
-     "player_name": "Cresci F.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "mastalli-ennio",
-     "viola-fernando",
-     "vanello-sandro",
-     "fiorini-giuliano"
-    ],
-    "bench": [
-     "de-ponti-gianluca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 75,
-     "extra": null,
-     "in": "de-ponti-gianluca",
-     "out": "mastalli-ennio"
-    }
-   ]
-  },
-  {
-   "id": "1977-12-18-vicenza-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "11",
-    "stage": "matchday",
-    "number": 11,
-    "leg": null
-   },
-   "date": "1977-12-18",
-   "home": "Vicenza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Vicenza",
-   "num": 2068,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "viola-fernando": 57,
-    "vanello-sandro": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 34
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 16,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Guidetti M.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-02-05-atalanta-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1978-02-05",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bergamo",
+      "num": 2074,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "viola-fernando": 60,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "mastalli-ennio": 31
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "nanni-franco",
+          "viola-fernando",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "viola-fernando"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 74,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rossi P.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-02-12-pescara-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1978-02-12",
+      "home": "Bologna",
+      "away": "Pescara",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2075,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 69,
+        "viola-fernando": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "mastalli-ennio": 22
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "chiodi-stefano",
+          "player_name": "Chiodi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nobili B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "nanni-franco",
+          "viola-fernando",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 69,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "nanni-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 86,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rossi P.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-02-19-foggia-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1978-02-19",
+      "home": "Bologna",
+      "away": "Foggia",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2076,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "valmassoi-giorgio": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "viola-fernando": 78,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "fiorini-giuliano": 13
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Iorio M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "chiodi-stefano",
+          "player_name": "Chiodi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "valmassoi-giorgio",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "nanni-franco",
+          "viola-fernando",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "fiorini-giuliano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 78,
+          "extra": null,
+          "in": "fiorini-giuliano",
+          "out": "viola-fernando"
+        }
+      ]
     },
     {
-     "type": "card",
-     "card": "red",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "viola-fernando",
-     "vanello-sandro",
-     "de-ponti-gianluca"
-    ],
-    "bench": [
-     "chiodi-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 57,
-     "extra": null,
-     "in": "chiodi-stefano",
-     "out": "viola-fernando"
-    }
-   ]
-  },
-  {
-   "id": "1977-12-31-juventus-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "12",
-    "stage": "matchday",
-    "number": 12,
-    "leg": null
-   },
-   "date": "1977-12-31",
-   "home": "Juventus",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Torino",
-   "num": 2069,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 78,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "viola-fernando": 90,
-    "de-ponti-gianluca": 90,
-    "fiorini-giuliano": 90,
-    "nanni-franco": 13
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 77,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Causio F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "viola-fernando",
-     "de-ponti-gianluca",
-     "fiorini-giuliano"
-    ],
-    "bench": [
-     "nanni-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 78,
-     "extra": null,
-     "in": "nanni-franco",
-     "out": "garuti-stefano"
-    }
-   ]
-  },
-  {
-   "id": "1978-01-08-genoa-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "13",
-    "stage": "matchday",
-    "number": 13,
-    "leg": null
-   },
-   "date": "1978-01-08",
-   "home": "Bologna",
-   "away": "Genoa",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2070,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "viola-fernando": 90,
-    "chiodi-stefano": 65,
-    "fiorini-giuliano": 90,
-    "mastalli-ennio": 26
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 26,
-     "extra": null,
-     "team": "BOL",
-     "player": "garuti-stefano",
-     "player_name": "Garuti S.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-02-26-perugia-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1978-02-26",
+      "home": "Perugia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Perugia",
+      "num": 2077,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 76,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "nanni-franco": 90,
+        "viola-fernando": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "colomba-franco": 15
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bagni S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Goretti M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "nanni-franco",
+          "viola-fernando",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "colomba-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 76,
+          "extra": null,
+          "in": "colomba-franco",
+          "out": "garuti-stefano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 82,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pruzzo R.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-03-05-verona-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1978-03-05",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2078,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 57,
+        "viola-fernando": 90,
+        "de-ponti-gianluca": 90,
+        "fiorini-giuliano": 90,
+        "mastalli-ennio": 34
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gori S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gori S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maddè S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "viola-fernando",
+          "de-ponti-gianluca",
+          "fiorini-giuliano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 57,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "nanni-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 88,
-     "extra": null,
-     "team": "BOL",
-     "player": "massimelli-lionello",
-     "player_name": "Massimelli L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "viola-fernando",
-     "chiodi-stefano",
-     "fiorini-giuliano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 65,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "chiodi-stefano"
-    }
-   ]
-  },
-  {
-   "id": "1978-01-15-napoli-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "14",
-    "stage": "matchday",
-    "number": 14,
-    "leg": null
-   },
-   "date": "1978-01-15",
-   "home": "Napoli",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Napoli",
-   "num": 2071,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "viola-fernando": 90,
-    "chiodi-stefano": 90,
-    "fiorini-giuliano": 54,
-    "mastalli-ennio": 37
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "viola-fernando",
-     "chiodi-stefano",
-     "fiorini-giuliano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 54,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "fiorini-giuliano"
-    }
-   ]
-  },
-  {
-   "id": "1978-01-22-lazio-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "15",
-    "stage": "matchday",
-    "number": 15,
-    "leg": null
-   },
-   "date": "1978-01-22",
-   "home": "Bologna",
-   "away": "Lazio",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2072,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "viola-fernando": 90,
-    "de-ponti-gianluca": 90,
-    "fiorini-giuliano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 12,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-03-12-torino-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1978-03-12",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Torino",
+      "num": 2079,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "viola-fernando": 66,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "lucido-erasmo": 25
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pileggi D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Graziani F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "viola-fernando",
+          "colomba-franco",
+          "de-ponti-gianluca"
+        ],
+        "bench": [
+          "lucido-erasmo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 66,
+          "extra": null,
+          "in": "lucido-erasmo",
+          "out": "viola-fernando"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 54,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Giordano B.",
-     "assist": null,
-     "kind": "penalty"
+      "id": "1978-03-19-milan-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1978-03-19",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2080,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "mastalli-ennio": 90,
+        "colomba-franco": 90,
+        "chiodi-stefano": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "nanni-franco",
+          "mastalli-ennio",
+          "colomba-franco",
+          "chiodi-stefano"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "viola-fernando",
-     "de-ponti-gianluca",
-     "fiorini-giuliano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1978-01-29-inter-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "16",
-    "stage": "matchday",
-    "number": 16,
-    "leg": null
-   },
-   "date": "1978-01-29",
-   "home": "Bologna",
-   "away": "Inter",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2073,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 28,
-    "paris-adelmo": 90,
-    "viola-fernando": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "mastalli-ennio": 63
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 23,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Muraro C.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-03-26-fiorentina-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1978-03-26",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Firenze",
+      "num": 2081,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "nanni-franco",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 38,
-     "extra": null,
-     "team": "BOL",
-     "player": "chiodi-stefano",
-     "player_name": "Chiodi S.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-04-02-roma-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1978-04-02",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Roma",
+      "num": 2082,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "valmassoi-giorgio": 90,
+        "garuti-stefano": 55,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "colomba-franco": 90,
+        "chiodi-stefano": 90,
+        "mastalli-ennio": 36
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Menichini L.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Di Bartolomei A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "valmassoi-giorgio",
+          "garuti-stefano",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "colomba-franco",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 55,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "garuti-stefano"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 70,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "viola-fernando",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 28,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "massimelli-lionello"
-    }
-   ]
-  },
-  {
-   "id": "1978-02-05-atalanta-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "17",
-    "stage": "matchday",
-    "number": 17,
-    "leg": null
-   },
-   "date": "1978-02-05",
-   "home": "Atalanta",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bergamo",
-   "num": 2074,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "viola-fernando": 60,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "mastalli-ennio": 31
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "nanni-franco",
-     "viola-fernando",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "viola-fernando"
-    }
-   ]
-  },
-  {
-   "id": "1978-02-12-pescara-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "18",
-    "stage": "matchday",
-    "number": 18,
-    "leg": null
-   },
-   "date": "1978-02-12",
-   "home": "Bologna",
-   "away": "Pescara",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2075,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 69,
-    "viola-fernando": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "mastalli-ennio": 22
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 16,
-     "extra": null,
-     "team": "BOL",
-     "player": "chiodi-stefano",
-     "player_name": "Chiodi S.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-04-09-vicenza-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1978-04-09",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2083,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "nanni-franco",
+          "player_name": "Nanni F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Callioni V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "chiodi-stefano",
+          "player_name": "Chiodi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossi P.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Callioni V.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 73,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Nobili B.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "nanni-franco",
-     "viola-fernando",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 69,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "nanni-franco"
-    }
-   ]
-  },
-  {
-   "id": "1978-02-19-foggia-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "19",
-    "stage": "matchday",
-    "number": 19,
-    "leg": null
-   },
-   "date": "1978-02-19",
-   "home": "Bologna",
-   "away": "Foggia",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2076,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "valmassoi-giorgio": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "viola-fernando": 78,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "fiorini-giuliano": 13
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Iorio M.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-04-16-juventus-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1978-04-16",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2084,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "valmassoi-giorgio": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "nanni-franco": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gentile C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "maselli-claudio",
+          "player_name": "Maselli C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "valmassoi-giorgio",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "nanni-franco",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 28,
-     "extra": null,
-     "team": "BOL",
-     "player": "chiodi-stefano",
-     "player_name": "Chiodi S.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-04-23-genoa-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1978-04-23",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Genova",
+      "num": 2085,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 72,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "colomba-franco": 90,
+        "chiodi-stefano": 90,
+        "valmassoi-giorgio": 19
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "colomba-franco",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "valmassoi-giorgio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 72,
+          "extra": null,
+          "in": "valmassoi-giorgio",
+          "out": "bellugi-mauro"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 81,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "valmassoi-giorgio",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "nanni-franco",
-     "viola-fernando",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "fiorini-giuliano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 78,
-     "extra": null,
-     "in": "fiorini-giuliano",
-     "out": "viola-fernando"
-    }
-   ]
-  },
-  {
-   "id": "1978-02-26-perugia-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "20",
-    "stage": "matchday",
-    "number": 20,
-    "leg": null
-   },
-   "date": "1978-02-26",
-   "home": "Perugia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Perugia",
-   "num": 2077,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 76,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "nanni-franco": 90,
-    "viola-fernando": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "colomba-franco": 15
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 73,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bagni S.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-04-30-napoli-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1978-04-30",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2086,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "cresci-franco": 70,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "valmassoi-giorgio": 21
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "nanni-franco",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "valmassoi-giorgio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "valmassoi-giorgio",
+          "out": "cresci-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 86,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Goretti M.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-05-07-lazio-serie-a",
+      "season": "1977/78",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1978-05-07",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Roma",
+      "num": 2087,
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 70,
+        "chiodi-stefano": 90,
+        "mastalli-ennio": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "nanni-franco",
+          "player_name": "Nanni F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "de-ponti-gianluca"
+        }
+      ]
     }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "nanni-franco",
-     "viola-fernando",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "colomba-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 76,
-     "extra": null,
-     "in": "colomba-franco",
-     "out": "garuti-stefano"
-    }
-   ]
-  },
-  {
-   "id": "1978-03-05-verona-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "21",
-    "stage": "matchday",
-    "number": 21,
-    "leg": null
-   },
-   "date": "1978-03-05",
-   "home": "Bologna",
-   "away": "Verona",
-   "score": {
-    "ft": [
-     0,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2078,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 57,
-    "viola-fernando": 90,
-    "de-ponti-gianluca": 90,
-    "fiorini-giuliano": 90,
-    "mastalli-ennio": 34
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 12,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Gori S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 74,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Gori S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 88,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Maddè S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "viola-fernando",
-     "de-ponti-gianluca",
-     "fiorini-giuliano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 57,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "nanni-franco"
-    }
-   ]
-  },
-  {
-   "id": "1978-03-12-torino-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "22",
-    "stage": "matchday",
-    "number": 22,
-    "leg": null
-   },
-   "date": "1978-03-12",
-   "home": "Torino",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Torino",
-   "num": 2079,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "viola-fernando": 66,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "lucido-erasmo": 25
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 29,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pileggi D.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 78,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Graziani F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "viola-fernando",
-     "colomba-franco",
-     "de-ponti-gianluca"
-    ],
-    "bench": [
-     "lucido-erasmo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 66,
-     "extra": null,
-     "in": "lucido-erasmo",
-     "out": "viola-fernando"
-    }
-   ]
-  },
-  {
-   "id": "1978-03-19-milan-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "23",
-    "stage": "matchday",
-    "number": 23,
-    "leg": null
-   },
-   "date": "1978-03-19",
-   "home": "Bologna",
-   "away": "Milan",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2080,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "mastalli-ennio": 90,
-    "colomba-franco": 90,
-    "chiodi-stefano": 90
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "nanni-franco",
-     "mastalli-ennio",
-     "colomba-franco",
-     "chiodi-stefano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1978-03-26-fiorentina-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "24",
-    "stage": "matchday",
-    "number": 24,
-    "leg": null
-   },
-   "date": "1978-03-26",
-   "home": "Fiorentina",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Firenze",
-   "num": 2081,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "nanni-franco",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1978-04-02-roma-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "25",
-    "stage": "matchday",
-    "number": 25,
-    "leg": null
-   },
-   "date": "1978-04-02",
-   "home": "Roma",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Roma",
-   "num": 2082,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "valmassoi-giorgio": 90,
-    "garuti-stefano": 55,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "colomba-franco": 90,
-    "chiodi-stefano": 90,
-    "mastalli-ennio": 36
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Menichini L.",
-     "assist": null,
-     "kind": "own_goal"
-    },
-    {
-     "type": "goal",
-     "min": 35,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Di Bartolomei A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "valmassoi-giorgio",
-     "garuti-stefano",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "colomba-franco",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 55,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "garuti-stefano"
-    }
-   ]
-  },
-  {
-   "id": "1978-04-09-vicenza-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "26",
-    "stage": "matchday",
-    "number": 26,
-    "leg": null
-   },
-   "date": "1978-04-09",
-   "home": "Bologna",
-   "away": "Vicenza",
-   "score": {
-    "ft": [
-     3,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2083,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 18,
-     "extra": null,
-     "team": "BOL",
-     "player": "nanni-franco",
-     "player_name": "Nanni F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 61,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Callioni V.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 64,
-     "extra": null,
-     "team": "BOL",
-     "player": "chiodi-stefano",
-     "player_name": "Chiodi S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 77,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rossi P.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 89,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Callioni V.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1978-04-16-juventus-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "27",
-    "stage": "matchday",
-    "number": 27,
-    "leg": null
-   },
-   "date": "1978-04-16",
-   "home": "Bologna",
-   "away": "Juventus",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2084,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "valmassoi-giorgio": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "nanni-franco": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 23,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Gentile C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 27,
-     "extra": null,
-     "team": "BOL",
-     "player": "maselli-claudio",
-     "player_name": "Maselli C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "valmassoi-giorgio",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "nanni-franco",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1978-04-23-genoa-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "28",
-    "stage": "matchday",
-    "number": 28,
-    "leg": null
-   },
-   "date": "1978-04-23",
-   "home": "Genoa",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Genova",
-   "num": 2085,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 72,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "colomba-franco": 90,
-    "chiodi-stefano": 90,
-    "valmassoi-giorgio": 19
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "colomba-franco",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "valmassoi-giorgio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 72,
-     "extra": null,
-     "in": "valmassoi-giorgio",
-     "out": "bellugi-mauro"
-    }
-   ]
-  },
-  {
-   "id": "1978-04-30-napoli-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "29",
-    "stage": "matchday",
-    "number": 29,
-    "leg": null
-   },
-   "date": "1978-04-30",
-   "home": "Bologna",
-   "away": "Napoli",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2086,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "cresci-franco": 70,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "chiodi-stefano": 90,
-    "valmassoi-giorgio": 21
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "cresci-franco",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "nanni-franco",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "valmassoi-giorgio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 70,
-     "extra": null,
-     "in": "valmassoi-giorgio",
-     "out": "cresci-franco"
-    }
-   ]
-  },
-  {
-   "id": "1978-05-07-lazio-serie-a",
-   "season": "1977/78",
-   "competition": "Serie A",
-   "round": {
-    "label": "30",
-    "stage": "matchday",
-    "number": 30,
-    "leg": null
-   },
-   "date": "1978-05-07",
-   "home": "Lazio",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Roma",
-   "num": 2087,
-   "mins": {
-    "mancini-franco": 90,
-    "bellugi-mauro": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "massimelli-lionello": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 70,
-    "chiodi-stefano": 90,
-    "mastalli-ennio": 21
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 58,
-     "extra": null,
-     "team": "BOL",
-     "player": "nanni-franco",
-     "player_name": "Nanni F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bellugi-mauro",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "massimelli-lionello",
-     "paris-adelmo",
-     "nanni-franco",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "chiodi-stefano"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 70,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "de-ponti-gianluca"
-    }
-   ]
-  }
- ]
+  ]
 }

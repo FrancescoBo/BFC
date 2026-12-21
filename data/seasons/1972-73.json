@@ -24,11 +24,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pesaola-bruno",
       "city": "Monza",
       "num": 1851,
-      "mins": {},
+      "mins": {
+        "battara-pietro": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "mei-giovanni": 90,
+        "roversi-tazio": 90,
+        "lancini-carlo": 24,
+        "vieri-roberto": 90,
+        "ghetti-pierino": 90,
+        "gregori-ivan": 90,
+        "landini-fausto": 90,
+        "savoldi-giuseppe": 90,
+        "sabbadin-giorgio": 39,
+        "grop-oriano": 29
+      },
       "events": [
         {
           "type": "goal",
@@ -59,6 +73,39 @@
           "player_name": "Ghetti P.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "caporale-vittorio",
+          "cresci-franco",
+          "mei-giovanni",
+          "roversi-tazio",
+          "lancini-carlo",
+          "vieri-roberto",
+          "ghetti-pierino",
+          "gregori-ivan",
+          "landini-fausto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "sabbadin-giorgio",
+          "grop-oriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 24,
+          "extra": null,
+          "in": "sabbadin-giorgio",
+          "out": "lancini-carlo"
+        },
+        {
+          "min": 62,
+          "extra": null,
+          "in": "grop-oriano",
+          "out": "sabbadin-giorgio"
         }
       ]
     },
@@ -155,11 +202,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pesaola-bruno",
       "city": "Bologna",
       "num": 1853,
-      "mins": {},
+      "mins": {
+        "battara-pietro": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 46,
+        "roversi-tazio": 90,
+        "filippi-roberto": 90,
+        "vieri-roberto": 90,
+        "ghetti-pierino": 90,
+        "gregori-ivan": 90,
+        "landini-fausto": 90,
+        "savoldi-giuseppe": 90,
+        "caporale-vittorio": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -170,6 +230,32 @@
           "player_name": "Savoldi G.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "scorsa-francesco",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "filippi-roberto",
+          "vieri-roberto",
+          "ghetti-pierino",
+          "gregori-ivan",
+          "landini-fausto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "caporale-vittorio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "caporale-vittorio",
+          "out": "fedele-adriano"
         }
       ]
     },
@@ -1045,11 +1131,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pesaola-bruno",
       "city": "Tatabánya",
       "num": 1864,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "montanari-maurizio": 90,
+        "caporale-vittorio": 90,
+        "scorsa-francesco": 90,
+        "maldera-aldo": 90,
+        "mei-giovanni": 90,
+        "vieri-roberto": 90,
+        "ghetti-pierino": 90,
+        "pecci-eraldo": 90,
+        "tremaglia-marco": 76,
+        "grop-oriano": 90,
+        "colomba-franco": 15
+      },
       "events": [
         {
           "type": "goal",
@@ -1080,6 +1179,32 @@
           "player_name": "Takács L.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "montanari-maurizio",
+          "caporale-vittorio",
+          "scorsa-francesco",
+          "maldera-aldo",
+          "mei-giovanni",
+          "vieri-roberto",
+          "ghetti-pierino",
+          "pecci-eraldo",
+          "tremaglia-marco",
+          "grop-oriano"
+        ],
+        "bench": [
+          "colomba-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 76,
+          "extra": null,
+          "in": "colomba-franco",
+          "out": "tremaglia-marco"
         }
       ]
     },
@@ -3041,11 +3166,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pesaola-bruno",
       "city": "Bologna",
       "num": 1890,
-      "mins": {},
+      "mins": {
+        "buso-sergio": 90,
+        "montanari-maurizio": 90,
+        "scorsa-francesco": 90,
+        "maldera-aldo": 90,
+        "mei-giovanni": 90,
+        "lancini-carlo": 90,
+        "vieri-roberto": 90,
+        "liguori-francesco": 90,
+        "pecci-eraldo": 90,
+        "landini-fausto": 90,
+        "grop-oriano": 72,
+        "tremaglia-marco": 19
+      },
       "events": [
         {
           "type": "goal",
@@ -3076,6 +3214,32 @@
           "player_name": "Takács L.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "montanari-maurizio",
+          "scorsa-francesco",
+          "maldera-aldo",
+          "mei-giovanni",
+          "lancini-carlo",
+          "vieri-roberto",
+          "liguori-francesco",
+          "pecci-eraldo",
+          "landini-fausto",
+          "grop-oriano"
+        ],
+        "bench": [
+          "tremaglia-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 72,
+          "extra": null,
+          "in": "tremaglia-marco",
+          "out": "grop-oriano"
         }
       ]
     },
@@ -3704,11 +3868,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pesaola-bruno",
       "city": "Bologna",
       "num": 1898,
-      "mins": {},
+      "mins": {
+        "buso-sergio": 90,
+        "caporale-vittorio": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "vieri-roberto": 90,
+        "ghetti-pierino": 90,
+        "bulgarelli-giacomo": 46,
+        "landini-fausto": 90,
+        "savoldi-giuseppe": 90,
+        "novellini-adriano": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -3719,6 +3896,32 @@
           "player_name": "Savoldi G.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "caporale-vittorio",
+          "scorsa-francesco",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "vieri-roberto",
+          "ghetti-pierino",
+          "bulgarelli-giacomo",
+          "landini-fausto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "novellini-adriano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "novellini-adriano",
+          "out": "bulgarelli-giacomo"
         }
       ]
     },
@@ -3745,11 +3948,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pesaola-bruno",
       "city": "Torino",
       "num": 1899,
-      "mins": {},
+      "mins": {
+        "buso-sergio": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "vieri-roberto": 90,
+        "ghetti-pierino": 90,
+        "gregori-ivan": 77,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "savoldi-giuseppe": 90,
+        "landini-fausto": 14
+      },
       "events": [
         {
           "type": "goal",
@@ -3821,6 +4037,32 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "caporale-vittorio",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "vieri-roberto",
+          "ghetti-pierino",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "novellini-adriano",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 77,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "gregori-ivan"
+        }
       ]
     },
     {
@@ -3846,11 +4088,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pesaola-bruno",
       "city": "Reggio Emilia",
       "num": 1900,
-      "mins": {},
+      "mins": {
+        "buso-sergio": 90,
+        "caporale-vittorio": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "ghetti-pierino": 90,
+        "liguori-francesco": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 90,
+        "grop-oriano": 90,
+        "savoldi-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3862,7 +4116,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "buso-sergio",
+          "caporale-vittorio",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "ghetti-pierino",
+          "liguori-francesco",
+          "bulgarelli-giacomo",
+          "landini-fausto",
+          "grop-oriano",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     }
   ]
 }

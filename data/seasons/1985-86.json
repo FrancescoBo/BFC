@@ -1,4203 +1,4203 @@
 {
- "season": "1985/86",
- "matches": [
-  {
-   "id": "1985-08-21-pisa-coppa-italia",
-   "season": "1985/86",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 5",
-    "stage": "group",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1985-08-21",
-   "home": "Pisa",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Pisa",
-   "num": 2357,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "fabbri-franco": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 64,
-    "marocchi-giancarlo": 90,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 90,
-    "pradella-loris": 90,
-    "marronaro-lorenzo": 27
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 61,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Kieft W.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 85,
-     "extra": null,
-     "team": "BOL",
-     "player": "fabbri-franco",
-     "player_name": "Fabbri F.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "fabbri-franco",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marronaro-lorenzo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 64,
-     "extra": null,
-     "in": "marronaro-lorenzo",
-     "out": "gazzaneo-francesco"
-    }
-   ]
-  },
-  {
-   "id": "1985-08-25-cremonese-coppa-italia",
-   "season": "1985/86",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 5",
-    "stage": "group",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1985-08-25",
-   "home": "Bologna",
-   "away": "Cremonese",
-   "score": {
-    "ft": [
-     2,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2358,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 43,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 46,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 46,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 90,
-    "pradella-loris": 90,
-    "lancini-sergio": 48,
-    "marronaro-lorenzo": 45,
-    "piangerelli-giacomo": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 23,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Galluzzo G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 34,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Finardi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 66,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 88,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bongiorni G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 89,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "lancini-sergio",
-     "marronaro-lorenzo",
-     "piangerelli-giacomo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 43,
-     "extra": null,
-     "in": "lancini-sergio",
-     "out": "ferri-fabio"
-    },
-    {
-     "min": 46,
-     "extra": null,
-     "in": "marronaro-lorenzo",
-     "out": "marocchi-giancarlo"
-    },
-    {
-     "min": 46,
-     "extra": null,
-     "in": "piangerelli-giacomo",
-     "out": "de-vecchi-walter"
-    }
-   ]
-  },
-  {
-   "id": "1985-08-28-verona-coppa-italia",
-   "season": "1985/86",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 5",
-    "stage": "group",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1985-08-28",
-   "home": "Bologna",
-   "away": "Verona",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2359,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "lancini-sergio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 72,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 25,
-    "marocchi-giancarlo": 66,
-    "bellotto-riccardo": 19
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 49,
-     "extra": null,
-     "team": "BOL",
-     "player": "marocchi-giancarlo",
-     "player_name": "Marocchi G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marocchi-giancarlo",
-     "bellotto-riccardo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 25,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "pradella-loris"
-    },
-    {
-     "min": 72,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "marocchino-domenico"
-    }
-   ]
-  },
-  {
-   "id": "1985-09-01-parma-coppa-italia",
-   "season": "1985/86",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 5",
-    "stage": "group",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1985-09-01",
-   "home": "Parma",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Parma",
-   "num": 2360,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "piangerelli-giacomo": 63,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 90,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 88,
-    "marronaro-lorenzo": 90,
-    "bellotto-riccardo": 28,
-    "fabbri-franco": 3
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "piangerelli-giacomo",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "marronaro-lorenzo"
-    ],
-    "bench": [
-     "bellotto-riccardo",
-     "fabbri-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 63,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "piangerelli-giacomo"
-    },
-    {
-     "min": 88,
-     "extra": null,
-     "in": "fabbri-franco",
-     "out": "marocchino-domenico"
-    }
-   ]
-  },
-  {
-   "id": "1985-09-04-piacenza-coppa-italia",
-   "season": "1985/86",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 5",
-    "stage": "group",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1985-09-04",
-   "home": "Bologna",
-   "away": "Piacenza",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2361,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 46,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "piangerelli-giacomo": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 90,
-    "nicolini-enrico": 90,
-    "marronaro-lorenzo": 90,
-    "bellotto-riccardo": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 4,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Simonetta R.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-vecchi-walter",
-     "player_name": "De Vecchi W.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 82,
-     "extra": null,
-     "team": "BOL",
-     "player": "piangerelli-giacomo",
-     "player_name": "Piangerelli G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "piangerelli-giacomo",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marronaro-lorenzo"
-    ],
-    "bench": [
-     "bellotto-riccardo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "fabbri-franco"
-    }
-   ]
-  },
-  {
-   "id": "1985-09-08-pescara-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "1",
-    "stage": "matchday",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1985-09-08",
-   "home": "Pescara",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Pescara",
-   "num": 2362,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "piangerelli-giacomo": 61,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 90,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 90,
-    "marronaro-lorenzo": 21,
-    "pradella-loris": 70,
-    "bellotto-riccardo": 30
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 29,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Ronzani D.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 64,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Roselli G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 88,
-     "extra": null,
-     "team": "BOL",
-     "player": "marocchino-domenico",
-     "player_name": "Marocchino D.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "piangerelli-giacomo",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "marronaro-lorenzo"
-    ],
-    "bench": [
-     "pradella-loris",
-     "bellotto-riccardo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 21,
-     "extra": null,
-     "in": "pradella-loris",
-     "out": "marronaro-lorenzo"
-    },
-    {
-     "min": 61,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "piangerelli-giacomo"
-    }
-   ]
-  },
-  {
-   "id": "1985-09-15-lazio-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "2",
-    "stage": "matchday",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1985-09-15",
-   "home": "Bologna",
-   "away": "Lazio",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2363,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "lancini-sergio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 89,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 69,
-    "pradella-loris": 90,
-    "bellotto-riccardo": 22,
-    "piangerelli-giacomo": 2
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 15,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Galbiati R.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "gazzaneo-francesco",
-     "player_name": "Gazzaneo F.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "yellow",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "lancini-sergio",
-     "player_name": "Lancini S.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "bellotto-riccardo",
-     "piangerelli-giacomo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 69,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "marocchino-domenico"
-    },
-    {
-     "min": 89,
-     "extra": null,
-     "in": "piangerelli-giacomo",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  },
-  {
-   "id": "1985-09-22-empoli-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "3",
-    "stage": "matchday",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1985-09-22",
-   "home": "Bologna",
-   "away": "Empoli",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2364,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "bellotto-riccardo": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 90,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 90,
-    "pradella-loris": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 63,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Zennaro A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 80,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-vecchi-walter",
-     "player_name": "De Vecchi W.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "bellotto-riccardo",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1985-09-29-vicenza-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "4",
-    "stage": "matchday",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1985-09-29",
-   "home": "Vicenza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Vicenza",
-   "num": 2365,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "bellotto-riccardo": 46,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 73,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 90,
-    "pradella-loris": 90,
-    "lancini-sergio": 45,
-    "marronaro-lorenzo": 18
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 7,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Lucchetti M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 10,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Mascheroni G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 17,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Nicolini E.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 35,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-vecchi-walter",
-     "player_name": "De Vecchi W.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "bellotto-riccardo",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "lancini-sergio",
-     "marronaro-lorenzo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "lancini-sergio",
-     "out": "bellotto-riccardo"
-    },
-    {
-     "min": 73,
-     "extra": null,
-     "in": "marronaro-lorenzo",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  },
-  {
-   "id": "1985-10-06-cremonese-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "5",
-    "stage": "matchday",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1985-10-06",
-   "home": "Bologna",
-   "away": "Cremonese",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2366,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "lancini-sergio": 56,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 90,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 46,
-    "marocchi-giancarlo": 45,
-    "bellotto-riccardo": 35
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 71,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bencina C.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marocchi-giancarlo",
-     "bellotto-riccardo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "pradella-loris"
-    },
-    {
-     "min": 56,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "lancini-sergio"
-    }
-   ]
-  },
-  {
-   "id": "1985-10-13-monza-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "6",
-    "stage": "matchday",
-    "number": 6,
-    "leg": null
-   },
-   "date": "1985-10-13",
-   "home": "Monza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Monza",
-   "num": 2367,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "bellotto-riccardo": 64,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 90,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 90,
-    "marronaro-lorenzo": 67,
-    "lancini-sergio": 27,
-    "pradella-loris": 24
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "bellotto-riccardo",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "marronaro-lorenzo"
-    ],
-    "bench": [
-     "lancini-sergio",
-     "pradella-loris"
-    ]
-   },
-   "subs": [
-    {
-     "min": 64,
-     "extra": null,
-     "in": "lancini-sergio",
-     "out": "bellotto-riccardo"
-    },
-    {
-     "min": 67,
-     "extra": null,
-     "in": "pradella-loris",
-     "out": "marronaro-lorenzo"
-    }
-   ]
-  },
-  {
-   "id": "1985-10-20-catanzaro-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "7",
-    "stage": "matchday",
-    "number": 7,
-    "leg": null
-   },
-   "date": "1985-10-20",
-   "home": "Catanzaro",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Catanzaro",
-   "num": 2368,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "lancini-sergio": 56,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 75,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 90,
-    "pradella-loris": 90,
-    "marronaro-lorenzo": 35,
-    "bellotto-riccardo": 16
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 35,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Brondi S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marronaro-lorenzo",
-     "bellotto-riccardo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 56,
-     "extra": null,
-     "in": "marronaro-lorenzo",
-     "out": "lancini-sergio"
-    },
-    {
-     "min": 75,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  },
-  {
-   "id": "1985-10-27-palermo-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "8",
-    "stage": "matchday",
-    "number": 8,
-    "leg": null
-   },
-   "date": "1985-10-27",
-   "home": "Bologna",
-   "away": "Palermo",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2369,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 89,
-    "marocchino-domenico": 46,
-    "pradella-loris": 90,
-    "marronaro-lorenzo": 45,
-    "bellotto-riccardo": 2
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 78,
-     "extra": null,
-     "team": "BOL",
-     "player": "sorbi-attilio",
-     "player_name": "Sorbi A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marronaro-lorenzo",
-     "bellotto-riccardo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "marronaro-lorenzo",
-     "out": "marocchino-domenico"
-    },
-    {
-     "min": 89,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "limido-bruno"
-    }
-   ]
-  },
-  {
-   "id": "1985-11-03-brescia-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "9",
-    "stage": "matchday",
-    "number": 9,
-    "leg": null
-   },
-   "date": "1985-11-03",
-   "home": "Brescia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Brescia",
-   "num": 2370,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "lancini-sergio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 75,
-    "marocchi-giancarlo": 50,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 65,
-    "pradella-loris": 90,
-    "marronaro-lorenzo": 26,
-    "marocchino-domenico": 16
-   },
-   "events": [
-    {
-     "type": "card",
-     "card": "red",
-     "min": 50,
-     "extra": null,
-     "team": "BOL",
-     "player": "marocchi-giancarlo",
-     "player_name": "Marocchi G.",
-     "reason": null
-    },
-    {
-     "type": "goal",
-     "min": 64,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Ascagni T.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marronaro-lorenzo",
-     "marocchino-domenico"
-    ]
-   },
-   "subs": [
-    {
-     "min": 65,
-     "extra": null,
-     "in": "marronaro-lorenzo",
-     "out": "limido-bruno"
-    },
-    {
-     "min": 75,
-     "extra": null,
-     "in": "marocchino-domenico",
-     "out": "gazzaneo-francesco"
-    }
-   ]
-  },
-  {
-   "id": "1985-11-10-cesena-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "10",
-    "stage": "matchday",
-    "number": 10,
-    "leg": null
-   },
-   "date": "1985-11-10",
-   "home": "Bologna",
-   "away": "Cesena",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2371,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 30,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "marocchino-domenico": 90,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 70,
-    "quaggiotto-alessandro": 61,
-    "lancini-sergio": 21
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 4,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Traini P.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 33,
-     "extra": null,
-     "team": "BOL",
-     "player": "marronaro-lorenzo",
-     "player_name": "Marronaro L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 60,
-     "extra": null,
-     "team": "BOL",
-     "player": "ottoni-claudio",
-     "player_name": "Ottoni C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marocchino-domenico",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "quaggiotto-alessandro",
-     "lancini-sergio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 30,
-     "extra": null,
-     "in": "quaggiotto-alessandro",
-     "out": "gazzaneo-francesco"
-    },
-    {
-     "min": 70,
-     "extra": null,
-     "in": "lancini-sergio",
-     "out": "pradella-loris"
-    }
-   ]
-  },
-  {
-   "id": "1985-11-17-triestina-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "11",
-    "stage": "matchday",
-    "number": 11,
-    "leg": null
-   },
-   "date": "1985-11-17",
-   "home": "Triestina",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Trieste",
-   "num": 2372,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "marocchino-domenico": 90,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 89,
-    "lancini-sergio": 2
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marocchino-domenico",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "lancini-sergio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 89,
-     "extra": null,
-     "in": "lancini-sergio",
-     "out": "pradella-loris"
-    }
-   ]
-  },
-  {
-   "id": "1985-11-24-campobasso-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "12",
-    "stage": "matchday",
-    "number": 12,
-    "leg": null
-   },
-   "date": "1985-11-24",
-   "home": "Bologna",
-   "away": "Campobasso",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2373,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 88,
-    "quaggiotto-alessandro": 90,
-    "gazzaneo-francesco": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "marocchino-domenico": 65,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90,
-    "lancini-sergio": 26,
-    "marocchi-giancarlo": 3
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 10,
-     "extra": null,
-     "team": "BOL",
-     "player": "marronaro-lorenzo",
-     "player_name": "Marronaro L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 28,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 57,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Della Pietra C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "gazzaneo-francesco",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marocchino-domenico",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "lancini-sergio",
-     "marocchi-giancarlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 65,
-     "extra": null,
-     "in": "lancini-sergio",
-     "out": "marocchino-domenico"
-    },
-    {
-     "min": 88,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "ottoni-claudio"
-    }
-   ]
-  },
-  {
-   "id": "1985-12-01-arezzo-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "13",
-    "stage": "matchday",
-    "number": 13,
-    "leg": null
-   },
-   "date": "1985-12-01",
-   "home": "Bologna",
-   "away": "Arezzo",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2374,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 65,
-    "de-vecchi-walter": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "marocchino-domenico": 46,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90,
-    "marocchi-giancarlo": 45,
-    "gazzaneo-francesco": 26
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "BOL",
-     "player": "sorbi-attilio",
-     "player_name": "Sorbi A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 51,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Muraro C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marocchino-domenico",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marocchi-giancarlo",
-     "gazzaneo-francesco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "marocchino-domenico"
-    },
-    {
-     "min": 65,
-     "extra": null,
-     "in": "gazzaneo-francesco",
-     "out": "quaggiotto-alessandro"
-    }
-   ]
-  },
-  {
-   "id": "1985-12-08-sambenedettese-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "14",
-    "stage": "matchday",
-    "number": 14,
-    "leg": null
-   },
-   "date": "1985-12-08",
-   "home": "Sambenedettese",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "San Benedetto del Tronto",
-   "num": 2375,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 84,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "marronaro-lorenzo": 87,
-    "pradella-loris": 90,
-    "quaggiotto-alessandro": 7,
-    "fida-marco": 4
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 53,
-     "extra": null,
-     "team": "BOL",
-     "player": "sorbi-attilio",
-     "player_name": "Sorbi A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "quaggiotto-alessandro",
-     "fida-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 84,
-     "extra": null,
-     "in": "quaggiotto-alessandro",
-     "out": "marocchi-giancarlo"
-    },
-    {
-     "min": 87,
-     "extra": null,
-     "in": "fida-marco",
-     "out": "marronaro-lorenzo"
-    }
-   ]
-  },
-  {
-   "id": "1985-12-15-cagliari-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "15",
-    "stage": "matchday",
-    "number": 15,
-    "leg": null
-   },
-   "date": "1985-12-15",
-   "home": "Bologna",
-   "away": "Cagliari",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2376,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 64,
-    "luppi-gianluca": 53,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90,
-    "quaggiotto-alessandro": 38,
-    "cavalieri-enrico": 27
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 8,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Montesano G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "quaggiotto-alessandro",
-     "cavalieri-enrico"
-    ]
-   },
-   "subs": [
-    {
-     "min": 53,
-     "extra": null,
-     "in": "quaggiotto-alessandro",
-     "out": "luppi-gianluca"
-    },
-    {
-     "min": 64,
-     "extra": null,
-     "in": "cavalieri-enrico",
-     "out": "ferri-fabio"
-    }
-   ]
-  },
-  {
-   "id": "1985-12-22-ascoli-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "16",
-    "stage": "matchday",
-    "number": 16,
-    "leg": null
-   },
-   "date": "1985-12-22",
-   "home": "Ascoli",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Ascoli Piceno",
-   "num": 2377,
-   "mins": {
-    "cavalieri-enrico": 90,
-    "ferri-fabio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 57,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90,
-    "fida-marco": 34
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 14,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Barbuti M.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "cavalieri-enrico",
-     "ferri-fabio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "fida-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 57,
-     "extra": null,
-     "in": "fida-marco",
-     "out": "sorbi-attilio"
-    }
-   ]
-  },
-  {
-   "id": "1986-01-05-genoa-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "17",
-    "stage": "matchday",
-    "number": 17,
-    "leg": null
-   },
-   "date": "1986-01-05",
-   "home": "Bologna",
-   "away": "Genoa",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2378,
-   "mins": {
-    "cavalieri-enrico": 90,
-    "ferri-fabio": 90,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 57,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 72,
-    "marocchino-domenico": 34,
-    "fida-marco": 19
-   },
-   "events": [
-    {
-     "type": "card",
-     "card": "red",
-     "min": 68,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Policano R.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "cavalieri-enrico",
-     "ferri-fabio",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marocchino-domenico",
-     "fida-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 57,
-     "extra": null,
-     "in": "marocchino-domenico",
-     "out": "marocchi-giancarlo"
-    },
-    {
-     "min": 72,
-     "extra": null,
-     "in": "fida-marco",
-     "out": "pradella-loris"
-    }
-   ]
-  },
-  {
-   "id": "1986-01-12-perugia-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "18",
-    "stage": "matchday",
-    "number": 18,
-    "leg": null
-   },
-   "date": "1986-01-12",
-   "home": "Perugia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Perugia",
-   "num": 2379,
-   "mins": {
-    "cavalieri-enrico": 90,
-    "ferri-fabio": 90,
-    "luppi-gianluca": 46,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 20,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90,
-    "marocchino-domenico": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 41,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Morbiducci M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 54,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Morbiducci M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 64,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "De Stefanis M.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Brunetti L.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "cavalieri-enrico",
-     "ferri-fabio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marocchino-domenico",
-     "marocchino-domenico"
-    ]
-   },
-   "subs": [
-    {
-     "min": 20,
-     "extra": null,
-     "in": "marocchino-domenico",
-     "out": "gazzaneo-francesco"
-    },
-    {
-     "min": 46,
-     "extra": null,
-     "in": "marocchino-domenico",
-     "out": "luppi-gianluca"
-    }
-   ]
-  },
-  {
-   "id": "1986-01-19-catania-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "19",
-    "stage": "matchday",
-    "number": 19,
-    "leg": null
-   },
-   "date": "1986-01-19",
-   "home": "Bologna",
-   "away": "Catania",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2380,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "fida-marco": 77,
-    "marocchino-domenico": 88,
-    "pradella-loris": 90,
-    "marronaro-lorenzo": 14,
-    "marocchi-giancarlo": 3
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 50,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "fida-marco",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marronaro-lorenzo",
-     "marocchi-giancarlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 77,
-     "extra": null,
-     "in": "marronaro-lorenzo",
-     "out": "fida-marco"
-    },
-    {
-     "min": 88,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "marocchino-domenico"
-    }
-   ]
-  },
-  {
-   "id": "1986-01-26-pescara-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "20",
-    "stage": "matchday",
-    "number": 20,
-    "leg": null
-   },
-   "date": "1986-01-26",
-   "home": "Bologna",
-   "away": "Pescara",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2381,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "luppi-gianluca": 72,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "fida-marco": 70,
-    "marocchino-domenico": 90,
-    "pradella-loris": 90,
-    "marronaro-lorenzo": 21,
-    "marocchi-giancarlo": 19
-   },
-   "events": [
-    {
-     "type": "card",
-     "card": "red",
-     "min": 72,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rebonato S.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "fida-marco",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marronaro-lorenzo",
-     "marocchi-giancarlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 70,
-     "extra": null,
-     "in": "marronaro-lorenzo",
-     "out": "fida-marco"
-    },
-    {
-     "min": 72,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "luppi-gianluca"
-    }
-   ]
-  },
-  {
-   "id": "1986-02-02-lazio-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "21",
-    "stage": "matchday",
-    "number": 21,
-    "leg": null
-   },
-   "date": "1986-02-02",
-   "home": "Lazio",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Roma",
-   "num": 2382,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "bellotto-riccardo": 90,
-    "quaggiotto-alessandro": 90,
-    "marocchi-giancarlo": 80,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "marronaro-lorenzo": 75,
-    "pradella-loris": 90,
-    "marocchino-domenico": 11,
-    "fida-marco": 1
-   },
-   "events": [
-    {
-     "type": "card",
-     "card": "red",
-     "min": 75,
-     "extra": null,
-     "team": "BOL",
-     "player": "marronaro-lorenzo",
-     "player_name": "Marronaro L.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "bellotto-riccardo",
-     "quaggiotto-alessandro",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marocchino-domenico",
-     "fida-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 80,
-     "extra": null,
-     "in": "marocchino-domenico",
-     "out": "marocchi-giancarlo"
-    },
-    {
-     "min": 90,
-     "extra": null,
-     "in": "fida-marco",
-     "out": "pradella-loris"
-    }
-   ]
-  },
-  {
-   "id": "1986-02-09-empoli-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "22",
-    "stage": "matchday",
-    "number": 22,
-    "leg": null
-   },
-   "date": "1986-02-09",
-   "home": "Empoli",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Empoli",
-   "num": 2383,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 68,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "marocchi-giancarlo": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "marocchino-domenico": 68,
-    "pradella-loris": 90,
-    "fida-marco": 23,
-    "bellotto-riccardo": 23
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 64,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Cipriani L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 90,
-     "extra": null,
-     "team": "BOL",
-     "player": "nicolini-enrico",
-     "player_name": "Nicolini E.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "fida-marco",
-     "bellotto-riccardo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 68,
-     "extra": null,
-     "in": "fida-marco",
-     "out": "marocchino-domenico"
-    },
-    {
-     "min": 68,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "ferri-fabio"
-    }
-   ]
-  },
-  {
-   "id": "1986-02-16-vicenza-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "23",
-    "stage": "matchday",
-    "number": 23,
-    "leg": null
-   },
-   "date": "1986-02-16",
-   "home": "Bologna",
-   "away": "Vicenza",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2384,
-   "mins": {
-    "ferri-fabio": 90,
-    "quaggiotto-alessandro": 90,
-    "fida-marco": 46,
-    "zinetti-giuseppe": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "marocchi-giancarlo": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "pradella-loris": 90,
-    "marocchino-domenico": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 28,
-     "extra": null,
-     "team": "BOL",
-     "player": "ferri-fabio",
-     "player_name": "Ferri F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 63,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bertozzi A.",
-     "reason": null
-    },
-    {
-     "type": "goal",
-     "min": 75,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bertozzi A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "ferri-fabio",
-     "quaggiotto-alessandro",
-     "fida-marco",
-     "zinetti-giuseppe",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "marocchi-giancarlo",
-     "sorbi-attilio",
-     "limido-bruno",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marocchino-domenico"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "marocchino-domenico",
-     "out": "fida-marco"
-    }
-   ]
-  },
-  {
-   "id": "1986-02-23-cremonese-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "24",
-    "stage": "matchday",
-    "number": 24,
-    "leg": null
-   },
-   "date": "1986-02-23",
-   "home": "Cremonese",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Cremona",
-   "num": 2385,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "lancini-sergio": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "marocchi-giancarlo": 82,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "pradella-loris": 53,
-    "marronaro-lorenzo": 38,
-    "bellotto-riccardo": 9
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 8,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 35,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Finardi G.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 61,
-     "extra": null,
-     "team": "BOL",
-     "player": "nicolini-enrico",
-     "player_name": "Nicolini E.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 78,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Żmuda W.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "lancini-sergio",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marronaro-lorenzo",
-     "bellotto-riccardo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 53,
-     "extra": null,
-     "in": "marronaro-lorenzo",
-     "out": "pradella-loris"
-    },
-    {
-     "min": 82,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  },
-  {
-   "id": "1986-03-02-monza-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "25",
-    "stage": "matchday",
-    "number": 25,
-    "leg": null
-   },
-   "date": "1986-03-02",
-   "home": "Bologna",
-   "away": "Monza",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2386,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "lancini-sergio": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "marocchi-giancarlo": 90,
-    "sorbi-attilio": 72,
-    "limido-bruno": 46,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90,
-    "bellotto-riccardo": 45,
-    "gazzaneo-francesco": 19
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 17,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-vecchi-walter",
-     "player_name": "De Vecchi W.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Beccalossi E.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "lancini-sergio",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "marocchi-giancarlo",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "bellotto-riccardo",
-     "gazzaneo-francesco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "limido-bruno"
-    },
-    {
-     "min": 72,
-     "extra": null,
-     "in": "gazzaneo-francesco",
-     "out": "sorbi-attilio"
-    }
-   ]
-  },
-  {
-   "id": "1986-03-09-catanzaro-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "26",
-    "stage": "matchday",
-    "number": 26,
-    "leg": null
-   },
-   "date": "1986-03-09",
-   "home": "Bologna",
-   "away": "Catanzaro",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2387,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "lancini-sergio": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "marocchi-giancarlo": 89,
-    "nicolini-enrico": 90,
-    "limido-bruno": 90,
-    "marronaro-lorenzo": 73,
-    "pradella-loris": 90,
-    "fida-marco": 18,
-    "sorbi-attilio": 2
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 1,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 88,
-     "extra": null,
-     "team": "BOL",
-     "player": "ferri-fabio",
-     "player_name": "Ferri F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "lancini-sergio",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "limido-bruno",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "fida-marco",
-     "sorbi-attilio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 73,
-     "extra": null,
-     "in": "fida-marco",
-     "out": "marronaro-lorenzo"
-    },
-    {
-     "min": 89,
-     "extra": null,
-     "in": "sorbi-attilio",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  },
-  {
-   "id": "1986-03-16-palermo-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "27",
-    "stage": "matchday",
-    "number": 27,
-    "leg": null
-   },
-   "date": "1986-03-16",
-   "home": "Palermo",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Palermo",
-   "num": 2388,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "lancini-sergio": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "marocchi-giancarlo": 75,
-    "nicolini-enrico": 90,
-    "limido-bruno": 90,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90,
-    "fida-marco": 16
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Majo V.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 77,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pallanch A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "lancini-sergio",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "limido-bruno",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "fida-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 75,
-     "extra": null,
-     "in": "fida-marco",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  },
-  {
-   "id": "1986-03-29-brescia-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "28",
-    "stage": "matchday",
-    "number": 28,
-    "leg": null
-   },
-   "date": "1986-03-29",
-   "home": "Bologna",
-   "away": "Brescia",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2389,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "lancini-sergio": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 64,
-    "de-vecchi-walter": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 75,
-    "limido-bruno": 90,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90,
-    "gazzaneo-francesco": 27,
-    "marocchi-giancarlo": 16
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 55,
-     "extra": null,
-     "team": "BOL",
-     "player": "limido-bruno",
-     "player_name": "Limido B.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 70,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Giorgi G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "lancini-sergio",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "gazzaneo-francesco",
-     "marocchi-giancarlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 64,
-     "extra": null,
-     "in": "gazzaneo-francesco",
-     "out": "quaggiotto-alessandro"
-    },
-    {
-     "min": 75,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "sorbi-attilio"
-    }
-   ]
-  },
-  {
-   "id": "1986-04-06-cesena-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "29",
-    "stage": "matchday",
-    "number": 29,
-    "leg": null
-   },
-   "date": "1986-04-06",
-   "home": "Cesena",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Cesena",
-   "num": 2390,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "lancini-sergio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 63,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "limido-bruno": 90,
-    "marronaro-lorenzo": 48,
-    "pradella-loris": 46,
-    "fida-marco": 29,
-    "marocchino-domenico": 17
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 1,
-     "extra": null,
-     "team": "BOL",
-     "player": "marronaro-lorenzo",
-     "player_name": "Marronaro L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Barozzi R.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 48,
-     "extra": null,
-     "team": "BOL",
-     "player": "marronaro-lorenzo",
-     "player_name": "Marronaro L.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 48,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bogoni A.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 63,
-     "extra": null,
-     "team": "BOL",
-     "player": "marocchi-giancarlo",
-     "player_name": "Marocchi G.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "limido-bruno",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "fida-marco",
-     "marocchino-domenico"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "fida-marco",
-     "out": "pradella-loris"
-    },
-    {
-     "min": 74,
-     "extra": null,
-     "in": "marocchino-domenico",
-     "out": "fida-marco"
-    }
-   ]
-  },
-  {
-   "id": "1986-04-13-triestina-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "30",
-    "stage": "matchday",
-    "number": 30,
-    "leg": null
-   },
-   "date": "1986-04-13",
-   "home": "Bologna",
-   "away": "Triestina",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2391,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "lancini-sergio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 68,
-    "gazzaneo-francesco": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "marocchino-domenico": 86,
-    "pradella-loris": 90,
-    "ferri-fabio": 23,
-    "milanesi-giovanni": 5
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 22,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "ferri-fabio",
-     "milanesi-giovanni"
-    ]
-   },
-   "subs": [
-    {
-     "min": 68,
-     "extra": null,
-     "in": "ferri-fabio",
-     "out": "de-vecchi-walter"
-    },
-    {
-     "min": 86,
-     "extra": null,
-     "in": "milanesi-giovanni",
-     "out": "marocchino-domenico"
-    }
-   ]
-  },
-  {
-   "id": "1986-04-27-campobasso-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "31",
-    "stage": "matchday",
-    "number": 31,
-    "leg": null
-   },
-   "date": "1986-04-27",
-   "home": "Campobasso",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Campobasso",
-   "num": 2392,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 90,
-    "marocchino-domenico": 87,
-    "pradella-loris": 90,
-    "marocchi-giancarlo": 4
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 12,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Parpiglia C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 43,
-     "extra": null,
-     "team": "BOL",
-     "player": "ottoni-claudio",
-     "player_name": "Ottoni C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marocchi-giancarlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 87,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "marocchino-domenico"
-    }
-   ]
-  },
-  {
-   "id": "1986-05-04-arezzo-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "32",
-    "stage": "matchday",
-    "number": 32,
-    "leg": null
-   },
-   "date": "1986-05-04",
-   "home": "Arezzo",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Arezzo",
-   "num": 2393,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "lancini-sergio": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 81,
-    "limido-bruno": 81,
-    "marocchino-domenico": 90,
-    "pradella-loris": 90,
-    "fida-marco": 10,
-    "bellotto-riccardo": 10
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Ugolotti G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "lancini-sergio",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "limido-bruno",
-     "marocchino-domenico",
-     "pradella-loris"
-    ],
-    "bench": [
-     "fida-marco",
-     "bellotto-riccardo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 81,
-     "extra": null,
-     "in": "fida-marco",
-     "out": "marocchi-giancarlo"
-    },
-    {
-     "min": 81,
-     "extra": null,
-     "in": "bellotto-riccardo",
-     "out": "limido-bruno"
-    }
-   ]
-  },
-  {
-   "id": "1986-05-11-sambenedettese-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "33",
-    "stage": "matchday",
-    "number": 33,
-    "leg": null
-   },
-   "date": "1986-05-11",
-   "home": "Bologna",
-   "away": "Sambenedettese",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2394,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "lancini-sergio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 90,
-    "sorbi-attilio": 90,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 10,
-     "extra": null,
-     "team": "BOL",
-     "player": "sorbi-attilio",
-     "player_name": "Sorbi A.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 34,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Annoni E.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 80,
-     "extra": null,
-     "team": "BOL",
-     "player": "marocchino-domenico",
-     "player_name": "Marocchino D.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "sorbi-attilio",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1986-05-18-cagliari-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "34",
-    "stage": "matchday",
-    "number": 34,
-    "leg": null
-   },
-   "date": "1986-05-18",
-   "home": "Cagliari",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Cagliari",
-   "num": 2395,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "lancini-sergio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 69,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90,
-    "marocchi-giancarlo": 22
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 60,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Piras L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "marocchi-giancarlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 69,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "sorbi-attilio"
-    }
-   ]
-  },
-  {
-   "id": "1986-05-25-ascoli-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "35",
-    "stage": "matchday",
-    "number": 35,
-    "leg": null
-   },
-   "date": "1986-05-25",
-   "home": "Bologna",
-   "away": "Ascoli",
-   "score": {
-    "ft": [
-     4,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2396,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 90,
-    "lancini-sergio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "nicolini-enrico": 90,
-    "sorbi-attilio": 64,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 76,
-    "gazzaneo-francesco": 27,
-    "marocchino-domenico": 15
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 4,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 48,
-     "extra": null,
-     "team": "BOL",
-     "player": "pradella-loris",
-     "player_name": "Pradella L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 54,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-vecchi-walter",
-     "player_name": "De Vecchi W.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "BOL",
-     "player": "marronaro-lorenzo",
-     "player_name": "Marronaro L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "nicolini-enrico",
-     "sorbi-attilio",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "gazzaneo-francesco",
-     "marocchino-domenico"
-    ]
-   },
-   "subs": [
-    {
-     "min": 64,
-     "extra": null,
-     "in": "gazzaneo-francesco",
-     "out": "sorbi-attilio"
-    },
-    {
-     "min": 76,
-     "extra": null,
-     "in": "marocchino-domenico",
-     "out": "pradella-loris"
-    }
-   ]
-  },
-  {
-   "id": "1986-06-01-genoa-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "36",
-    "stage": "matchday",
-    "number": 36,
-    "leg": null
-   },
-   "date": "1986-06-01",
-   "home": "Genoa",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Genova",
-   "num": 2397,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "lancini-sergio": 90,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 90,
-    "nicolini-enrico": 90,
-    "marocchino-domenico": 84,
-    "marronaro-lorenzo": 90,
-    "ferri-fabio": 7,
-    "fida-marco": 1
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 57,
-     "extra": null,
-     "team": "BOL",
-     "player": "marronaro-lorenzo",
-     "player_name": "Marronaro L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marocchino-domenico",
-     "marronaro-lorenzo"
-    ],
-    "bench": [
-     "ferri-fabio",
-     "fida-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 84,
-     "extra": null,
-     "in": "ferri-fabio",
-     "out": "marocchino-domenico"
-    },
-    {
-     "min": 90,
-     "extra": null,
-     "in": "fida-marco",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  },
-  {
-   "id": "1986-06-08-perugia-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "37",
-    "stage": "matchday",
-    "number": 37,
-    "leg": null
-   },
-   "date": "1986-06-08",
-   "home": "Bologna",
-   "away": "Perugia",
-   "score": {
-    "ft": [
-     4,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Bologna",
-   "num": 2398,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "ferri-fabio": 46,
-    "luppi-gianluca": 90,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 60,
-    "nicolini-enrico": 90,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90,
-    "fida-marco": 45,
-    "limido-bruno": 31
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 10,
-     "extra": null,
-     "team": "BOL",
-     "player": "ottoni-claudio",
-     "player_name": "Ottoni C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 36,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-vecchi-walter",
-     "player_name": "De Vecchi W.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "BOL",
-     "player": "quaggiotto-alessandro",
-     "player_name": "Quaggiotto A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 60,
-     "extra": null,
-     "team": "BOL",
-     "player": "marronaro-lorenzo",
-     "player_name": "Marronaro L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 67,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Allievi W.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 83,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Allievi W.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "ferri-fabio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "fida-marco",
-     "limido-bruno"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "fida-marco",
-     "out": "ferri-fabio"
-    },
-    {
-     "min": 60,
-     "extra": null,
-     "in": "limido-bruno",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  },
-  {
-   "id": "1986-06-15-catania-serie-b",
-   "season": "1985/86",
-   "competition": "Serie B",
-   "round": {
-    "label": "38",
-    "stage": "matchday",
-    "number": 38,
-    "leg": null
-   },
-   "date": "1986-06-15",
-   "home": "Catania",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "mazzone-carlo",
-   "city": "Catania",
-   "num": 2399,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "lancini-sergio": 90,
-    "luppi-gianluca": 46,
-    "ottoni-claudio": 90,
-    "quaggiotto-alessandro": 90,
-    "de-vecchi-walter": 90,
-    "gazzaneo-francesco": 90,
-    "marocchi-giancarlo": 57,
-    "nicolini-enrico": 90,
-    "marronaro-lorenzo": 90,
-    "pradella-loris": 90,
-    "ferri-fabio": 45,
-    "tovoli-piergiorgio": 34
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 21,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Borghi C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "lancini-sergio",
-     "luppi-gianluca",
-     "ottoni-claudio",
-     "quaggiotto-alessandro",
-     "de-vecchi-walter",
-     "gazzaneo-francesco",
-     "marocchi-giancarlo",
-     "nicolini-enrico",
-     "marronaro-lorenzo",
-     "pradella-loris"
-    ],
-    "bench": [
-     "ferri-fabio",
-     "tovoli-piergiorgio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "ferri-fabio",
-     "out": "luppi-gianluca"
-    },
-    {
-     "min": 57,
-     "extra": null,
-     "in": "tovoli-piergiorgio",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  }
- ]
+  "season": "1985/86",
+  "matches": [
+    {
+      "id": "1985-08-21-pisa-coppa-italia",
+      "season": "1985/86",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 5",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1985-08-21",
+      "home": "Pisa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Pisa",
+      "num": 2357,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "fabbri-franco": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 64,
+        "marocchi-giancarlo": 90,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 90,
+        "pradella-loris": 90,
+        "marronaro-lorenzo": 27
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kieft W.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "fabbri-franco",
+          "player_name": "Fabbri F.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "fabbri-franco",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marronaro-lorenzo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 64,
+          "extra": null,
+          "in": "marronaro-lorenzo",
+          "out": "gazzaneo-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1985-08-25-cremonese-coppa-italia",
+      "season": "1985/86",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 5",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1985-08-25",
+      "home": "Bologna",
+      "away": "Cremonese",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2358,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 43,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 46,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 46,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 90,
+        "pradella-loris": 90,
+        "lancini-sergio": 48,
+        "marronaro-lorenzo": 45,
+        "piangerelli-giacomo": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galluzzo G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Finardi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bongiorni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "lancini-sergio",
+          "marronaro-lorenzo",
+          "piangerelli-giacomo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 43,
+          "extra": null,
+          "in": "lancini-sergio",
+          "out": "ferri-fabio"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "marronaro-lorenzo",
+          "out": "marocchi-giancarlo"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "piangerelli-giacomo",
+          "out": "de-vecchi-walter"
+        }
+      ]
+    },
+    {
+      "id": "1985-08-28-verona-coppa-italia",
+      "season": "1985/86",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 5",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1985-08-28",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2359,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "lancini-sergio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 72,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 25,
+        "marocchi-giancarlo": 66,
+        "bellotto-riccardo": 19
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "marocchi-giancarlo",
+          "player_name": "Marocchi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marocchi-giancarlo",
+          "bellotto-riccardo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 25,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "pradella-loris"
+        },
+        {
+          "min": 72,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "marocchino-domenico"
+        }
+      ]
+    },
+    {
+      "id": "1985-09-01-parma-coppa-italia",
+      "season": "1985/86",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 5",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1985-09-01",
+      "home": "Parma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Parma",
+      "num": 2360,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "piangerelli-giacomo": 63,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 90,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 88,
+        "marronaro-lorenzo": 90,
+        "bellotto-riccardo": 28,
+        "fabbri-franco": 3
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "piangerelli-giacomo",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "marronaro-lorenzo"
+        ],
+        "bench": [
+          "bellotto-riccardo",
+          "fabbri-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 63,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "piangerelli-giacomo"
+        },
+        {
+          "min": 88,
+          "extra": null,
+          "in": "fabbri-franco",
+          "out": "marocchino-domenico"
+        }
+      ]
+    },
+    {
+      "id": "1985-09-04-piacenza-coppa-italia",
+      "season": "1985/86",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 5",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1985-09-04",
+      "home": "Bologna",
+      "away": "Piacenza",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2361,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 46,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "piangerelli-giacomo": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 90,
+        "nicolini-enrico": 90,
+        "marronaro-lorenzo": 90,
+        "bellotto-riccardo": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Simonetta R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-vecchi-walter",
+          "player_name": "De Vecchi W.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "piangerelli-giacomo",
+          "player_name": "Piangerelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "piangerelli-giacomo",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marronaro-lorenzo"
+        ],
+        "bench": [
+          "bellotto-riccardo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "fabbri-franco"
+        }
+      ]
+    },
+    {
+      "id": "1985-09-08-pescara-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1985-09-08",
+      "home": "Pescara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Pescara",
+      "num": 2362,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "piangerelli-giacomo": 61,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 90,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 90,
+        "marronaro-lorenzo": 21,
+        "pradella-loris": 70,
+        "bellotto-riccardo": 30
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ronzani D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Roselli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "marocchino-domenico",
+          "player_name": "Marocchino D.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "piangerelli-giacomo",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "marronaro-lorenzo"
+        ],
+        "bench": [
+          "pradella-loris",
+          "bellotto-riccardo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 21,
+          "extra": null,
+          "in": "pradella-loris",
+          "out": "marronaro-lorenzo"
+        },
+        {
+          "min": 61,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "piangerelli-giacomo"
+        }
+      ]
+    },
+    {
+      "id": "1985-09-15-lazio-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1985-09-15",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2363,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "lancini-sergio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 89,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 69,
+        "pradella-loris": 90,
+        "bellotto-riccardo": 22,
+        "piangerelli-giacomo": 2
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galbiati R.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "gazzaneo-francesco",
+          "player_name": "Gazzaneo F.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "lancini-sergio",
+          "player_name": "Lancini S.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "bellotto-riccardo",
+          "piangerelli-giacomo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 69,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "marocchino-domenico"
+        },
+        {
+          "min": 89,
+          "extra": null,
+          "in": "piangerelli-giacomo",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    },
+    {
+      "id": "1985-09-22-empoli-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1985-09-22",
+      "home": "Bologna",
+      "away": "Empoli",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2364,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "bellotto-riccardo": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 90,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 90,
+        "pradella-loris": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zennaro A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-vecchi-walter",
+          "player_name": "De Vecchi W.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "bellotto-riccardo",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1985-09-29-vicenza-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1985-09-29",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Vicenza",
+      "num": 2365,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "bellotto-riccardo": 46,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 73,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 90,
+        "pradella-loris": 90,
+        "lancini-sergio": 45,
+        "marronaro-lorenzo": 18
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lucchetti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mascheroni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nicolini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-vecchi-walter",
+          "player_name": "De Vecchi W.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "bellotto-riccardo",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "lancini-sergio",
+          "marronaro-lorenzo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "lancini-sergio",
+          "out": "bellotto-riccardo"
+        },
+        {
+          "min": 73,
+          "extra": null,
+          "in": "marronaro-lorenzo",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    },
+    {
+      "id": "1985-10-06-cremonese-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1985-10-06",
+      "home": "Bologna",
+      "away": "Cremonese",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2366,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "lancini-sergio": 56,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 90,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 46,
+        "marocchi-giancarlo": 45,
+        "bellotto-riccardo": 35
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bencina C.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marocchi-giancarlo",
+          "bellotto-riccardo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "pradella-loris"
+        },
+        {
+          "min": 56,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "lancini-sergio"
+        }
+      ]
+    },
+    {
+      "id": "1985-10-13-monza-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1985-10-13",
+      "home": "Monza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Monza",
+      "num": 2367,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "bellotto-riccardo": 64,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 90,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 90,
+        "marronaro-lorenzo": 67,
+        "lancini-sergio": 27,
+        "pradella-loris": 24
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "bellotto-riccardo",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "marronaro-lorenzo"
+        ],
+        "bench": [
+          "lancini-sergio",
+          "pradella-loris"
+        ]
+      },
+      "subs": [
+        {
+          "min": 64,
+          "extra": null,
+          "in": "lancini-sergio",
+          "out": "bellotto-riccardo"
+        },
+        {
+          "min": 67,
+          "extra": null,
+          "in": "pradella-loris",
+          "out": "marronaro-lorenzo"
+        }
+      ]
+    },
+    {
+      "id": "1985-10-20-catanzaro-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1985-10-20",
+      "home": "Catanzaro",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Catanzaro",
+      "num": 2368,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "lancini-sergio": 56,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 75,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 90,
+        "pradella-loris": 90,
+        "marronaro-lorenzo": 35,
+        "bellotto-riccardo": 16
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brondi S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marronaro-lorenzo",
+          "bellotto-riccardo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 56,
+          "extra": null,
+          "in": "marronaro-lorenzo",
+          "out": "lancini-sergio"
+        },
+        {
+          "min": 75,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    },
+    {
+      "id": "1985-10-27-palermo-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1985-10-27",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2369,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 89,
+        "marocchino-domenico": 46,
+        "pradella-loris": 90,
+        "marronaro-lorenzo": 45,
+        "bellotto-riccardo": 2
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "sorbi-attilio",
+          "player_name": "Sorbi A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marronaro-lorenzo",
+          "bellotto-riccardo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "marronaro-lorenzo",
+          "out": "marocchino-domenico"
+        },
+        {
+          "min": 89,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "limido-bruno"
+        }
+      ]
+    },
+    {
+      "id": "1985-11-03-brescia-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1985-11-03",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Brescia",
+      "num": 2370,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "lancini-sergio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 75,
+        "marocchi-giancarlo": 50,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 65,
+        "pradella-loris": 90,
+        "marronaro-lorenzo": 26,
+        "marocchino-domenico": 16
+      },
+      "events": [
+        {
+          "type": "card",
+          "card": "red",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "marocchi-giancarlo",
+          "player_name": "Marocchi G.",
+          "reason": null
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ascagni T.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marronaro-lorenzo",
+          "marocchino-domenico"
+        ]
+      },
+      "subs": [
+        {
+          "min": 65,
+          "extra": null,
+          "in": "marronaro-lorenzo",
+          "out": "limido-bruno"
+        },
+        {
+          "min": 75,
+          "extra": null,
+          "in": "marocchino-domenico",
+          "out": "gazzaneo-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1985-11-10-cesena-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1985-11-10",
+      "home": "Bologna",
+      "away": "Cesena",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2371,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 30,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "marocchino-domenico": 90,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 70,
+        "quaggiotto-alessandro": 61,
+        "lancini-sergio": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Traini P.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "marronaro-lorenzo",
+          "player_name": "Marronaro L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottoni-claudio",
+          "player_name": "Ottoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marocchino-domenico",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "quaggiotto-alessandro",
+          "lancini-sergio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 30,
+          "extra": null,
+          "in": "quaggiotto-alessandro",
+          "out": "gazzaneo-francesco"
+        },
+        {
+          "min": 70,
+          "extra": null,
+          "in": "lancini-sergio",
+          "out": "pradella-loris"
+        }
+      ]
+    },
+    {
+      "id": "1985-11-17-triestina-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1985-11-17",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Trieste",
+      "num": 2372,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "marocchino-domenico": 90,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 89,
+        "lancini-sergio": 2
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marocchino-domenico",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "lancini-sergio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 89,
+          "extra": null,
+          "in": "lancini-sergio",
+          "out": "pradella-loris"
+        }
+      ]
+    },
+    {
+      "id": "1985-11-24-campobasso-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1985-11-24",
+      "home": "Bologna",
+      "away": "Campobasso",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2373,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 88,
+        "quaggiotto-alessandro": 90,
+        "gazzaneo-francesco": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "marocchino-domenico": 65,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90,
+        "lancini-sergio": 26,
+        "marocchi-giancarlo": 3
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "marronaro-lorenzo",
+          "player_name": "Marronaro L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Della Pietra C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "gazzaneo-francesco",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marocchino-domenico",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "lancini-sergio",
+          "marocchi-giancarlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 65,
+          "extra": null,
+          "in": "lancini-sergio",
+          "out": "marocchino-domenico"
+        },
+        {
+          "min": 88,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "ottoni-claudio"
+        }
+      ]
+    },
+    {
+      "id": "1985-12-01-arezzo-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1985-12-01",
+      "home": "Bologna",
+      "away": "Arezzo",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2374,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 65,
+        "de-vecchi-walter": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "marocchino-domenico": 46,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90,
+        "marocchi-giancarlo": 45,
+        "gazzaneo-francesco": 26
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "sorbi-attilio",
+          "player_name": "Sorbi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muraro C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marocchino-domenico",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marocchi-giancarlo",
+          "gazzaneo-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "marocchino-domenico"
+        },
+        {
+          "min": 65,
+          "extra": null,
+          "in": "gazzaneo-francesco",
+          "out": "quaggiotto-alessandro"
+        }
+      ]
+    },
+    {
+      "id": "1985-12-08-sambenedettese-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1985-12-08",
+      "home": "Sambenedettese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "San Benedetto del Tronto",
+      "num": 2375,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 84,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "marronaro-lorenzo": 87,
+        "pradella-loris": 90,
+        "quaggiotto-alessandro": 7,
+        "fida-marco": 4
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "sorbi-attilio",
+          "player_name": "Sorbi A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "quaggiotto-alessandro",
+          "fida-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 84,
+          "extra": null,
+          "in": "quaggiotto-alessandro",
+          "out": "marocchi-giancarlo"
+        },
+        {
+          "min": 87,
+          "extra": null,
+          "in": "fida-marco",
+          "out": "marronaro-lorenzo"
+        }
+      ]
+    },
+    {
+      "id": "1985-12-15-cagliari-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1985-12-15",
+      "home": "Bologna",
+      "away": "Cagliari",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2376,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 64,
+        "luppi-gianluca": 53,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90,
+        "quaggiotto-alessandro": 38,
+        "cavalieri-enrico": 27
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Montesano G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "quaggiotto-alessandro",
+          "cavalieri-enrico"
+        ]
+      },
+      "subs": [
+        {
+          "min": 53,
+          "extra": null,
+          "in": "quaggiotto-alessandro",
+          "out": "luppi-gianluca"
+        },
+        {
+          "min": 64,
+          "extra": null,
+          "in": "cavalieri-enrico",
+          "out": "ferri-fabio"
+        }
+      ]
+    },
+    {
+      "id": "1985-12-22-ascoli-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1985-12-22",
+      "home": "Ascoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Ascoli Piceno",
+      "num": 2377,
+      "mins": {
+        "cavalieri-enrico": 90,
+        "ferri-fabio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 57,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90,
+        "fida-marco": 34
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barbuti M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cavalieri-enrico",
+          "ferri-fabio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "fida-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 57,
+          "extra": null,
+          "in": "fida-marco",
+          "out": "sorbi-attilio"
+        }
+      ]
+    },
+    {
+      "id": "1986-01-05-genoa-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1986-01-05",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2378,
+      "mins": {
+        "cavalieri-enrico": 90,
+        "ferri-fabio": 90,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 57,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 72,
+        "marocchino-domenico": 34,
+        "fida-marco": 19
+      },
+      "events": [
+        {
+          "type": "card",
+          "card": "red",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Policano R.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cavalieri-enrico",
+          "ferri-fabio",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marocchino-domenico",
+          "fida-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 57,
+          "extra": null,
+          "in": "marocchino-domenico",
+          "out": "marocchi-giancarlo"
+        },
+        {
+          "min": 72,
+          "extra": null,
+          "in": "fida-marco",
+          "out": "pradella-loris"
+        }
+      ]
+    },
+    {
+      "id": "1986-01-12-perugia-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1986-01-12",
+      "home": "Perugia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Perugia",
+      "num": 2379,
+      "mins": {
+        "cavalieri-enrico": 90,
+        "ferri-fabio": 90,
+        "luppi-gianluca": 46,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 20,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90,
+        "marocchino-domenico": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morbiducci M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morbiducci M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "De Stefanis M.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brunetti L.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cavalieri-enrico",
+          "ferri-fabio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marocchino-domenico",
+          "marocchino-domenico"
+        ]
+      },
+      "subs": [
+        {
+          "min": 20,
+          "extra": null,
+          "in": "marocchino-domenico",
+          "out": "gazzaneo-francesco"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "marocchino-domenico",
+          "out": "luppi-gianluca"
+        }
+      ]
+    },
+    {
+      "id": "1986-01-19-catania-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1986-01-19",
+      "home": "Bologna",
+      "away": "Catania",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2380,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "fida-marco": 77,
+        "marocchino-domenico": 88,
+        "pradella-loris": 90,
+        "marronaro-lorenzo": 14,
+        "marocchi-giancarlo": 3
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "fida-marco",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marronaro-lorenzo",
+          "marocchi-giancarlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 77,
+          "extra": null,
+          "in": "marronaro-lorenzo",
+          "out": "fida-marco"
+        },
+        {
+          "min": 88,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "marocchino-domenico"
+        }
+      ]
+    },
+    {
+      "id": "1986-01-26-pescara-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1986-01-26",
+      "home": "Bologna",
+      "away": "Pescara",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2381,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "luppi-gianluca": 72,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "fida-marco": 70,
+        "marocchino-domenico": 90,
+        "pradella-loris": 90,
+        "marronaro-lorenzo": 21,
+        "marocchi-giancarlo": 19
+      },
+      "events": [
+        {
+          "type": "card",
+          "card": "red",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rebonato S.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "fida-marco",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marronaro-lorenzo",
+          "marocchi-giancarlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "marronaro-lorenzo",
+          "out": "fida-marco"
+        },
+        {
+          "min": 72,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "luppi-gianluca"
+        }
+      ]
+    },
+    {
+      "id": "1986-02-02-lazio-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1986-02-02",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Roma",
+      "num": 2382,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "bellotto-riccardo": 90,
+        "quaggiotto-alessandro": 90,
+        "marocchi-giancarlo": 80,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "marronaro-lorenzo": 75,
+        "pradella-loris": 90,
+        "marocchino-domenico": 11,
+        "fida-marco": 1
+      },
+      "events": [
+        {
+          "type": "card",
+          "card": "red",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "marronaro-lorenzo",
+          "player_name": "Marronaro L.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "bellotto-riccardo",
+          "quaggiotto-alessandro",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marocchino-domenico",
+          "fida-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 80,
+          "extra": null,
+          "in": "marocchino-domenico",
+          "out": "marocchi-giancarlo"
+        },
+        {
+          "min": 90,
+          "extra": null,
+          "in": "fida-marco",
+          "out": "pradella-loris"
+        }
+      ]
+    },
+    {
+      "id": "1986-02-09-empoli-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1986-02-09",
+      "home": "Empoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Empoli",
+      "num": 2383,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 68,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "marocchi-giancarlo": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "marocchino-domenico": 68,
+        "pradella-loris": 90,
+        "fida-marco": 23,
+        "bellotto-riccardo": 23
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cipriani L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "nicolini-enrico",
+          "player_name": "Nicolini E.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "fida-marco",
+          "bellotto-riccardo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 68,
+          "extra": null,
+          "in": "fida-marco",
+          "out": "marocchino-domenico"
+        },
+        {
+          "min": 68,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "ferri-fabio"
+        }
+      ]
+    },
+    {
+      "id": "1986-02-16-vicenza-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1986-02-16",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2384,
+      "mins": {
+        "ferri-fabio": 90,
+        "quaggiotto-alessandro": 90,
+        "fida-marco": 46,
+        "zinetti-giuseppe": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "marocchi-giancarlo": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "pradella-loris": 90,
+        "marocchino-domenico": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "ferri-fabio",
+          "player_name": "Ferri F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertozzi A.",
+          "reason": null
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertozzi A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferri-fabio",
+          "quaggiotto-alessandro",
+          "fida-marco",
+          "zinetti-giuseppe",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "marocchi-giancarlo",
+          "sorbi-attilio",
+          "limido-bruno",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marocchino-domenico"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "marocchino-domenico",
+          "out": "fida-marco"
+        }
+      ]
+    },
+    {
+      "id": "1986-02-23-cremonese-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1986-02-23",
+      "home": "Cremonese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Cremona",
+      "num": 2385,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "lancini-sergio": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "marocchi-giancarlo": 82,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "pradella-loris": 53,
+        "marronaro-lorenzo": 38,
+        "bellotto-riccardo": 9
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Finardi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "nicolini-enrico",
+          "player_name": "Nicolini E.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Żmuda W.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "lancini-sergio",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marronaro-lorenzo",
+          "bellotto-riccardo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 53,
+          "extra": null,
+          "in": "marronaro-lorenzo",
+          "out": "pradella-loris"
+        },
+        {
+          "min": 82,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    },
+    {
+      "id": "1986-03-02-monza-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1986-03-02",
+      "home": "Bologna",
+      "away": "Monza",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2386,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "lancini-sergio": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "marocchi-giancarlo": 90,
+        "sorbi-attilio": 72,
+        "limido-bruno": 46,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90,
+        "bellotto-riccardo": 45,
+        "gazzaneo-francesco": 19
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-vecchi-walter",
+          "player_name": "De Vecchi W.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Beccalossi E.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "lancini-sergio",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "marocchi-giancarlo",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "bellotto-riccardo",
+          "gazzaneo-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "limido-bruno"
+        },
+        {
+          "min": 72,
+          "extra": null,
+          "in": "gazzaneo-francesco",
+          "out": "sorbi-attilio"
+        }
+      ]
+    },
+    {
+      "id": "1986-03-09-catanzaro-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1986-03-09",
+      "home": "Bologna",
+      "away": "Catanzaro",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2387,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "lancini-sergio": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "marocchi-giancarlo": 89,
+        "nicolini-enrico": 90,
+        "limido-bruno": 90,
+        "marronaro-lorenzo": 73,
+        "pradella-loris": 90,
+        "fida-marco": 18,
+        "sorbi-attilio": 2
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "ferri-fabio",
+          "player_name": "Ferri F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "lancini-sergio",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "limido-bruno",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "fida-marco",
+          "sorbi-attilio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 73,
+          "extra": null,
+          "in": "fida-marco",
+          "out": "marronaro-lorenzo"
+        },
+        {
+          "min": 89,
+          "extra": null,
+          "in": "sorbi-attilio",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    },
+    {
+      "id": "1986-03-16-palermo-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1986-03-16",
+      "home": "Palermo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Palermo",
+      "num": 2388,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "lancini-sergio": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "marocchi-giancarlo": 75,
+        "nicolini-enrico": 90,
+        "limido-bruno": 90,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90,
+        "fida-marco": 16
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Majo V.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pallanch A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "lancini-sergio",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "limido-bruno",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "fida-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "fida-marco",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    },
+    {
+      "id": "1986-03-29-brescia-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1986-03-29",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2389,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "lancini-sergio": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 64,
+        "de-vecchi-walter": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 75,
+        "limido-bruno": 90,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90,
+        "gazzaneo-francesco": 27,
+        "marocchi-giancarlo": 16
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "limido-bruno",
+          "player_name": "Limido B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Giorgi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "lancini-sergio",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "gazzaneo-francesco",
+          "marocchi-giancarlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 64,
+          "extra": null,
+          "in": "gazzaneo-francesco",
+          "out": "quaggiotto-alessandro"
+        },
+        {
+          "min": 75,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "sorbi-attilio"
+        }
+      ]
+    },
+    {
+      "id": "1986-04-06-cesena-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1986-04-06",
+      "home": "Cesena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Cesena",
+      "num": 2390,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "lancini-sergio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 63,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "limido-bruno": 90,
+        "marronaro-lorenzo": 48,
+        "pradella-loris": 46,
+        "fida-marco": 29,
+        "marocchino-domenico": 17
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "BOL",
+          "player": "marronaro-lorenzo",
+          "player_name": "Marronaro L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barozzi R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "marronaro-lorenzo",
+          "player_name": "Marronaro L.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bogoni A.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "marocchi-giancarlo",
+          "player_name": "Marocchi G.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "limido-bruno",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "fida-marco",
+          "marocchino-domenico"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "fida-marco",
+          "out": "pradella-loris"
+        },
+        {
+          "min": 74,
+          "extra": null,
+          "in": "marocchino-domenico",
+          "out": "fida-marco"
+        }
+      ]
+    },
+    {
+      "id": "1986-04-13-triestina-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1986-04-13",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2391,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "lancini-sergio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 68,
+        "gazzaneo-francesco": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "marocchino-domenico": 86,
+        "pradella-loris": 90,
+        "ferri-fabio": 23,
+        "milanesi-giovanni": 5
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "ferri-fabio",
+          "milanesi-giovanni"
+        ]
+      },
+      "subs": [
+        {
+          "min": 68,
+          "extra": null,
+          "in": "ferri-fabio",
+          "out": "de-vecchi-walter"
+        },
+        {
+          "min": 86,
+          "extra": null,
+          "in": "milanesi-giovanni",
+          "out": "marocchino-domenico"
+        }
+      ]
+    },
+    {
+      "id": "1986-04-27-campobasso-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1986-04-27",
+      "home": "Campobasso",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Campobasso",
+      "num": 2392,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 90,
+        "marocchino-domenico": 87,
+        "pradella-loris": 90,
+        "marocchi-giancarlo": 4
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Parpiglia C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottoni-claudio",
+          "player_name": "Ottoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marocchi-giancarlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 87,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "marocchino-domenico"
+        }
+      ]
+    },
+    {
+      "id": "1986-05-04-arezzo-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1986-05-04",
+      "home": "Arezzo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Arezzo",
+      "num": 2393,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "lancini-sergio": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 81,
+        "limido-bruno": 81,
+        "marocchino-domenico": 90,
+        "pradella-loris": 90,
+        "fida-marco": 10,
+        "bellotto-riccardo": 10
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ugolotti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "lancini-sergio",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "limido-bruno",
+          "marocchino-domenico",
+          "pradella-loris"
+        ],
+        "bench": [
+          "fida-marco",
+          "bellotto-riccardo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 81,
+          "extra": null,
+          "in": "fida-marco",
+          "out": "marocchi-giancarlo"
+        },
+        {
+          "min": 81,
+          "extra": null,
+          "in": "bellotto-riccardo",
+          "out": "limido-bruno"
+        }
+      ]
+    },
+    {
+      "id": "1986-05-11-sambenedettese-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1986-05-11",
+      "home": "Bologna",
+      "away": "Sambenedettese",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2394,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "lancini-sergio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 90,
+        "sorbi-attilio": 90,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "sorbi-attilio",
+          "player_name": "Sorbi A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Annoni E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "marocchino-domenico",
+          "player_name": "Marocchino D.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "sorbi-attilio",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1986-05-18-cagliari-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1986-05-18",
+      "home": "Cagliari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Cagliari",
+      "num": 2395,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "lancini-sergio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 69,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90,
+        "marocchi-giancarlo": 22
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Piras L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "marocchi-giancarlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 69,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "sorbi-attilio"
+        }
+      ]
+    },
+    {
+      "id": "1986-05-25-ascoli-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "35",
+        "stage": "matchday",
+        "number": 35,
+        "leg": null
+      },
+      "date": "1986-05-25",
+      "home": "Bologna",
+      "away": "Ascoli",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2396,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 90,
+        "lancini-sergio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "nicolini-enrico": 90,
+        "sorbi-attilio": 64,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 76,
+        "gazzaneo-francesco": 27,
+        "marocchino-domenico": 15
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "pradella-loris",
+          "player_name": "Pradella L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-vecchi-walter",
+          "player_name": "De Vecchi W.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "marronaro-lorenzo",
+          "player_name": "Marronaro L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "nicolini-enrico",
+          "sorbi-attilio",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "gazzaneo-francesco",
+          "marocchino-domenico"
+        ]
+      },
+      "subs": [
+        {
+          "min": 64,
+          "extra": null,
+          "in": "gazzaneo-francesco",
+          "out": "sorbi-attilio"
+        },
+        {
+          "min": 76,
+          "extra": null,
+          "in": "marocchino-domenico",
+          "out": "pradella-loris"
+        }
+      ]
+    },
+    {
+      "id": "1986-06-01-genoa-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "36",
+        "stage": "matchday",
+        "number": 36,
+        "leg": null
+      },
+      "date": "1986-06-01",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Genova",
+      "num": 2397,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "lancini-sergio": 90,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 90,
+        "nicolini-enrico": 90,
+        "marocchino-domenico": 84,
+        "marronaro-lorenzo": 90,
+        "ferri-fabio": 7,
+        "fida-marco": 1
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "marronaro-lorenzo",
+          "player_name": "Marronaro L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marocchino-domenico",
+          "marronaro-lorenzo"
+        ],
+        "bench": [
+          "ferri-fabio",
+          "fida-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 84,
+          "extra": null,
+          "in": "ferri-fabio",
+          "out": "marocchino-domenico"
+        },
+        {
+          "min": 90,
+          "extra": null,
+          "in": "fida-marco",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    },
+    {
+      "id": "1986-06-08-perugia-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "37",
+        "stage": "matchday",
+        "number": 37,
+        "leg": null
+      },
+      "date": "1986-06-08",
+      "home": "Bologna",
+      "away": "Perugia",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Bologna",
+      "num": 2398,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "ferri-fabio": 46,
+        "luppi-gianluca": 90,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 60,
+        "nicolini-enrico": 90,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90,
+        "fida-marco": 45,
+        "limido-bruno": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottoni-claudio",
+          "player_name": "Ottoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-vecchi-walter",
+          "player_name": "De Vecchi W.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "quaggiotto-alessandro",
+          "player_name": "Quaggiotto A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "marronaro-lorenzo",
+          "player_name": "Marronaro L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Allievi W.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Allievi W.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "ferri-fabio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "fida-marco",
+          "limido-bruno"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "fida-marco",
+          "out": "ferri-fabio"
+        },
+        {
+          "min": 60,
+          "extra": null,
+          "in": "limido-bruno",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    },
+    {
+      "id": "1986-06-15-catania-serie-b",
+      "season": "1985/86",
+      "competition": "Serie B",
+      "round": {
+        "label": "38",
+        "stage": "matchday",
+        "number": 38,
+        "leg": null
+      },
+      "date": "1986-06-15",
+      "home": "Catania",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "mazzone-carlo",
+      "city": "Catania",
+      "num": 2399,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "lancini-sergio": 90,
+        "luppi-gianluca": 46,
+        "ottoni-claudio": 90,
+        "quaggiotto-alessandro": 90,
+        "de-vecchi-walter": 90,
+        "gazzaneo-francesco": 90,
+        "marocchi-giancarlo": 57,
+        "nicolini-enrico": 90,
+        "marronaro-lorenzo": 90,
+        "pradella-loris": 90,
+        "ferri-fabio": 45,
+        "tovoli-piergiorgio": 34
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Borghi C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "lancini-sergio",
+          "luppi-gianluca",
+          "ottoni-claudio",
+          "quaggiotto-alessandro",
+          "de-vecchi-walter",
+          "gazzaneo-francesco",
+          "marocchi-giancarlo",
+          "nicolini-enrico",
+          "marronaro-lorenzo",
+          "pradella-loris"
+        ],
+        "bench": [
+          "ferri-fabio",
+          "tovoli-piergiorgio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "ferri-fabio",
+          "out": "luppi-gianluca"
+        },
+        {
+          "min": 57,
+          "extra": null,
+          "in": "tovoli-piergiorgio",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    }
+  ]
 }

@@ -97,11 +97,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Modena",
       "num": 1767,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 4,
+        "rizzo-francesco": 90,
+        "pace-bruno": 90,
+        "perani-marino": 58,
+        "savoldi-giuseppe": 90,
+        "scala-augusto": 87,
+        "ciacci-vinicio": 33
+      },
       "events": [
         {
           "type": "goal",
@@ -112,6 +126,39 @@
           "player_name": "Merighi R.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "battisodo-franco",
+          "cresci-franco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "scala-augusto",
+          "ciacci-vinicio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 4,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "bulgarelli-giacomo"
+        },
+        {
+          "min": 58,
+          "extra": null,
+          "in": "ciacci-vinicio",
+          "out": "perani-marino"
         }
       ]
     },
@@ -138,11 +185,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Vicenza",
       "num": 1768,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 75,
+        "gregori-ivan": 90,
+        "liguori-francesco": 90,
+        "rizzo-francesco": 90,
+        "vastola-giovanni": 90,
+        "savoldi-giuseppe": 90,
+        "perani-marino": 16
+      },
       "events": [
         {
           "type": "goal",
@@ -184,6 +244,32 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "scala-augusto",
+          "gregori-ivan",
+          "liguori-francesco",
+          "rizzo-francesco",
+          "vastola-giovanni",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "perani-marino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "scala-augusto"
+        }
       ]
     },
     {
@@ -209,13 +295,52 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Francoforte sull'Oder",
       "num": 1769,
       "country": "Germania Est",
-      "mins": {},
-      "events": []
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 90,
+        "liguori-francesco": 85,
+        "bulgarelli-giacomo": 90,
+        "rizzo-francesco": 90,
+        "pace-bruno": 90,
+        "savoldi-giuseppe": 90,
+        "prini-roberto": 6
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "gregori-ivan",
+          "liguori-francesco",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pace-bruno",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "prini-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 85,
+          "extra": null,
+          "in": "prini-roberto",
+          "out": "liguori-francesco"
+        }
+      ]
     },
     {
       "id": "1970-09-23-manchester-city-coppa-di-lega-italo-inglese",
@@ -416,12 +541,26 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1772,
       "country": "Germania Est",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 120,
+        "cresci-franco": 120,
+        "janich-francesco": 120,
+        "fedele-adriano": 120,
+        "roversi-tazio": 120,
+        "gregori-ivan": 120,
+        "bulgarelli-giacomo": 89,
+        "rizzo-francesco": 120,
+        "pace-bruno": 120,
+        "perani-marino": 46,
+        "savoldi-giuseppe": 120,
+        "liguori-francesco": 75,
+        "scala-augusto": 32
+      },
       "events": [
         {
           "type": "goal",
@@ -442,6 +581,39 @@
           "player_name": "Begerad H.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "liguori-francesco",
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "liguori-francesco",
+          "out": "perani-marino"
+        },
+        {
+          "min": 89,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "bulgarelli-giacomo"
         }
       ]
     },

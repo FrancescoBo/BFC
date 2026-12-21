@@ -717,9 +717,19 @@
       "coach": "bernardini-fulvio",
       "city": "Verona",
       "num": 1483,
-      "goals_unknown": true,
       "mins": {},
-      "events": []
+      "events": [
+        {
+          "type": "goal",
+          "min": 92,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Peretta",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ]
     },
     {
       "id": "1963-11-17-inter-serie-a",
@@ -2664,9 +2674,69 @@
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1507,
-      "goals_unknown": true,
       "mins": {},
-      "events": []
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Crippa",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "renna-antonio",
+          "player_name": "Renna A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Matassini",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
     },
     {
       "id": "1964-05-17-juventus-serie-a",
@@ -3042,14 +3112,83 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Belgrado",
       "num": 1514,
       "country": "Serbia",
-      "goals_unknown": true,
-      "mins": {},
-      "events": []
+      "mins": {
+        "rado-rino": 90,
+        "marini-franco": 90,
+        "macagni-nn": 90,
+        "de-mecenas-francesco": 90,
+        "lorenzini-edmondo": 90,
+        "tentorio-marcello": 90,
+        "nonino-lorenzo": 90,
+        "demarco-hector": 90,
+        "pantani-mauro": 90,
+        "vitali-alessandro": 90,
+        "corradi-sidio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-mecenas-francesco",
+          "player_name": "De Mecenas F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Milošev",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cebinac",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "corradi-sidio",
+          "player_name": "Corradi S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "marini-franco",
+          "macagni-nn",
+          "de-mecenas-francesco",
+          "lorenzini-edmondo",
+          "tentorio-marcello",
+          "nonino-lorenzo",
+          "demarco-hector",
+          "pantani-mauro",
+          "vitali-alessandro",
+          "corradi-sidio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1964-06-24-sparta-praga-coppa-mitropa",
@@ -3074,13 +3213,82 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1515,
-      "goals_unknown": true,
-      "mins": {},
-      "events": []
+      "mins": {
+        "rado-rino": 90,
+        "marini-franco": 90,
+        "macagni-nn": 90,
+        "de-mecenas-francesco": 90,
+        "tentorio-marcello": 90,
+        "lorenzini-edmondo": 90,
+        "nonino-lorenzo": 90,
+        "pantani-mauro": 90,
+        "tonoli-alberto": 90,
+        "vitali-alessandro": 90,
+        "corradi-sidio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "corradi-sidio",
+          "player_name": "Corradi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "tentorio-marcello",
+          "player_name": "Tentorio M.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "pantani-mauro",
+          "player_name": "Pantani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "tentorio-marcello",
+          "player_name": "Tentorio M.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "marini-franco",
+          "macagni-nn",
+          "de-mecenas-francesco",
+          "tentorio-marcello",
+          "lorenzini-edmondo",
+          "nonino-lorenzo",
+          "pantani-mauro",
+          "tonoli-alberto",
+          "vitali-alessandro",
+          "corradi-sidio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1964-07-01-sparta-praga-coppa-mitropa",
@@ -3105,14 +3313,73 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Praga",
       "num": 1516,
       "country": "Repubblica Ceca",
-      "goals_unknown": true,
-      "mins": {},
-      "events": []
+      "mins": {
+        "rado-rino": 90,
+        "marini-franco": 90,
+        "roversi-tazio": 90,
+        "de-mecenas-francesco": 90,
+        "lorenzini-edmondo": 90,
+        "nonino-lorenzo": 90,
+        "tentorio-marcello": 90,
+        "pantani-mauro": 90,
+        "tonoli-alberto": 90,
+        "vitali-alessandro": 90,
+        "corradi-sidio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mraz",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Masek",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dyba",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "marini-franco",
+          "roversi-tazio",
+          "de-mecenas-francesco",
+          "lorenzini-edmondo",
+          "nonino-lorenzo",
+          "tentorio-marcello",
+          "pantani-mauro",
+          "tonoli-alberto",
+          "vitali-alessandro",
+          "corradi-sidio"
+        ],
+        "bench": []
+      },
+      "subs": []
     }
   ]
 }

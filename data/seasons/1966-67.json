@@ -24,12 +24,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Smirne",
       "num": 1590,
       "country": "Turchia",
-      "mins": {},
+      "mins": {
+        "rado-rino": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 90,
+        "vastola-giovanni": 90,
+        "haller-helmut": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -61,7 +73,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "muccini-manlio",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "vastola-giovanni",
+          "haller-helmut",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1966-09-18-mantova-serie-a",
@@ -276,11 +305,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Bologna",
       "num": 1593,
-      "mins": {},
+      "mins": {
+        "rado-rino": 90,
+        "battisodo-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -322,7 +363,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "battisodo-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "pace-bruno",
+          "perani-marino",
+          "haller-helmut"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1966-10-02-cagliari-serie-a",
@@ -687,12 +745,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Praga",
       "num": 1598,
       "country": "Repubblica Ceca",
-      "mins": {},
+      "mins": {
+        "spalazzi-giuseppe": 90,
+        "muccini-manlio": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "haller-helmut": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -734,7 +804,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "spalazzi-giuseppe",
+          "muccini-manlio",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "turra-faustino",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "haller-helmut",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1966-11-06-roma-serie-a",
@@ -989,11 +1076,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Bologna",
       "num": 1602,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "pace-bruno": 90,
+        "vastola-giovanni": 90,
+        "haller-helmut": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1025,7 +1124,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "turra-faustino",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "pace-bruno",
+          "vastola-giovanni",
+          "haller-helmut"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1966-12-04-inter-serie-a",
@@ -1799,11 +1915,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Bologna",
       "num": 1612,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1835,7 +1963,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "roversi-tazio",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "perani-marino",
+          "haller-helmut",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1967-02-05-foggia-serie-a",
@@ -2260,12 +2405,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "West Bromwich",
       "num": 1618,
       "country": "Inghilterra",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -2307,7 +2464,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "roversi-tazio",
+          "turra-faustino",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "haller-helmut",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1967-03-12-roma-serie-a",
@@ -2502,11 +2676,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Bologna",
       "num": 1621,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "haller-helmut": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -2518,7 +2704,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "janich-francesco",
+          "tumburus-paride",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "turra-faustino",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "haller-helmut",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1967-04-02-fiorentina-serie-a",
@@ -2793,12 +2996,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Leeds",
       "num": 1625,
       "country": "Inghilterra",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -2810,7 +3025,24 @@
           "assist": null,
           "kind": "penalty"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "janich-francesco",
+          "tumburus-paride",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "roversi-tazio",
+          "turra-faustino",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "haller-helmut"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1967-04-23-brescia-serie-a",
@@ -3317,12 +3549,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Bologna",
       "num": 1632,
       "shootout_unknown": true,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "muccini-manlio": 90,
+        "ardizzon-mario": 43,
+        "furlanis-carlo": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "perani-marino": 90,
+        "vastola-giovanni": 90,
+        "tumburus-paride": 48
+      },
       "events": [
         {
           "type": "goal",
@@ -3343,6 +3588,32 @@
           "player_name": "Fogli R.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "muccini-manlio",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "roversi-tazio",
+          "turra-faustino",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "perani-marino",
+          "vastola-giovanni"
+        ],
+        "bench": [
+          "tumburus-paride"
+        ]
+      },
+      "subs": [
+        {
+          "min": 43,
+          "extra": null,
+          "in": "tumburus-paride",
+          "out": "ardizzon-mario"
         }
       ]
     }

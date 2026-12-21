@@ -24,11 +24,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Mantova",
       "num": 1633,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "pascutti-ezio": 90,
+        "pace-bruno": 90,
+        "haller-helmut": 90,
+        "clerici-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -70,7 +82,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "janich-francesco",
+          "tumburus-paride",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "turra-faustino",
+          "fogli-romano",
+          "pascutti-ezio",
+          "pace-bruno",
+          "haller-helmut",
+          "clerici-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1967-09-19-lyn-coppa-delle-fiere",
@@ -95,11 +124,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Bologna",
       "num": 1634,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 46,
+        "fogli-romano": 90,
+        "pascutti-ezio": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90,
+        "clerici-sergio": 90,
+        "pace-bruno": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -120,6 +162,32 @@
           "player_name": "Pace B.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "turra-faustino",
+          "fogli-romano",
+          "pascutti-ezio",
+          "perani-marino",
+          "haller-helmut",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "pace-bruno"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pace-bruno",
+          "out": "turra-faustino"
         }
       ]
     },
@@ -326,13 +394,60 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Oslo",
       "num": 1637,
       "country": "Norvegia",
-      "mins": {},
-      "events": []
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "fogli-romano": 46,
+        "pascutti-ezio": 90,
+        "pace-bruno": 46,
+        "haller-helmut": 90,
+        "clerici-sergio": 90,
+        "carminati-italo": 45,
+        "turra-faustino": 45
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "tumburus-paride",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "fogli-romano",
+          "pascutti-ezio",
+          "pace-bruno",
+          "haller-helmut",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "carminati-italo",
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "carminati-italo",
+          "out": "fogli-romano"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "pace-bruno"
+        }
+      ]
     },
     {
       "id": "1967-10-08-brescia-serie-a",
@@ -705,11 +820,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Bologna",
       "num": 1643,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "tentorio-marcello": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90,
+        "clerici-sergio": 90,
+        "ferrario-paolo": 59,
+        "pace-bruno": 32
+      },
       "events": [
         {
           "type": "goal",
@@ -740,6 +868,32 @@
           "player_name": "Haller H.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "roversi-tazio",
+          "turra-faustino",
+          "tentorio-marcello",
+          "perani-marino",
+          "haller-helmut",
+          "clerici-sergio",
+          "ferrario-paolo"
+        ],
+        "bench": [
+          "pace-bruno"
+        ]
+      },
+      "subs": [
+        {
+          "min": 59,
+          "extra": null,
+          "in": "pace-bruno",
+          "out": "ferrario-paolo"
         }
       ]
     },
@@ -886,12 +1040,51 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Bologna",
       "num": 1645,
-      "mins": {},
-      "events": []
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "bulgarelli-giacomo": 46,
+        "pascutti-ezio": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90,
+        "clerici-sergio": 90,
+        "pace-bruno": 45
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "roversi-tazio",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "perani-marino",
+          "haller-helmut",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "pace-bruno"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pace-bruno",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
     },
     {
       "id": "1967-11-22-dinamo-zagabria-coppa-delle-fiere",
@@ -916,12 +1109,26 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Zagabria",
       "num": 1646,
       "country": "Croazia",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "roversi-tazio": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 46,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90,
+        "clerici-sergio": 46,
+        "pascutti-ezio": 45,
+        "turra-faustino": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -952,6 +1159,39 @@
           "player_name": "Pace B.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "roversi-tazio",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "perani-marino",
+          "haller-helmut",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "pascutti-ezio",
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pascutti-ezio",
+          "out": "clerici-sergio"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "bulgarelli-giacomo"
         }
       ]
     },
@@ -1218,11 +1458,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "carniglia-luis",
       "city": "Reggio Calabria",
       "num": 1650,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 46,
+        "ardizzon-mario": 90,
+        "fogli-romano": 90,
+        "tentorio-marcello": 90,
+        "aristei-luciano": 90,
+        "carminati-italo": 90,
+        "haller-helmut": 90,
+        "clerici-sergio": 90,
+        "furlanis-carlo": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -1273,6 +1526,32 @@
           "player_name": "Ardizzon M.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "prini-roberto",
+          "ardizzon-mario",
+          "fogli-romano",
+          "tentorio-marcello",
+          "aristei-luciano",
+          "carminati-italo",
+          "haller-helmut",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "furlanis-carlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "furlanis-carlo",
+          "out": "prini-roberto"
         }
       ]
     },
@@ -1647,11 +1926,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "viani-giuseppe",
       "city": "Bologna",
       "num": 1655,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 46,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "fogli-romano": 90,
+        "tentorio-marcello": 38,
+        "carminati-italo": 90,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "clerici-sergio": 90,
+        "tumburus-paride": 53,
+        "spalazzi-giuseppe": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -1692,6 +1985,39 @@
           "player_name": "Carminati I.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "fogli-romano",
+          "tentorio-marcello",
+          "carminati-italo",
+          "pace-bruno",
+          "perani-marino",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "tumburus-paride",
+          "spalazzi-giuseppe"
+        ]
+      },
+      "subs": [
+        {
+          "min": 38,
+          "extra": null,
+          "in": "tumburus-paride",
+          "out": "tentorio-marcello"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "spalazzi-giuseppe",
+          "out": "vavassori-giuseppe"
         }
       ]
     },
@@ -2485,12 +2811,59 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "viani-giuseppe",
       "city": "Bologna",
       "num": 1666,
-      "mins": {},
-      "events": []
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 46,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "perani-marino": 46,
+        "haller-helmut": 90,
+        "clerici-sergio": 90,
+        "tentorio-marcello": 45,
+        "turra-faustino": 45
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "perani-marino",
+          "haller-helmut",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "tentorio-marcello",
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "tentorio-marcello",
+          "out": "furlanis-carlo"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "perani-marino"
+        }
+      ]
     },
     {
       "id": "1968-03-31-varese-serie-a",
@@ -2574,12 +2947,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "viani-giuseppe",
       "city": "Novi Sad",
       "num": 1668,
       "country": "Serbia",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 66,
+        "haller-helmut": 90,
+        "clerici-sergio": 90,
+        "scala-augusto": 25
+      },
       "events": [
         {
           "type": "goal",
@@ -2600,6 +2986,32 @@
           "player_name": "Clerici S.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "turra-faustino",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "haller-helmut",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 66,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "pace-bruno"
         }
       ]
     },
@@ -2916,12 +3328,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "viani-giuseppe",
       "city": "Budapest",
       "num": 1673,
       "country": "Ungheria",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 68,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90,
+        "clerici-sergio": 90,
+        "fogli-romano": 23
+      },
       "events": [
         {
           "type": "goal",
@@ -2973,6 +3398,32 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "turra-faustino",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "perani-marino",
+          "haller-helmut",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "fogli-romano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 68,
+          "extra": null,
+          "in": "fogli-romano",
+          "out": "turra-faustino"
+        }
       ]
     },
     {
@@ -2998,11 +3449,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "viani-giuseppe",
       "city": "Bologna",
       "num": 1674,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "tentorio-marcello": 90,
+        "bulgarelli-giacomo": 12,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90,
+        "clerici-sergio": 90,
+        "fogli-romano": 59,
+        "ferrario-paolo": 21
+      },
       "events": [
         {
           "type": "goal",
@@ -3044,6 +3509,39 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "tentorio-marcello",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "perani-marino",
+          "haller-helmut",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "fogli-romano",
+          "ferrario-paolo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 12,
+          "extra": null,
+          "in": "fogli-romano",
+          "out": "bulgarelli-giacomo"
+        },
+        {
+          "min": 70,
+          "extra": null,
+          "in": "ferrario-paolo",
+          "out": "fogli-romano"
+        }
       ]
     },
     {
@@ -3069,11 +3567,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "viani-giuseppe",
       "city": "Milano",
       "num": 1675,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "turra-faustino": 90,
+        "tentorio-marcello": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "clerici-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3135,7 +3645,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "turra-faustino",
+          "tentorio-marcello",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "perani-marino",
+          "clerici-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1968-06-16-torino-coppa-italia",
@@ -3160,11 +3687,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "viani-giuseppe",
       "city": "Bologna",
       "num": 1676,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 46,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "clerici-sergio": 90,
+        "tentorio-marcello": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -3185,6 +3725,32 @@
           "player_name": "Turra F.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "turra-faustino",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "perani-marino",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "tentorio-marcello"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "tentorio-marcello",
+          "out": "ardizzon-mario"
         }
       ]
     },
@@ -3211,11 +3777,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "viani-giuseppe",
       "city": "Milano",
       "num": 1677,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "furlanis-carlo": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 68,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "clerici-sergio": 90,
+        "tentorio-marcello": 23
+      },
       "events": [
         {
           "type": "goal",
@@ -3247,6 +3826,32 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "furlanis-carlo",
+          "roversi-tazio",
+          "turra-faustino",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "perani-marino",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "tentorio-marcello"
+        ]
+      },
+      "subs": [
+        {
+          "min": 68,
+          "extra": null,
+          "in": "tentorio-marcello",
+          "out": "bulgarelli-giacomo"
+        }
       ]
     },
     {
@@ -3272,11 +3877,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "viani-giuseppe",
       "city": "Bologna",
       "num": 1678,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "carminati-italo": 90,
+        "pace-bruno": 90,
+        "perani-marino": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3298,7 +3915,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "turra-faustino",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "carminati-italo",
+          "pace-bruno",
+          "perani-marino"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1968-06-26-torino-coppa-italia",
@@ -3323,11 +3957,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "viani-giuseppe",
       "city": "Torino",
       "num": 1679,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 90,
+        "fogli-romano": 46,
+        "tentorio-marcello": 90,
+        "aristei-luciano": 90,
+        "barbana-giorgio": 90,
+        "clerici-sergio": 90,
+        "turra-faustino": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -3369,6 +4016,32 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "janich-francesco",
+          "prini-roberto",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "scala-augusto",
+          "fogli-romano",
+          "tentorio-marcello",
+          "aristei-luciano",
+          "barbana-giorgio",
+          "clerici-sergio"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "turra-faustino",
+          "out": "fogli-romano"
+        }
       ]
     },
     {
@@ -3394,11 +4067,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "viani-giuseppe",
       "city": "Bologna",
       "num": 1680,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "guarneri-aristide": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "fogli-romano": 90,
+        "tentorio-marcello": 90,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "clerici-sergio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3430,7 +4115,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "guarneri-aristide",
+          "janich-francesco",
+          "prini-roberto",
+          "roversi-tazio",
+          "turra-faustino",
+          "fogli-romano",
+          "tentorio-marcello",
+          "pace-bruno",
+          "perani-marino",
+          "clerici-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
     }
   ]
 }

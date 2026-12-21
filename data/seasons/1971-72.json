@@ -24,11 +24,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Reggio Emilia",
       "num": 1807,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "righi-federico": 90,
+        "bulgarelli-giacomo": 90,
+        "rizzo-francesco": 90,
+        "landini-fausto": 90,
+        "pace-bruno": 30,
+        "perani-marino": 90,
+        "pasqualini-mauro": 61
+      },
       "events": [
         {
           "type": "goal",
@@ -60,6 +73,32 @@
           "assist": null,
           "kind": "own_goal"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "battisodo-franco",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "righi-federico",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "landini-fausto",
+          "pace-bruno",
+          "perani-marino"
+        ],
+        "bench": [
+          "pasqualini-mauro"
+        ]
+      },
+      "subs": [
+        {
+          "min": 30,
+          "extra": null,
+          "in": "pasqualini-mauro",
+          "out": "pace-bruno"
+        }
       ]
     },
     {
@@ -85,11 +124,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1808,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 78,
+        "bulgarelli-giacomo": 90,
+        "rizzo-francesco": 90,
+        "pace-bruno": 63,
+        "perani-marino": 90,
+        "savoldi-giuseppe": 90,
+        "landini-fausto": 28,
+        "righi-federico": 13
+      },
       "events": [
         {
           "type": "goal",
@@ -121,6 +174,39 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "battisodo-franco",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "landini-fausto",
+          "righi-federico"
+        ]
+      },
+      "subs": [
+        {
+          "min": 63,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "pace-bruno"
+        },
+        {
+          "min": 78,
+          "extra": null,
+          "in": "righi-federico",
+          "out": "gregori-ivan"
+        }
       ]
     },
     {
@@ -146,11 +232,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Cesena",
       "num": 1809,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "rizzo-francesco": 90,
+        "pace-bruno": 90,
+        "perani-marino": 60,
+        "savoldi-giuseppe": 90,
+        "scala-augusto": 31
+      },
       "events": [
         {
           "type": "goal",
@@ -171,6 +270,32 @@
           "player_name": "Ceccarelli G.",
           "assist": null,
           "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "battisodo-franco",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "perani-marino"
         }
       ]
     },
@@ -197,12 +322,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1810,
       "country": "Belgio",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "rizzo-francesco": 90,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "savoldi-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -224,7 +361,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "battisodo-franco",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1971-09-19-vicenza-coppa-italia",
@@ -249,11 +403,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1811,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "rizzo-francesco": 90,
+        "pace-bruno": 61,
+        "perani-marino": 61,
+        "savoldi-giuseppe": 90,
+        "landini-fausto": 30,
+        "scala-augusto": 30
+      },
       "events": [
         {
           "type": "goal",
@@ -325,6 +493,39 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "battisodo-franco",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "landini-fausto",
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 61,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "pace-bruno"
+        },
+        {
+          "min": 61,
+          "extra": null,
+          "in": "scala-augusto",
+          "out": "perani-marino"
+        }
       ]
     },
     {
@@ -350,12 +551,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bruxelles",
       "num": 1812,
       "country": "Belgio",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "rizzo-francesco": 90,
+        "pace-bruno": 90,
+        "perani-marino": 68,
+        "savoldi-giuseppe": 90,
+        "landini-fausto": 23
+      },
       "events": [
         {
           "type": "goal",
@@ -376,6 +590,32 @@
           "player_name": "Rizzo F.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "battisodo-franco",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 68,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "perani-marino"
         }
       ]
     },
@@ -590,12 +830,26 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Sarajevo",
       "num": 1815,
       "country": "Bosnia ed Erzegovina",
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "prini-roberto": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 79,
+        "gregori-ivan": 90,
+        "rizzo-francesco": 90,
+        "pace-bruno": 80,
+        "perani-marino": 90,
+        "savoldi-giuseppe": 90,
+        "righi-federico": 12,
+        "landini-fausto": 11
+      },
       "events": [
         {
           "type": "goal",
@@ -616,6 +870,39 @@
           "player_name": "Bukal J.",
           "assist": null,
           "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "battisodo-franco",
+          "cresci-franco",
+          "prini-roberto",
+          "roversi-tazio",
+          "scala-augusto",
+          "gregori-ivan",
+          "rizzo-francesco",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "righi-federico",
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 79,
+          "extra": null,
+          "in": "righi-federico",
+          "out": "scala-augusto"
+        },
+        {
+          "min": 80,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "pace-bruno"
         }
       ]
     },
@@ -832,12 +1119,26 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1818,
       "country": "Bosnia ed Erzegovina",
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "battisodo-franco": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 75,
+        "roversi-tazio": 90,
+        "scala-augusto": 46,
+        "gregori-ivan": 90,
+        "rizzo-francesco": 90,
+        "pace-bruno": 90,
+        "perani-marino": 90,
+        "savoldi-giuseppe": 90,
+        "prini-roberto": 45,
+        "righi-federico": 16
+      },
       "events": [
         {
           "type": "goal",
@@ -878,6 +1179,39 @@
           "player_name": "Janković B.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "battisodo-franco",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "scala-augusto",
+          "gregori-ivan",
+          "rizzo-francesco",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "prini-roberto",
+          "righi-federico"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "prini-roberto",
+          "out": "scala-augusto"
+        },
+        {
+          "min": 75,
+          "extra": null,
+          "in": "righi-federico",
+          "out": "fedele-adriano"
         }
       ]
     },
@@ -3160,11 +3494,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Bologna",
       "num": 1845,
-      "mins": {},
+      "mins": {
+        "testa-oriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 90,
+        "liguori-francesco": 46,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 46,
+        "perani-marino": 90,
+        "savoldi-giuseppe": 90,
+        "pasqualini-mauro": 45,
+        "rizzo-francesco": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -3206,6 +3554,39 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "testa-oriano",
+          "cresci-franco",
+          "janich-francesco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "gregori-ivan",
+          "liguori-francesco",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pasqualini-mauro",
+          "rizzo-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pasqualini-mauro",
+          "out": "pace-bruno"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "rizzo-francesco",
+          "out": "liguori-francesco"
+        }
       ]
     },
     {
@@ -3231,12 +3612,59 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Firenze",
       "num": 1846,
-      "mins": {},
-      "events": []
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "liguori-francesco": 90,
+        "bulgarelli-giacomo": 77,
+        "rizzo-francesco": 90,
+        "pace-bruno": 46,
+        "perani-marino": 90,
+        "savoldi-giuseppe": 90,
+        "pasqualini-mauro": 45,
+        "prini-roberto": 14
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "liguori-francesco",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pasqualini-mauro",
+          "prini-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pasqualini-mauro",
+          "out": "pace-bruno"
+        },
+        {
+          "min": 77,
+          "extra": null,
+          "in": "prini-roberto",
+          "out": "bulgarelli-giacomo"
+        }
+      ]
     },
     {
       "id": "1972-06-14-lazio-coppa-italia",
@@ -3302,11 +3730,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Napoli",
       "num": 1848,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 60,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "liguori-francesco": 46,
+        "bulgarelli-giacomo": 90,
+        "rizzo-francesco": 90,
+        "pace-bruno": 90,
+        "savoldi-giuseppe": 90,
+        "pasqualini-mauro": 45,
+        "landini-fausto": 31
+      },
       "events": [
         {
           "type": "goal",
@@ -3338,6 +3780,39 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "prini-roberto",
+          "fedele-adriano",
+          "roversi-tazio",
+          "liguori-francesco",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pace-bruno",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pasqualini-mauro",
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pasqualini-mauro",
+          "out": "liguori-francesco"
+        },
+        {
+          "min": 60,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "prini-roberto"
+        }
       ]
     },
     {
@@ -3363,11 +3838,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Bologna",
       "num": 1849,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "gregori-ivan": 55,
+        "bulgarelli-giacomo": 90,
+        "rizzo-francesco": 90,
+        "pasqualini-mauro": 90,
+        "pace-bruno": 66,
+        "savoldi-giuseppe": 90,
+        "perani-marino": 36,
+        "landini-fausto": 25
+      },
       "events": [
         {
           "type": "goal",
@@ -3388,6 +3877,39 @@
           "player_name": "Braglia G.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pasqualini-mauro",
+          "pace-bruno",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "perani-marino",
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 55,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "gregori-ivan"
+        },
+        {
+          "min": 66,
+          "extra": null,
+          "in": "landini-fausto",
+          "out": "pace-bruno"
         }
       ]
     },
@@ -3414,11 +3936,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Bologna",
       "num": 1850,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "caporale-vittorio": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 90,
+        "ghetti-pierino": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "landini-fausto": 46,
+        "savoldi-giuseppe": 90,
+        "perani-marino": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -3449,6 +3984,32 @@
           "player_name": "Ghetti P.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "caporale-vittorio",
+          "janich-francesco",
+          "prini-roberto",
+          "roversi-tazio",
+          "scala-augusto",
+          "ghetti-pierino",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "landini-fausto",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "perani-marino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "perani-marino",
+          "out": "landini-fausto"
         }
       ]
     }

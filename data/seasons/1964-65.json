@@ -24,12 +24,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bruxelles",
       "num": 1517,
       "country": "Belgio",
-      "mins": {},
+      "mins": {
+        "negri-william": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "fogli-romano": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "perani-marino": 90,
+        "haller-helmut": 90,
+        "nielsen-harald": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -41,7 +53,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "janich-francesco",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "perani-marino",
+          "haller-helmut",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1964-09-13-atalanta-serie-a",
@@ -519,13 +548,42 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Barcellona",
       "num": 1524,
       "country": "Spagna",
-      "mins": {},
-      "events": []
+      "mins": {
+        "negri-william": 120,
+        "janich-francesco": 120,
+        "tumburus-paride": 120,
+        "pavinato-mirko": 120,
+        "furlanis-carlo": 120,
+        "fogli-romano": 120,
+        "bulgarelli-giacomo": 120,
+        "pascutti-ezio": 120,
+        "perani-marino": 120,
+        "haller-helmut": 120,
+        "nielsen-harald": 120
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "janich-francesco",
+          "tumburus-paride",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "perani-marino",
+          "haller-helmut",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1964-10-18-juventus-serie-a",
@@ -2523,14 +2581,43 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1548,
       "shootout_unknown": true,
-      "mins": {},
+      "mins": {
+        "negri-william": 120,
+        "muccini-manlio": 120,
+        "janich-francesco": 120,
+        "pavinato-mirko": 120,
+        "furlanis-carlo": 120,
+        "fara-mario": 120,
+        "fogli-romano": 120,
+        "bulgarelli-giacomo": 120,
+        "perani-marino": 120,
+        "maraschi-mario": 120,
+        "nielsen-harald": 120
+      },
       "events": [],
-      "goal_minutes_unknown": true
+      "goal_minutes_unknown": true,
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "muccini-manlio",
+          "janich-francesco",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "fara-mario",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "maraschi-mario",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1965-04-25-foggia-serie-a",

@@ -1,4411 +1,4411 @@
 {
- "season": "1982/83",
- "matches": [
-  {
-   "id": "1982-08-18-campobasso-coppa-italia",
-   "season": "1982/83",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 4",
-    "stage": "group",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1982-08-18",
-   "home": "Bologna",
-   "away": "Campobasso",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Bologna",
-   "num": 2228,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 90,
-    "pileggi-danilo": 90,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 77,
-    "sella-ezio": 90,
-    "macina-marco": 14
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 23,
-     "extra": null,
-     "team": "BOL",
-     "player": "sella-ezio",
-     "player_name": "Sella E.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 26,
-     "extra": null,
-     "team": "BOL",
-     "player": "sella-ezio",
-     "player_name": "Sella E.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "pileggi-danilo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "sella-ezio"
-    ],
-    "bench": [
-     "macina-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 77,
-     "extra": null,
-     "in": "macina-marco",
-     "out": "de-ponti-gianluca"
-    }
-   ]
-  },
-  {
-   "id": "1982-08-22-pisa-coppa-italia",
-   "season": "1982/83",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 4",
-    "stage": "group",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1982-08-22",
-   "home": "Pisa",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Pisa",
-   "num": 2229,
-   "mins": {
-    "zinetti-giuseppe": 75,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 90,
-    "pileggi-danilo": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "sella-ezio": 90,
-    "lippi-bruni-luca": 16
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 12,
-     "extra": null,
-     "team": "BOL",
-     "player": "pileggi-danilo",
-     "player_name": "Pileggi D.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Casale P.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "pileggi-danilo",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "sella-ezio"
-    ],
-    "bench": [
-     "lippi-bruni-luca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 75,
-     "extra": null,
-     "in": "lippi-bruni-luca",
-     "out": "zinetti-giuseppe"
-    }
-   ]
-  },
-  {
-   "id": "1982-08-29-nocerina-coppa-italia",
-   "season": "1982/83",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 4",
-    "stage": "group",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1982-08-29",
-   "home": "Bologna",
-   "away": "Nocerina",
-   "score": {
-    "ft": [
-     3,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Bologna",
-   "num": 2230,
-   "mins": {
-    "boschin-oriano": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 76,
-    "logozzo-antonio": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 90,
-    "pileggi-danilo": 67,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "sella-ezio": 74,
-    "marocchi-marco": 24,
-    "macina-marco": 17,
-    "fabbri-franco": 15
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 3,
-     "extra": null,
-     "team": "BOL",
-     "player": "roselli-giorgio",
-     "player_name": "Roselli G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 50,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "pileggi-danilo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "sella-ezio"
-    ],
-    "bench": [
-     "marocchi-marco",
-     "macina-marco",
-     "fabbri-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 67,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "pileggi-danilo"
-    },
-    {
-     "min": 74,
-     "extra": null,
-     "in": "macina-marco",
-     "out": "sella-ezio"
-    },
-    {
-     "min": 76,
-     "extra": null,
-     "in": "fabbri-franco",
-     "out": "frappampina-angelo"
-    }
-   ]
-  },
-  {
-   "id": "1982-09-01-cavese-coppa-italia",
-   "season": "1982/83",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 4",
-    "stage": "group",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1982-09-01",
-   "home": "Cavese",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Cava de' Tirreni",
-   "num": 2231,
-   "mins": {
-    "boschin-oriano": 90,
-    "fabbri-franco": 84,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "frappampina-angelo": 80,
-    "galdiolo-giancarlo": 90,
-    "roselli-giorgio": 90,
-    "pileggi-danilo": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "sella-ezio": 90,
-    "sclosa-claudio": 11,
-    "marocchi-marco": 7
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "frappampina-angelo",
-     "galdiolo-giancarlo",
-     "roselli-giorgio",
-     "pileggi-danilo",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "sella-ezio"
-    ],
-    "bench": [
-     "sclosa-claudio",
-     "marocchi-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 80,
-     "extra": null,
-     "in": "sclosa-claudio",
-     "out": "frappampina-angelo"
-    },
-    {
-     "min": 84,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "fabbri-franco"
-    }
-   ]
-  },
-  {
-   "id": "1982-09-05-fiorentina-coppa-italia",
-   "season": "1982/83",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 4",
-    "stage": "group",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1982-09-05",
-   "home": "Bologna",
-   "away": "Fiorentina",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Bologna",
-   "num": 2232,
-   "mins": {
-    "boschin-oriano": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "paris-adelmo": 84,
-    "roselli-giorgio": 90,
-    "pileggi-danilo": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 78,
-    "sella-ezio": 90,
-    "sclosa-claudio": 13,
-    "cilona-luciano": 7
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 11,
-     "extra": null,
-     "team": "BOL",
-     "player": "sella-ezio",
-     "player_name": "Sella E.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 43,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Graziani F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 51,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pin C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 73,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "pileggi-danilo",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "sella-ezio"
-    ],
-    "bench": [
-     "sclosa-claudio",
-     "cilona-luciano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 78,
-     "extra": null,
-     "in": "sclosa-claudio",
-     "out": "de-ponti-gianluca"
-    },
-    {
-     "min": 84,
-     "extra": null,
-     "in": "cilona-luciano",
-     "out": "paris-adelmo"
-    }
-   ]
-  },
-  {
-   "id": "1982-09-12-varese-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "1",
-    "stage": "matchday",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1982-09-12",
-   "home": "Varese",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Varese",
-   "num": 2233,
-   "mins": {
-    "boschin-oriano": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 90,
-    "pileggi-danilo": 79,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "sella-ezio": 90,
-    "sclosa-claudio": 12
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "pileggi-danilo",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "sella-ezio"
-    ],
-    "bench": [
-     "sclosa-claudio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 79,
-     "extra": null,
-     "in": "sclosa-claudio",
-     "out": "pileggi-danilo"
-    }
-   ]
-  },
-  {
-   "id": "1982-09-19-atalanta-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "2",
-    "stage": "matchday",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1982-09-19",
-   "home": "Bologna",
-   "away": "Atalanta",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Bologna",
-   "num": 2234,
-   "mins": {
-    "boschin-oriano": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 90,
-    "pileggi-danilo": 82,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "sella-ezio": 46,
-    "fiorini-giuliano": 45,
-    "marocchi-giancarlo": 9
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 15,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Mutti B.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "pileggi-danilo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "sella-ezio"
-    ],
-    "bench": [
-     "fiorini-giuliano",
-     "marocchi-giancarlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "fiorini-giuliano",
-     "out": "sella-ezio"
-    },
-    {
-     "min": 82,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "pileggi-danilo"
-    }
-   ]
-  },
-  {
-   "id": "1982-09-26-foggia-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "3",
-    "stage": "matchday",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1982-09-26",
-   "home": "Foggia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Foggia",
-   "num": 2235,
-   "mins": {
-    "boschin-oriano": 90,
-    "fabbri-franco": 90,
-    "cilona-luciano": 63,
-    "frappampina-angelo": 46,
-    "logozzo-antonio": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 90,
-    "pileggi-danilo": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "fiorini-giuliano": 90,
-    "sclosa-claudio": 45,
-    "marocchi-giancarlo": 28
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 4,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Desolati C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 16,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "fabbri-franco",
-     "cilona-luciano",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "pileggi-danilo",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "fiorini-giuliano"
-    ],
-    "bench": [
-     "sclosa-claudio",
-     "marocchi-giancarlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "sclosa-claudio",
-     "out": "frappampina-angelo"
-    },
-    {
-     "min": 63,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "cilona-luciano"
-    }
-   ]
-  },
-  {
-   "id": "1982-10-03-palermo-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "4",
-    "stage": "matchday",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1982-10-03",
-   "home": "Bologna",
-   "away": "Palermo",
-   "score": {
-    "ft": [
-     1,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Bologna",
-   "num": 2236,
-   "mins": {
-    "boschin-oriano": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "logozzo-antonio": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 90,
-    "pileggi-danilo": 36,
-    "marocchi-giancarlo": 90,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "macina-marco": 55
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 5,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Stefanis M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 28,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Lopez A.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 51,
-     "extra": null,
-     "team": "BOL",
-     "player": "macina-marco",
-     "player_name": "Macina M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Gasperini G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": 90,
-     "extra": null,
-     "team": "BOL",
-     "player": "fabbri-franco",
-     "player_name": "Fabbri F.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "logozzo-antonio",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "pileggi-danilo",
-     "marocchi-giancarlo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca"
-    ],
-    "bench": [
-     "macina-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 36,
-     "extra": null,
-     "in": "macina-marco",
-     "out": "pileggi-danilo"
-    }
-   ]
-  },
-  {
-   "id": "1982-10-10-perugia-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "5",
-    "stage": "matchday",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1982-10-10",
-   "home": "Perugia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Perugia",
-   "num": 2237,
-   "mins": {
-    "boschin-oriano": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "logozzo-antonio": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 90,
-    "pileggi-danilo": 90,
-    "marocchi-giancarlo": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "macina-marco": 90
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "logozzo-antonio",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "pileggi-danilo",
-     "marocchi-giancarlo",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "macina-marco"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1982-10-17-lazio-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "6",
-    "stage": "matchday",
-    "number": 6,
-    "leg": null
-   },
-   "date": "1982-10-17",
-   "home": "Bologna",
-   "away": "Lazio",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Bologna",
-   "num": 2238,
-   "mins": {
-    "boschin-oriano": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 90,
-    "colomba-franco": 75,
-    "marocchi-marco": 90,
-    "macina-marco": 46,
-    "sella-ezio": 90,
-    "de-ponti-gianluca": 45,
-    "sclosa-claudio": 16
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 22,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Giordano B.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 63,
-     "extra": null,
-     "team": "BOL",
-     "player": "paris-adelmo",
-     "player_name": "Paris A.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 86,
-     "extra": null,
-     "team": "BOL",
-     "player": "sclosa-claudio",
-     "player_name": "Sclosa C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "colomba-franco",
-     "marocchi-marco",
-     "macina-marco",
-     "sella-ezio"
-    ],
-    "bench": [
-     "de-ponti-gianluca",
-     "sclosa-claudio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "de-ponti-gianluca",
-     "out": "macina-marco"
-    },
-    {
-     "min": 75,
-     "extra": null,
-     "in": "sclosa-claudio",
-     "out": "colomba-franco"
-    }
-   ]
-  },
-  {
-   "id": "1982-10-24-milan-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "7",
-    "stage": "matchday",
-    "number": 7,
-    "leg": null
-   },
-   "date": "1982-10-24",
-   "home": "Milan",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     5,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Milano",
-   "num": 2239,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 69,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 90,
-    "pileggi-danilo": 90,
-    "de-ponti-gianluca": 90,
-    "marocchi-marco": 90,
-    "sella-ezio": 69,
-    "sclosa-claudio": 22,
-    "macina-marco": 22
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 32,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Jordan J.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Jordan J.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 64,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Cuoghi S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 71,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Battistini S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 78,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Serena A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "pileggi-danilo",
-     "de-ponti-gianluca",
-     "marocchi-marco",
-     "sella-ezio"
-    ],
-    "bench": [
-     "sclosa-claudio",
-     "macina-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 69,
-     "extra": null,
-     "in": "sclosa-claudio",
-     "out": "sella-ezio"
-    },
-    {
-     "min": 69,
-     "extra": null,
-     "in": "macina-marco",
-     "out": "cilona-luciano"
-    }
-   ]
-  },
-  {
-   "id": "1982-10-31-pistoiese-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "8",
-    "stage": "matchday",
-    "number": 8,
-    "leg": null
-   },
-   "date": "1982-10-31",
-   "home": "Bologna",
-   "away": "Pistoiese",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Bologna",
-   "num": 2240,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "logozzo-antonio": 90,
-    "gibellini-mauro": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 75,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "russo-roberto": 88,
-    "guidolin-francesco": 16,
-    "marocchi-marco": 3
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 25,
-     "extra": null,
-     "team": "BOL",
-     "player": "russo-roberto",
-     "player_name": "Russo R.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "sclosa-claudio",
-     "colomba-franco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "guidolin-francesco",
-     "marocchi-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 75,
-     "extra": null,
-     "in": "guidolin-francesco",
-     "out": "roselli-giorgio"
-    },
-    {
-     "min": 88,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "russo-roberto"
-    }
-   ]
-  },
-  {
-   "id": "1982-11-07-como-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "9",
-    "stage": "matchday",
-    "number": 9,
-    "leg": null
-   },
-   "date": "1982-11-07",
-   "home": "Como",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "magni-alfredo",
-   "city": "Como",
-   "num": 2241,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "logozzo-antonio": 64,
-    "gibellini-mauro": 90,
-    "paris-adelmo": 90,
-    "guidolin-francesco": 90,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "russo-roberto": 74,
-    "marocchi-marco": 27,
-    "de-ponti-gianluca": 17
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 31,
-     "extra": null,
-     "team": "BOL",
-     "player": "logozzo-antonio",
-     "player_name": "Logozzo A.",
-     "assist": null,
-     "kind": "own_goal"
-    },
-    {
-     "type": "goal",
-     "min": 37,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Cinello G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "paris-adelmo",
-     "guidolin-francesco",
-     "sclosa-claudio",
-     "colomba-franco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "marocchi-marco",
-     "de-ponti-gianluca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 64,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "logozzo-antonio"
-    },
-    {
-     "min": 74,
-     "extra": null,
-     "in": "de-ponti-gianluca",
-     "out": "russo-roberto"
-    }
-   ]
-  },
-  {
-   "id": "1982-11-14-sambenedettese-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "10",
-    "stage": "matchday",
-    "number": 10,
-    "leg": null
-   },
-   "date": "1982-11-14",
-   "home": "Bologna",
-   "away": "Sambenedettese",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Bologna",
-   "num": 2242,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "logozzo-antonio": 90,
-    "gibellini-mauro": 77,
-    "paris-adelmo": 90,
-    "guidolin-francesco": 90,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "marocchi-marco": 74,
-    "russo-roberto": 90,
-    "cilona-luciano": 17,
-    "de-ponti-gianluca": 14
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "BOL",
-     "player": "gibellini-mauro",
-     "player_name": "Gibellini M.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 79,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Silva M.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "paris-adelmo",
-     "guidolin-francesco",
-     "sclosa-claudio",
-     "colomba-franco",
-     "marocchi-marco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "cilona-luciano",
-     "de-ponti-gianluca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 74,
-     "extra": null,
-     "in": "cilona-luciano",
-     "out": "marocchi-marco"
-    },
-    {
-     "min": 77,
-     "extra": null,
-     "in": "de-ponti-gianluca",
-     "out": "gibellini-mauro"
-    }
-   ]
-  },
-  {
-   "id": "1982-11-21-arezzo-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "11",
-    "stage": "matchday",
-    "number": 11,
-    "leg": null
-   },
-   "date": "1982-11-21",
-   "home": "Arezzo",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Arezzo",
-   "num": 2243,
-   "mins": {
-    "boschin-oriano": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "gibellini-mauro": 90,
-    "paris-adelmo": 90,
-    "guidolin-francesco": 90,
-    "sclosa-claudio": 90,
-    "marocchi-marco": 87,
-    "russo-roberto": 20,
-    "de-ponti-gianluca": 71,
-    "logozzo-antonio": 4
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 57,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "fabbri-franco",
-     "player_name": "Fabbri F.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "gibellini-mauro",
-     "paris-adelmo",
-     "guidolin-francesco",
-     "sclosa-claudio",
-     "marocchi-marco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "de-ponti-gianluca",
-     "logozzo-antonio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 20,
-     "extra": null,
-     "in": "de-ponti-gianluca",
-     "out": "russo-roberto"
-    },
-    {
-     "min": 87,
-     "extra": null,
-     "in": "logozzo-antonio",
-     "out": "marocchi-marco"
-    }
-   ]
-  },
-  {
-   "id": "1982-11-28-campobasso-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "12",
-    "stage": "matchday",
-    "number": 12,
-    "leg": null
-   },
-   "date": "1982-11-28",
-   "home": "Campobasso",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Campobasso",
-   "num": 2244,
-   "mins": {
-    "boschin-oriano": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "gibellini-mauro": 90,
-    "paris-adelmo": 90,
-    "guidolin-francesco": 90,
-    "sclosa-claudio": 79,
-    "de-ponti-gianluca": 90,
-    "marocchi-marco": 60,
-    "roselli-giorgio": 31,
-    "russo-roberto": 12
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 41,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Biagetti U.",
-     "assist": null,
-     "kind": "own_goal"
-    },
-    {
-     "type": "goal",
-     "min": 50,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Biondi G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 77,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Tacchi O.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 83,
-     "extra": null,
-     "team": "BOL",
-     "player": "gibellini-mauro",
-     "player_name": "Gibellini M.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "paris-adelmo",
-     "guidolin-francesco",
-     "sclosa-claudio",
-     "de-ponti-gianluca",
-     "marocchi-marco"
-    ],
-    "bench": [
-     "roselli-giorgio",
-     "russo-roberto"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "roselli-giorgio",
-     "out": "marocchi-marco"
-    },
-    {
-     "min": 79,
-     "extra": null,
-     "in": "russo-roberto",
-     "out": "sclosa-claudio"
-    }
-   ]
-  },
-  {
-   "id": "1982-12-05-cavese-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "13",
-    "stage": "matchday",
-    "number": 13,
-    "leg": null
-   },
-   "date": "1982-12-05",
-   "home": "Bologna",
-   "away": "Cavese",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Bologna",
-   "num": 2245,
-   "mins": {
-    "boschin-oriano": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 90,
-    "marocchi-giancarlo": 72,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "logozzo-antonio": 19
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "BOL",
-     "player": "turone-maurizio",
-     "player_name": "Turone M.",
-     "assist": null,
-     "kind": "own_goal"
-    },
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "BOL",
-     "player": "sclosa-claudio",
-     "player_name": "Sclosa C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "marocchi-giancarlo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca"
-    ],
-    "bench": [
-     "logozzo-antonio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 72,
-     "extra": null,
-     "in": "logozzo-antonio",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  },
-  {
-   "id": "1982-12-12-bari-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "14",
-    "stage": "matchday",
-    "number": 14,
-    "leg": null
-   },
-   "date": "1982-12-12",
-   "home": "Bari",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Bari",
-   "num": 2246,
-   "mins": {
-    "boschin-oriano": 90,
-    "turone-maurizio": 52,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 90,
-    "sclosa-claudio": 90,
-    "colomba-franco": 60,
-    "de-ponti-gianluca": 90,
-    "paris-adelmo": 39,
-    "russo-roberto": 31
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 10,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bagnato C.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "gibellini-mauro",
-     "player_name": "Gibellini M.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca"
-    ],
-    "bench": [
-     "paris-adelmo",
-     "russo-roberto"
-    ]
-   },
-   "subs": [
-    {
-     "min": 52,
-     "extra": null,
-     "in": "paris-adelmo",
-     "out": "turone-maurizio"
-    },
-    {
-     "min": 60,
-     "extra": null,
-     "in": "russo-roberto",
-     "out": "colomba-franco"
-    }
-   ]
-  },
-  {
-   "id": "1982-12-19-catania-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "15",
-    "stage": "matchday",
-    "number": 15,
-    "leg": null
-   },
-   "date": "1982-12-19",
-   "home": "Bologna",
-   "away": "Catania",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Bologna",
-   "num": 2247,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "frappampina-angelo": 90,
-    "paris-adelmo": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "russo-roberto": 63,
-    "macina-marco": 28
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Cantarutti A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "BOL",
-     "player": "russo-roberto",
-     "player_name": "Russo R.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "frappampina-angelo",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "russo-roberto"
-    ],
-    "bench": [
-     "macina-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 63,
-     "extra": null,
-     "in": "macina-marco",
-     "out": "russo-roberto"
-    }
-   ]
-  },
-  {
-   "id": "1983-01-02-lecce-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "16",
-    "stage": "matchday",
-    "number": 16,
-    "leg": null
-   },
-   "date": "1983-01-02",
-   "home": "Bologna",
-   "away": "Lecce",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Bologna",
-   "num": 2248,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "frappampina-angelo": 90,
-    "gibellini-mauro": 90,
-    "paris-adelmo": 46,
-    "roselli-giorgio": 90,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "guidolin-francesco": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 20,
-     "extra": null,
-     "team": "BOL",
-     "player": "roselli-giorgio",
-     "player_name": "Roselli G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 49,
-     "extra": null,
-     "team": "BOL",
-     "player": "gibellini-mauro",
-     "player_name": "Gibellini M.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "frappampina-angelo",
-     "gibellini-mauro",
-     "paris-adelmo",
-     "roselli-giorgio",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca"
-    ],
-    "bench": [
-     "guidolin-francesco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "guidolin-francesco",
-     "out": "paris-adelmo"
-    }
-   ]
-  },
-  {
-   "id": "1983-01-09-reggiana-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "17",
-    "stage": "matchday",
-    "number": 17,
-    "leg": null
-   },
-   "date": "1983-01-09",
-   "home": "Reggiana",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Reggio Emilia",
-   "num": 2249,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "frappampina-angelo": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 90,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "russo-roberto": 85,
-    "marocchi-marco": 6
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "frappampina-angelo",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "sclosa-claudio",
-     "colomba-franco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "marocchi-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 85,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "russo-roberto"
-    }
-   ]
-  },
-  {
-   "id": "1983-01-16-cremonese-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "18",
-    "stage": "matchday",
-    "number": 18,
-    "leg": null
-   },
-   "date": "1983-01-16",
-   "home": "Bologna",
-   "away": "Cremonese",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Bologna",
-   "num": 2250,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 70,
-    "sclosa-claudio": 90,
-    "colomba-franco": 74,
-    "russo-roberto": 90,
-    "macina-marco": 21,
-    "marocchi-marco": 17
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "sclosa-claudio",
-     "colomba-franco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "macina-marco",
-     "marocchi-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 70,
-     "extra": null,
-     "in": "macina-marco",
-     "out": "guidolin-francesco"
-    },
-    {
-     "min": 74,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "colomba-franco"
-    }
-   ]
-  },
-  {
-   "id": "1983-01-23-monza-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "19",
-    "stage": "matchday",
-    "number": 19,
-    "leg": null
-   },
-   "date": "1983-01-23",
-   "home": "Monza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Monza",
-   "num": 2251,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 53,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "russo-roberto": 73,
-    "de-ponti-gianluca": 38,
-    "marocchi-marco": 18
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 33,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bolis M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 43,
-     "extra": null,
-     "team": "BOL",
-     "player": "gibellini-mauro",
-     "player_name": "Gibellini M.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Peroncini E.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "sclosa-claudio",
-     "colomba-franco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "de-ponti-gianluca",
-     "marocchi-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 53,
-     "extra": null,
-     "in": "de-ponti-gianluca",
-     "out": "guidolin-francesco"
-    },
-    {
-     "min": 73,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "russo-roberto"
-    }
-   ]
-  },
-  {
-   "id": "1983-01-30-varese-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "20",
-    "stage": "matchday",
-    "number": 20,
-    "leg": null
-   },
-   "date": "1983-01-30",
-   "home": "Bologna",
-   "away": "Varese",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Bologna",
-   "num": 2252,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 90,
-    "sclosa-claudio": 62,
-    "colomba-franco": 90,
-    "macina-marco": 50,
-    "marocchi-marco": 41,
-    "treggia-claudio": 29
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "BOL",
-     "player": "guidolin-francesco",
-     "player_name": "Guidolin F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "sclosa-claudio",
-     "colomba-franco",
-     "macina-marco"
-    ],
-    "bench": [
-     "marocchi-marco",
-     "treggia-claudio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 50,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "macina-marco"
-    },
-    {
-     "min": 62,
-     "extra": null,
-     "in": "treggia-claudio",
-     "out": "sclosa-claudio"
-    }
-   ]
-  },
-  {
-   "id": "1983-02-13-atalanta-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "21",
-    "stage": "matchday",
-    "number": 21,
-    "leg": null
-   },
-   "date": "1983-02-13",
-   "home": "Atalanta",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Bergamo",
-   "num": 2253,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "gibellini-mauro": 90,
-    "martelli-omar": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 60,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 58,
-    "russo-roberto": 33,
-    "marocchi-marco": 31
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 26,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Sandri M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 84,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Mutti B.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Magrin M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "turone-maurizio",
-     "player_name": "Turone M.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "martelli-omar",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "colomba-franco",
-     "de-ponti-gianluca"
-    ],
-    "bench": [
-     "russo-roberto",
-     "marocchi-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 58,
-     "extra": null,
-     "in": "russo-roberto",
-     "out": "de-ponti-gianluca"
-    },
-    {
-     "min": 60,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "guidolin-francesco"
-    }
-   ]
-  },
-  {
-   "id": "1983-02-20-foggia-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "22",
-    "stage": "matchday",
-    "number": 22,
-    "leg": null
-   },
-   "date": "1983-02-20",
-   "home": "Bologna",
-   "away": "Foggia",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Bologna",
-   "num": 2254,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "di-sarno-giuseppe": 80,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "gibellini-mauro": 90,
-    "marcomini-pierluigi": 90,
-    "martelli-omar": 46,
-    "guidolin-francesco": 90,
-    "colomba-franco": 90,
-    "marocchi-marco": 90,
-    "roselli-giorgio": 45,
-    "russo-roberto": 11
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "di-sarno-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "gibellini-mauro",
-     "marcomini-pierluigi",
-     "martelli-omar",
-     "guidolin-francesco",
-     "colomba-franco",
-     "marocchi-marco"
-    ],
-    "bench": [
-     "roselli-giorgio",
-     "russo-roberto"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "roselli-giorgio",
-     "out": "martelli-omar"
-    },
-    {
-     "min": 80,
-     "extra": null,
-     "in": "russo-roberto",
-     "out": "di-sarno-giuseppe"
-    }
-   ]
-  },
-  {
-   "id": "1983-02-27-palermo-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "23",
-    "stage": "matchday",
-    "number": 23,
-    "leg": null
-   },
-   "date": "1983-02-27",
-   "home": "Palermo",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "carosi-paolo",
-   "city": "Palermo",
-   "num": 2255,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "di-sarno-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 52,
-    "bachlechner-klaus": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "sacchetti-paolo": 90,
-    "guidolin-francesco": 46,
-    "colomba-franco": 90,
-    "marocchi-marco": 90,
-    "russo-roberto": 45,
-    "frappampina-angelo": 39
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 24,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rosa G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 44,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Barone O.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "di-sarno-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "sacchetti-paolo",
-     "guidolin-francesco",
-     "colomba-franco",
-     "marocchi-marco"
-    ],
-    "bench": [
-     "russo-roberto",
-     "frappampina-angelo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "russo-roberto",
-     "out": "guidolin-francesco"
-    },
-    {
-     "min": 52,
-     "extra": null,
-     "in": "frappampina-angelo",
-     "out": "turone-maurizio"
-    }
-   ]
-  },
-  {
-   "id": "1983-03-06-perugia-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "24",
-    "stage": "matchday",
-    "number": 24,
-    "leg": null
-   },
-   "date": "1983-03-06",
-   "home": "Bologna",
-   "away": "Perugia",
-   "score": {
-    "ft": [
-     3,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2256,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 63,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "russo-roberto": 65,
-    "cilona-luciano": 28,
-    "marocchi-marco": 26
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 19,
-     "extra": null,
-     "team": "BOL",
-     "player": "gibellini-mauro",
-     "player_name": "Gibellini M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 25,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 50,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Caneo B.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 89,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Amenta M.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "russo-roberto"
-    ],
-    "bench": [
-     "cilona-luciano",
-     "marocchi-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 63,
-     "extra": null,
-     "in": "cilona-luciano",
-     "out": "logozzo-antonio"
-    },
-    {
-     "min": 65,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "russo-roberto"
-    }
-   ]
-  },
-  {
-   "id": "1983-03-13-lazio-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "25",
-    "stage": "matchday",
-    "number": 25,
-    "leg": null
-   },
-   "date": "1983-03-13",
-   "home": "Lazio",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Roma",
-   "num": 2257,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "marocchi-marco": 78,
-    "cilona-luciano": 13
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 71,
-     "extra": null,
-     "team": "BOL",
-     "player": "gibellini-mauro",
-     "player_name": "Gibellini M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 72,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Surro L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "marocchi-marco"
-    ],
-    "bench": [
-     "cilona-luciano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 78,
-     "extra": null,
-     "in": "cilona-luciano",
-     "out": "marocchi-marco"
-    }
-   ]
-  },
-  {
-   "id": "1983-03-20-milan-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "26",
-    "stage": "matchday",
-    "number": 26,
-    "leg": null
-   },
-   "date": "1983-03-20",
-   "home": "Bologna",
-   "away": "Milan",
-   "score": {
-    "ft": [
-     1,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2258,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "frappampina-angelo": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "marocchi-marco": 59,
-    "macina-marco": 32
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 25,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pasinato G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 46,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Verza V.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 67,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Baresi F.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Tassotti M.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "frappampina-angelo",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "marocchi-marco"
-    ],
-    "bench": [
-     "macina-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 59,
-     "extra": null,
-     "in": "macina-marco",
-     "out": "marocchi-marco"
-    }
-   ]
-  },
-  {
-   "id": "1983-03-23-pisa-coppa-italia",
-   "season": "1982/83",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Ottavi di finale - Andata",
-    "stage": "r16",
-    "number": null,
-    "leg": 1
-   },
-   "date": "1983-03-23",
-   "home": "Pisa",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Pisa",
-   "num": 2259,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "logozzo-antonio": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 46,
-    "colomba-franco": 86,
-    "russo-roberto": 90,
-    "marocchi-marco": 45,
-    "sacchetti-paolo": 5
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "colomba-franco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "marocchi-marco",
-     "sacchetti-paolo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "guidolin-francesco"
-    },
-    {
-     "min": 86,
-     "extra": null,
-     "in": "sacchetti-paolo",
-     "out": "colomba-franco"
-    }
-   ]
-  },
-  {
-   "id": "1983-03-27-pistoiese-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "27",
-    "stage": "matchday",
-    "number": 27,
-    "leg": null
-   },
-   "date": "1983-03-27",
-   "home": "Pistoiese",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Pistoia",
-   "num": 2260,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "logozzo-antonio": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 90,
-    "colomba-franco": 23,
-    "de-ponti-gianluca": 58,
-    "marocchi-marco": 68,
-    "russo-roberto": 33
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 58,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Vincenzi F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "colomba-franco",
-     "de-ponti-gianluca"
-    ],
-    "bench": [
-     "marocchi-marco",
-     "russo-roberto"
-    ]
-   },
-   "subs": [
-    {
-     "min": 23,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "colomba-franco"
-    },
-    {
-     "min": 58,
-     "extra": null,
-     "in": "russo-roberto",
-     "out": "de-ponti-gianluca"
-    }
-   ]
-  },
-  {
-   "id": "1983-04-02-como-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "28",
-    "stage": "matchday",
-    "number": 28,
-    "leg": null
-   },
-   "date": "1983-04-02",
-   "home": "Bologna",
-   "away": "Como",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2261,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "logozzo-antonio": 46,
-    "roselli-giorgio": 90,
-    "sacchetti-paolo": 90,
-    "guidolin-francesco": 90,
-    "sclosa-claudio": 35,
-    "de-ponti-gianluca": 90,
-    "russo-roberto": 90,
-    "frappampina-angelo": 56,
-    "cilona-luciano": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 82,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Galia R.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "logozzo-antonio",
-     "roselli-giorgio",
-     "sacchetti-paolo",
-     "guidolin-francesco",
-     "sclosa-claudio",
-     "de-ponti-gianluca",
-     "russo-roberto"
-    ],
-    "bench": [
-     "frappampina-angelo",
-     "cilona-luciano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 35,
-     "extra": null,
-     "in": "frappampina-angelo",
-     "out": "sclosa-claudio"
-    },
-    {
-     "min": 46,
-     "extra": null,
-     "in": "cilona-luciano",
-     "out": "logozzo-antonio"
-    }
-   ]
-  },
-  {
-   "id": "1983-04-10-sambenedettese-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "29",
-    "stage": "matchday",
-    "number": 29,
-    "leg": null
-   },
-   "date": "1983-04-10",
-   "home": "Sambenedettese",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "San Benedetto del Tronto",
-   "num": 2262,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "logozzo-antonio": 90,
-    "gibellini-mauro": 90,
-    "roselli-giorgio": 90,
-    "sacchetti-paolo": 46,
-    "guidolin-francesco": 71,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "macina-marco": 45,
-    "frappampina-angelo": 20
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 16,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Silva M.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Petrangeli G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 88,
-     "extra": null,
-     "team": "BOL",
-     "player": "frappampina-angelo",
-     "player_name": "Frappampina A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "logozzo-antonio",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "sacchetti-paolo",
-     "guidolin-francesco",
-     "colomba-franco",
-     "de-ponti-gianluca"
-    ],
-    "bench": [
-     "macina-marco",
-     "frappampina-angelo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "macina-marco",
-     "out": "sacchetti-paolo"
-    },
-    {
-     "min": 71,
-     "extra": null,
-     "in": "frappampina-angelo",
-     "out": "guidolin-francesco"
-    }
-   ]
-  },
-  {
-   "id": "1983-04-13-pisa-coppa-italia",
-   "season": "1982/83",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Ottavi di finale - Ritorno",
-    "stage": "r16",
-    "number": null,
-    "leg": 2
-   },
-   "date": "1983-04-13",
-   "home": "Bologna",
-   "away": "Pisa",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2263,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "sacchetti-paolo": 90,
-    "guidolin-francesco": 90,
-    "macina-marco": 90,
-    "russo-roberto": 46,
-    "de-ponti-gianluca": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 21,
-     "extra": null,
-     "team": "BOL",
-     "player": "fabbri-franco",
-     "player_name": "Fabbri F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 27,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Todesco E.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 70,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Sorbi A.",
-     "assist": null,
-     "kind": "own_goal"
-    },
-    {
-     "type": "goal",
-     "min": 83,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Garuti S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "sacchetti-paolo",
-     "guidolin-francesco",
-     "macina-marco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "de-ponti-gianluca"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "de-ponti-gianluca",
-     "out": "russo-roberto"
-    }
-   ]
-  },
-  {
-   "id": "1983-04-17-arezzo-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "30",
-    "stage": "matchday",
-    "number": 30,
-    "leg": null
-   },
-   "date": "1983-04-17",
-   "home": "Bologna",
-   "away": "Arezzo",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2264,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 90,
-    "gibellini-mauro": 46,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 32,
-    "macina-marco": 90,
-    "russo-roberto": 59,
-    "frappampina-angelo": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "BOL",
-     "player": "macina-marco",
-     "player_name": "Macina M.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "gibellini-mauro",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "macina-marco"
-    ],
-    "bench": [
-     "russo-roberto",
-     "frappampina-angelo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 32,
-     "extra": null,
-     "in": "russo-roberto",
-     "out": "de-ponti-gianluca"
-    },
-    {
-     "min": 46,
-     "extra": null,
-     "in": "frappampina-angelo",
-     "out": "gibellini-mauro"
-    }
-   ]
-  },
-  {
-   "id": "1983-04-24-campobasso-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "31",
-    "stage": "matchday",
-    "number": 31,
-    "leg": null
-   },
-   "date": "1983-04-24",
-   "home": "Bologna",
-   "away": "Campobasso",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2265,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "roselli-giorgio": 90,
-    "guidolin-francesco": 26,
-    "colomba-franco": 90,
-    "macina-marco": 63,
-    "russo-roberto": 90,
-    "sclosa-claudio": 65,
-    "marocchi-giancarlo": 28
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "roselli-giorgio",
-     "guidolin-francesco",
-     "colomba-franco",
-     "macina-marco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "sclosa-claudio",
-     "marocchi-giancarlo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 26,
-     "extra": null,
-     "in": "sclosa-claudio",
-     "out": "guidolin-francesco"
-    },
-    {
-     "min": 63,
-     "extra": null,
-     "in": "marocchi-giancarlo",
-     "out": "macina-marco"
-    }
-   ]
-  },
-  {
-   "id": "1983-05-01-cavese-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "32",
-    "stage": "matchday",
-    "number": 32,
-    "leg": null
-   },
-   "date": "1983-05-01",
-   "home": "Cavese",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Cava de' Tirreni",
-   "num": 2266,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "roselli-giorgio": 90,
-    "marocchi-giancarlo": 73,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "russo-roberto": 90,
-    "macina-marco": 18
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 34,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Michele B.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "roselli-giorgio",
-     "marocchi-giancarlo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "macina-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 73,
-     "extra": null,
-     "in": "macina-marco",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  },
-  {
-   "id": "1983-05-08-bari-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "33",
-    "stage": "matchday",
-    "number": 33,
-    "leg": null
-   },
-   "date": "1983-05-08",
-   "home": "Bologna",
-   "away": "Bari",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2267,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "turone-maurizio": 90,
-    "cilona-luciano": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "roselli-giorgio": 90,
-    "marocchi-giancarlo": 77,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "russo-roberto": 77,
-    "sacchetti-paolo": 14,
-    "macina-marco": 14
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 9,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 54,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Caricola N.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Majo V.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "turone-maurizio",
-     "cilona-luciano",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "roselli-giorgio",
-     "marocchi-giancarlo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "russo-roberto"
-    ],
-    "bench": [
-     "sacchetti-paolo",
-     "macina-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 77,
-     "extra": null,
-     "in": "sacchetti-paolo",
-     "out": "russo-roberto"
-    },
-    {
-     "min": 77,
-     "extra": null,
-     "in": "macina-marco",
-     "out": "marocchi-giancarlo"
-    }
-   ]
-  },
-  {
-   "id": "1983-05-15-catania-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "34",
-    "stage": "matchday",
-    "number": 34,
-    "leg": null
-   },
-   "date": "1983-05-15",
-   "home": "Catania",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Catania",
-   "num": 2268,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "cilona-luciano": 24,
-    "frappampina-angelo": 90,
-    "marocchi-giancarlo": 90,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "russo-roberto": 46,
-    "roselli-giorgio": 67,
-    "marocchi-marco": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Mastalli E.",
-     "assist": null,
-     "kind": "own_goal"
-    },
-    {
-     "type": "goal",
-     "min": 70,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Crusco A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 82,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Barozzi R.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "roselli-giorgio",
-     "player_name": "Roselli G.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "cilona-luciano",
-     "frappampina-angelo",
-     "marocchi-giancarlo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "russo-roberto"
-    ],
-    "bench": [
-     "roselli-giorgio",
-     "marocchi-marco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 24,
-     "extra": null,
-     "in": "roselli-giorgio",
-     "out": "cilona-luciano"
-    },
-    {
-     "min": 46,
-     "extra": null,
-     "in": "marocchi-marco",
-     "out": "russo-roberto"
-    }
-   ]
-  },
-  {
-   "id": "1983-05-22-lecce-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "35",
-    "stage": "matchday",
-    "number": 35,
-    "leg": null
-   },
-   "date": "1983-05-22",
-   "home": "Lecce",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     3
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Lecce",
-   "num": 2269,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "sacchetti-paolo": 60,
-    "marocchi-giancarlo": 90,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 89,
-    "marocchi-marco": 90,
-    "salice-sergio": 31,
-    "di-donato-dario": 2
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 46,
-     "extra": null,
-     "team": "BOL",
-     "player": "frappampina-angelo",
-     "player_name": "Frappampina A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 51,
-     "extra": null,
-     "team": "BOL",
-     "player": "colomba-franco",
-     "player_name": "Colomba F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 59,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Orlandi M.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 84,
-     "extra": null,
-     "team": "BOL",
-     "player": "de-ponti-gianluca",
-     "player_name": "De Ponti G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": null,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Capone A.",
-     "reason": null
-    },
-    {
-     "type": "card",
-     "card": "red",
-     "min": null,
-     "extra": null,
-     "team": "BOL",
-     "player": "frappampina-angelo",
-     "player_name": "Frappampina A.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "sacchetti-paolo",
-     "marocchi-giancarlo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "marocchi-marco"
-    ],
-    "bench": [
-     "salice-sergio",
-     "di-donato-dario"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "salice-sergio",
-     "out": "sacchetti-paolo"
-    },
-    {
-     "min": 89,
-     "extra": null,
-     "in": "di-donato-dario",
-     "out": "de-ponti-gianluca"
-    }
-   ]
-  },
-  {
-   "id": "1983-05-29-reggiana-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "36",
-    "stage": "matchday",
-    "number": 36,
-    "leg": null
-   },
-   "date": "1983-05-29",
-   "home": "Bologna",
-   "away": "Reggiana",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2270,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "roselli-giorgio": 83,
-    "marocchi-giancarlo": 81,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "marocchi-marco": 90,
-    "russo-roberto": 10,
-    "sacchetti-paolo": 8
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 26,
-     "extra": null,
-     "team": "BOL",
-     "player": "roselli-giorgio",
-     "player_name": "Roselli G.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 78,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Boito F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "BOL",
-     "player": "frappampina-angelo",
-     "player_name": "Frappampina A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "roselli-giorgio",
-     "marocchi-giancarlo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "marocchi-marco"
-    ],
-    "bench": [
-     "russo-roberto",
-     "sacchetti-paolo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 81,
-     "extra": null,
-     "in": "russo-roberto",
-     "out": "marocchi-giancarlo"
-    },
-    {
-     "min": 83,
-     "extra": null,
-     "in": "sacchetti-paolo",
-     "out": "roselli-giorgio"
-    }
-   ]
-  },
-  {
-   "id": "1983-06-05-cremonese-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "37",
-    "stage": "matchday",
-    "number": 37,
-    "leg": null
-   },
-   "date": "1983-06-05",
-   "home": "Cremonese",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     4,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Cremona",
-   "num": 2271,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "fabbri-franco": 90,
-    "turone-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "frappampina-angelo": 90,
-    "roselli-giorgio": 64,
-    "marocchi-giancarlo": 56,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "de-ponti-gianluca": 90,
-    "marocchi-marco": 90,
-    "russo-roberto": 35,
-    "sacchetti-paolo": 27
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 40,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Frutti S.",
-     "assist": null,
-     "kind": "penalty"
-    },
-    {
-     "type": "goal",
-     "min": 69,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Frutti S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 82,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Ferri F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 86,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rebonato S.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "fabbri-franco",
-     "turone-maurizio",
-     "bachlechner-klaus",
-     "frappampina-angelo",
-     "roselli-giorgio",
-     "marocchi-giancarlo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "de-ponti-gianluca",
-     "marocchi-marco"
-    ],
-    "bench": [
-     "russo-roberto",
-     "sacchetti-paolo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 56,
-     "extra": null,
-     "in": "russo-roberto",
-     "out": "marocchi-giancarlo"
-    },
-    {
-     "min": 64,
-     "extra": null,
-     "in": "sacchetti-paolo",
-     "out": "roselli-giorgio"
-    }
-   ]
-  },
-  {
-   "id": "1983-06-11-monza-serie-b",
-   "season": "1982/83",
-   "competition": "Serie B",
-   "round": {
-    "label": "38",
-    "stage": "matchday",
-    "number": 38,
-    "leg": null
-   },
-   "date": "1983-06-11",
-   "home": "Bologna",
-   "away": "Monza",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2272,
-   "mins": {
-    "boschin-oriano": 90,
-    "treggia-claudio": 90,
-    "fabbri-franco": 90,
-    "frappampina-angelo": 90,
-    "logozzo-antonio": 90,
-    "roselli-giorgio": 75,
-    "marocchi-giancarlo": 90,
-    "sclosa-claudio": 90,
-    "colomba-franco": 90,
-    "marocchi-marco": 90,
-    "russo-roberto": 46,
-    "macina-marco": 45,
-    "sacchetti-paolo": 16
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 21,
-     "extra": null,
-     "team": "BOL",
-     "player": "fabbri-franco",
-     "player_name": "Fabbri F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 29,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Marronaro L.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 59,
-     "extra": null,
-     "team": "BOL",
-     "player": "colomba-franco",
-     "player_name": "Colomba F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 63,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Marronaro L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "boschin-oriano",
-     "treggia-claudio",
-     "fabbri-franco",
-     "frappampina-angelo",
-     "logozzo-antonio",
-     "roselli-giorgio",
-     "marocchi-giancarlo",
-     "sclosa-claudio",
-     "colomba-franco",
-     "marocchi-marco",
-     "russo-roberto"
-    ],
-    "bench": [
-     "macina-marco",
-     "sacchetti-paolo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "macina-marco",
-     "out": "russo-roberto"
-    },
-    {
-     "min": 75,
-     "extra": null,
-     "in": "sacchetti-paolo",
-     "out": "roselli-giorgio"
-    }
-   ]
-  }
- ]
+  "season": "1982/83",
+  "matches": [
+    {
+      "id": "1982-08-18-campobasso-coppa-italia",
+      "season": "1982/83",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 4",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1982-08-18",
+      "home": "Bologna",
+      "away": "Campobasso",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Bologna",
+      "num": 2228,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 90,
+        "pileggi-danilo": 90,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 77,
+        "sella-ezio": 90,
+        "macina-marco": 14
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "sella-ezio",
+          "player_name": "Sella E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "sella-ezio",
+          "player_name": "Sella E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "pileggi-danilo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "sella-ezio"
+        ],
+        "bench": [
+          "macina-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 77,
+          "extra": null,
+          "in": "macina-marco",
+          "out": "de-ponti-gianluca"
+        }
+      ]
+    },
+    {
+      "id": "1982-08-22-pisa-coppa-italia",
+      "season": "1982/83",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 4",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1982-08-22",
+      "home": "Pisa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Pisa",
+      "num": 2229,
+      "mins": {
+        "zinetti-giuseppe": 75,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 90,
+        "pileggi-danilo": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "sella-ezio": 90,
+        "lippi-bruni-luca": 16
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "pileggi-danilo",
+          "player_name": "Pileggi D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Casale P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "pileggi-danilo",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "sella-ezio"
+        ],
+        "bench": [
+          "lippi-bruni-luca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "lippi-bruni-luca",
+          "out": "zinetti-giuseppe"
+        }
+      ]
+    },
+    {
+      "id": "1982-08-29-nocerina-coppa-italia",
+      "season": "1982/83",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 4",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1982-08-29",
+      "home": "Bologna",
+      "away": "Nocerina",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Bologna",
+      "num": 2230,
+      "mins": {
+        "boschin-oriano": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 76,
+        "logozzo-antonio": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 90,
+        "pileggi-danilo": 67,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "sella-ezio": 74,
+        "marocchi-marco": 24,
+        "macina-marco": 17,
+        "fabbri-franco": 15
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "roselli-giorgio",
+          "player_name": "Roselli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "pileggi-danilo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "sella-ezio"
+        ],
+        "bench": [
+          "marocchi-marco",
+          "macina-marco",
+          "fabbri-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 67,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "pileggi-danilo"
+        },
+        {
+          "min": 74,
+          "extra": null,
+          "in": "macina-marco",
+          "out": "sella-ezio"
+        },
+        {
+          "min": 76,
+          "extra": null,
+          "in": "fabbri-franco",
+          "out": "frappampina-angelo"
+        }
+      ]
+    },
+    {
+      "id": "1982-09-01-cavese-coppa-italia",
+      "season": "1982/83",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 4",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1982-09-01",
+      "home": "Cavese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Cava de' Tirreni",
+      "num": 2231,
+      "mins": {
+        "boschin-oriano": 90,
+        "fabbri-franco": 84,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "frappampina-angelo": 80,
+        "galdiolo-giancarlo": 90,
+        "roselli-giorgio": 90,
+        "pileggi-danilo": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "sella-ezio": 90,
+        "sclosa-claudio": 11,
+        "marocchi-marco": 7
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "frappampina-angelo",
+          "galdiolo-giancarlo",
+          "roselli-giorgio",
+          "pileggi-danilo",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "sella-ezio"
+        ],
+        "bench": [
+          "sclosa-claudio",
+          "marocchi-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 80,
+          "extra": null,
+          "in": "sclosa-claudio",
+          "out": "frappampina-angelo"
+        },
+        {
+          "min": 84,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "fabbri-franco"
+        }
+      ]
+    },
+    {
+      "id": "1982-09-05-fiorentina-coppa-italia",
+      "season": "1982/83",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 4",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1982-09-05",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Bologna",
+      "num": 2232,
+      "mins": {
+        "boschin-oriano": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "paris-adelmo": 84,
+        "roselli-giorgio": 90,
+        "pileggi-danilo": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 78,
+        "sella-ezio": 90,
+        "sclosa-claudio": 13,
+        "cilona-luciano": 7
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "sella-ezio",
+          "player_name": "Sella E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Graziani F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pin C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "pileggi-danilo",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "sella-ezio"
+        ],
+        "bench": [
+          "sclosa-claudio",
+          "cilona-luciano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 78,
+          "extra": null,
+          "in": "sclosa-claudio",
+          "out": "de-ponti-gianluca"
+        },
+        {
+          "min": 84,
+          "extra": null,
+          "in": "cilona-luciano",
+          "out": "paris-adelmo"
+        }
+      ]
+    },
+    {
+      "id": "1982-09-12-varese-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1982-09-12",
+      "home": "Varese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Varese",
+      "num": 2233,
+      "mins": {
+        "boschin-oriano": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 90,
+        "pileggi-danilo": 79,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "sella-ezio": 90,
+        "sclosa-claudio": 12
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "pileggi-danilo",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "sella-ezio"
+        ],
+        "bench": [
+          "sclosa-claudio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 79,
+          "extra": null,
+          "in": "sclosa-claudio",
+          "out": "pileggi-danilo"
+        }
+      ]
+    },
+    {
+      "id": "1982-09-19-atalanta-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1982-09-19",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Bologna",
+      "num": 2234,
+      "mins": {
+        "boschin-oriano": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 90,
+        "pileggi-danilo": 82,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "sella-ezio": 46,
+        "fiorini-giuliano": 45,
+        "marocchi-giancarlo": 9
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mutti B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "pileggi-danilo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "sella-ezio"
+        ],
+        "bench": [
+          "fiorini-giuliano",
+          "marocchi-giancarlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "fiorini-giuliano",
+          "out": "sella-ezio"
+        },
+        {
+          "min": 82,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "pileggi-danilo"
+        }
+      ]
+    },
+    {
+      "id": "1982-09-26-foggia-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1982-09-26",
+      "home": "Foggia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Foggia",
+      "num": 2235,
+      "mins": {
+        "boschin-oriano": 90,
+        "fabbri-franco": 90,
+        "cilona-luciano": 63,
+        "frappampina-angelo": 46,
+        "logozzo-antonio": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 90,
+        "pileggi-danilo": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "fiorini-giuliano": 90,
+        "sclosa-claudio": 45,
+        "marocchi-giancarlo": 28
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Desolati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "fabbri-franco",
+          "cilona-luciano",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "pileggi-danilo",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "fiorini-giuliano"
+        ],
+        "bench": [
+          "sclosa-claudio",
+          "marocchi-giancarlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "sclosa-claudio",
+          "out": "frappampina-angelo"
+        },
+        {
+          "min": 63,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "cilona-luciano"
+        }
+      ]
+    },
+    {
+      "id": "1982-10-03-palermo-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1982-10-03",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Bologna",
+      "num": 2236,
+      "mins": {
+        "boschin-oriano": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "logozzo-antonio": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 90,
+        "pileggi-danilo": 36,
+        "marocchi-giancarlo": 90,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "macina-marco": 55
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stefanis M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lopez A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "macina-marco",
+          "player_name": "Macina M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gasperini G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "fabbri-franco",
+          "player_name": "Fabbri F.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "logozzo-antonio",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "pileggi-danilo",
+          "marocchi-giancarlo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca"
+        ],
+        "bench": [
+          "macina-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 36,
+          "extra": null,
+          "in": "macina-marco",
+          "out": "pileggi-danilo"
+        }
+      ]
+    },
+    {
+      "id": "1982-10-10-perugia-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1982-10-10",
+      "home": "Perugia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Perugia",
+      "num": 2237,
+      "mins": {
+        "boschin-oriano": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "logozzo-antonio": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 90,
+        "pileggi-danilo": 90,
+        "marocchi-giancarlo": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "macina-marco": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "logozzo-antonio",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "pileggi-danilo",
+          "marocchi-giancarlo",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "macina-marco"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1982-10-17-lazio-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1982-10-17",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Bologna",
+      "num": 2238,
+      "mins": {
+        "boschin-oriano": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 90,
+        "colomba-franco": 75,
+        "marocchi-marco": 90,
+        "macina-marco": 46,
+        "sella-ezio": 90,
+        "de-ponti-gianluca": 45,
+        "sclosa-claudio": 16
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Giordano B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "paris-adelmo",
+          "player_name": "Paris A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "sclosa-claudio",
+          "player_name": "Sclosa C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "colomba-franco",
+          "marocchi-marco",
+          "macina-marco",
+          "sella-ezio"
+        ],
+        "bench": [
+          "de-ponti-gianluca",
+          "sclosa-claudio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "de-ponti-gianluca",
+          "out": "macina-marco"
+        },
+        {
+          "min": 75,
+          "extra": null,
+          "in": "sclosa-claudio",
+          "out": "colomba-franco"
+        }
+      ]
+    },
+    {
+      "id": "1982-10-24-milan-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1982-10-24",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Milano",
+      "num": 2239,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 69,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 90,
+        "pileggi-danilo": 90,
+        "de-ponti-gianluca": 90,
+        "marocchi-marco": 90,
+        "sella-ezio": 69,
+        "sclosa-claudio": 22,
+        "macina-marco": 22
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jordan J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jordan J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cuoghi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Battistini S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Serena A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "pileggi-danilo",
+          "de-ponti-gianluca",
+          "marocchi-marco",
+          "sella-ezio"
+        ],
+        "bench": [
+          "sclosa-claudio",
+          "macina-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 69,
+          "extra": null,
+          "in": "sclosa-claudio",
+          "out": "sella-ezio"
+        },
+        {
+          "min": 69,
+          "extra": null,
+          "in": "macina-marco",
+          "out": "cilona-luciano"
+        }
+      ]
+    },
+    {
+      "id": "1982-10-31-pistoiese-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1982-10-31",
+      "home": "Bologna",
+      "away": "Pistoiese",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Bologna",
+      "num": 2240,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "logozzo-antonio": 90,
+        "gibellini-mauro": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 75,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "russo-roberto": 88,
+        "guidolin-francesco": 16,
+        "marocchi-marco": 3
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "russo-roberto",
+          "player_name": "Russo R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "sclosa-claudio",
+          "colomba-franco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "guidolin-francesco",
+          "marocchi-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "guidolin-francesco",
+          "out": "roselli-giorgio"
+        },
+        {
+          "min": 88,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "russo-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1982-11-07-como-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1982-11-07",
+      "home": "Como",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "magni-alfredo",
+      "city": "Como",
+      "num": 2241,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "logozzo-antonio": 64,
+        "gibellini-mauro": 90,
+        "paris-adelmo": 90,
+        "guidolin-francesco": 90,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "russo-roberto": 74,
+        "marocchi-marco": 27,
+        "de-ponti-gianluca": 17
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "logozzo-antonio",
+          "player_name": "Logozzo A.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cinello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "paris-adelmo",
+          "guidolin-francesco",
+          "sclosa-claudio",
+          "colomba-franco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "marocchi-marco",
+          "de-ponti-gianluca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 64,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "logozzo-antonio"
+        },
+        {
+          "min": 74,
+          "extra": null,
+          "in": "de-ponti-gianluca",
+          "out": "russo-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1982-11-14-sambenedettese-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1982-11-14",
+      "home": "Bologna",
+      "away": "Sambenedettese",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Bologna",
+      "num": 2242,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "logozzo-antonio": 90,
+        "gibellini-mauro": 77,
+        "paris-adelmo": 90,
+        "guidolin-francesco": 90,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "marocchi-marco": 74,
+        "russo-roberto": 90,
+        "cilona-luciano": 17,
+        "de-ponti-gianluca": 14
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "gibellini-mauro",
+          "player_name": "Gibellini M.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Silva M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "paris-adelmo",
+          "guidolin-francesco",
+          "sclosa-claudio",
+          "colomba-franco",
+          "marocchi-marco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "cilona-luciano",
+          "de-ponti-gianluca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 74,
+          "extra": null,
+          "in": "cilona-luciano",
+          "out": "marocchi-marco"
+        },
+        {
+          "min": 77,
+          "extra": null,
+          "in": "de-ponti-gianluca",
+          "out": "gibellini-mauro"
+        }
+      ]
+    },
+    {
+      "id": "1982-11-21-arezzo-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1982-11-21",
+      "home": "Arezzo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Arezzo",
+      "num": 2243,
+      "mins": {
+        "boschin-oriano": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "gibellini-mauro": 90,
+        "paris-adelmo": 90,
+        "guidolin-francesco": 90,
+        "sclosa-claudio": 90,
+        "marocchi-marco": 87,
+        "russo-roberto": 20,
+        "de-ponti-gianluca": 71,
+        "logozzo-antonio": 4
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "fabbri-franco",
+          "player_name": "Fabbri F.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "gibellini-mauro",
+          "paris-adelmo",
+          "guidolin-francesco",
+          "sclosa-claudio",
+          "marocchi-marco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "de-ponti-gianluca",
+          "logozzo-antonio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 20,
+          "extra": null,
+          "in": "de-ponti-gianluca",
+          "out": "russo-roberto"
+        },
+        {
+          "min": 87,
+          "extra": null,
+          "in": "logozzo-antonio",
+          "out": "marocchi-marco"
+        }
+      ]
+    },
+    {
+      "id": "1982-11-28-campobasso-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1982-11-28",
+      "home": "Campobasso",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Campobasso",
+      "num": 2244,
+      "mins": {
+        "boschin-oriano": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "gibellini-mauro": 90,
+        "paris-adelmo": 90,
+        "guidolin-francesco": 90,
+        "sclosa-claudio": 79,
+        "de-ponti-gianluca": 90,
+        "marocchi-marco": 60,
+        "roselli-giorgio": 31,
+        "russo-roberto": 12
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Biagetti U.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Biondi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tacchi O.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "gibellini-mauro",
+          "player_name": "Gibellini M.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "paris-adelmo",
+          "guidolin-francesco",
+          "sclosa-claudio",
+          "de-ponti-gianluca",
+          "marocchi-marco"
+        ],
+        "bench": [
+          "roselli-giorgio",
+          "russo-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "roselli-giorgio",
+          "out": "marocchi-marco"
+        },
+        {
+          "min": 79,
+          "extra": null,
+          "in": "russo-roberto",
+          "out": "sclosa-claudio"
+        }
+      ]
+    },
+    {
+      "id": "1982-12-05-cavese-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1982-12-05",
+      "home": "Bologna",
+      "away": "Cavese",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Bologna",
+      "num": 2245,
+      "mins": {
+        "boschin-oriano": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 90,
+        "marocchi-giancarlo": 72,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "logozzo-antonio": 19
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "turone-maurizio",
+          "player_name": "Turone M.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "sclosa-claudio",
+          "player_name": "Sclosa C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "marocchi-giancarlo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca"
+        ],
+        "bench": [
+          "logozzo-antonio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 72,
+          "extra": null,
+          "in": "logozzo-antonio",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    },
+    {
+      "id": "1982-12-12-bari-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1982-12-12",
+      "home": "Bari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Bari",
+      "num": 2246,
+      "mins": {
+        "boschin-oriano": 90,
+        "turone-maurizio": 52,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 90,
+        "sclosa-claudio": 90,
+        "colomba-franco": 60,
+        "de-ponti-gianluca": 90,
+        "paris-adelmo": 39,
+        "russo-roberto": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bagnato C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "gibellini-mauro",
+          "player_name": "Gibellini M.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca"
+        ],
+        "bench": [
+          "paris-adelmo",
+          "russo-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 52,
+          "extra": null,
+          "in": "paris-adelmo",
+          "out": "turone-maurizio"
+        },
+        {
+          "min": 60,
+          "extra": null,
+          "in": "russo-roberto",
+          "out": "colomba-franco"
+        }
+      ]
+    },
+    {
+      "id": "1982-12-19-catania-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1982-12-19",
+      "home": "Bologna",
+      "away": "Catania",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Bologna",
+      "num": 2247,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "frappampina-angelo": 90,
+        "paris-adelmo": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "russo-roberto": 63,
+        "macina-marco": 28
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cantarutti A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "russo-roberto",
+          "player_name": "Russo R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "frappampina-angelo",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "russo-roberto"
+        ],
+        "bench": [
+          "macina-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 63,
+          "extra": null,
+          "in": "macina-marco",
+          "out": "russo-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1983-01-02-lecce-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1983-01-02",
+      "home": "Bologna",
+      "away": "Lecce",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Bologna",
+      "num": 2248,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "frappampina-angelo": 90,
+        "gibellini-mauro": 90,
+        "paris-adelmo": 46,
+        "roselli-giorgio": 90,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "guidolin-francesco": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "roselli-giorgio",
+          "player_name": "Roselli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "gibellini-mauro",
+          "player_name": "Gibellini M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "frappampina-angelo",
+          "gibellini-mauro",
+          "paris-adelmo",
+          "roselli-giorgio",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca"
+        ],
+        "bench": [
+          "guidolin-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "guidolin-francesco",
+          "out": "paris-adelmo"
+        }
+      ]
+    },
+    {
+      "id": "1983-01-09-reggiana-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1983-01-09",
+      "home": "Reggiana",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Reggio Emilia",
+      "num": 2249,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "frappampina-angelo": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 90,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "russo-roberto": 85,
+        "marocchi-marco": 6
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "frappampina-angelo",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "sclosa-claudio",
+          "colomba-franco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "marocchi-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 85,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "russo-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1983-01-16-cremonese-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1983-01-16",
+      "home": "Bologna",
+      "away": "Cremonese",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Bologna",
+      "num": 2250,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 70,
+        "sclosa-claudio": 90,
+        "colomba-franco": 74,
+        "russo-roberto": 90,
+        "macina-marco": 21,
+        "marocchi-marco": 17
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "sclosa-claudio",
+          "colomba-franco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "macina-marco",
+          "marocchi-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 70,
+          "extra": null,
+          "in": "macina-marco",
+          "out": "guidolin-francesco"
+        },
+        {
+          "min": 74,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "colomba-franco"
+        }
+      ]
+    },
+    {
+      "id": "1983-01-23-monza-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1983-01-23",
+      "home": "Monza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Monza",
+      "num": 2251,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 53,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "russo-roberto": 73,
+        "de-ponti-gianluca": 38,
+        "marocchi-marco": 18
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bolis M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "gibellini-mauro",
+          "player_name": "Gibellini M.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Peroncini E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "sclosa-claudio",
+          "colomba-franco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "de-ponti-gianluca",
+          "marocchi-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 53,
+          "extra": null,
+          "in": "de-ponti-gianluca",
+          "out": "guidolin-francesco"
+        },
+        {
+          "min": 73,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "russo-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1983-01-30-varese-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1983-01-30",
+      "home": "Bologna",
+      "away": "Varese",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Bologna",
+      "num": 2252,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 90,
+        "sclosa-claudio": 62,
+        "colomba-franco": 90,
+        "macina-marco": 50,
+        "marocchi-marco": 41,
+        "treggia-claudio": 29
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "guidolin-francesco",
+          "player_name": "Guidolin F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "sclosa-claudio",
+          "colomba-franco",
+          "macina-marco"
+        ],
+        "bench": [
+          "marocchi-marco",
+          "treggia-claudio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 50,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "macina-marco"
+        },
+        {
+          "min": 62,
+          "extra": null,
+          "in": "treggia-claudio",
+          "out": "sclosa-claudio"
+        }
+      ]
+    },
+    {
+      "id": "1983-02-13-atalanta-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1983-02-13",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Bergamo",
+      "num": 2253,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "gibellini-mauro": 90,
+        "martelli-omar": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 60,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 58,
+        "russo-roberto": 33,
+        "marocchi-marco": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sandri M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mutti B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Magrin M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "turone-maurizio",
+          "player_name": "Turone M.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "martelli-omar",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "colomba-franco",
+          "de-ponti-gianluca"
+        ],
+        "bench": [
+          "russo-roberto",
+          "marocchi-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 58,
+          "extra": null,
+          "in": "russo-roberto",
+          "out": "de-ponti-gianluca"
+        },
+        {
+          "min": 60,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "guidolin-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1983-02-20-foggia-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1983-02-20",
+      "home": "Bologna",
+      "away": "Foggia",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Bologna",
+      "num": 2254,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "di-sarno-giuseppe": 80,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "gibellini-mauro": 90,
+        "marcomini-pierluigi": 90,
+        "martelli-omar": 46,
+        "guidolin-francesco": 90,
+        "colomba-franco": 90,
+        "marocchi-marco": 90,
+        "roselli-giorgio": 45,
+        "russo-roberto": 11
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "di-sarno-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "gibellini-mauro",
+          "marcomini-pierluigi",
+          "martelli-omar",
+          "guidolin-francesco",
+          "colomba-franco",
+          "marocchi-marco"
+        ],
+        "bench": [
+          "roselli-giorgio",
+          "russo-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "roselli-giorgio",
+          "out": "martelli-omar"
+        },
+        {
+          "min": 80,
+          "extra": null,
+          "in": "russo-roberto",
+          "out": "di-sarno-giuseppe"
+        }
+      ]
+    },
+    {
+      "id": "1983-02-27-palermo-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1983-02-27",
+      "home": "Palermo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "carosi-paolo",
+      "city": "Palermo",
+      "num": 2255,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "di-sarno-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 52,
+        "bachlechner-klaus": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "sacchetti-paolo": 90,
+        "guidolin-francesco": 46,
+        "colomba-franco": 90,
+        "marocchi-marco": 90,
+        "russo-roberto": 45,
+        "frappampina-angelo": 39
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rosa G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barone O.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "di-sarno-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "sacchetti-paolo",
+          "guidolin-francesco",
+          "colomba-franco",
+          "marocchi-marco"
+        ],
+        "bench": [
+          "russo-roberto",
+          "frappampina-angelo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "russo-roberto",
+          "out": "guidolin-francesco"
+        },
+        {
+          "min": 52,
+          "extra": null,
+          "in": "frappampina-angelo",
+          "out": "turone-maurizio"
+        }
+      ]
+    },
+    {
+      "id": "1983-03-06-perugia-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1983-03-06",
+      "home": "Bologna",
+      "away": "Perugia",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2256,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 63,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "russo-roberto": 65,
+        "cilona-luciano": 28,
+        "marocchi-marco": 26
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "gibellini-mauro",
+          "player_name": "Gibellini M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Caneo B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Amenta M.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "russo-roberto"
+        ],
+        "bench": [
+          "cilona-luciano",
+          "marocchi-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 63,
+          "extra": null,
+          "in": "cilona-luciano",
+          "out": "logozzo-antonio"
+        },
+        {
+          "min": 65,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "russo-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1983-03-13-lazio-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1983-03-13",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Roma",
+      "num": 2257,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "marocchi-marco": 78,
+        "cilona-luciano": 13
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "gibellini-mauro",
+          "player_name": "Gibellini M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Surro L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "marocchi-marco"
+        ],
+        "bench": [
+          "cilona-luciano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 78,
+          "extra": null,
+          "in": "cilona-luciano",
+          "out": "marocchi-marco"
+        }
+      ]
+    },
+    {
+      "id": "1983-03-20-milan-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1983-03-20",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2258,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "frappampina-angelo": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "marocchi-marco": 59,
+        "macina-marco": 32
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pasinato G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Verza V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Baresi F.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tassotti M.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "frappampina-angelo",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "marocchi-marco"
+        ],
+        "bench": [
+          "macina-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 59,
+          "extra": null,
+          "in": "macina-marco",
+          "out": "marocchi-marco"
+        }
+      ]
+    },
+    {
+      "id": "1983-03-23-pisa-coppa-italia",
+      "season": "1982/83",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Ottavi di finale - Andata",
+        "stage": "r16",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1983-03-23",
+      "home": "Pisa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Pisa",
+      "num": 2259,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "logozzo-antonio": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 46,
+        "colomba-franco": 86,
+        "russo-roberto": 90,
+        "marocchi-marco": 45,
+        "sacchetti-paolo": 5
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "colomba-franco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "marocchi-marco",
+          "sacchetti-paolo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "guidolin-francesco"
+        },
+        {
+          "min": 86,
+          "extra": null,
+          "in": "sacchetti-paolo",
+          "out": "colomba-franco"
+        }
+      ]
+    },
+    {
+      "id": "1983-03-27-pistoiese-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1983-03-27",
+      "home": "Pistoiese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Pistoia",
+      "num": 2260,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "logozzo-antonio": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 90,
+        "colomba-franco": 23,
+        "de-ponti-gianluca": 58,
+        "marocchi-marco": 68,
+        "russo-roberto": 33
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vincenzi F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "colomba-franco",
+          "de-ponti-gianluca"
+        ],
+        "bench": [
+          "marocchi-marco",
+          "russo-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 23,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "colomba-franco"
+        },
+        {
+          "min": 58,
+          "extra": null,
+          "in": "russo-roberto",
+          "out": "de-ponti-gianluca"
+        }
+      ]
+    },
+    {
+      "id": "1983-04-02-como-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1983-04-02",
+      "home": "Bologna",
+      "away": "Como",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2261,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "logozzo-antonio": 46,
+        "roselli-giorgio": 90,
+        "sacchetti-paolo": 90,
+        "guidolin-francesco": 90,
+        "sclosa-claudio": 35,
+        "de-ponti-gianluca": 90,
+        "russo-roberto": 90,
+        "frappampina-angelo": 56,
+        "cilona-luciano": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galia R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "logozzo-antonio",
+          "roselli-giorgio",
+          "sacchetti-paolo",
+          "guidolin-francesco",
+          "sclosa-claudio",
+          "de-ponti-gianluca",
+          "russo-roberto"
+        ],
+        "bench": [
+          "frappampina-angelo",
+          "cilona-luciano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 35,
+          "extra": null,
+          "in": "frappampina-angelo",
+          "out": "sclosa-claudio"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "cilona-luciano",
+          "out": "logozzo-antonio"
+        }
+      ]
+    },
+    {
+      "id": "1983-04-10-sambenedettese-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1983-04-10",
+      "home": "Sambenedettese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "San Benedetto del Tronto",
+      "num": 2262,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "logozzo-antonio": 90,
+        "gibellini-mauro": 90,
+        "roselli-giorgio": 90,
+        "sacchetti-paolo": 46,
+        "guidolin-francesco": 71,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "macina-marco": 45,
+        "frappampina-angelo": 20
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Silva M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Petrangeli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "frappampina-angelo",
+          "player_name": "Frappampina A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "logozzo-antonio",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "sacchetti-paolo",
+          "guidolin-francesco",
+          "colomba-franco",
+          "de-ponti-gianluca"
+        ],
+        "bench": [
+          "macina-marco",
+          "frappampina-angelo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "macina-marco",
+          "out": "sacchetti-paolo"
+        },
+        {
+          "min": 71,
+          "extra": null,
+          "in": "frappampina-angelo",
+          "out": "guidolin-francesco"
+        }
+      ]
+    },
+    {
+      "id": "1983-04-13-pisa-coppa-italia",
+      "season": "1982/83",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Ottavi di finale - Ritorno",
+        "stage": "r16",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1983-04-13",
+      "home": "Bologna",
+      "away": "Pisa",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2263,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "sacchetti-paolo": 90,
+        "guidolin-francesco": 90,
+        "macina-marco": 90,
+        "russo-roberto": 46,
+        "de-ponti-gianluca": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "fabbri-franco",
+          "player_name": "Fabbri F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Todesco E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sorbi A.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Garuti S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "sacchetti-paolo",
+          "guidolin-francesco",
+          "macina-marco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "de-ponti-gianluca"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "de-ponti-gianluca",
+          "out": "russo-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1983-04-17-arezzo-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1983-04-17",
+      "home": "Bologna",
+      "away": "Arezzo",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2264,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 90,
+        "gibellini-mauro": 46,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 32,
+        "macina-marco": 90,
+        "russo-roberto": 59,
+        "frappampina-angelo": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "macina-marco",
+          "player_name": "Macina M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "gibellini-mauro",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "macina-marco"
+        ],
+        "bench": [
+          "russo-roberto",
+          "frappampina-angelo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 32,
+          "extra": null,
+          "in": "russo-roberto",
+          "out": "de-ponti-gianluca"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "frappampina-angelo",
+          "out": "gibellini-mauro"
+        }
+      ]
+    },
+    {
+      "id": "1983-04-24-campobasso-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1983-04-24",
+      "home": "Bologna",
+      "away": "Campobasso",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2265,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "roselli-giorgio": 90,
+        "guidolin-francesco": 26,
+        "colomba-franco": 90,
+        "macina-marco": 63,
+        "russo-roberto": 90,
+        "sclosa-claudio": 65,
+        "marocchi-giancarlo": 28
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "roselli-giorgio",
+          "guidolin-francesco",
+          "colomba-franco",
+          "macina-marco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "sclosa-claudio",
+          "marocchi-giancarlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 26,
+          "extra": null,
+          "in": "sclosa-claudio",
+          "out": "guidolin-francesco"
+        },
+        {
+          "min": 63,
+          "extra": null,
+          "in": "marocchi-giancarlo",
+          "out": "macina-marco"
+        }
+      ]
+    },
+    {
+      "id": "1983-05-01-cavese-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1983-05-01",
+      "home": "Cavese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Cava de' Tirreni",
+      "num": 2266,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "roselli-giorgio": 90,
+        "marocchi-giancarlo": 73,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "russo-roberto": 90,
+        "macina-marco": 18
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Michele B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "roselli-giorgio",
+          "marocchi-giancarlo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "macina-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 73,
+          "extra": null,
+          "in": "macina-marco",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    },
+    {
+      "id": "1983-05-08-bari-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1983-05-08",
+      "home": "Bologna",
+      "away": "Bari",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2267,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "turone-maurizio": 90,
+        "cilona-luciano": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "roselli-giorgio": 90,
+        "marocchi-giancarlo": 77,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "russo-roberto": 77,
+        "sacchetti-paolo": 14,
+        "macina-marco": 14
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Caricola N.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Majo V.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "turone-maurizio",
+          "cilona-luciano",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "roselli-giorgio",
+          "marocchi-giancarlo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "russo-roberto"
+        ],
+        "bench": [
+          "sacchetti-paolo",
+          "macina-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 77,
+          "extra": null,
+          "in": "sacchetti-paolo",
+          "out": "russo-roberto"
+        },
+        {
+          "min": 77,
+          "extra": null,
+          "in": "macina-marco",
+          "out": "marocchi-giancarlo"
+        }
+      ]
+    },
+    {
+      "id": "1983-05-15-catania-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1983-05-15",
+      "home": "Catania",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Catania",
+      "num": 2268,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "cilona-luciano": 24,
+        "frappampina-angelo": 90,
+        "marocchi-giancarlo": 90,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "russo-roberto": 46,
+        "roselli-giorgio": 67,
+        "marocchi-marco": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mastalli E.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Crusco A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barozzi R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "roselli-giorgio",
+          "player_name": "Roselli G.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "cilona-luciano",
+          "frappampina-angelo",
+          "marocchi-giancarlo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "russo-roberto"
+        ],
+        "bench": [
+          "roselli-giorgio",
+          "marocchi-marco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 24,
+          "extra": null,
+          "in": "roselli-giorgio",
+          "out": "cilona-luciano"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "marocchi-marco",
+          "out": "russo-roberto"
+        }
+      ]
+    },
+    {
+      "id": "1983-05-22-lecce-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "35",
+        "stage": "matchday",
+        "number": 35,
+        "leg": null
+      },
+      "date": "1983-05-22",
+      "home": "Lecce",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Lecce",
+      "num": 2269,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "sacchetti-paolo": 60,
+        "marocchi-giancarlo": 90,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 89,
+        "marocchi-marco": 90,
+        "salice-sergio": 31,
+        "di-donato-dario": 2
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "frappampina-angelo",
+          "player_name": "Frappampina A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "colomba-franco",
+          "player_name": "Colomba F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Orlandi M.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-ponti-gianluca",
+          "player_name": "De Ponti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Capone A.",
+          "reason": null
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "frappampina-angelo",
+          "player_name": "Frappampina A.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "sacchetti-paolo",
+          "marocchi-giancarlo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "marocchi-marco"
+        ],
+        "bench": [
+          "salice-sergio",
+          "di-donato-dario"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "salice-sergio",
+          "out": "sacchetti-paolo"
+        },
+        {
+          "min": 89,
+          "extra": null,
+          "in": "di-donato-dario",
+          "out": "de-ponti-gianluca"
+        }
+      ]
+    },
+    {
+      "id": "1983-05-29-reggiana-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "36",
+        "stage": "matchday",
+        "number": 36,
+        "leg": null
+      },
+      "date": "1983-05-29",
+      "home": "Bologna",
+      "away": "Reggiana",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2270,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "roselli-giorgio": 83,
+        "marocchi-giancarlo": 81,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "marocchi-marco": 90,
+        "russo-roberto": 10,
+        "sacchetti-paolo": 8
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "roselli-giorgio",
+          "player_name": "Roselli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boito F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "frappampina-angelo",
+          "player_name": "Frappampina A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "roselli-giorgio",
+          "marocchi-giancarlo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "marocchi-marco"
+        ],
+        "bench": [
+          "russo-roberto",
+          "sacchetti-paolo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 81,
+          "extra": null,
+          "in": "russo-roberto",
+          "out": "marocchi-giancarlo"
+        },
+        {
+          "min": 83,
+          "extra": null,
+          "in": "sacchetti-paolo",
+          "out": "roselli-giorgio"
+        }
+      ]
+    },
+    {
+      "id": "1983-06-05-cremonese-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "37",
+        "stage": "matchday",
+        "number": 37,
+        "leg": null
+      },
+      "date": "1983-06-05",
+      "home": "Cremonese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Cremona",
+      "num": 2271,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "fabbri-franco": 90,
+        "turone-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "frappampina-angelo": 90,
+        "roselli-giorgio": 64,
+        "marocchi-giancarlo": 56,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "marocchi-marco": 90,
+        "russo-roberto": 35,
+        "sacchetti-paolo": 27
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Frutti S.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Frutti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferri F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rebonato S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "fabbri-franco",
+          "turone-maurizio",
+          "bachlechner-klaus",
+          "frappampina-angelo",
+          "roselli-giorgio",
+          "marocchi-giancarlo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "marocchi-marco"
+        ],
+        "bench": [
+          "russo-roberto",
+          "sacchetti-paolo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 56,
+          "extra": null,
+          "in": "russo-roberto",
+          "out": "marocchi-giancarlo"
+        },
+        {
+          "min": 64,
+          "extra": null,
+          "in": "sacchetti-paolo",
+          "out": "roselli-giorgio"
+        }
+      ]
+    },
+    {
+      "id": "1983-06-11-monza-serie-b",
+      "season": "1982/83",
+      "competition": "Serie B",
+      "round": {
+        "label": "38",
+        "stage": "matchday",
+        "number": 38,
+        "leg": null
+      },
+      "date": "1983-06-11",
+      "home": "Bologna",
+      "away": "Monza",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2272,
+      "mins": {
+        "boschin-oriano": 90,
+        "treggia-claudio": 90,
+        "fabbri-franco": 90,
+        "frappampina-angelo": 90,
+        "logozzo-antonio": 90,
+        "roselli-giorgio": 75,
+        "marocchi-giancarlo": 90,
+        "sclosa-claudio": 90,
+        "colomba-franco": 90,
+        "marocchi-marco": 90,
+        "russo-roberto": 46,
+        "macina-marco": 45,
+        "sacchetti-paolo": 16
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "fabbri-franco",
+          "player_name": "Fabbri F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marronaro L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "colomba-franco",
+          "player_name": "Colomba F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marronaro L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boschin-oriano",
+          "treggia-claudio",
+          "fabbri-franco",
+          "frappampina-angelo",
+          "logozzo-antonio",
+          "roselli-giorgio",
+          "marocchi-giancarlo",
+          "sclosa-claudio",
+          "colomba-franco",
+          "marocchi-marco",
+          "russo-roberto"
+        ],
+        "bench": [
+          "macina-marco",
+          "sacchetti-paolo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "macina-marco",
+          "out": "russo-roberto"
+        },
+        {
+          "min": 75,
+          "extra": null,
+          "in": "sacchetti-paolo",
+          "out": "roselli-giorgio"
+        }
+      ]
+    }
+  ]
 }

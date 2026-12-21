@@ -28,9 +28,19 @@
       "coach": "bernardini-fulvio",
       "city": "San Benedetto del Tronto",
       "num": 1434,
-      "goals_unknown": true,
       "mins": {},
-      "events": []
+      "events": [
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
     },
     {
       "id": "1962-09-16-vicenza-serie-a",
@@ -1181,14 +1191,83 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1448,
-      "goals_unknown": true,
       "shootout_unknown": true,
-      "mins": {},
-      "events": []
+      "mins": {
+        "cimpiel-paolo": 120,
+        "capra-bruno": 120,
+        "pavinato-mirko": 120,
+        "furlanis-carlo": 120,
+        "rossini-mario": 120,
+        "lorenzini-edmondo": 120,
+        "franzini-bruno": 120,
+        "demarco-hector": 120,
+        "perani-marino": 120,
+        "renna-antonio": 120,
+        "haller-helmut": 120
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "rossini-mario",
+          "player_name": "Rossini M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Peiró",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Piaceri",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "rossini-mario",
+          "lorenzini-edmondo",
+          "franzini-bruno",
+          "demarco-hector",
+          "perani-marino",
+          "renna-antonio",
+          "haller-helmut"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1962-12-09-catania-serie-a",
@@ -3138,14 +3217,63 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Budapest",
       "num": 1472,
       "country": "Ungheria",
-      "goals_unknown": true,
-      "mins": {},
-      "events": []
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "janich-francesco": 90,
+        "tumburus-paride": 90,
+        "furlanis-carlo": 90,
+        "fogli-romano": 90,
+        "franzini-bruno": 90,
+        "demarco-hector": 90,
+        "renna-antonio": 90,
+        "corradi-sidio": 90,
+        "pace-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kuti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lanczkor",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "janich-francesco",
+          "tumburus-paride",
+          "furlanis-carlo",
+          "fogli-romano",
+          "franzini-bruno",
+          "demarco-hector",
+          "renna-antonio",
+          "corradi-sidio",
+          "pace-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1963-06-05-mtk-budapest-coppa-mitropa",
@@ -3170,13 +3298,52 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1473,
-      "goals_unknown": true,
-      "mins": {},
-      "events": []
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "furlanis-carlo": 90,
+        "fogli-romano": 90,
+        "nonino-lorenzo": 90,
+        "franzini-bruno": 90,
+        "perani-marino": 90,
+        "renna-antonio": 90,
+        "haller-helmut": 90,
+        "nielsen-harald": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kuti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "fogli-romano",
+          "nonino-lorenzo",
+          "franzini-bruno",
+          "perani-marino",
+          "renna-antonio",
+          "haller-helmut",
+          "nielsen-harald"
+        ],
+        "bench": []
+      },
+      "subs": []
     }
   ]
 }

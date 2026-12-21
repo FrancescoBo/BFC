@@ -24,12 +24,41 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Ferrara",
       "num": 1681,
-      "mins": {},
-      "events": []
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "muiesan-lucio": 90,
+        "savoldi-giuseppe": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "turra-faustino",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1968-09-15-lazio-coppa-italia",
@@ -54,11 +83,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Roma",
       "num": 1682,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "furlanis-carlo": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "gregori-ivan": 90,
+        "pascutti-ezio": 56,
+        "pace-bruno": 90,
+        "savoldi-giuseppe": 90,
+        "quadalti-roberto": 35
+      },
       "events": [
         {
           "type": "goal",
@@ -79,6 +121,32 @@
           "player_name": "Ghio",
           "assist": null,
           "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "furlanis-carlo",
+          "roversi-tazio",
+          "turra-faustino",
+          "gregori-ivan",
+          "pascutti-ezio",
+          "pace-bruno",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "quadalti-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 56,
+          "extra": null,
+          "in": "quadalti-roberto",
+          "out": "pascutti-ezio"
         }
       ]
     },
@@ -105,11 +173,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Bologna",
       "num": 1683,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "perani-marino": 50,
+        "savoldi-giuseppe": 90,
+        "pace-bruno": 41
+      },
       "events": [
         {
           "type": "goal",
@@ -161,6 +242,32 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "turra-faustino",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pace-bruno"
+        ]
+      },
+      "subs": [
+        {
+          "min": 50,
+          "extra": null,
+          "in": "pace-bruno",
+          "out": "perani-marino"
+        }
       ]
     },
     {
@@ -186,11 +293,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Bologna",
       "num": 1684,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 46,
+        "turra-faustino": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90,
+        "perani-marino": 90,
+        "savoldi-giuseppe": 90,
+        "pace-bruno": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -221,6 +341,32 @@
           "player_name": "Cordova",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "turra-faustino",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pace-bruno"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pace-bruno",
+          "out": "roversi-tazio"
         }
       ]
     },
@@ -317,12 +463,26 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Basilea",
       "num": 1686,
       "country": "Svizzera",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "quadalti-roberto": 46,
+        "turra-faustino": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 43,
+        "pace-bruno": 90,
+        "muiesan-lucio": 90,
+        "battisodo-franco": 48,
+        "savoldi-giuseppe": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -353,6 +513,39 @@
           "player_name": "Savoldi G.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "quadalti-roberto",
+          "turra-faustino",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "muiesan-lucio"
+        ],
+        "bench": [
+          "battisodo-franco",
+          "savoldi-giuseppe"
+        ]
+      },
+      "subs": [
+        {
+          "min": 43,
+          "extra": null,
+          "in": "battisodo-franco",
+          "out": "bulgarelli-giacomo"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "savoldi-giuseppe",
+          "out": "quadalti-roberto"
         }
       ]
     },
@@ -739,12 +932,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Belgrado",
       "num": 1691,
       "country": "Serbia",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "muiesan-lucio": 90,
+        "savoldi-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -756,7 +961,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "turra-faustino",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "pace-bruno",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1968-11-10-napoli-serie-a",
@@ -961,11 +1183,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Bologna",
       "num": 1694,
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "turra-faustino": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 52,
+        "pace-bruno": 90,
+        "muiesan-lucio": 90,
+        "battisodo-franco": 39
+      },
       "events": [
         {
           "type": "goal",
@@ -986,6 +1221,32 @@
           "player_name": "Santrac",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "turra-faustino",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "pascutti-ezio",
+          "pace-bruno",
+          "muiesan-lucio"
+        ],
+        "bench": [
+          "battisodo-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 52,
+          "extra": null,
+          "in": "battisodo-franco",
+          "out": "pascutti-ezio"
         }
       ]
     },

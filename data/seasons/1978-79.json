@@ -1,2955 +1,2955 @@
 {
- "season": "1978/79",
- "matches": [
-  {
-   "id": "1978-08-30-bari-coppa-italia",
-   "season": "1978/79",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 2",
-    "stage": "group",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1978-08-30",
-   "home": "Bologna",
-   "away": "Bari",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2088,
-   "mins": {
-    "mancini-franco": 90,
-    "bachlechner-klaus": 90,
-    "garuti-stefano": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 80,
-    "paris-adelmo": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90,
-    "nanni-franco": 11
-   },
-   "events": [
+  "season": "1978/79",
+  "matches": [
     {
-     "type": "goal",
-     "min": 62,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Gaudino L.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "mancini-franco",
-     "bachlechner-klaus",
-     "garuti-stefano",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "nanni-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 80,
-     "extra": null,
-     "in": "nanni-franco",
-     "out": "maselli-claudio"
-    }
-   ]
-  },
-  {
-   "id": "1978-09-03-vicenza-coppa-italia",
-   "season": "1978/79",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 2",
-    "stage": "group",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1978-09-03",
-   "home": "Vicenza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Vicenza",
-   "num": 2089,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "garuti-stefano": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 46,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "nanni-franco": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 90,
-    "bordon-antonio": 90,
-    "cresci-franco": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 21,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Prestanti V.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-08-30-bari-coppa-italia",
+      "season": "1978/79",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 2",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1978-08-30",
+      "home": "Bologna",
+      "away": "Bari",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2088,
+      "mins": {
+        "mancini-franco": 90,
+        "bachlechner-klaus": 90,
+        "garuti-stefano": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 80,
+        "paris-adelmo": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90,
+        "nanni-franco": 11
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gaudino L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bachlechner-klaus",
+          "garuti-stefano",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "nanni-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 80,
+          "extra": null,
+          "in": "nanni-franco",
+          "out": "maselli-claudio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 78,
-     "extra": null,
-     "team": "BOL",
-     "player": "mastalli-ennio",
-     "player_name": "Mastalli E.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "garuti-stefano",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "nanni-franco",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "cresci-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "cresci-franco",
-     "out": "roversi-tazio"
-    }
-   ]
-  },
-  {
-   "id": "1978-09-10-lazio-coppa-italia",
-   "season": "1978/79",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 2",
-    "stage": "group",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1978-09-10",
-   "home": "Bologna",
-   "away": "Lazio",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2090,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "garuti-stefano": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 46,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 90,
-    "tagliaferri-gian-pietro": 37,
-    "bordon-antonio": 90,
-    "nanni-franco": 54,
-    "cresci-franco": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 34,
-     "extra": null,
-     "team": "BOL",
-     "player": "bordon-antonio",
-     "player_name": "Bordon A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-09-03-vicenza-coppa-italia",
+      "season": "1978/79",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 2",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1978-09-03",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Vicenza",
+      "num": 2089,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "garuti-stefano": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 46,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 90,
+        "bordon-antonio": 90,
+        "cresci-franco": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prestanti V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "mastalli-ennio",
+          "player_name": "Mastalli E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "garuti-stefano",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "nanni-franco",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "cresci-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "cresci-franco",
+          "out": "roversi-tazio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 55,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Giordano B.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "garuti-stefano",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "tagliaferri-gian-pietro",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "nanni-franco",
-     "cresci-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 37,
-     "extra": null,
-     "in": "nanni-franco",
-     "out": "tagliaferri-gian-pietro"
+      "id": "1978-09-10-lazio-coppa-italia",
+      "season": "1978/79",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 2",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1978-09-10",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2090,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "garuti-stefano": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 46,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 90,
+        "tagliaferri-gian-pietro": 37,
+        "bordon-antonio": 90,
+        "nanni-franco": 54,
+        "cresci-franco": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "bordon-antonio",
+          "player_name": "Bordon A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Giordano B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "garuti-stefano",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "tagliaferri-gian-pietro",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "nanni-franco",
+          "cresci-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 37,
+          "extra": null,
+          "in": "nanni-franco",
+          "out": "tagliaferri-gian-pietro"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "cresci-franco",
+          "out": "roversi-tazio"
+        }
+      ]
     },
     {
-     "min": 46,
-     "extra": null,
-     "in": "cresci-franco",
-     "out": "roversi-tazio"
-    }
-   ]
-  },
-  {
-   "id": "1978-09-17-pistoiese-coppa-italia",
-   "season": "1978/79",
-   "competition": "Coppa Italia",
-   "round": {
-    "label": "Girone 2",
-    "stage": "group",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1978-09-17",
-   "home": "Pistoiese",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Pistoia",
-   "num": 2091,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 46,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "juliano-antonio": 90,
-    "tagliaferri-gian-pietro": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90,
-    "cresci-franco": 45
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "juliano-antonio",
-     "tagliaferri-gian-pietro",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "cresci-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "cresci-franco",
-     "out": "roversi-tazio"
-    }
-   ]
-  },
-  {
-   "id": "1978-10-01-inter-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "1",
-    "stage": "matchday",
-    "number": 1,
-    "leg": null
-   },
-   "date": "1978-10-01",
-   "home": "Bologna",
-   "away": "Inter",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2092,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "paris-adelmo": 46,
-    "maselli-claudio": 90,
-    "mastalli-ennio": 90,
-    "tagliaferri-gian-pietro": 90,
-    "colomba-franco": 90,
-    "bordon-antonio": 90,
-    "cresci-franco": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 78,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Muraro C.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "paris-adelmo",
-     "maselli-claudio",
-     "mastalli-ennio",
-     "tagliaferri-gian-pietro",
-     "colomba-franco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "cresci-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "cresci-franco",
-     "out": "paris-adelmo"
-    }
-   ]
-  },
-  {
-   "id": "1978-10-08-ascoli-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "2",
-    "stage": "matchday",
-    "number": 2,
-    "leg": null
-   },
-   "date": "1978-10-08",
-   "home": "Ascoli",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Ascoli Piceno",
-   "num": 2093,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "tagliaferri-gian-pietro": 90,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 40,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Moro A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-09-17-pistoiese-coppa-italia",
+      "season": "1978/79",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 2",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1978-09-17",
+      "home": "Pistoiese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Pistoia",
+      "num": 2091,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 46,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "juliano-antonio": 90,
+        "tagliaferri-gian-pietro": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90,
+        "cresci-franco": 45
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "juliano-antonio",
+          "tagliaferri-gian-pietro",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "cresci-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "cresci-franco",
+          "out": "roversi-tazio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 55,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Anastasi P.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-10-01-inter-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1978-10-01",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2092,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "paris-adelmo": 46,
+        "maselli-claudio": 90,
+        "mastalli-ennio": 90,
+        "tagliaferri-gian-pietro": 90,
+        "colomba-franco": 90,
+        "bordon-antonio": 90,
+        "cresci-franco": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muraro C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "paris-adelmo",
+          "maselli-claudio",
+          "mastalli-ennio",
+          "tagliaferri-gian-pietro",
+          "colomba-franco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "cresci-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "cresci-franco",
+          "out": "paris-adelmo"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 70,
-     "extra": null,
-     "team": "BOL",
-     "player": "maselli-claudio",
-     "player_name": "Maselli C.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-10-08-ascoli-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1978-10-08",
+      "home": "Ascoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Ascoli Piceno",
+      "num": 2093,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "tagliaferri-gian-pietro": 90,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Moro A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Anastasi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "maselli-claudio",
+          "player_name": "Maselli C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "vincenzi-francesco",
+          "player_name": "Vincenzi F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "tagliaferri-gian-pietro",
+          "colomba-franco",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 75,
-     "extra": null,
-     "team": "BOL",
-     "player": "vincenzi-francesco",
-     "player_name": "Vincenzi F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "tagliaferri-gian-pietro",
-     "colomba-franco",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1978-10-15-vicenza-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "3",
-    "stage": "matchday",
-    "number": 3,
-    "leg": null
-   },
-   "date": "1978-10-15",
-   "home": "Bologna",
-   "away": "Vicenza",
-   "score": {
-    "ft": [
-     5,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2094,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 81,
-    "sali-renato": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "tagliaferri-gian-pietro": 90,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90,
-    "roversi-tazio": 10
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 17,
-     "extra": null,
-     "team": "BOL",
-     "player": "bordon-antonio",
-     "player_name": "Bordon A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-10-15-vicenza-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1978-10-15",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          5,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2094,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 81,
+        "sali-renato": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "tagliaferri-gian-pietro": 90,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90,
+        "roversi-tazio": 10
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "bordon-antonio",
+          "player_name": "Bordon A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Faloppa R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "vincenzi-francesco",
+          "player_name": "Vincenzi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "bordon-antonio",
+          "player_name": "Bordon A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Guidetti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "vincenzi-francesco",
+          "player_name": "Vincenzi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galli E.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "sali-renato",
+          "maselli-claudio",
+          "paris-adelmo",
+          "tagliaferri-gian-pietro",
+          "colomba-franco",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "roversi-tazio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 81,
+          "extra": null,
+          "in": "roversi-tazio",
+          "out": "cresci-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 32,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Faloppa R.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-10-22-roma-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1978-10-22",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Roma",
+      "num": 2095,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 90,
+        "sali-renato": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "juliano-antonio": 90,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "De Nadai M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pruzzo R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "sali-renato",
+          "maselli-claudio",
+          "paris-adelmo",
+          "juliano-antonio",
+          "colomba-franco",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 35,
-     "extra": null,
-     "team": "BOL",
-     "player": "vincenzi-francesco",
-     "player_name": "Vincenzi F.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-10-29-juventus-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1978-10-29",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2096,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 75,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90,
+        "garuti-stefano": 16
+      },
+      "events": [
+        {
+          "type": "card",
+          "card": "red",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morini F.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "garuti-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "garuti-stefano",
+          "out": "bellugi-mauro"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 50,
-     "extra": null,
-     "team": "BOL",
-     "player": "bordon-antonio",
-     "player_name": "Bordon A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-11-05-fiorentina-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1978-11-05",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Firenze",
+      "num": 2097,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "vincenzi-francesco": 46,
+        "bordon-antonio": 90,
+        "tagliaferri-gian-pietro": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Amenta M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "tagliaferri-gian-pietro"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "tagliaferri-gian-pietro",
+          "out": "vincenzi-francesco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 52,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Guidetti M.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-11-12-avellino-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1978-11-12",
+      "home": "Bologna",
+      "away": "Avellino",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2098,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "tagliaferri-gian-pietro": 90,
+        "colomba-franco": 90,
+        "morra-michele": 46,
+        "bordon-antonio": 90,
+        "mastalli-ennio": 45
+      },
+      "events": [
+        {
+          "type": "card",
+          "card": "red",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Roggi M.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "tagliaferri-gian-pietro",
+          "colomba-franco",
+          "morra-michele",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "morra-michele"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 58,
-     "extra": null,
-     "team": "BOL",
-     "player": "vincenzi-francesco",
-     "player_name": "Vincenzi F.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-11-19-atalanta-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1978-11-19",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bergamo",
+      "num": 2099,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "colomba-franco",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 81,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Galli E.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "sali-renato",
-     "maselli-claudio",
-     "paris-adelmo",
-     "tagliaferri-gian-pietro",
-     "colomba-franco",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "roversi-tazio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 81,
-     "extra": null,
-     "in": "roversi-tazio",
-     "out": "cresci-franco"
-    }
-   ]
-  },
-  {
-   "id": "1978-10-22-roma-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "4",
-    "stage": "matchday",
-    "number": 4,
-    "leg": null
-   },
-   "date": "1978-10-22",
-   "home": "Roma",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Roma",
-   "num": 2095,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 90,
-    "sali-renato": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "juliano-antonio": 90,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 17,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "De Nadai M.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-11-26-catanzaro-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1978-11-26",
+      "home": "Bologna",
+      "away": "Catanzaro",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2100,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "paris-adelmo",
+          "player_name": "Paris A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zanini M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "colomba-franco",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 53,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pruzzo R.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "sali-renato",
-     "maselli-claudio",
-     "paris-adelmo",
-     "juliano-antonio",
-     "colomba-franco",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1978-10-29-juventus-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "5",
-    "stage": "matchday",
-    "number": 5,
-    "leg": null
-   },
-   "date": "1978-10-29",
-   "home": "Bologna",
-   "away": "Juventus",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2096,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 75,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90,
-    "garuti-stefano": 16
-   },
-   "events": [
-    {
-     "type": "card",
-     "card": "red",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Morini F.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "garuti-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 75,
-     "extra": null,
-     "in": "garuti-stefano",
-     "out": "bellugi-mauro"
-    }
-   ]
-  },
-  {
-   "id": "1978-11-05-fiorentina-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "6",
-    "stage": "matchday",
-    "number": 6,
-    "leg": null
-   },
-   "date": "1978-11-05",
-   "home": "Fiorentina",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Firenze",
-   "num": 2097,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "vincenzi-francesco": 46,
-    "bordon-antonio": 90,
-    "tagliaferri-gian-pietro": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Amenta M.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "tagliaferri-gian-pietro"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "tagliaferri-gian-pietro",
-     "out": "vincenzi-francesco"
-    }
-   ]
-  },
-  {
-   "id": "1978-11-12-avellino-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "7",
-    "stage": "matchday",
-    "number": 7,
-    "leg": null
-   },
-   "date": "1978-11-12",
-   "home": "Bologna",
-   "away": "Avellino",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2098,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "tagliaferri-gian-pietro": 90,
-    "colomba-franco": 90,
-    "morra-michele": 46,
-    "bordon-antonio": 90,
-    "mastalli-ennio": 45
-   },
-   "events": [
-    {
-     "type": "card",
-     "card": "red",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Roggi M.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "tagliaferri-gian-pietro",
-     "colomba-franco",
-     "morra-michele",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "morra-michele"
-    }
-   ]
-  },
-  {
-   "id": "1978-11-19-atalanta-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "8",
-    "stage": "matchday",
-    "number": 8,
-    "leg": null
-   },
-   "date": "1978-11-19",
-   "home": "Atalanta",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bergamo",
-   "num": 2099,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "colomba-franco",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1978-11-26-catanzaro-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "9",
-    "stage": "matchday",
-    "number": 9,
-    "leg": null
-   },
-   "date": "1978-11-26",
-   "home": "Bologna",
-   "away": "Catanzaro",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2100,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 23,
-     "extra": null,
-     "team": "BOL",
-     "player": "paris-adelmo",
-     "player_name": "Paris A.",
-     "assist": null,
-     "kind": "penalty"
+      "id": "1978-12-03-verona-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1978-12-03",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Verona",
+      "num": 2101,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "colomba-franco": 46,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90,
+        "tagliaferri-gian-pietro": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Musiello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "colomba-franco",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "tagliaferri-gian-pietro"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "tagliaferri-gian-pietro",
+          "out": "colomba-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 61,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Zanini M.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "colomba-franco",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1978-12-03-verona-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "10",
-    "stage": "matchday",
-    "number": 10,
-    "leg": null
-   },
-   "date": "1978-12-03",
-   "home": "Verona",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Verona",
-   "num": 2101,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "colomba-franco": 46,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90,
-    "tagliaferri-gian-pietro": 45
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 8,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Musiello G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "colomba-franco",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "tagliaferri-gian-pietro"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "tagliaferri-gian-pietro",
-     "out": "colomba-franco"
-    }
-   ]
-  },
-  {
-   "id": "1978-12-10-lazio-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "11",
-    "stage": "matchday",
-    "number": 11,
-    "leg": null
-   },
-   "date": "1978-12-10",
-   "home": "Lazio",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Roma",
-   "num": 2102,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "tagliaferri-gian-pietro": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 64,
-    "mastalli-ennio": 27
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 77,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Wilson G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "tagliaferri-gian-pietro",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 64,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "bordon-antonio"
-    }
-   ]
-  },
-  {
-   "id": "1978-12-17-napoli-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "12",
-    "stage": "matchday",
-    "number": 12,
-    "leg": null
-   },
-   "date": "1978-12-17",
-   "home": "Bologna",
-   "away": "Napoli",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "pesaola-bruno",
-   "city": "Bologna",
-   "num": 2103,
-   "mins": {
-    "memo-maurizio": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 48,
-     "extra": null,
-     "team": "BOL",
-     "player": "bordon-antonio",
-     "player_name": "Bordon A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-12-10-lazio-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1978-12-10",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Roma",
+      "num": 2102,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "tagliaferri-gian-pietro": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 64,
+        "mastalli-ennio": 27
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Wilson G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "tagliaferri-gian-pietro",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 64,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "bordon-antonio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 68,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Savoldi G.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "colomba-franco",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1979-01-07-torino-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "13",
-    "stage": "matchday",
-    "number": 13,
-    "leg": null
-   },
-   "date": "1979-01-07",
-   "home": "Torino",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "perani-marino",
-   "city": "Torino",
-   "num": 2104,
-   "mins": {
-    "memo-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "garuti-stefano": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 90,
-    "tagliaferri-gian-pietro": 57,
-    "colomba-franco": 90,
-    "bordon-antonio": 90,
-    "rossi-leonardo": 34
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 24,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Greco G.",
-     "assist": null,
-     "kind": "open"
+      "id": "1978-12-17-napoli-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1978-12-17",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "pesaola-bruno",
+      "city": "Bologna",
+      "num": 2103,
+      "mins": {
+        "memo-maurizio": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "bordon-antonio",
+          "player_name": "Bordon A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "colomba-franco",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 41,
-     "extra": null,
-     "team": "BOL",
-     "player": "juliano-antonio",
-     "player_name": "Juliano A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-01-07-torino-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1979-01-07",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perani-marino",
+      "city": "Torino",
+      "num": 2104,
+      "mins": {
+        "memo-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 90,
+        "tagliaferri-gian-pietro": 57,
+        "colomba-franco": 90,
+        "bordon-antonio": 90,
+        "rossi-leonardo": 34
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Greco G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "juliano-antonio",
+          "player_name": "Juliano A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sala P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Graziani F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bachlechner-klaus",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "tagliaferri-gian-pietro",
+          "colomba-franco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "rossi-leonardo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 57,
+          "extra": null,
+          "in": "rossi-leonardo",
+          "out": "tagliaferri-gian-pietro"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 70,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Sala P.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-01-14-milan-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1979-01-14",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perani-marino",
+      "city": "Bologna",
+      "num": 2105,
+      "mins": {
+        "memo-maurizio": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "mastalli-ennio": 47,
+        "tagliaferri-gian-pietro": 90,
+        "colomba-franco": 90,
+        "bordon-antonio": 90,
+        "vincenzi-francesco": 44
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maldera A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "memo-maurizio",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "garuti-stefano",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "mastalli-ennio",
+          "tagliaferri-gian-pietro",
+          "colomba-franco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "vincenzi-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 47,
+          "extra": null,
+          "in": "vincenzi-francesco",
+          "out": "mastalli-ennio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 76,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Graziani F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bachlechner-klaus",
-     "garuti-stefano",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "tagliaferri-gian-pietro",
-     "colomba-franco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "rossi-leonardo"
-    ]
-   },
-   "subs": [
-    {
-     "min": 57,
-     "extra": null,
-     "in": "rossi-leonardo",
-     "out": "tagliaferri-gian-pietro"
-    }
-   ]
-  },
-  {
-   "id": "1979-01-14-milan-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "14",
-    "stage": "matchday",
-    "number": 14,
-    "leg": null
-   },
-   "date": "1979-01-14",
-   "home": "Bologna",
-   "away": "Milan",
-   "score": {
-    "ft": [
-     0,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "perani-marino",
-   "city": "Bologna",
-   "num": 2105,
-   "mins": {
-    "memo-maurizio": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "mastalli-ennio": 47,
-    "tagliaferri-gian-pietro": 90,
-    "colomba-franco": 90,
-    "bordon-antonio": 90,
-    "vincenzi-francesco": 44
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 61,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Maldera A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "memo-maurizio",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "garuti-stefano",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "mastalli-ennio",
-     "tagliaferri-gian-pietro",
-     "colomba-franco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "vincenzi-francesco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 47,
-     "extra": null,
-     "in": "vincenzi-francesco",
-     "out": "mastalli-ennio"
-    }
-   ]
-  },
-  {
-   "id": "1979-01-21-perugia-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "15",
-    "stage": "matchday",
-    "number": 15,
-    "leg": null
-   },
-   "date": "1979-01-21",
-   "home": "Perugia",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     3,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "perani-marino",
-   "city": "Perugia",
-   "num": 2106,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 55,
-    "maselli-claudio": 90,
-    "castronaro-angelo": 90,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90,
-    "mastalli-ennio": 36
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 25,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Casarsa G.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-01-21-perugia-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1979-01-21",
+      "home": "Perugia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perani-marino",
+      "city": "Perugia",
+      "num": 2106,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 55,
+        "maselli-claudio": 90,
+        "castronaro-angelo": 90,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90,
+        "mastalli-ennio": 36
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Casarsa G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Speggiorin W.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Casarsa G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "bordon-antonio",
+          "player_name": "Bordon A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "vincenzi-francesco",
+          "player_name": "Vincenzi F.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "garuti-stefano",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "castronaro-angelo",
+          "colomba-franco",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 55,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "roversi-tazio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 58,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Speggiorin W.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-01-28-inter-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1979-01-28",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perani-marino",
+      "city": "Milano",
+      "num": 2107,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "castronaro-angelo": 90,
+        "tagliaferri-gian-pietro": 90,
+        "colomba-franco": 90,
+        "bergossi-alberto": 71,
+        "bordon-antonio": 90,
+        "mastalli-ennio": 20
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "cresci-franco",
+          "garuti-stefano",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "castronaro-angelo",
+          "tagliaferri-gian-pietro",
+          "colomba-franco",
+          "bergossi-alberto",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 71,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "bergossi-alberto"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 68,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Casarsa G.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-02-04-ascoli-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1979-02-04",
+      "home": "Bologna",
+      "away": "Ascoli",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perani-marino",
+      "city": "Bologna",
+      "num": 2108,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "garuti-stefano": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "colomba-franco": 90,
+        "bergossi-alberto": 90,
+        "bordon-antonio": 57,
+        "mastalli-ennio": 34
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "garuti-stefano",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "colomba-franco",
+          "bergossi-alberto",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 57,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "bordon-antonio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 76,
-     "extra": null,
-     "team": "BOL",
-     "player": "bordon-antonio",
-     "player_name": "Bordon A.",
-     "assist": null,
-     "kind": "penalty"
+      "id": "1979-02-11-vicenza-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1979-02-11",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perani-marino",
+      "city": "Vicenza",
+      "num": 2109,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 75,
+        "garuti-stefano": 90,
+        "sali-renato": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "mastalli-ennio": 90,
+        "colomba-franco": 90,
+        "bordon-antonio": 90,
+        "vincenzi-francesco": 16
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cerilli F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "mastalli-ennio",
+          "player_name": "Mastalli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rosi P.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "garuti-stefano",
+          "sali-renato",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "mastalli-ennio",
+          "colomba-franco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "vincenzi-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "in": "vincenzi-francesco",
+          "out": "cresci-franco"
+        }
+      ]
     },
     {
-     "type": "card",
-     "card": "red",
-     "min": 90,
-     "extra": null,
-     "team": "BOL",
-     "player": "vincenzi-francesco",
-     "player_name": "Vincenzi F.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "garuti-stefano",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "castronaro-angelo",
-     "colomba-franco",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 55,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "roversi-tazio"
-    }
-   ]
-  },
-  {
-   "id": "1979-01-28-inter-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "16",
-    "stage": "matchday",
-    "number": 16,
-    "leg": null
-   },
-   "date": "1979-01-28",
-   "home": "Inter",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "perani-marino",
-   "city": "Milano",
-   "num": 2107,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "cresci-franco": 90,
-    "garuti-stefano": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "castronaro-angelo": 90,
-    "tagliaferri-gian-pietro": 90,
-    "colomba-franco": 90,
-    "bergossi-alberto": 71,
-    "bordon-antonio": 90,
-    "mastalli-ennio": 20
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "cresci-franco",
-     "garuti-stefano",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "castronaro-angelo",
-     "tagliaferri-gian-pietro",
-     "colomba-franco",
-     "bergossi-alberto",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 71,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "bergossi-alberto"
-    }
-   ]
-  },
-  {
-   "id": "1979-02-04-ascoli-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "17",
-    "stage": "matchday",
-    "number": 17,
-    "leg": null
-   },
-   "date": "1979-02-04",
-   "home": "Bologna",
-   "away": "Ascoli",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "perani-marino",
-   "city": "Bologna",
-   "num": 2108,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "garuti-stefano": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "colomba-franco": 90,
-    "bergossi-alberto": 90,
-    "bordon-antonio": 57,
-    "mastalli-ennio": 34
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "garuti-stefano",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "colomba-franco",
-     "bergossi-alberto",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 57,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "bordon-antonio"
-    }
-   ]
-  },
-  {
-   "id": "1979-02-11-vicenza-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "18",
-    "stage": "matchday",
-    "number": 18,
-    "leg": null
-   },
-   "date": "1979-02-11",
-   "home": "Vicenza",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "perani-marino",
-   "city": "Vicenza",
-   "num": 2109,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 75,
-    "garuti-stefano": 90,
-    "sali-renato": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "mastalli-ennio": 90,
-    "colomba-franco": 90,
-    "bordon-antonio": 90,
-    "vincenzi-francesco": 16
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 8,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Cerilli F.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-02-18-roma-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1979-02-18",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perani-marino",
+      "city": "Bologna",
+      "num": 2110,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "garuti-stefano": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 60,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "mastalli-ennio": 90,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90,
+        "cresci-franco": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pruzzo R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Di Bartolomei A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "cresci-franco",
+          "player_name": "Cresci F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "garuti-stefano",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "mastalli-ennio",
+          "colomba-franco",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "cresci-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "cresci-franco",
+          "out": "roversi-tazio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 32,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rossi P.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-03-04-juventus-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1979-03-04",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Torino",
+      "num": 2111,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 53,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "colomba-franco": 90,
+        "bordon-antonio": 90,
+        "mastalli-ennio": 38
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Verza V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "castronaro-angelo",
+          "player_name": "Castronaro A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "colomba-franco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 53,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "cresci-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "BOL",
-     "player": "mastalli-ennio",
-     "player_name": "Mastalli E.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-03-11-fiorentina-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1979-03-11",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2112,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 46,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 90,
+        "colomba-franco": 90,
+        "bordon-antonio": 90,
+        "vincenzi-francesco": 45
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "colomba-franco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "vincenzi-francesco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "vincenzi-francesco",
+          "out": "cresci-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 80,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Rosi P.",
-     "assist": null,
-     "kind": "own_goal"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "garuti-stefano",
-     "sali-renato",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "mastalli-ennio",
-     "colomba-franco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "vincenzi-francesco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 75,
-     "extra": null,
-     "in": "vincenzi-francesco",
-     "out": "cresci-franco"
-    }
-   ]
-  },
-  {
-   "id": "1979-02-18-roma-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "19",
-    "stage": "matchday",
-    "number": 19,
-    "leg": null
-   },
-   "date": "1979-02-18",
-   "home": "Bologna",
-   "away": "Roma",
-   "score": {
-    "ft": [
-     1,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "perani-marino",
-   "city": "Bologna",
-   "num": 2110,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "garuti-stefano": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 60,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "mastalli-ennio": 90,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90,
-    "cresci-franco": 31
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 22,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pruzzo R.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-03-18-avellino-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1979-03-18",
+      "home": "Avellino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Avellino",
+      "num": 2113,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bellugi-mauro": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 60,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 31
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "colomba-franco",
+          "vincenzi-francesco"
+        ],
+        "bench": [
+          "bordon-antonio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "bordon-antonio",
+          "out": "mastalli-ennio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 28,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Di Bartolomei A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-03-25-atalanta-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1979-03-25",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2114,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bellugi-mauro": 53,
+        "bachlechner-klaus": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 90,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "cresci-franco": 38
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "maselli-claudio",
+          "player_name": "Maselli C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mei G.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bellugi-mauro",
+          "bachlechner-klaus",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "colomba-franco",
+          "vincenzi-francesco"
+        ],
+        "bench": [
+          "cresci-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 53,
+          "extra": null,
+          "in": "cresci-franco",
+          "out": "bellugi-mauro"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 82,
-     "extra": null,
-     "team": "BOL",
-     "player": "cresci-franco",
-     "player_name": "Cresci F.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "garuti-stefano",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "mastalli-ennio",
-     "colomba-franco",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "cresci-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "cresci-franco",
-     "out": "roversi-tazio"
-    }
-   ]
-  },
-  {
-   "id": "1979-03-04-juventus-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "20",
-    "stage": "matchday",
-    "number": 20,
-    "leg": null
-   },
-   "date": "1979-03-04",
-   "home": "Juventus",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Torino",
-   "num": 2111,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 53,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "colomba-franco": 90,
-    "bordon-antonio": 90,
-    "mastalli-ennio": 38
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 47,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Verza V.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-04-01-catanzaro-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1979-04-01",
+      "home": "Catanzaro",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Catanzaro",
+      "num": 2115,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "garuti-stefano": 90,
+        "sali-renato": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 90,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "garuti-stefano",
+          "sali-renato",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "colomba-franco",
+          "vincenzi-francesco"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
-     "type": "goal",
-     "min": 65,
-     "extra": null,
-     "team": "BOL",
-     "player": "castronaro-angelo",
-     "player_name": "Castronaro A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "colomba-franco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "mastalli-ennio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 53,
-     "extra": null,
-     "in": "mastalli-ennio",
-     "out": "cresci-franco"
-    }
-   ]
-  },
-  {
-   "id": "1979-03-11-fiorentina-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "21",
-    "stage": "matchday",
-    "number": 21,
-    "leg": null
-   },
-   "date": "1979-03-11",
-   "home": "Bologna",
-   "away": "Fiorentina",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2112,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 46,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 90,
-    "colomba-franco": 90,
-    "bordon-antonio": 90,
-    "vincenzi-francesco": 45
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "colomba-franco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "vincenzi-francesco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 46,
-     "extra": null,
-     "in": "vincenzi-francesco",
-     "out": "cresci-franco"
-    }
-   ]
-  },
-  {
-   "id": "1979-03-18-avellino-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "22",
-    "stage": "matchday",
-    "number": 22,
-    "leg": null
-   },
-   "date": "1979-03-18",
-   "home": "Avellino",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Avellino",
-   "num": 2113,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bellugi-mauro": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 60,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 31
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "colomba-franco",
-     "vincenzi-francesco"
-    ],
-    "bench": [
-     "bordon-antonio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "bordon-antonio",
-     "out": "mastalli-ennio"
-    }
-   ]
-  },
-  {
-   "id": "1979-03-25-atalanta-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "23",
-    "stage": "matchday",
-    "number": 23,
-    "leg": null
-   },
-   "date": "1979-03-25",
-   "home": "Bologna",
-   "away": "Atalanta",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2114,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bellugi-mauro": 53,
-    "bachlechner-klaus": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 90,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "cresci-franco": 38
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 57,
-     "extra": null,
-     "team": "BOL",
-     "player": "maselli-claudio",
-     "player_name": "Maselli C.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-04-08-verona-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1979-04-08",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2116,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 55,
+        "mastalli-ennio": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90,
+        "cresci-franco": 36
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "paris-adelmo",
+          "player_name": "Paris A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "cresci-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 55,
+          "extra": null,
+          "in": "cresci-franco",
+          "out": "juliano-antonio"
+        }
+      ]
     },
     {
-     "type": "card",
-     "card": "red",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Mei G.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bellugi-mauro",
-     "bachlechner-klaus",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "colomba-franco",
-     "vincenzi-francesco"
-    ],
-    "bench": [
-     "cresci-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 53,
-     "extra": null,
-     "in": "cresci-franco",
-     "out": "bellugi-mauro"
-    }
-   ]
-  },
-  {
-   "id": "1979-04-01-catanzaro-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "24",
-    "stage": "matchday",
-    "number": 24,
-    "leg": null
-   },
-   "date": "1979-04-01",
-   "home": "Catanzaro",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Catanzaro",
-   "num": 2115,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "garuti-stefano": 90,
-    "sali-renato": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 90,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "garuti-stefano",
-     "sali-renato",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "colomba-franco",
-     "vincenzi-francesco"
-    ],
-    "bench": []
-   },
-   "subs": []
-  },
-  {
-   "id": "1979-04-08-verona-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "25",
-    "stage": "matchday",
-    "number": 25,
-    "leg": null
-   },
-   "date": "1979-04-08",
-   "home": "Bologna",
-   "away": "Verona",
-   "score": {
-    "ft": [
-     1,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2116,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 55,
-    "mastalli-ennio": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90,
-    "cresci-franco": 36
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 31,
-     "extra": null,
-     "team": "BOL",
-     "player": "paris-adelmo",
-     "player_name": "Paris A.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "cresci-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 55,
-     "extra": null,
-     "in": "cresci-franco",
-     "out": "juliano-antonio"
-    }
-   ]
-  },
-  {
-   "id": "1979-04-14-lazio-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "26",
-    "stage": "matchday",
-    "number": 26,
-    "leg": null
-   },
-   "date": "1979-04-14",
-   "home": "Bologna",
-   "away": "Lazio",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2117,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 77,
-    "castronaro-angelo": 90,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90,
-    "garuti-stefano": 14
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 45,
-     "extra": null,
-     "team": "BOL",
-     "player": "paris-adelmo",
-     "player_name": "Paris A.",
-     "assist": null,
-     "kind": "penalty"
+      "id": "1979-04-14-lazio-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1979-04-14",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2117,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 77,
+        "castronaro-angelo": 90,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90,
+        "garuti-stefano": 14
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "paris-adelmo",
+          "player_name": "Paris A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "bordon-antonio",
+          "player_name": "Bordon A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Giordano B.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "card",
+          "card": "red",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Manfredonia L.",
+          "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "colomba-franco",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "garuti-stefano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 77,
+          "extra": null,
+          "in": "garuti-stefano",
+          "out": "paris-adelmo"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 70,
-     "extra": null,
-     "team": "BOL",
-     "player": "bordon-antonio",
-     "player_name": "Bordon A.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-04-22-napoli-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1979-04-22",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Napoli",
+      "num": 2118,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "sali-renato": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 69,
+        "colomba-franco": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 22
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pellegrini C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "vincenzi-francesco",
+          "player_name": "Vincenzi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vinazzani C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "sali-renato",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "colomba-franco",
+          "vincenzi-francesco"
+        ],
+        "bench": [
+          "bordon-antonio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 69,
+          "extra": null,
+          "in": "bordon-antonio",
+          "out": "mastalli-ennio"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Giordano B.",
-     "assist": null,
-     "kind": "penalty"
+      "id": "1979-04-29-torino-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1979-04-29",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2119,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 60,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90,
+        "colomba-franco": 31
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "juliano-antonio",
+          "player_name": "Juliano A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zaccarelli R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "colomba-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "colomba-franco",
+          "out": "maselli-claudio"
+        }
+      ]
     },
     {
-     "type": "card",
-     "card": "red",
-     "min": 90,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Manfredonia L.",
-     "reason": null
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "colomba-franco",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "garuti-stefano"
-    ]
-   },
-   "subs": [
-    {
-     "min": 77,
-     "extra": null,
-     "in": "garuti-stefano",
-     "out": "paris-adelmo"
-    }
-   ]
-  },
-  {
-   "id": "1979-04-22-napoli-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "27",
-    "stage": "matchday",
-    "number": 27,
-    "leg": null
-   },
-   "date": "1979-04-22",
-   "home": "Napoli",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     2,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Napoli",
-   "num": 2118,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "sali-renato": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 69,
-    "colomba-franco": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 22
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 8,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Pellegrini C.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-05-06-milan-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1979-05-06",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Milano",
+      "num": 2120,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 90,
+        "colomba-franco": 77,
+        "vincenzi-francesco": 90,
+        "sali-renato": 14
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "colomba-franco",
+          "vincenzi-francesco"
+        ],
+        "bench": [
+          "sali-renato"
+        ]
+      },
+      "subs": [
+        {
+          "min": 77,
+          "extra": null,
+          "in": "sali-renato",
+          "out": "colomba-franco"
+        }
+      ]
     },
     {
-     "type": "goal",
-     "min": 15,
-     "extra": null,
-     "team": "BOL",
-     "player": "vincenzi-francesco",
-     "player_name": "Vincenzi F.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 56,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Vinazzani C.",
-     "assist": null,
-     "kind": "open"
+      "id": "1979-05-13-perugia-serie-a",
+      "season": "1978/79",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1979-05-13",
+      "home": "Bologna",
+      "away": "Perugia",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Bologna",
+      "num": 2121,
+      "mins": {
+        "zinetti-giuseppe": 90,
+        "bachlechner-klaus": 90,
+        "cresci-franco": 78,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 90,
+        "castronaro-angelo": 90,
+        "juliano-antonio": 90,
+        "mastalli-ennio": 90,
+        "vincenzi-francesco": 90,
+        "bordon-antonio": 90,
+        "colomba-franco": 13
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bagni S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bagni S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "mastalli-ennio",
+          "player_name": "Mastalli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "bordon-antonio",
+          "player_name": "Bordon A.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "zinetti-giuseppe",
+          "bachlechner-klaus",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "castronaro-angelo",
+          "juliano-antonio",
+          "mastalli-ennio",
+          "vincenzi-francesco",
+          "bordon-antonio"
+        ],
+        "bench": [
+          "colomba-franco"
+        ]
+      },
+      "subs": [
+        {
+          "min": 78,
+          "extra": null,
+          "in": "colomba-franco",
+          "out": "cresci-franco"
+        }
+      ]
     }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "sali-renato",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "colomba-franco",
-     "vincenzi-francesco"
-    ],
-    "bench": [
-     "bordon-antonio"
-    ]
-   },
-   "subs": [
-    {
-     "min": 69,
-     "extra": null,
-     "in": "bordon-antonio",
-     "out": "mastalli-ennio"
-    }
-   ]
-  },
-  {
-   "id": "1979-04-29-torino-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "28",
-    "stage": "matchday",
-    "number": 28,
-    "leg": null
-   },
-   "date": "1979-04-29",
-   "home": "Bologna",
-   "away": "Torino",
-   "score": {
-    "ft": [
-     1,
-     1
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2119,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 60,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90,
-    "colomba-franco": 31
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 69,
-     "extra": null,
-     "team": "BOL",
-     "player": "juliano-antonio",
-     "player_name": "Juliano A.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 87,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Zaccarelli R.",
-     "assist": null,
-     "kind": "open"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "colomba-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 60,
-     "extra": null,
-     "in": "colomba-franco",
-     "out": "maselli-claudio"
-    }
-   ]
-  },
-  {
-   "id": "1979-05-06-milan-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "29",
-    "stage": "matchday",
-    "number": 29,
-    "leg": null
-   },
-   "date": "1979-05-06",
-   "home": "Milan",
-   "away": "Bologna",
-   "score": {
-    "ft": [
-     0,
-     0
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Milano",
-   "num": 2120,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 90,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 90,
-    "colomba-franco": 77,
-    "vincenzi-francesco": 90,
-    "sali-renato": 14
-   },
-   "events": [],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "colomba-franco",
-     "vincenzi-francesco"
-    ],
-    "bench": [
-     "sali-renato"
-    ]
-   },
-   "subs": [
-    {
-     "min": 77,
-     "extra": null,
-     "in": "sali-renato",
-     "out": "colomba-franco"
-    }
-   ]
-  },
-  {
-   "id": "1979-05-13-perugia-serie-a",
-   "season": "1978/79",
-   "competition": "Serie A",
-   "round": {
-    "label": "30",
-    "stage": "matchday",
-    "number": 30,
-    "leg": null
-   },
-   "date": "1979-05-13",
-   "home": "Bologna",
-   "away": "Perugia",
-   "score": {
-    "ft": [
-     2,
-     2
-    ],
-    "aet": null,
-    "pens": null
-   },
-   "excel_score": null,
-   "diretta": null,
-   "status": "enriched",
-   "coach": "cervellati-cesarino",
-   "city": "Bologna",
-   "num": 2121,
-   "mins": {
-    "zinetti-giuseppe": 90,
-    "bachlechner-klaus": 90,
-    "cresci-franco": 78,
-    "roversi-tazio": 90,
-    "maselli-claudio": 90,
-    "paris-adelmo": 90,
-    "castronaro-angelo": 90,
-    "juliano-antonio": 90,
-    "mastalli-ennio": 90,
-    "vincenzi-francesco": 90,
-    "bordon-antonio": 90,
-    "colomba-franco": 13
-   },
-   "events": [
-    {
-     "type": "goal",
-     "min": 31,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bagni S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 34,
-     "extra": null,
-     "team": "OPP",
-     "player": null,
-     "player_name": "Bagni S.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 40,
-     "extra": null,
-     "team": "BOL",
-     "player": "mastalli-ennio",
-     "player_name": "Mastalli E.",
-     "assist": null,
-     "kind": "open"
-    },
-    {
-     "type": "goal",
-     "min": 49,
-     "extra": null,
-     "team": "BOL",
-     "player": "bordon-antonio",
-     "player_name": "Bordon A.",
-     "assist": null,
-     "kind": "penalty"
-    }
-   ],
-   "lineups": {
-    "starters": [
-     "zinetti-giuseppe",
-     "bachlechner-klaus",
-     "cresci-franco",
-     "roversi-tazio",
-     "maselli-claudio",
-     "paris-adelmo",
-     "castronaro-angelo",
-     "juliano-antonio",
-     "mastalli-ennio",
-     "vincenzi-francesco",
-     "bordon-antonio"
-    ],
-    "bench": [
-     "colomba-franco"
-    ]
-   },
-   "subs": [
-    {
-     "min": 78,
-     "extra": null,
-     "in": "colomba-franco",
-     "out": "cresci-franco"
-    }
-   ]
-  }
- ]
+  ]
 }
