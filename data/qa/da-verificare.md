@@ -179,6 +179,16 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1963/64
+- Numerazione bolognafc.it (1474-1516) ricavata a ritroso dall'ordine cronologico, senza leggere la pagina della stagione.
+- Serie A: nell'estrazione di RSSSF risultavano Messina-Vicenza 0-2 e Bari-Genoa 1-2; corretti in 2-0 e 0-2 per far coincidere la classifica con quella ufficiale (Wikipedia, Tuttomercatoweb). Da verificare Bari-Genoa.
+- 9ª giornata (Bologna-Roma 4-0): 19/1/1964 per RSSSF e historical-lineups (recupero), 3/11/1963 per Wikipedia.
+- Bologna-SPAL (25ª, 15/3/1964): historical-lineups riporta 14 aprile (probabile errore).
+- Spareggio scudetto 7/6/1964: gol del vantaggio come autorete di Facchetti (75') per RSSSF; secondo it.wikipedia fu una punizione di Fogli deviata. Squadre, formazione da historical-lineups.
+- Coppa Italia: Udinese-Bologna 8/9/1963 (Wikipedia) o 9/9 (RSSSF); Verona-Bologna 13/11/1963 e Juventus-Bologna 10/6/1964 da Wikipedia; campi e date delle sfide non del Bologna non verificati; marcatori e formazioni del Bologna non trovati.
+- Coppa Mitropa 1964: date 18/6, 20/6, 24/6 (alcune fonti 27/6) e 1/7; marcatori noti solo in parte (Pantani, Corradi, autoreti di Tentorio nella semifinale di andata), senza formazioni; giocatori non inseriti.
+- Giocatori nuovi: Lorenzini, Demarco, Franzini, Renna (date di nascita da historical-lineups; nazionalità di Demarco da Wikipedia).
+
 ## 1964/65
 - Numerazione bolognafc.it (1517-1554) ricavata dall'ordine cronologico, senza leggere la pagina della stagione.
 - Coppa dei Campioni, primo turno con l'Anderlecht: spareggio a Barcellona il 14/10/1964 (0-0 dopo i supplementari, qualificazione per sorteggio); squadra di casa indicata: Anderlecht. Nessuna formazione per le tre gare europee né per la Coppa Italia.

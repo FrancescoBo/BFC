@@ -1,13 +1,48 @@
 # Report controlli
 
-- partite: 2595 (arricchite: 2481, solo seed: 114)
+- partite: 2638 (arricchite: 2516, solo seed: 122)
 - errori: 0
-- avvisi: 1664
+- avvisi: 1699
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1963-09-15-genoa-serie-a: id diretta mancante
+- 1963-09-22-torino-serie-a: id diretta mancante
+- 1963-09-25-atalanta-serie-a: id diretta mancante
+- 1963-09-29-fiorentina-serie-a: id diretta mancante
+- 1963-10-06-modena-serie-a: id diretta mancante
+- 1963-10-20-milan-serie-a: id diretta mancante
+- 1963-10-23-sampdoria-serie-a: id diretta mancante
+- 1963-10-27-spal-serie-a: id diretta mancante
+- 1963-11-17-inter-serie-a: id diretta mancante
+- 1963-11-24-vicenza-serie-a: id diretta mancante
+- 1963-12-01-bari-serie-a: id diretta mancante
+- 1963-12-08-catania-serie-a: id diretta mancante
+- 1963-12-22-mantova-serie-a: id diretta mancante
+- 1963-12-29-juventus-serie-a: id diretta mancante
+- 1964-01-05-messina-serie-a: id diretta mancante
+- 1964-01-12-lazio-serie-a: id diretta mancante
+- 1964-01-19-roma-serie-a: id diretta mancante
+- 1964-01-26-genoa-serie-a: id diretta mancante
+- 1964-02-02-torino-serie-a: id diretta mancante
+- 1964-02-09-atalanta-serie-a: id diretta mancante
+- 1964-02-16-fiorentina-serie-a: id diretta mancante
+- 1964-02-23-modena-serie-a: id diretta mancante
+- 1964-03-01-milan-serie-a: id diretta mancante
+- 1964-03-08-sampdoria-serie-a: id diretta mancante
+- 1964-03-15-spal-serie-a: id diretta mancante
+- 1964-03-22-roma-serie-a: id diretta mancante
+- 1964-03-29-inter-serie-a: id diretta mancante
+- 1964-04-05-vicenza-serie-a: id diretta mancante
+- 1964-04-19-bari-serie-a: id diretta mancante
+- 1964-04-26-catania-serie-a: id diretta mancante
+- 1964-05-03-mantova-serie-a: id diretta mancante
+- 1964-05-17-juventus-serie-a: id diretta mancante
+- 1964-05-24-messina-serie-a: id diretta mancante
+- 1964-05-31-lazio-serie-a: id diretta mancante
+- 1964-06-07-inter-serie-a-spareggio: id diretta mancante
 - 1964-09-13-atalanta-serie-a: id diretta mancante
 - 1964-09-20-vicenza-serie-a: id diretta mancante
 - 1964-09-27-genoa-serie-a: id diretta mancante
