@@ -576,8 +576,9 @@ const personItems=(ids,get)=>ids.map(id=>get(id)).sort((a,b)=>a.s.localeCompare(
 function palmares(id){
   const played=new Set(D.matches.filter(m=>m.mins&&m.mins[id]>0).map(m=>m.season));
   const tr=D.matches.filter(m=>wonFinal(m)&&played.has(m.season)).sort((a,b)=>a.date<b.date?-1:1);
-  if(!tr.length) return null;
-  return h('div',{class:'note',style:'margin:10px 0 0'},...tr.map(m=>h('div',{class:'pal',html:trophyIcon(m.comp)+' <span>'+esc(trophyLbl(m))+'</span>'})));
+  const it=[...titleSeasons(id,false).map(k=>({d:D.matches.filter(m=>m.season===k&&m.comp==='Serie A').map(m=>m.date).sort().pop(),h:SCUD.replace('margin-left:5px','margin-left:0')+' <span>Serie A '+k+'</span>'})),...tr.map(m=>({d:m.date,h:trophyIcon(m.comp)+' <span>'+esc(trophyLbl(m))+'</span>'}))].sort((a,b)=>a.d<b.d?-1:1);
+  if(!it.length) return null;
+  return h('div',{class:'note',style:'margin:10px 0 0'},...it.map(x=>h('div',{class:'pal',html:x.h})));
 }
 function viewPlayer(v){
   const ms=matches(), stAll=pstats(ms); const Z={pres:0,min:0,full:0,st:0,sb:0,lu:0,G:0,A:0,Y:0,R:0};
@@ -589,7 +590,7 @@ function viewPlayer(v){
   v.append(h('div',{class:'row'},sel));
   const all=D.matches.filter(m=>m.mins&&m.mins[p.id]>0).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
   const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `<a class="mlink" data-gm="${esc(m.id)}" title="Apri la partita">${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})</a>`; };
-  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(p)+scudBadge(titleSeasons(p.id,false))}),
+  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(p)}),
     h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(p.nat),(p.b||p.birthplace)?`${p.b?'nato il '+fd(p.b):'nato'}${p.birthplace?' a '+esc(p.birthplace):''}`:null,ROLES[p.role]||p.role].filter(Boolean).join(' · ')}),
     (()=>{ const cm=D.matches.filter(m=>m.coach===p.id).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1), dual=cm.length>0&&(D.coaches||[]).some(x=>x.id===p.id);
       return h('div',{style:dual?'display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;margin:6px 0 0':'margin:6px 0 0'},
@@ -666,8 +667,9 @@ function matchDetail(m){
 function palmaresC(id){
   const ss=new Set(D.matches.filter(m=>m.coach===id).map(m=>m.season));
   const tr=D.matches.filter(m=>wonFinal(m)&&ss.has(m.season)).sort((a,b)=>a.date<b.date?-1:1);
-  if(!tr.length) return null;
-  return h('div',{class:'note',style:'margin:10px 0 0'},...tr.map(m=>h('div',{class:'pal',html:trophyIcon(m.comp)+' <span>'+esc(trophyLbl(m))+'</span>'})));
+  const it=[...titleSeasons(id,true).map(k=>({d:D.matches.filter(m=>m.season===k&&m.comp==='Serie A').map(m=>m.date).sort().pop(),h:SCUD.replace('margin-left:5px','margin-left:0')+' <span>Serie A '+k+'</span>'})),...tr.map(m=>({d:m.date,h:trophyIcon(m.comp)+' <span>'+esc(trophyLbl(m))+'</span>'}))].sort((a,b)=>a.d<b.d?-1:1);
+  if(!it.length) return null;
+  return h('div',{class:'note',style:'margin:10px 0 0'},...it.map(x=>h('div',{class:'pal',html:x.h})));
 }
 function viewCoach(v){
   const ms=matches(), cs_=D.coaches||[];
@@ -679,7 +681,7 @@ function viewCoach(v){
   v.append(h('div',{class:'row'},picker(personItems(ids,id=>cs_.find(x=>x.id===id)),S.coach,id=>{S.coach=id;render();},'Cerca allenatore…')));
   const all=D.matches.filter(m=>m.coach===c.id).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
   const mdesc=(m,b)=>{ if(!m) return '—'; const fin=(m.score||{}).aet||(m.score||{}).ft, rl=roundLabel(m); const ag=b?Math.floor((new Date(m.date)-new Date(b))/31557600000):null; return `<a class="mlink" data-gm="${esc(m.id)}" title="Apri la partita">${fd(m.date)}${ag!=null?` (${ag} anni)`:''} · ${esc(m.home.trim())}-${esc(m.away.trim())}${fin?' '+fin[0]+'-'+fin[1]:''} (${esc(cs(m.comp))}${rl?', '+esc(rl.toLowerCase()):''})</a>`; };
-  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(c)+scudBadge(titleSeasons(c.id,true))}),
+  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{style:'font-size:21.3px',html:pnameHTML(c)}),
     h('div',{class:'note',style:'margin:2px 0 0',html:[natHTML(c.nat),(c.b||c.birthplace)?`${c.b?'nato il '+fd(c.b):'nato'}${c.birthplace?' a '+esc(c.birthplace):''}`:null,'Allenatore'].filter(Boolean).join(' · ')}),
     (()=>{ const pm=D.matches.filter(m=>m.mins&&m.mins[c.id]>0).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1), dual=pm.length>0&&!!byId[c.id];
       return h('div',{style:dual?'display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;margin:6px 0 0':'margin:6px 0 0'},
@@ -852,7 +854,6 @@ const ZONES={'EL 2025/26':[[1,8,'Ottavi di finale'],[9,24,'Play-off (1/16 di fin
 const zoneCol=c=>c==='Coppa dei Campioni'?cc('Champions League'):c==='Promozione'?'#2e9e5b':c==='Play-off'?cc('Europa League'):(c==='Play-out'||c==='Spareggio salvezza')?'var(--s10)':c==='Retrocessione'?cc('Serie B'):(c==='Conference League'||c==='Intertoto'||c==='Coppa delle Coppe')?'#7f8c9f':c==='Ottavi di finale'?'var(--s3)':c==='Play-off (1/16 di finale)'?'var(--s4)':cc(c);
 const SCUD='<svg class="scud" viewBox="0 0 24 28" width="15" height="17" aria-label="Campione" style="margin-left:5px"><path d="M2 2h20v13c0 6-5 9.5-10 11C7 24.500 2 21 2 15z" fill="#fff" stroke="var(--text)" stroke-width="1.6"/><path d="M3 2.800h6.300v20.500C6 21.500 3 19 3 15z" fill="#009246"/><path d="M14.700 2.800H21v12.200c0 4-3 6.500-6.300 8.300z" fill="#ce2b37"/></svg>';
 const titleSeasons=(id,coach)=>Object.keys(STAND).filter(k=>{ const d=STAND[k]; return !d.comp&&!d.notitle&&!d.noscud&&!d.live&&/^1,Bologna,/.test(d.rows||''); }).filter(k=>D.matches.some(m=>m.season===k&&m.comp==='Serie A'&&(coach?m.coach===id:(m.mins&&m.mins[id]>0)))).sort();
-const scudBadge=ks=>ks.map(k=>`<span title="Campione d'Italia ${k}" style="display:inline-flex;vertical-align:middle">${SCUD}</span>`).join('');
 const ARUP='<svg class="arr" viewBox="0 0 24 24" width="15" height="15" aria-label="Promossa" style="margin-left:5px"><path d="M12 2 22 14h-6.500v8h-7v-8H2z" fill="#1fa34a"/></svg>', ARDN='<svg class="arr" viewBox="0 0 24 24" width="15" height="15" aria-label="Retrocessa" style="margin-left:5px"><path d="M12 22 2 10h6.500V2h7v8H22z" fill="#d62f3a"/></svg>', ARDN_URI='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 22 2 10h6.500V2h7v8H22z" fill="#d62f3a"/></svg>'), ARUP_URI='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2 22 14h-6.500v8h-7v-8H2z" fill="#1fa34a"/></svg>');
 const STAND={
  '2026/27':{live:'dopo 14 giornate',rows:'1,Lazio,11,3,0,32,12,36;2,Roma,10,3,1,40,12,33;3,Inter,10,3,1,40,21,33;4,Milan,10,3,1,30,14,33;5,Como,9,2,3,23,12,29;6,Frosinone,7,3,4,32,24,24;7,Juventus,7,3,4,23,15,24;8,Bologna,6,4,4,18,15,22;9,Napoli,5,4,5,19,15,19;10,Atalanta,5,4,5,25,27,19;11,Genoa,5,2,7,15,22,17;12,Cagliari,5,1,8,11,21,16;13,Torino,4,3,7,18,22,15;14,Monza,4,1,9,22,29,13;15,Lecce,4,1,9,14,27,13;16,Fiorentina,3,3,8,20,30,12;17,Venezia,3,1,10,10,26,10;18,Sassuolo,2,3,9,17,33,9;19,Udinese,2,3,9,14,30,9;20,Parma,2,2,10,10,26,8'},
