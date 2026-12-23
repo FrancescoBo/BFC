@@ -1,13 +1,39 @@
 # Report controlli
 
-- partite: 3283 (arricchite: 3227, solo seed: 56)
+- partite: 3322 (arricchite: 3253, solo seed: 69)
 - errori: 0
-- avvisi: 2410
+- avvisi: 2436
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1945-10-14-modena-serie-a: id diretta mancante
+- 1945-10-21-atalanta-serie-a: id diretta mancante
+- 1945-10-28-andrea-doria-serie-a: id diretta mancante
+- 1945-11-04-vicenza-serie-a: id diretta mancante
+- 1945-11-18-sampierdarenese-serie-a: id diretta mancante
+- 1945-11-25-brescia-serie-a: id diretta mancante
+- 1945-12-02-inter-serie-a: id diretta mancante
+- 1945-12-09-venezia-serie-a: id diretta mancante
+- 1945-12-16-triestina-serie-a: id diretta mancante
+- 1945-12-23-torino-serie-a: id diretta mancante
+- 1945-12-30-milan-serie-a: id diretta mancante
+- 1946-01-06-juventus-serie-a: id diretta mancante
+- 1946-01-13-genoa-serie-a: id diretta mancante
+- 1946-01-20-modena-serie-a: id diretta mancante
+- 1946-01-27-atalanta-serie-a: id diretta mancante
+- 1946-02-03-andrea-doria-serie-a: id diretta mancante
+- 1946-02-10-vicenza-serie-a: id diretta mancante
+- 1946-02-17-sampierdarenese-serie-a: id diretta mancante
+- 1946-02-24-brescia-serie-a: id diretta mancante
+- 1946-03-03-inter-serie-a: id diretta mancante
+- 1946-03-10-venezia-serie-a: id diretta mancante
+- 1946-03-17-triestina-serie-a: id diretta mancante
+- 1946-03-24-torino-serie-a: id diretta mancante
+- 1946-03-31-milan-serie-a: id diretta mancante
+- 1946-04-07-juventus-serie-a: id diretta mancante
+- 1946-04-14-genoa-serie-a: id diretta mancante
 - 1946-09-22-venezia-serie-a: id diretta mancante
 - 1946-09-29-vicenza-serie-a: id diretta mancante
 - 1946-10-06-alessandria-serie-a: id diretta mancante

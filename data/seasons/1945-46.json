@@ -1,0 +1,3126 @@
+{
+  "season": "1945/46",
+  "matches": [
+    {
+      "id": "1945-10-14-modena-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1945-10-14",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 790,
+      "mins": {
+        "ferrari-pietro": 90,
+        "pastori-renato": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "marchi-franco": 90,
+        "valcareggi-ferruccio": 90,
+        "bernicchi-corrado": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brighenti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Calveri",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "bernicchi-corrado",
+          "player_name": "Bernicchi C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "pastori-renato",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "marchi-franco",
+          "valcareggi-ferruccio",
+          "bernicchi-corrado",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1945-10-21-atalanta-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1945-10-21",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Bergamo",
+      "num": 791,
+      "mins": {
+        "ferrari-pietro": 90,
+        "pastori-renato": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "naldi-silvio": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "pastori-renato",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "naldi-silvio",
+          "reguzzoni-carlo",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1945-10-28-andrea-doria-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1945-10-28",
+      "home": "Bologna",
+      "away": "Andrea Doria",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Bologna",
+      "num": 792,
+      "mins": {
+        "ferrari-pietro": 90,
+        "pastori-renato": 90,
+        "ricci-secondo": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "naldi-silvio": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Battaia",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "pastori-renato",
+          "ricci-secondo",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "naldi-silvio",
+          "reguzzoni-carlo",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1945-11-04-vicenza-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1945-11-04",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Vicenza",
+      "num": 793,
+      "mins": {
+        "ferrari-pietro": 90,
+        "pastori-renato": 90,
+        "ricci-secondo": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "naldi-silvio": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Quaresima",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marchetti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marchetti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "pastori-renato",
+          "ricci-secondo",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "naldi-silvio",
+          "reguzzoni-carlo",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1945-11-18-sampierdarenese-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1945-11-18",
+      "home": "Bologna",
+      "away": "Sampierdarenese",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Bologna",
+      "num": 794,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "naldi-silvio": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "todeschini-paolo",
+          "player_name": "Todeschini P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "naldi-silvio",
+          "player_name": "Naldi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "valcareggi-ferruccio",
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Parvis",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fiorini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "naldi-silvio",
+          "reguzzoni-carlo",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1945-11-25-brescia-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1945-11-25",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Brescia",
+      "num": 795,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "naldi-silvio": 90,
+        "reguzzoni-carlo": 90,
+        "baiocchi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Salvi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Albini",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Salvi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "naldi-silvio",
+          "reguzzoni-carlo",
+          "baiocchi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1945-12-02-inter-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1945-12-02",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Milano",
+      "num": 796,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "naldi-silvio": 90,
+        "reguzzoni-carlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barsanti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "naldi-silvio",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1945-12-09-venezia-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1945-12-09",
+      "home": "Bologna",
+      "away": "Venezia",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Bologna",
+      "num": 797,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "naldi-silvio": 90,
+        "reguzzoni-carlo": 90,
+        "bisotti-sergio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "valcareggi-ferruccio",
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "naldi-silvio",
+          "player_name": "Naldi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "naldi-silvio",
+          "reguzzoni-carlo",
+          "bisotti-sergio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1945-12-16-triestina-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1945-12-16",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Trieste",
+      "num": 798,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "bisotti-sergio": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rancilio",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "bisotti-sergio",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1945-12-23-torino-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1945-12-23",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Bologna",
+      "num": 799,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gabetto",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ossola",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1945-12-30-milan-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1945-12-30",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Milano",
+      "num": 800,
+      "mins": {
+        "ferrari-pietro": 90,
+        "natalini-arduino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puricelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puricelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "natalini-arduino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-01-06-juventus-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1946-01-06",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Torino",
+      "num": 801,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Magni",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-01-13-genoa-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1946-01-13",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "popovic-alexander",
+      "city": "Bologna",
+      "num": 802,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-01-20-modena-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1946-01-20",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Modena",
+      "num": 803,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brighenti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brighenti",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-01-27-atalanta-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1946-01-27",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 804,
+      "mins": {
+        "ferrari-pietro": 90,
+        "pastori-renato": 90,
+        "pagotto-mario": 90,
+        "marchi-franco": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "pastori-renato",
+          "pagotto-mario",
+          "marchi-franco",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-02-03-andrea-doria-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1946-02-03",
+      "home": "Andrea Doria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Genova",
+      "num": 805,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "naldi-silvio": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "naldi-silvio",
+          "baiocchi-giuseppe",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-02-10-vicenza-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1946-02-10",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 806,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "totti-giuseppe": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marchetti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "valcareggi-ferruccio",
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "totti-giuseppe",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-02-17-sampierdarenese-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1946-02-17",
+      "home": "Sampierdarenese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Genova",
+      "num": 807,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "valcareggi-ferruccio",
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-02-24-brescia-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1946-02-24",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 808,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-03-03-inter-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1946-03-03",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 809,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fabbri",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Penzo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "todeschini-paolo",
+          "player_name": "Todeschini P.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-03-10-venezia-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1946-03-10",
+      "home": "Venezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Venezia",
+      "num": 810,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "ballacci-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "arcari-bruno": 90,
+        "totti-giuseppe": 90,
+        "reguzzoni-carlo": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Alberti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "ballacci-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "arcari-bruno",
+          "totti-giuseppe",
+          "reguzzoni-carlo",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-03-17-triestina-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1946-03-17",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 811,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ballacci-dino": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "bernicchi-corrado": 90,
+        "arcari-bruno": 90,
+        "totti-giuseppe": 90,
+        "reguzzoni-carlo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "totti-giuseppe",
+          "player_name": "Totti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ballacci-dino",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "bernicchi-corrado",
+          "arcari-bruno",
+          "totti-giuseppe",
+          "reguzzoni-carlo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-03-24-torino-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1946-03-24",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Torino",
+      "num": 812,
+      "mins": {
+        "vanz-glauco": 90,
+        "pastori-renato": 90,
+        "ballacci-dino": 90,
+        "pagotto-mario": 90,
+        "marchi-franco": 90,
+        "todeschini-paolo": 90,
+        "bernicchi-corrado": 90,
+        "arcari-bruno": 90,
+        "totti-giuseppe": 90,
+        "reguzzoni-carlo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Maroso",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ossola",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "pastori-renato",
+          "ballacci-dino",
+          "pagotto-mario",
+          "marchi-franco",
+          "todeschini-paolo",
+          "bernicchi-corrado",
+          "arcari-bruno",
+          "totti-giuseppe",
+          "reguzzoni-carlo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-03-31-milan-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1946-03-31",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 813,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "totti-giuseppe": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rosellini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gimona",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "todeschini-paolo",
+          "player_name": "Todeschini P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "totti-giuseppe",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-04-07-juventus-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1946-04-07",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 814,
+      "mins": {
+        "ferrari-pietro": 90,
+        "pastori-renato": 90,
+        "ballacci-dino": 90,
+        "pagotto-mario": 90,
+        "marchi-franco": 90,
+        "todeschini-paolo": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "totti-giuseppe": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rava",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "pastori-renato",
+          "ballacci-dino",
+          "pagotto-mario",
+          "marchi-franco",
+          "todeschini-paolo",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "totti-giuseppe",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-04-14-genoa-serie-a",
+      "season": "1945/46",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1946-04-14",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "schiavio-angelo",
+      "city": "Genova",
+      "num": 815,
+      "mins": {
+        "ferrari-pietro": 90,
+        "pastori-renato": 90,
+        "ballacci-dino": 90,
+        "pagotto-mario": 90,
+        "marchi-franco": 90,
+        "valcareggi-ferruccio": 90,
+        "bernicchi-corrado": 90,
+        "arcari-bruno": 90,
+        "matteucci-carlo": 90,
+        "reguzzoni-carlo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sotgiu",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sotgiu",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Trevisan",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "pastori-renato",
+          "ballacci-dino",
+          "pagotto-mario",
+          "marchi-franco",
+          "valcareggi-ferruccio",
+          "bernicchi-corrado",
+          "arcari-bruno",
+          "matteucci-carlo",
+          "reguzzoni-carlo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-05-05-piacenza-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Girone H - 1ª giornata",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1946-05-05",
+      "home": "Bologna",
+      "away": "Piacenza",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 816,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Di Tullio",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "valcareggi-ferruccio",
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1946-05-19-forli-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Girone H - 4ª giornata",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1946-05-19",
+      "home": "Forlì",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          5
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Forlì",
+      "num": 817,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "valcareggi-ferruccio",
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Comotti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1946-05-26-fanfulla-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Girone H - 5ª giornata",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1946-05-26",
+      "home": "Fanfulla",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Lodi",
+      "num": 818,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1946-05-30-piacenza-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Girone H - 6ª giornata",
+        "stage": "group",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1946-05-30",
+      "home": "Piacenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          5
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Piacenza",
+      "num": 819,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puppo",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ]
+    },
+    {
+      "id": "1946-06-09-spal-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Girone H - 2ª giornata (posticipo)",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1946-06-09",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Ferrara",
+      "num": 820,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "valcareggi-ferruccio",
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zennaro",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zorzi",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1946-06-16-forli-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Girone H - 9ª giornata",
+        "stage": "group",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1946-06-16",
+      "home": "Bologna",
+      "away": "Forlì",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 821,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1946-06-23-fanfulla-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Girone H - 10ª giornata",
+        "stage": "group",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1946-06-23",
+      "home": "Bologna",
+      "away": "Fanfulla",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 822,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "bernicchi-corrado",
+          "player_name": "Bernicchi C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cadregari",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ]
+    },
+    {
+      "id": "1946-06-30-vicenza-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Quarti di finale - Andata",
+        "stage": "qf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1946-06-30",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 823,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "valcareggi-ferruccio",
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1946-07-07-vicenza-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Quarti di finale - Ritorno",
+        "stage": "qf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1946-07-07",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Vicenza",
+      "num": 824,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Suppi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1946-07-14-modena-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Semifinale - Andata",
+        "stage": "sf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1946-07-14",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 825,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Malinverni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1946-07-21-modena-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Semifinale - Ritorno",
+        "stage": "sf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1946-07-21",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Modena",
+      "num": 826,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brighenti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1946-07-28-novara-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Finale - Andata",
+        "stage": "final",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1946-07-28",
+      "home": "Novara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Novara",
+      "num": 827,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Baira",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1946-08-04-novara-coppa-alta-italia",
+      "season": "1945/46",
+      "competition": "Coppa Alta Italia",
+      "round": {
+        "label": "Finale - Ritorno",
+        "stage": "final",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1946-08-04",
+      "home": "Bologna",
+      "away": "Novara",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "schiavio-angelo",
+      "city": "Bologna",
+      "num": 828,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "malagoli-vittorio",
+          "player_name": "Malagoli V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pombia",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    }
+  ]
+}
