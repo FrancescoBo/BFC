@@ -1,0 +1,3262 @@
+{
+  "season": "1954/55",
+  "matches": [
+    {
+      "id": "1954-09-19-torino-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1954-09-19",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Torino",
+      "num": 1127,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Buhtz",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-09-26-catania-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1954-09-26",
+      "home": "Bologna",
+      "away": "Catania",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1128,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ghiandi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ghiandi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-10-03-napoli-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1954-10-03",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1129,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vitali",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vitali",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "ballacci-dino",
+          "player_name": "Ballacci D.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jeppson",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-10-10-roma-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1954-10-10",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Roma",
+      "num": 1130,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Eliani",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Venturi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Celio",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-10-17-novara-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1954-10-17",
+      "home": "Bologna",
+      "away": "Novara",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1131,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pombia",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Arce",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Eidefjall",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-10-24-udinese-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1954-10-24",
+      "home": "Udinese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Udine",
+      "num": 1132,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bettini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Snidero",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-10-31-milan-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1954-10-31",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1133,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Schiaffino",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nordahl",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-11-07-genoa-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1954-11-07",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Genova",
+      "num": 1134,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "rota-giambattista",
+          "player_name": "Rota G.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-11-14-inter-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1954-11-14",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Milano",
+      "num": 1135,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Armano",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brighenti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "ballacci-dino",
+          "player_name": "Ballacci D.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-11-21-sampdoria-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1954-11-21",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1136,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Baldini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-12-12-spal-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1954-12-12",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1137,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "garcia-jose": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "ballacci-dino",
+          "player_name": "Ballacci D.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "garcia-jose",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-12-19-triestina-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1954-12-19",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Trieste",
+      "num": 1138,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "garcia-jose": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "garcia-jose",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1954-12-26-atalanta-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1954-12-26",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1139,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "garcia-jose": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "garcia-jose",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-01-02-fiorentina-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1955-01-02",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Firenze",
+      "num": 1140,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goals_unknown": true
+    },
+    {
+      "id": "1955-01-06-juventus-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1955-01-06",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1141,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "valentinuzzi-giorgio",
+          "player_name": "Valentinuzzi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Montico",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "valentinuzzi-giorgio",
+          "player_name": "Valentinuzzi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-01-23-pro-patria-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1955-01-23",
+      "home": "Pro Patria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Busto Arsizio",
+      "num": 1142,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "ballacci-dino",
+          "player_name": "Ballacci D.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-01-30-lazio-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1955-01-30",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1143,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "garcia-jose": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "randon-francesco",
+          "player_name": "Randon F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "randon-francesco",
+          "player_name": "Randon F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hansen",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "garcia-jose",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-02-06-torino-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1955-02-06",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1144,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "valentinuzzi-giorgio",
+          "player_name": "Valentinuzzi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bacci",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "valentinuzzi-giorgio",
+          "player_name": "Valentinuzzi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-02-13-catania-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1955-02-13",
+      "home": "Catania",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Catania",
+      "num": 1145,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bassetti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pirola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-02-20-napoli-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1955-02-20",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Napoli",
+      "num": 1146,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Amadei",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-02-27-roma-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1955-02-27",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1147,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "garcia-jose": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cavazzuti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pandolfini",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "garcia-jose",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-03-06-novara-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1955-03-06",
+      "home": "Novara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Novara",
+      "num": 1148,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Renica",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-03-13-udinese-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1955-03-13",
+      "home": "Bologna",
+      "away": "Udinese",
+      "score": {
+        "ft": [
+          2,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1149,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bettini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Laforgia",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Laforgia",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Selmosson",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-03-20-milan-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1955-03-20",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Milano",
+      "num": 1150,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-04-03-genoa-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1955-04-03",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1151,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Monte",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-04-10-inter-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1955-04-10",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1152,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pantaleoni-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "ballacci-dino",
+          "player_name": "Ballacci D.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Armano",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pantaleoni-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-04-17-sampdoria-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1955-04-17",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Genova",
+      "num": 1153,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "garcia-jose": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pantaleoni-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Baldini",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
+          "garcia-jose",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pantaleoni-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-04-24-spal-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1955-04-24",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Ferrara",
+      "num": 1154,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "garcia-jose": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "valentinuzzi-giorgio",
+          "player_name": "Valentinuzzi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mion",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
+          "garcia-jose",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-04-30-triestina-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1955-04-30",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1155,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "favalli-bruno": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "valentinuzzi-giorgio",
+          "player_name": "Valentinuzzi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sabbatella",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "favalli-bruno",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-05-08-atalanta-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1955-05-08",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bergamo",
+      "num": 1156,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-05-15-fiorentina-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1955-05-15",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1157,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Segato",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Virgili",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "pilmark-axel",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-06-04-juventus-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1955-06-04",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Torino",
+      "num": 1158,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Colombo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "ballacci-dino",
+          "player_name": "Ballacci D.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bronée",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bronée",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mannucci",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-06-12-pro-patria-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1955-06-12",
+      "home": "Bologna",
+      "away": "Pro Patria",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1159,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "favalli-bruno": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "pantaleoni-francesco": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "randon-francesco",
+          "player_name": "Randon F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "pantaleoni-francesco",
+          "player_name": "Pantaleoni F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "favalli-bruno",
+          "greco-fedele",
+          "ballacci-dino",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "pantaleoni-francesco",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-06-19-lazio-serie-a",
+      "season": "1954/55",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1955-06-19",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Roma",
+      "num": 1160,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "favalli-bruno": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "tubaro-lodovico": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "randon-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "favalli-bruno",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "tubaro-lodovico",
+          "ballacci-dino",
+          "garcia-jose",
+          "randon-francesco",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-07-06-uda-praga-coppa-mitropa",
+      "season": "1954/55",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Quarti di finale - Andata",
+        "stage": "qf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1955-07-06",
+      "home": "Bologna",
+      "away": "UDA Praga",
+      "score": {
+        "ft": [
+          2,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1161,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "favalli-bruno": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Masopust",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Přáda",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Přáda",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Masopust",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "favalli-bruno",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1955-07-10-uda-praga-coppa-mitropa",
+      "season": "1954/55",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Quarti di finale - Ritorno",
+        "stage": "qf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1955-07-10",
+      "home": "UDA Praga",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Praga",
+      "num": 1162,
+      "country": "Repubblica Ceca",
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "pantaleoni-francesco": 90,
+        "valentinuzzi-giorgio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Přáda",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kraus",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kraus",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "pantaleoni-francesco",
+          "valentinuzzi-giorgio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

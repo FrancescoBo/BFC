@@ -1,13 +1,49 @@
 # Report controlli
 
-- partite: 2949 (arricchite: 2893, solo seed: 56)
+- partite: 2985 (arricchite: 2929, solo seed: 56)
 - errori: 0
-- avvisi: 2076
+- avvisi: 2112
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1954-09-19-torino-serie-a: id diretta mancante
+- 1954-09-26-catania-serie-a: id diretta mancante
+- 1954-10-03-napoli-serie-a: id diretta mancante
+- 1954-10-10-roma-serie-a: id diretta mancante
+- 1954-10-17-novara-serie-a: id diretta mancante
+- 1954-10-24-udinese-serie-a: id diretta mancante
+- 1954-10-31-milan-serie-a: id diretta mancante
+- 1954-11-07-genoa-serie-a: id diretta mancante
+- 1954-11-14-inter-serie-a: id diretta mancante
+- 1954-11-21-sampdoria-serie-a: id diretta mancante
+- 1954-12-12-spal-serie-a: id diretta mancante
+- 1954-12-19-triestina-serie-a: id diretta mancante
+- 1954-12-26-atalanta-serie-a: id diretta mancante
+- 1955-01-02-fiorentina-serie-a: id diretta mancante
+- 1955-01-06-juventus-serie-a: id diretta mancante
+- 1955-01-23-pro-patria-serie-a: id diretta mancante
+- 1955-01-30-lazio-serie-a: id diretta mancante
+- 1955-02-06-torino-serie-a: id diretta mancante
+- 1955-02-13-catania-serie-a: id diretta mancante
+- 1955-02-20-napoli-serie-a: id diretta mancante
+- 1955-02-27-roma-serie-a: id diretta mancante
+- 1955-03-06-novara-serie-a: id diretta mancante
+- 1955-03-13-udinese-serie-a: id diretta mancante
+- 1955-03-20-milan-serie-a: id diretta mancante
+- 1955-04-03-genoa-serie-a: id diretta mancante
+- 1955-04-10-inter-serie-a: id diretta mancante
+- 1955-04-17-sampdoria-serie-a: id diretta mancante
+- 1955-04-24-spal-serie-a: id diretta mancante
+- 1955-04-30-triestina-serie-a: id diretta mancante
+- 1955-05-08-atalanta-serie-a: id diretta mancante
+- 1955-05-15-fiorentina-serie-a: id diretta mancante
+- 1955-06-04-juventus-serie-a: id diretta mancante
+- 1955-06-12-pro-patria-serie-a: id diretta mancante
+- 1955-06-19-lazio-serie-a: id diretta mancante
+- 1955-07-06-uda-praga-coppa-mitropa: id diretta mancante
+- 1955-07-10-uda-praga-coppa-mitropa: id diretta mancante
 - 1955-09-18-genoa-serie-a: id diretta mancante
 - 1955-09-25-torino-serie-a: id diretta mancante
 - 1955-10-02-novara-serie-a: id diretta mancante
