@@ -3338,6 +3338,16 @@
         },
         {
           "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cherry",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
           "min": 65,
           "extra": null,
           "team": "BOL",
@@ -3365,19 +3375,8 @@
           "player_name": "Smith",
           "assist": null,
           "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "OPP",
-          "player": null,
-          "player_name": "Cherry",
-          "assist": null,
-          "kind": "open"
         }
-      ],
-      "goal_minutes_unknown": true
+      ]
     },
     {
       "id": "1971-06-01-swindon-town-coppa-anglo-italiana",

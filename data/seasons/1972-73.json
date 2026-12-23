@@ -2276,12 +2276,40 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pesaola-bruno",
       "city": "Bologna",
       "num": 1877,
-      "mins": {},
-      "events": []
+      "mins": {
+        "adani-amos": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "lancini-carlo": 90,
+        "perani-marino": 90,
+        "liguori-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "roversi-tazio",
+          "fedele-adriano",
+          "scorsa-francesco",
+          "cresci-franco",
+          "lancini-carlo",
+          "perani-marino",
+          "liguori-francesco",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": []
+      }
     },
     {
       "id": "1973-03-11-vicenza-serie-a",
@@ -2454,7 +2482,7 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 21,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -2462,8 +2490,7 @@
           "assist": null,
           "kind": "open"
         }
-      ],
-      "goal_minutes_unknown": true
+      ]
     },
     {
       "id": "1973-03-25-fiorentina-serie-a",
@@ -2657,7 +2684,7 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 26,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -2665,8 +2692,7 @@
           "assist": null,
           "kind": "open"
         }
-      ],
-      "goal_minutes_unknown": true
+      ]
     },
     {
       "id": "1973-04-08-torino-serie-a",

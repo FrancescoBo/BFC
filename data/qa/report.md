@@ -1,8 +1,8 @@
 # Report controlli
 
-- partite: 3322 (arricchite: 3283, solo seed: 39)
+- partite: 3322 (arricchite: 3284, solo seed: 38)
 - errori: 0
-- avvisi: 2466
+- avvisi: 2467
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
@@ -1077,6 +1077,7 @@
 - 1973-02-11-roma-serie-a: id diretta mancante
 - 1973-02-18-ternana-serie-a: id diretta mancante
 - 1973-03-04-palermo-serie-a: id diretta mancante
+- 1973-02-21-oxford-united-coppa-anglo-italiana: id diretta mancante
 - 1973-03-11-vicenza-serie-a: id diretta mancante
 - 1973-03-18-atalanta-serie-a: id diretta mancante
 - 1973-03-25-fiorentina-serie-a: id diretta mancante

@@ -383,7 +383,7 @@ Da segnalare:
 - Napoli-Milan (10ª giornata) assegnata 0-2 a tavolino: motivo non verificato.
 - Formazioni di Manchester City (2) e Coppa Anglo-Italiana dal Corriere dello Sport (emeroteca CONI); finale col Blackpool da it.wikipedia (che cita La Stampa del 13/6/1971).
 - Swindon-Bologna 26/5: il primo gol del Bologna è di Rizzo per Corriere e Wikipedia (nel file era Pace); il secondo di Prini all'82' (Wikipedia 86').
-- Huddersfield-Bologna 29/5: formazione non trovata (Corriere, L'Unità); minuti di Savoldi, Bulgarelli e Smith da Wikipedia, quello di Cherry ignoto.
+- Huddersfield-Bologna 29/5: formazione non trovata (Corriere, L'Unità); minuti di Savoldi, Bulgarelli e Smith da Wikipedia, quello di Cherry (62') da La Stampa del 30/5/1971, che non dà la formazione.
 
 ## 1971/72
 - Allenatori: Edmondo Fabbri fino a Bologna-Mantova del 13/2/1972, Cesarino Cervellati da Vicenza-Bologna del 20/2/1972 (historical-lineups.com: «from 20 February 1972»; Oronzo Pugliese collaboratore). Transfermarkt indica «Pesaola» per Bologna-Lazio del 1/7/1972 (ultima gara di Coppa Italia): usato Cervellati. Nuovo allenatore nel database: Edmondo Fabbri (nato il 16/11/1921 secondo historical-lineups.com; non va confuso con Giovan Battista Fabbri, 1986/87).
@@ -409,7 +409,8 @@ Da segnalare:
 - Bologna-Dinamo Zagabria 25/10/1972: L'Unità scrive «Lancini (Modenese al 17' e Landini al 60')», letto come due cambi a catena; il minuto 60 è poco leggibile. Modenese: solo il cognome (nome e nascita da trovare, ruolo presunto). Minuti dei gol lasciati quelli di Transfermarkt (L'Unità: 2', 52', 53', 66').
 - Fiorentina-Bologna 17/5/1973: minuti dei cambi non dati da L'Unità; stimati Liguori per Perani al 46' e Sartori per Ghetti al 62' (dopo il gol del 60').
 - Bologna-Oxford: data corretta dal 7/3 al 21/2/1973 (L'Unità del 22/2, 11v11.com); il numero progressivo non è stato cambiato.
-- Ancora senza formazione: Oxford, Dinamo (28/3), Newcastle, Blackpool, Fulham, Fiorentina (23/5). Non cercate in La Stampa.
+- Bologna-Oxford: formazione da La Stampa del 22/2/1973 (p. 16).
+- Ancora senza formazione: Dinamo (28/3), Newcastle, Blackpool, Fulham, Fiorentina (23/5). La Stampa dà solo poche righe per Newcastle (22/3, gol di Gibb al 21'; espulsi Lancini e McDonald a 2' dalla fine), Dinamo (29/3) e Blackpool (5/4, gol di Rafferty al 26'); per Fulham (3/5) e Fiorentina (23/5) non trovato il tabellino.
 
 ## 1973/74
 - Allenatore: Pesaola per tutta la stagione (Transfermarkt, historical-lineups.com).
