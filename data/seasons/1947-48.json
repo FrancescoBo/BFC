@@ -1,0 +1,3432 @@
+{
+  "season": "1947/48",
+  "matches": [
+    {
+      "id": "1947-09-14-pro-patria-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1947-09-14",
+      "home": "Bologna",
+      "away": "Pro Patria",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 867,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "ricci-secondo": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "matteucci-carlo": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertolucci",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Turconi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "ricci-secondo",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "matteucci-carlo",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-09-21-lucchese-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1947-09-21",
+      "home": "Lucchese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Lucca",
+      "num": 868,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "marchi-franco": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Miniati",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "marchi-franco",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-09-28-atalanta-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1947-09-28",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 869,
+      "mins": {
+        "vasirani-gino": 90,
+        "cingolani-luigi": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Astorri",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "cingolani-luigi",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-10-05-alessandria-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1947-10-05",
+      "home": "Alessandria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Alessandria",
+      "num": 870,
+      "mins": {
+        "vasirani-gino": 90,
+        "cingolani-luigi": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "baiocchi-giuseppe",
+          "player_name": "Baiocchi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "baiocchi-giuseppe",
+          "player_name": "Baiocchi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "cingolani-luigi",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-10-12-roma-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1947-10-12",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 871,
+      "mins": {
+        "vasirani-gino": 90,
+        "cingolani-luigi": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Peretti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pesaola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dell'Innocenti",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "cingolani-luigi",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-10-19-milan-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1947-10-19",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Milano",
+      "num": 872,
+      "mins": {
+        "vasirani-gino": 90,
+        "cingolani-luigi": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "vasirani-gino",
+          "player_name": "Vasirani G.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Raccis",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "cingolani-luigi",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-10-26-sampdoria-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1947-10-26",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 873,
+      "mins": {
+        "vasirani-gino": 90,
+        "cingolani-luigi": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "cingolani-luigi",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-11-02-torino-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1947-11-02",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 874,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "sarosi-bela",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-11-16-vicenza-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1947-11-16",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Vicenza",
+      "num": 875,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Carraro",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "spadoni-luigi",
+          "player_name": "Spadoni L.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "sarosi-bela",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-11-23-fiorentina-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1947-11-23",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Firenze",
+      "num": 876,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "ricci-secondo": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Suppi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "ricci-secondo",
+          "marchi-franco",
+          "sarosi-bela",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-11-30-livorno-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1947-11-30",
+      "home": "Bologna",
+      "away": "Livorno",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 877,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tieghi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "marchi-franco",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-12-07-triestina-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1947-12-07",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 878,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "ricci-secondo": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "ricci-secondo",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "sarosi-bela",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-12-21-modena-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1947-12-21",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Modena",
+      "num": 879,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "ricci-secondo": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Menegotti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "ricci-secondo",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "gritti-mario",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-12-28-lazio-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1947-12-28",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 880,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "gritti-mario": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "gritti-mario",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-01-01-inter-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1948-01-01",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Milano",
+      "num": 881,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "gritti-mario": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Quaresima",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muci",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "gritti-mario",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-01-11-napoli-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1948-01-11",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Napoli",
+      "num": 882,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Benedetti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-01-18-bari-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1948-01-18",
+      "home": "Bari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bari",
+      "num": 883,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hrotko",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-01-25-salernitana-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1948-01-25",
+      "home": "Bologna",
+      "away": "Salernitana",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 884,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rispoli",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-02-01-juventus-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1948-02-01",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Torino",
+      "num": 885,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-02-08-genoa-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1948-02-08",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 886,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "sarosi-bela",
+          "player_name": "Sárosi B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "baiocchi-giuseppe",
+          "player_name": "Baiocchi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Verdeal",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Formentin",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "gritti-mario",
+          "baiocchi-giuseppe",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-02-15-pro-patria-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1948-02-15",
+      "home": "Pro Patria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Busto Arsizio",
+      "num": 887,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Colpo",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "gritti-mario",
+          "baiocchi-giuseppe",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-02-29-atalanta-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1948-02-29",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bergamo",
+      "num": 888,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "giorgi-hugo": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Miglioli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "giorgi-hugo",
+          "baiocchi-giuseppe",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-03-04-lucchese-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1948-03-04",
+      "home": "Bologna",
+      "away": "Lucchese",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 889,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "sarosi-bela",
+          "player_name": "Sárosi B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Michelini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tóth",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-03-07-alessandria-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1948-03-07",
+      "home": "Bologna",
+      "away": "Alessandria",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 890,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "spadoni-luigi": 90,
+        "brandimarte-aldo": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Armano",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Armano",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "spadoni-luigi",
+          "brandimarte-aldo",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-03-14-roma-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1948-03-14",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Roma",
+      "num": 891,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "spadoni-luigi": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "spadoni-luigi",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-03-21-milan-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1948-03-21",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 892,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gratton",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-03-28-sampdoria-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1948-03-28",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Genova",
+      "num": 893,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bassetto",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rebuzzi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "gritti-mario",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-04-11-torino-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1948-04-11",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Torino",
+      "num": 894,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "gritti-mario": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gabetto",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ossola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gabetto",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "marchese-aurelio",
+          "player_name": "Marchese A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gabetto",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "marchi-franco",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "gritti-mario",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-04-17-vicenza-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1948-04-17",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 895,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "giorgi-hugo": 90,
+        "gritti-mario": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "baiocchi-giuseppe",
+          "player_name": "Baiocchi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "baiocchi-giuseppe",
+          "player_name": "Baiocchi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "giorgi-hugo",
+          "gritti-mario",
+          "baiocchi-giuseppe",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-04-25-fiorentina-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1948-04-25",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 896,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "giorgi-hugo": 90,
+        "gritti-mario": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "giorgi-hugo",
+          "gritti-mario",
+          "baiocchi-giuseppe",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-05-02-livorno-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1948-05-02",
+      "home": "Livorno",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Livorno",
+      "num": 897,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "giorgi-hugo": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gimona",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stua",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "giorgi-hugo",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-05-06-triestina-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1948-05-06",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Trieste",
+      "num": 898,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "giorgi-hugo": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Begni",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "giorgi-hugo",
+          "taiti-sauro",
+          "baiocchi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-05-09-modena-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1948-05-09",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 899,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "giorgi-hugo": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sentimenti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "giorgi-hugo",
+          "player_name": "Giorgi H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "giorgi-hugo",
+          "player_name": "Giorgi H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pernigo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonaretti-alberto",
+          "player_name": "Bonaretti A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Medico",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "giorgi-hugo",
+          "baiocchi-giuseppe",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-05-23-lazio-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "35",
+        "stage": "matchday",
+        "number": 35,
+        "leg": null
+      },
+      "date": "1948-05-23",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Roma",
+      "num": 900,
+      "mins": {
+        "vasirani-gino": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "arcari-bruno": 90,
+        "giorgi-hugo": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Penzo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Remondini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "arcari-bruno",
+          "giorgi-hugo",
+          "baiocchi-giuseppe",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-05-27-inter-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "36",
+        "stage": "matchday",
+        "number": 36,
+        "leg": null
+      },
+      "date": "1948-05-27",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 901,
+      "mins": {
+        "vasirani-gino": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-06-06-napoli-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "38",
+        "stage": "matchday",
+        "number": 38,
+        "leg": null
+      },
+      "date": "1948-06-06",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 902,
+      "mins": {
+        "vasirani-gino": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "giorgi-hugo": 90,
+        "gritti-mario": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kryeziu",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "sarosi-bela",
+          "giorgi-hugo",
+          "gritti-mario",
+          "baiocchi-giuseppe",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-06-13-bari-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "39",
+        "stage": "matchday",
+        "number": 39,
+        "leg": null
+      },
+      "date": "1948-06-13",
+      "home": "Bologna",
+      "away": "Bari",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 903,
+      "mins": {
+        "vasirani-gino": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "arcari-bruno": 90,
+        "giorgi-hugo": 90,
+        "baiocchi-giuseppe": 90,
+        "mike-istvan": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "arcari-bruno",
+          "giorgi-hugo",
+          "baiocchi-giuseppe",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-06-20-salernitana-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "40",
+        "stage": "matchday",
+        "number": 40,
+        "leg": null
+      },
+      "date": "1948-06-20",
+      "home": "Salernitana",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Salerno",
+      "num": 904,
+      "mins": {
+        "vasirani-gino": 90,
+        "cingolani-luigi": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "brandimarte-aldo": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "giorgi-hugo": 90,
+        "matteucci-carlo": 90,
+        "baiocchi-giuseppe": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Merlin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Merlin",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "cingolani-luigi",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "brandimarte-aldo",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "giorgi-hugo",
+          "matteucci-carlo",
+          "baiocchi-giuseppe",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-06-27-juventus-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "41",
+        "stage": "matchday",
+        "number": 41,
+        "leg": null
+      },
+      "date": "1948-06-27",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Bologna",
+      "num": 905,
+      "mins": {
+        "vasirani-gino": 90,
+        "cingolani-luigi": 90,
+        "spadoni-luigi": 90,
+        "brandimarte-aldo": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "giorgi-hugo": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sentimenti",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "cingolani-luigi",
+          "spadoni-luigi",
+          "brandimarte-aldo",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "giorgi-hugo",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1948-07-04-genoa-serie-a",
+      "season": "1947/48",
+      "competition": "Serie A",
+      "round": {
+        "label": "42",
+        "stage": "matchday",
+        "number": 42,
+        "leg": null
+      },
+      "date": "1948-07-04",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          7,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Genova",
+      "num": 906,
+      "mins": {
+        "vasirani-gino": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "matteucci-carlo": 90,
+        "baiocchi-giuseppe": 90,
+        "biavati-amedeo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Grisanti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brighenti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "matteucci-carlo",
+          "player_name": "Matteucci C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Torre",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Formentin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Torre",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Torre",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brighenti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "marchi-franco",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "matteucci-carlo",
+          "baiocchi-giuseppe",
+          "biavati-amedeo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

@@ -1,13 +1,53 @@
 # Report controlli
 
-- partite: 3205 (arricchite: 3149, solo seed: 56)
+- partite: 3245 (arricchite: 3189, solo seed: 56)
 - errori: 0
-- avvisi: 2332
+- avvisi: 2372
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1947-09-14-pro-patria-serie-a: id diretta mancante
+- 1947-09-21-lucchese-serie-a: id diretta mancante
+- 1947-09-28-atalanta-serie-a: id diretta mancante
+- 1947-10-05-alessandria-serie-a: id diretta mancante
+- 1947-10-12-roma-serie-a: id diretta mancante
+- 1947-10-19-milan-serie-a: id diretta mancante
+- 1947-10-26-sampdoria-serie-a: id diretta mancante
+- 1947-11-02-torino-serie-a: id diretta mancante
+- 1947-11-16-vicenza-serie-a: id diretta mancante
+- 1947-11-23-fiorentina-serie-a: id diretta mancante
+- 1947-11-30-livorno-serie-a: id diretta mancante
+- 1947-12-07-triestina-serie-a: id diretta mancante
+- 1947-12-21-modena-serie-a: id diretta mancante
+- 1947-12-28-lazio-serie-a: id diretta mancante
+- 1948-01-01-inter-serie-a: id diretta mancante
+- 1948-01-11-napoli-serie-a: id diretta mancante
+- 1948-01-18-bari-serie-a: id diretta mancante
+- 1948-01-25-salernitana-serie-a: id diretta mancante
+- 1948-02-01-juventus-serie-a: id diretta mancante
+- 1948-02-08-genoa-serie-a: id diretta mancante
+- 1948-02-15-pro-patria-serie-a: id diretta mancante
+- 1948-02-29-atalanta-serie-a: id diretta mancante
+- 1948-03-04-lucchese-serie-a: id diretta mancante
+- 1948-03-07-alessandria-serie-a: id diretta mancante
+- 1948-03-14-roma-serie-a: id diretta mancante
+- 1948-03-21-milan-serie-a: id diretta mancante
+- 1948-03-28-sampdoria-serie-a: id diretta mancante
+- 1948-04-11-torino-serie-a: id diretta mancante
+- 1948-04-17-vicenza-serie-a: id diretta mancante
+- 1948-04-25-fiorentina-serie-a: id diretta mancante
+- 1948-05-02-livorno-serie-a: id diretta mancante
+- 1948-05-06-triestina-serie-a: id diretta mancante
+- 1948-05-09-modena-serie-a: id diretta mancante
+- 1948-05-23-lazio-serie-a: id diretta mancante
+- 1948-05-27-inter-serie-a: id diretta mancante
+- 1948-06-06-napoli-serie-a: id diretta mancante
+- 1948-06-13-bari-serie-a: id diretta mancante
+- 1948-06-20-salernitana-serie-a: id diretta mancante
+- 1948-06-27-juventus-serie-a: id diretta mancante
+- 1948-07-04-genoa-serie-a: id diretta mancante
 - 1948-09-19-roma-serie-a: id diretta mancante
 - 1948-09-26-pro-patria-serie-a: id diretta mancante
 - 1948-10-03-padova-serie-a: id diretta mancante
