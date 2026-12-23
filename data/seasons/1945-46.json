@@ -3003,11 +3003,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "schiavio-angelo",
       "city": "Novara",
       "num": 827,
-      "mins": {},
+      "mins": {
+        "ferrari-pietro": 90,
+        "pagotto-mario": 90,
+        "ricci-secondo": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "marchese-aurelio": 90,
+        "biavati-amedeo": 90,
+        "valcareggi-ferruccio": 90,
+        "cappello-gino": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3039,7 +3051,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "pagotto-mario",
+          "ricci-secondo",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "marchese-aurelio",
+          "biavati-amedeo",
+          "valcareggi-ferruccio",
+          "cappello-gino",
+          "arcari-bruno",
+          "taiti-sauro"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1946-08-04-novara-coppa-alta-italia",

@@ -1,8 +1,8 @@
 # Report controlli
 
-- partite: 3322 (arricchite: 3254, solo seed: 68)
+- partite: 3322 (arricchite: 3255, solo seed: 67)
 - errori: 0
-- avvisi: 2437
+- avvisi: 2438
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
@@ -34,6 +34,7 @@
 - 1946-03-31-milan-serie-a: id diretta mancante
 - 1946-04-07-juventus-serie-a: id diretta mancante
 - 1946-04-14-genoa-serie-a: id diretta mancante
+- 1946-07-28-novara-coppa-alta-italia: id diretta mancante
 - 1946-08-04-novara-coppa-alta-italia: id diretta mancante
 - 1946-09-22-venezia-serie-a: id diretta mancante
 - 1946-09-29-vicenza-serie-a: id diretta mancante
