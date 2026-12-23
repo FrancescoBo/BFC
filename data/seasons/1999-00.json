@@ -1172,7 +1172,7 @@
       "num": 2969
     },
     {
-      "id": "1999-10-13-sampdoria-coppa-italia",
+      "id": "1999-10-12-sampdoria-coppa-italia",
       "season": "1999/00",
       "competition": "Coppa Italia",
       "round": {
@@ -1181,7 +1181,7 @@
         "number": null,
         "leg": 1
       },
-      "date": "1999-10-13",
+      "date": "1999-10-12",
       "home": "Sampdoria",
       "away": "Bologna",
       "score": {
@@ -1194,11 +1194,41 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
-      "mins": {},
+      "status": "enriched",
+      "mins": {
+        "pagliuca-gianluca": 50,
+        "falcone-giulio": 50,
+        "bia-giovanni": 50,
+        "tarantino-massimo": 50,
+        "nervo-carlo": 50,
+        "ingesson-klas": 50,
+        "piacentini-giovanni": 50,
+        "wome-pierre": 50,
+        "luciano": 50,
+        "andersson-kennet": 50,
+        "signori-giuseppe": 50
+      },
       "coach": "buso-sergio",
       "city": "Genova",
-      "num": 2970
+      "num": 2970,
+      "lineups": {
+        "starters": [
+          "pagliuca-gianluca",
+          "falcone-giulio",
+          "bia-giovanni",
+          "tarantino-massimo",
+          "nervo-carlo",
+          "ingesson-klas",
+          "piacentini-giovanni",
+          "wome-pierre",
+          "luciano",
+          "andersson-kennet",
+          "signori-giuseppe"
+        ],
+        "bench": []
+      },
+      "events": [],
+      "goals_unknown": true
     },
     {
       "id": "1999-10-17-piacenza-serie-a",

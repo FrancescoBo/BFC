@@ -220,15 +220,29 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Bologna",
       "num": 2056,
-      "mins": {},
+      "mins": {
+        "mancini-franco": 90,
+        "bellugi-mauro": 65,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "paris-adelmo": 46,
+        "viola-fernando": 90,
+        "colomba-franco": 90,
+        "de-ponti-gianluca": 90,
+        "chiodi-stefano": 90,
+        "mastalli-ennio": 45,
+        "fiorini-giuliano": 26
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 22,
           "extra": null,
           "team": "BOL",
           "player": "paris-adelmo",
@@ -238,7 +252,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 72,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -247,7 +261,39 @@
           "kind": "open"
         }
       ],
-      "goal_minutes_unknown": true
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "bellugi-mauro",
+          "cereser-angelo",
+          "cresci-franco",
+          "roversi-tazio",
+          "maselli-claudio",
+          "paris-adelmo",
+          "viola-fernando",
+          "colomba-franco",
+          "de-ponti-gianluca",
+          "chiodi-stefano"
+        ],
+        "bench": [
+          "mastalli-ennio",
+          "fiorini-giuliano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "out": "paris-adelmo",
+          "in": "mastalli-ennio"
+        },
+        {
+          "min": 65,
+          "extra": null,
+          "out": "bellugi-mauro",
+          "in": "fiorini-giuliano"
+        }
+      ]
     },
     {
       "id": "1977-09-04-monza-coppa-italia",

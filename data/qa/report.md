@@ -1,8 +1,8 @@
 # Report controlli
 
-- partite: 3322 (arricchite: 3284, solo seed: 38)
+- partite: 3322 (arricchite: 3286, solo seed: 36)
 - errori: 0
-- avvisi: 2467
+- avvisi: 2469
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
@@ -1251,6 +1251,7 @@
 - 1977-06-29-napoli-coppa-italia: id diretta mancante
 - 1977-08-24-ternana-coppa-italia: id diretta mancante
 - 1977-08-28-lazio-coppa-italia: id diretta mancante
+- 1977-08-31-varese-coppa-italia: id diretta mancante
 - 1977-09-04-monza-coppa-italia: id diretta mancante
 - 1977-09-11-inter-serie-a: id diretta mancante
 - 1977-09-18-atalanta-serie-a: id diretta mancante
@@ -2152,6 +2153,7 @@
 - 1999-09-25-milan-serie-a: id diretta mancante
 - 1999-09-30-zenit-san-pietroburgo-coppa-uefa: id diretta mancante
 - 1999-10-03-lecce-serie-a: id diretta mancante
+- 1999-10-12-sampdoria-coppa-italia: id diretta mancante
 - 1999-10-17-piacenza-serie-a: id diretta mancante
 - 1999-10-21-anderlecht-coppa-uefa: id diretta mancante
 - 1999-10-24-verona-serie-a: id diretta mancante

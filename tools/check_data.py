@@ -22,7 +22,11 @@ errors, warns, diffs = [], [], []
 n_seed = n_enr = 0
 ids_seen = set()
 
+# gare sospese: minuto a cui si sono interrotte (vale per il minutaggio)
+SOSPESE = {'1999-10-12-sampdoria-coppa-italia': 50}
+
 def end_minute(m):
+    if m['id'] in SOSPESE: return SOSPESE[m['id']]
     return 120 if m['score'].get('aet') else 90
 
 def rebuild_minutes(m):
