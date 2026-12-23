@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 3019 (arricchite: 2963, solo seed: 56)
+- partite: 3053 (arricchite: 2997, solo seed: 56)
 - errori: 0
-- avvisi: 2146
+- avvisi: 2180
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1952-09-14-pro-patria-serie-a: id diretta mancante
+- 1952-09-21-juventus-serie-a: id diretta mancante
+- 1952-09-28-roma-serie-a: id diretta mancante
+- 1952-10-05-palermo-serie-a: id diretta mancante
+- 1952-10-12-atalanta-serie-a: id diretta mancante
+- 1952-10-19-inter-serie-a: id diretta mancante
+- 1952-11-02-sampdoria-serie-a: id diretta mancante
+- 1952-11-09-novara-serie-a: id diretta mancante
+- 1952-11-16-como-serie-a: id diretta mancante
+- 1952-11-23-spal-serie-a: id diretta mancante
+- 1952-11-30-fiorentina-serie-a: id diretta mancante
+- 1952-12-07-napoli-serie-a: id diretta mancante
+- 1952-12-14-triestina-serie-a: id diretta mancante
+- 1952-12-21-lazio-serie-a: id diretta mancante
+- 1953-01-04-udinese-serie-a: id diretta mancante
+- 1953-01-11-milan-serie-a: id diretta mancante
+- 1953-01-18-torino-serie-a: id diretta mancante
+- 1953-01-25-pro-patria-serie-a: id diretta mancante
+- 1953-02-01-juventus-serie-a: id diretta mancante
+- 1953-02-08-roma-serie-a: id diretta mancante
+- 1953-02-15-palermo-serie-a: id diretta mancante
+- 1953-02-22-atalanta-serie-a: id diretta mancante
+- 1953-03-01-inter-serie-a: id diretta mancante
+- 1953-03-08-sampdoria-serie-a: id diretta mancante
+- 1953-03-15-novara-serie-a: id diretta mancante
+- 1953-03-22-como-serie-a: id diretta mancante
+- 1953-03-29-spal-serie-a: id diretta mancante
+- 1953-04-06-fiorentina-serie-a: id diretta mancante
+- 1953-04-12-napoli-serie-a: id diretta mancante
+- 1953-04-19-triestina-serie-a: id diretta mancante
+- 1953-05-03-lazio-serie-a: id diretta mancante
+- 1953-05-10-udinese-serie-a: id diretta mancante
+- 1953-05-24-milan-serie-a: id diretta mancante
+- 1953-05-31-torino-serie-a: id diretta mancante
 - 1953-09-13-atalanta-serie-a: id diretta mancante
 - 1953-09-20-triestina-serie-a: id diretta mancante
 - 1953-09-27-torino-serie-a: id diretta mancante

@@ -1,0 +1,2975 @@
+{
+  "season": "1952/53",
+  "matches": [
+    {
+      "id": "1952-09-14-pro-patria-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1952-09-14",
+      "home": "Bologna",
+      "away": "Pro Patria",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1059,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Guarnieri",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-09-21-juventus-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1952-09-21",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Torino",
+      "num": 1060,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "randon-francesco",
+          "player_name": "Randon F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hansen",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-09-28-roma-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1952-09-28",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1061,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-10-05-palermo-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1952-10-05",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          5,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1062,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "pilmark-axel": 90,
+        "campatelli-aldo-1919": 90,
+        "pantaleoni-francesco": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "pilmark-axel",
+          "player_name": "Pilmark A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gimona",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "campatelli-aldo-1919",
+          "player_name": "Campatelli A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Martegani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "pilmark-axel",
+          "campatelli-aldo-1919",
+          "pantaleoni-francesco",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "bacci-giancarlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-10-12-atalanta-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1952-10-12",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bergamo",
+      "num": 1063,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "campatelli-aldo-1919": 90,
+        "pantaleoni-francesco": 90,
+        "randon-francesco": 90,
+        "bacci-giancarlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santagostino",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rasmussen",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "campatelli-aldo-1919",
+          "pantaleoni-francesco",
+          "randon-francesco",
+          "bacci-giancarlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-10-19-inter-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1952-10-19",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Milano",
+      "num": 1064,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lorenzi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazza",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-11-02-sampdoria-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1952-11-02",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1065,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "turchi-giorgio": 90,
+        "jensen-ivan": 90,
+        "pantaleoni-francesco": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "turchi-giorgio",
+          "jensen-ivan",
+          "pantaleoni-francesco",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "bacci-giancarlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-11-09-novara-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1952-11-09",
+      "home": "Novara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Novara",
+      "num": 1066,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Savioni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "randon-francesco",
+          "player_name": "Randon F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Baira",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-11-16-como-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1952-11-16",
+      "home": "Bologna",
+      "away": "Como",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1067,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "garcia-jose",
+          "player_name": "García J.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "bacci-giancarlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-11-23-spal-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1952-11-23",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1068,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bennike",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-11-30-fiorentina-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1952-11-30",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Firenze",
+      "num": 1069,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "campatelli-aldo-1919": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mariani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "campatelli-aldo-1919",
+          "player_name": "Campatelli A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "jensen-ivan",
+          "pilmark-axel",
+          "campatelli-aldo-1919",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-12-07-napoli-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1952-12-07",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1070,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "campatelli-aldo-1919": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pesaola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jeppson",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Amadei",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "jensen-ivan",
+          "pilmark-axel",
+          "campatelli-aldo-1919",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-12-14-triestina-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1952-12-14",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1071,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sørensen",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1952-12-21-lazio-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1952-12-21",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Roma",
+      "num": 1072,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "jensen-ivan": 90,
+        "randon-francesco": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bergamo",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "jensen-ivan",
+          "randon-francesco",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-01-04-udinese-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1953-01-04",
+      "home": "Bologna",
+      "away": "Udinese",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1073,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Moro",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Menegotti",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-01-11-milan-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1953-01-11",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1074,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "laforgia-domenico",
+          "player_name": "Laforgia D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "laforgia-domenico",
+          "player_name": "Laforgia D.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-01-18-torino-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1953-01-18",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Torino",
+      "num": 1075,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Buhtz",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-01-25-pro-patria-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1953-01-25",
+      "home": "Pro Patria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Busto Arsizio",
+      "num": 1076,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertoloni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ciccarelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hofling",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-02-01-juventus-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1953-02-01",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1077,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "laforgia-domenico": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "laforgia-domenico",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-02-08-roma-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1953-02-08",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Roma",
+      "num": 1078,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "campatelli-aldo-1919": 90,
+        "laforgia-domenico": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bronée",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "jensen-ivan",
+          "pilmark-axel",
+          "campatelli-aldo-1919",
+          "laforgia-domenico",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-02-15-palermo-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1953-02-15",
+      "home": "Palermo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Palermo",
+      "num": 1079,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "pantaleoni-francesco": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gülesin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bettini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Grandi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bettini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "jensen-ivan",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "pantaleoni-francesco",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "bacci-giancarlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-02-22-atalanta-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1953-02-22",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1080,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "jensen-ivan",
+          "player_name": "Jensen I.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-03-01-inter-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1953-03-01",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1081,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-03-08-sampdoria-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1953-03-08",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Genova",
+      "num": 1082,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Oppezzo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "greco-fedele",
+          "player_name": "Greco F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-03-15-novara-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1953-03-15",
+      "home": "Bologna",
+      "away": "Novara",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1083,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "greco-fedele",
+          "player_name": "Greco F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-03-22-como-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1953-03-22",
+      "home": "Como",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Como",
+      "num": 1084,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Baldini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-03-29-spal-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1953-03-29",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Ferrara",
+      "num": 1085,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "tacconi-mario",
+          "player_name": "Tacconi M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Busnelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-04-06-fiorentina-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1953-04-06",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1086,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "cattozzo-giovanni": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cervato",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "cattozzo-giovanni",
+          "greco-fedele",
+          "ballacci-dino",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-04-12-napoli-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1953-04-12",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Napoli",
+      "num": 1087,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "cardinali-ivano": 90,
+        "garcia-jose": 90,
+        "pilmark-axel": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pesaola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Castelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vitali",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jeppson",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "tacconi-mario",
+          "player_name": "Tacconi M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "cardinali-ivano",
+          "garcia-jose",
+          "pilmark-axel",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-04-19-triestina-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1953-04-19",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Trieste",
+      "num": 1088,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "brandimarte-aldo": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "pantaleoni-francesco": 90,
+        "randon-francesco": 90,
+        "tacconi-mario": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ispiro",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "brandimarte-aldo",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "pantaleoni-francesco",
+          "randon-francesco",
+          "tacconi-mario",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-05-03-lazio-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1953-05-03",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1089,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "brandimarte-aldo": 90,
+        "garcia-jose": 90,
+        "turchi-giorgio": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bredesen",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "brandimarte-aldo",
+          "garcia-jose",
+          "turchi-giorgio",
+          "pilmark-axel",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-05-10-udinese-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1953-05-10",
+      "home": "Udinese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Udine",
+      "num": 1090,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "brandimarte-aldo": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "pantaleoni-francesco": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "brandimarte-aldo",
+          "jensen-ivan",
+          "pilmark-axel",
+          "pantaleoni-francesco",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goals_unknown": true
+    },
+    {
+      "id": "1953-05-24-milan-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1953-05-24",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Milano",
+      "num": 1091,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "brandimarte-aldo": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "pantaleoni-francesco": 90,
+        "tacconi-mario": 90,
+        "bacci-giancarlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nordahl",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "brandimarte-aldo",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "pantaleoni-francesco",
+          "tacconi-mario",
+          "bacci-giancarlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1953-05-31-torino-serie-a",
+      "season": "1952/53",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1953-05-31",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bologna",
+      "num": 1092,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "brandimarte-aldo": 90,
+        "garcia-jose": 90,
+        "jensen-ivan": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "pantaleoni-francesco": 90,
+        "bacci-giancarlo": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Giuliano",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "bacci-giancarlo",
+          "player_name": "Bacci G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Giovetti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "brandimarte-aldo",
+          "garcia-jose",
+          "jensen-ivan",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "pantaleoni-francesco",
+          "bacci-giancarlo",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

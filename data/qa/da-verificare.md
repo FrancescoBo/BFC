@@ -179,6 +179,12 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1952/53
+- Partite del Bologna da Transfermarkt (saison_id 1952): titolari, marcatori, minuti; nessun cambio. Risultati coincidenti con RSSSF per tutte le 34 gare.
+- Udinese-Bologna 10/5/1953: 0-2 a tavolino; risultato del campo e marcatori non noti. Formazione da Transfermarkt.
+- Torino-Palermo 30/11/1952: 3-0 (RSSSF, TuttoMercatoWeb) o 3-1 (worldfootball, e torna con la classifica di Wikipedia e RSSSF).
+- Numerazione 1059-1092 ricavata a ritroso.
+
 ## 1953/54
 - Partite del Bologna da Transfermarkt (saison_id 1953): titolari, marcatori, minuti; nessun cambio. Risultati coincidenti con RSSSF per tutte le 34 gare.
 - Torino: 33 punti (Wikipedia, TuttoMercatoWeb), RSSSF indica 32.
