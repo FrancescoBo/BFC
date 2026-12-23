@@ -1,13 +1,45 @@
 # Report controlli
 
-- partite: 3436 (arricchite: 3386, solo seed: 50)
+- partite: 3468 (arricchite: 3418, solo seed: 50)
 - errori: 0
-- avvisi: 2569
+- avvisi: 2601
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1939-09-17-roma-serie-a: id diretta mancante
+- 1939-09-24-triestina-serie-a: id diretta mancante
+- 1939-10-01-modena-serie-a: id diretta mancante
+- 1939-10-08-torino-serie-a: id diretta mancante
+- 1939-10-15-fiorentina-serie-a: id diretta mancante
+- 1939-10-22-genoa-serie-a: id diretta mancante
+- 1939-10-29-milan-serie-a: id diretta mancante
+- 1939-11-05-lazio-serie-a: id diretta mancante
+- 1939-11-19-novara-serie-a: id diretta mancante
+- 1939-12-03-bari-serie-a: id diretta mancante
+- 1939-12-10-juventus-serie-a: id diretta mancante
+- 1939-12-17-venezia-serie-a: id diretta mancante
+- 1939-12-24-livorno-coppa-italia: id diretta mancante
+- 1939-12-31-napoli-serie-a: id diretta mancante
+- 1940-01-07-liguria-serie-a: id diretta mancante
+- 1940-01-15-inter-serie-a: id diretta mancante
+- 1940-01-21-roma-serie-a: id diretta mancante
+- 1940-01-28-triestina-serie-a: id diretta mancante
+- 1940-02-04-modena-serie-a: id diretta mancante
+- 1940-02-11-torino-serie-a: id diretta mancante
+- 1940-02-18-fiorentina-serie-a: id diretta mancante
+- 1940-02-25-genoa-serie-a: id diretta mancante
+- 1940-03-10-milan-serie-a: id diretta mancante
+- 1940-03-17-lazio-serie-a: id diretta mancante
+- 1940-03-24-novara-serie-a: id diretta mancante
+- 1940-03-31-bari-serie-a: id diretta mancante
+- 1940-04-07-liguria-coppa-italia: id diretta mancante
+- 1940-04-21-juventus-serie-a: id diretta mancante
+- 1940-05-12-venezia-serie-a: id diretta mancante
+- 1940-05-19-napoli-serie-a: id diretta mancante
+- 1940-05-26-liguria-serie-a: id diretta mancante
+- 1940-06-02-inter-serie-a: id diretta mancante
 - 1940-10-06-roma-serie-a: id diretta mancante
 - 1940-10-13-juventus-serie-a: id diretta mancante
 - 1940-10-20-torino-serie-a: id diretta mancante
