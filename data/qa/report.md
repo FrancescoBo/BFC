@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 2881 (arricchite: 2825, solo seed: 56)
+- partite: 2915 (arricchite: 2859, solo seed: 56)
 - errori: 0
-- avvisi: 2008
+- avvisi: 2042
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1956-09-16-torino-serie-a: id diretta mancante
+- 1956-09-23-milan-serie-a: id diretta mancante
+- 1956-09-30-atalanta-serie-a: id diretta mancante
+- 1956-10-07-lazio-serie-a: id diretta mancante
+- 1956-10-14-napoli-serie-a: id diretta mancante
+- 1956-10-21-fiorentina-serie-a: id diretta mancante
+- 1956-10-28-palermo-serie-a: id diretta mancante
+- 1956-11-18-spal-serie-a: id diretta mancante
+- 1956-11-25-triestina-serie-a: id diretta mancante
+- 1956-12-02-padova-serie-a: id diretta mancante
+- 1956-12-16-juventus-serie-a: id diretta mancante
+- 1956-12-23-genoa-serie-a: id diretta mancante
+- 1956-12-30-sampdoria-serie-a: id diretta mancante
+- 1957-01-06-vicenza-serie-a: id diretta mancante
+- 1957-01-13-udinese-serie-a: id diretta mancante
+- 1957-01-20-inter-serie-a: id diretta mancante
+- 1957-01-27-roma-serie-a: id diretta mancante
+- 1957-02-03-torino-serie-a: id diretta mancante
+- 1957-02-10-milan-serie-a: id diretta mancante
+- 1957-02-17-atalanta-serie-a: id diretta mancante
+- 1957-02-24-lazio-serie-a: id diretta mancante
+- 1957-03-03-napoli-serie-a: id diretta mancante
+- 1957-03-10-fiorentina-serie-a: id diretta mancante
+- 1957-03-17-palermo-serie-a: id diretta mancante
+- 1957-03-24-spal-serie-a: id diretta mancante
+- 1957-03-31-triestina-serie-a: id diretta mancante
+- 1957-04-07-padova-serie-a: id diretta mancante
+- 1957-04-14-juventus-serie-a: id diretta mancante
+- 1957-04-28-genoa-serie-a: id diretta mancante
+- 1957-05-05-sampdoria-serie-a: id diretta mancante
+- 1957-05-19-vicenza-serie-a: id diretta mancante
+- 1957-06-02-udinese-serie-a: id diretta mancante
+- 1957-06-09-inter-serie-a: id diretta mancante
+- 1957-06-16-roma-serie-a: id diretta mancante
 - 1957-09-08-udinese-serie-a: id diretta mancante
 - 1957-09-15-lazio-serie-a: id diretta mancante
 - 1957-09-22-fiorentina-serie-a: id diretta mancante

@@ -179,6 +179,11 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1956/57
+- Partite del Bologna da Transfermarkt (saison_id 1956): titolari, marcatori, minuti; nessun cambio. Risultati coincidenti con RSSSF per tutte le 34 gare.
+- Retrocessione di Triestina e Palermo: non indicata da RSSSF, dedotta dalle partecipanti 1957/58.
+- Numerazione 1197-1230 ricavata a ritroso.
+
 ## 1957/58
 - Partite del Bologna da Transfermarkt (saison_id 1957): titolari, cambi, marcatori, minuti (ricavati dall'icona dell'orologio). Marcatori e risultati di Serie A coincidono con RSSSF sul punteggio di tutte le 34 gare.
 - Inter-Bologna: RSSSF e un archivio di tifosi datano 19/1/1958, Transfermarkt 12/1: usato il 19/1. Bologna-Inter: usato il 24/5 (Transfermarkt e inter.it; RSSSF mette la giornata al 25/5).

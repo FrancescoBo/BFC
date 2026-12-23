@@ -1,0 +1,3061 @@
+{
+  "season": "1956/57",
+  "matches": [
+    {
+      "id": "1956-09-16-torino-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1956-09-16",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Torino",
+      "num": 1197,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "pozzan-ugo": 90,
+        "pilmark-axel": 90,
+        "fascetti-eugenio": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pellis",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "randon-francesco",
+          "player_name": "Randon F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "pozzan-ugo",
+          "pilmark-axel",
+          "fascetti-eugenio",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-09-23-milan-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1956-09-23",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1198,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bredesen",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-09-30-atalanta-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1956-09-30",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bergamo",
+      "num": 1199,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bassetto",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bassetto",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Annovazzi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-10-07-lazio-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1956-10-07",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1200,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "fascetti-eugenio": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Selmosson",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "fascetti-eugenio",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-10-14-napoli-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1956-10-14",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Napoli",
+      "num": 1201,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "fascetti-eugenio": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "fascetti-eugenio",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-10-21-fiorentina-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1956-10-21",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Firenze",
+      "num": 1202,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "seghini-rene": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "fascetti-eugenio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Montuori",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gratton",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "seghini-rene",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "fascetti-eugenio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-10-28-palermo-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1956-10-28",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1203,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "seghini-rene": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "fascetti-eugenio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Luosi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "seghini-rene",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "fascetti-eugenio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-11-18-spal-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1956-11-18",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1204,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-11-25-triestina-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1956-11-25",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Trieste",
+      "num": 1205,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-12-02-padova-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1956-12-02",
+      "home": "Bologna",
+      "away": "Padova",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1206,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "pavinato-mirko",
+          "player_name": "Pavinato M.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bonistalli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-12-16-juventus-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1956-12-16",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Torino",
+      "num": 1207,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "seghini-rene": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boniperti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boniperti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonifaci-antoine",
+          "player_name": "Bonifaci A.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "seghini-rene",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-12-23-genoa-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1956-12-23",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1208,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Frizzi",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1956-12-30-sampdoria-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1956-12-30",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Genova",
+      "num": 1209,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bernasconi",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vicini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-01-06-vicenza-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1957-01-06",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1210,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "pavinato-mirko": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "fascetti-eugenio": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "greco-fedele",
+          "player_name": "Greco F.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "pavinato-mirko",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "fascetti-eugenio",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-01-13-udinese-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1957-01-13",
+      "home": "Udinese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          5
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Udine",
+      "num": 1211,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "ballacci-dino": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "bonifaci-antoine": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fontanesi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "ballacci-dino",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "bonifaci-antoine",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-01-20-inter-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1957-01-20",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Milano",
+      "num": 1212,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ghezzi",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Campagnoli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dorigo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-01-27-roma-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1957-01-27",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1213,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "pascutti-ezio": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "pascutti-ezio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-02-03-torino-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1957-02-03",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1214,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-02-10-milan-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1957-02-10",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Milano",
+      "num": 1215,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bean",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-02-17-atalanta-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1957-02-17",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1216,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-02-24-lazio-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1957-02-24",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Roma",
+      "num": 1217,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vivolo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Selmosson",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muccinelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-03-03-napoli-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1957-03-03",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1218,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Moro",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-03-10-fiorentina-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1957-03-10",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1219,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rosetta",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Virgili",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Julinho",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-03-17-palermo-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1957-03-17",
+      "home": "Palermo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Palermo",
+      "num": 1220,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ghito",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ghito",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-03-24-spal-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1957-03-24",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Ferrara",
+      "num": 1221,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "bonifaci-antoine": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Novelli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "bonifaci-antoine",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-03-31-triestina-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1957-03-31",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1222,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-04-07-padova-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1957-04-07",
+      "home": "Padova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Padova",
+      "num": 1223,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "pavinato-mirko": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "laforgia-domenico": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mari",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "ballacci-dino",
+          "pavinato-mirko",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "laforgia-domenico",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-04-14-juventus-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1957-04-14",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1224,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "pavinato-mirko": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "laforgia-domenico": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Robotti",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "ballacci-dino",
+          "pavinato-mirko",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "laforgia-domenico",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-04-28-genoa-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1957-04-28",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Genova",
+      "num": 1225,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "randon-francesco": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Leoni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Abbadie",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corso",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Frizzi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Frizzi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-05-05-sampdoria-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1957-05-05",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1226,
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Firmani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ocwirk",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-05-19-vicenza-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1957-05-19",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Vicenza",
+      "num": 1227,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Manente",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonifaci-antoine",
+          "player_name": "Bonifaci A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lojacono",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-06-02-udinese-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1957-06-02",
+      "home": "Bologna",
+      "away": "Udinese",
+      "score": {
+        "ft": [
+          4,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1228,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lindskog",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Secchi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Secchi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-06-09-inter-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1957-06-09",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Bologna",
+      "num": 1229,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "laforgia-domenico": 90,
+        "pascutti-ezio": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vonlanthen",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vonlanthen",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "laforgia-domenico",
+          "pascutti-ezio",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-06-16-roma-serie-a",
+      "season": "1956/57",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1957-06-16",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "campatelli-aldo",
+      "city": "Roma",
+      "num": 1230,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "malavasi-giuseppe": 90,
+        "pavinato-mirko": 90,
+        "pozzan-ugo": 90,
+        "bonifaci-antoine": 90,
+        "gasperi-vincenzo": 90,
+        "pascutti-ezio": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barbolini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Da Costa",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzan-ugo",
+          "player_name": "Pozzan U.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "malavasi-giuseppe",
+          "pavinato-mirko",
+          "pozzan-ugo",
+          "bonifaci-antoine",
+          "gasperi-vincenzo",
+          "pascutti-ezio",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}
