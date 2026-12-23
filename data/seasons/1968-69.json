@@ -3372,16 +3372,28 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pugliese-oronzo",
       "city": "Zurigo",
       "num": 1719,
       "country": "Svizzera",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "janich-francesco": 90,
+        "cresci-franco": 90,
+        "ardizzon-mario": 90,
+        "gregori-ivan": 90,
+        "scala-augusto": 90,
+        "turra-faustino": 90,
+        "pasqualini-mauro": 90,
+        "muiesan-lucio": 90,
+        "savoldi-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 4,
           "extra": null,
           "team": "BOL",
           "player": "savoldi-giuseppe",
@@ -3391,7 +3403,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 55,
           "extra": null,
           "team": "BOL",
           "player": "savoldi-giuseppe",
@@ -3401,7 +3413,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 69,
           "extra": null,
           "team": "BOL",
           "player": "scala-augusto",
@@ -3410,7 +3422,22 @@
           "kind": "open"
         }
       ],
-      "goal_minutes_unknown": true
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "janich-francesco",
+          "cresci-franco",
+          "ardizzon-mario",
+          "gregori-ivan",
+          "scala-augusto",
+          "turra-faustino",
+          "pasqualini-mauro",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      }
     },
     {
       "id": "1969-06-21-bayern-hof-coppa-delle-alpi",
@@ -3488,35 +3515,73 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pugliese-oronzo",
       "city": "Aquisgrana",
       "num": 1721,
       "country": "Germania Ovest",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "furlanis-carlo": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "pasqualini-mauro": 46,
+        "prini-roberto": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90,
+        "ciacci-vinicio": 45
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "OPP",
-          "player": null,
-          "player_name": "Hoffmann",
-          "assist": null,
-          "kind": "penalty"
-        },
-        {
-          "type": "goal",
-          "min": null,
+          "min": 43,
           "extra": null,
           "team": "BOL",
           "player": "savoldi-giuseppe",
           "player_name": "Savoldi G.",
           "assist": null,
           "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hoffmann",
+          "assist": null,
+          "kind": "penalty"
         }
       ],
-      "goal_minutes_unknown": true
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "furlanis-carlo",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "pasqualini-mauro",
+          "prini-roberto",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "ciacci-vinicio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "out": "pasqualini-mauro",
+          "in": "ciacci-vinicio"
+        }
+      ]
     },
     {
       "id": "1969-06-27-basilea-coppa-delle-alpi",
@@ -3541,16 +3606,28 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pugliese-oronzo",
       "city": "Basilea",
       "num": 1722,
       "country": "Svizzera",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "righi-federico": 90,
+        "ciacci-vinicio": 90,
+        "gregori-ivan": 90,
+        "muiesan-lucio": 90,
+        "turra-faustino": 90,
+        "savoldi-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 17,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3560,7 +3637,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 22,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3570,7 +3647,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 28,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3580,7 +3657,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 51,
           "extra": null,
           "team": "BOL",
           "player": "ciacci-vinicio",
@@ -3589,7 +3666,22 @@
           "kind": "open"
         }
       ],
-      "goal_minutes_unknown": true
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "righi-federico",
+          "ciacci-vinicio",
+          "gregori-ivan",
+          "muiesan-lucio",
+          "turra-faustino",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      }
     }
   ]
 }

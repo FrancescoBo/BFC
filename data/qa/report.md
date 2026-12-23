@@ -1,8 +1,8 @@
 # Report controlli
 
-- partite: 3322 (arricchite: 3263, solo seed: 59)
+- partite: 3322 (arricchite: 3270, solo seed: 52)
 - errori: 0
-- avvisi: 2446
+- avvisi: 2453
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
@@ -710,10 +710,13 @@
 - 1964-04-19-bari-serie-a: id diretta mancante
 - 1964-04-26-catania-serie-a: id diretta mancante
 - 1964-05-03-mantova-serie-a: id diretta mancante
+- 1964-05-13-spal-coppa-italia: id diretta mancante
 - 1964-05-17-juventus-serie-a: id diretta mancante
 - 1964-05-24-messina-serie-a: id diretta mancante
 - 1964-05-31-lazio-serie-a: id diretta mancante
 - 1964-06-07-inter-serie-a-spareggio: id diretta mancante
+- 1964-06-10-juventus-coppa-italia: id diretta mancante
+- 1964-06-17-ofk-belgrado-coppa-mitropa: id diretta mancante
 - 1964-06-20-ofk-belgrado-coppa-mitropa: id diretta mancante
 - 1964-06-24-sparta-praga-coppa-mitropa: id diretta mancante
 - 1964-07-01-sparta-praga-coppa-mitropa: id diretta mancante
@@ -722,6 +725,7 @@
 - 1964-09-20-vicenza-serie-a: id diretta mancante
 - 1964-09-27-genoa-serie-a: id diretta mancante
 - 1964-10-04-messina-serie-a: id diretta mancante
+- 1964-10-07-anderlecht-coppa-dei-campioni: id diretta mancante
 - 1964-10-11-sampdoria-serie-a: id diretta mancante
 - 1964-10-14-anderlecht-coppa-dei-campioni: id diretta mancante
 - 1964-10-18-juventus-serie-a: id diretta mancante
@@ -917,6 +921,9 @@
 - 1969-05-04-torino-serie-a: id diretta mancante
 - 1969-05-11-palermo-serie-a: id diretta mancante
 - 1969-05-18-inter-serie-a: id diretta mancante
+- 1969-06-17-zurigo-coppa-delle-alpi: id diretta mancante
+- 1969-06-24-alemannia-aquisgrana-coppa-delle-alpi: id diretta mancante
+- 1969-06-27-basilea-coppa-delle-alpi: id diretta mancante
 - 1969-08-31-reggiana-coppa-italia: id diretta mancante
 - 1969-09-03-cesena-coppa-italia: id diretta mancante
 - 1969-09-07-modena-coppa-italia: id diretta mancante

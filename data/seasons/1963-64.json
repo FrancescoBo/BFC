@@ -30,7 +30,29 @@
       "num": 1474,
       "goals_unknown": true,
       "mins": {},
-      "events": []
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "haller-helmut",
+          "player_name": "Haller H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "goal_minutes_unknown": true
     },
     {
       "id": "1963-09-15-genoa-serie-a",
@@ -706,9 +728,12 @@
       "score": {
         "ft": [
           0,
+          0
+        ],
+        "aet": [
+          0,
           1
         ],
-        "aet": null,
         "pens": null
       },
       "excel_score": null,
@@ -2670,11 +2695,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1507,
-      "mins": {},
+      "mins": {
+        "negri-william": 46,
+        "capra-bruno": 90,
+        "lorenzini-edmondo": 90,
+        "furlanis-carlo": 90,
+        "janich-francesco": 90,
+        "franzini-bruno": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "demarco-hector": 90,
+        "renna-antonio": 90,
+        "rado-rino": 45
+      },
       "events": [
         {
           "type": "goal",
@@ -2735,6 +2773,32 @@
           "player_name": "Matassini",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "capra-bruno",
+          "lorenzini-edmondo",
+          "furlanis-carlo",
+          "janich-francesco",
+          "franzini-bruno",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "demarco-hector",
+          "renna-antonio"
+        ],
+        "bench": [
+          "rado-rino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "out": "negri-william",
+          "in": "rado-rino"
         }
       ]
     },
@@ -3050,16 +3114,95 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Torino",
       "num": 1512,
       "goals_unknown": true,
-      "mins": {},
-      "events": []
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "lorenzini-edmondo": 90,
+        "tentorio-marcello": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "bulgarelli-giacomo": 90,
+        "franzini-bruno": 90,
+        "renna-antonio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bercellino",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sivori",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Menichelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "renna-antonio",
+          "player_name": "Renna A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Menichelli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "lorenzini-edmondo",
+          "tentorio-marcello",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "demarco-hector",
+          "bulgarelli-giacomo",
+          "franzini-bruno",
+          "renna-antonio"
+        ],
+        "bench": []
+      }
     },
     {
-      "id": "1964-06-18-ofk-belgrado-coppa-mitropa",
+      "id": "1964-06-17-ofk-belgrado-coppa-mitropa",
       "season": "1963/64",
       "competition": "Coppa Mitropa",
       "round": {
@@ -3068,7 +3211,7 @@
         "number": null,
         "leg": 1
       },
-      "date": "1964-06-18",
+      "date": "1964-06-17",
       "home": "Bologna",
       "away": "OFK Belgrado",
       "score": {
@@ -3081,13 +3224,52 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1513,
       "goals_unknown": true,
-      "mins": {},
-      "events": []
+      "mins": {
+        "rado-rino": 90,
+        "capra-bruno": 90,
+        "lorenzini-edmondo": 90,
+        "trombetta": 90,
+        "tentorio-marcello": 90,
+        "nonino-lorenzo": 90,
+        "renna-antonio": 90,
+        "demarco-hector": 90,
+        "vitali-alessandro": 90,
+        "pantani-mauro": 90,
+        "corradi-sidio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "pantani-mauro",
+          "player_name": "Pantani M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "capra-bruno",
+          "lorenzini-edmondo",
+          "trombetta",
+          "tentorio-marcello",
+          "nonino-lorenzo",
+          "renna-antonio",
+          "demarco-hector",
+          "vitali-alessandro",
+          "pantani-mauro",
+          "corradi-sidio"
+        ],
+        "bench": []
+      }
     },
     {
       "id": "1964-06-20-ofk-belgrado-coppa-mitropa",

@@ -414,11 +414,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1522,
-      "mins": {},
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -427,7 +439,7 @@
           "team": "BOL",
           "player": "pascutti-ezio",
           "player_name": "Pascutti E.",
-          "assist": null,
+          "assist": "perani-marino",
           "kind": "open"
         },
         {
@@ -437,7 +449,7 @@
           "team": "BOL",
           "player": "nielsen-harald",
           "player_name": "Nielsen H.",
-          "assist": null,
+          "assist": "pascutti-ezio",
           "kind": "open"
         },
         {
@@ -450,7 +462,23 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      }
     },
     {
       "id": "1964-10-11-sampdoria-serie-a",

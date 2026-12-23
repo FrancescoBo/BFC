@@ -317,13 +317,15 @@ Da segnalare:
 - 9ª giornata (Bologna-Roma 4-0): 19/1/1964 per RSSSF e historical-lineups (recupero), 3/11/1963 per Wikipedia.
 - Bologna-SPAL (25ª, 15/3/1964): historical-lineups riporta 14 aprile (probabile errore).
 - Spareggio scudetto 7/6/1964: gol del vantaggio come autorete di Facchetti (75') per RSSSF; secondo it.wikipedia fu una punizione di Fogli deviata. Squadre, formazione da historical-lineups.
-- Coppa Italia: Udinese-Bologna 8/9/1963 (Wikipedia) o 9/9 (RSSSF); Verona-Bologna 13/11/1963 e Juventus-Bologna 10/6/1964 da Wikipedia; campi e date delle sfide non del Bologna non verificati; marcatori e formazioni del Bologna non trovati.
+- Coppa Italia: Udinese-Bologna 8/9/1963 (Wikipedia) o 9/9 (RSSSF); Verona-Bologna 13/11/1963 (0-1 dopo i supplementari, autorete di Peretta) e Juventus-Bologna 10/6/1964 (Transfermarkt indica l'11); campi e date delle sfide non del Bologna non verificati; formazioni di Udinese-Bologna e Verona-Bologna non trovate (l'emeroteca del CONI non ha il 1963).
+- Bologna-SPAL 13/5/1964: il Corriere dello Sport indica Nielsen al 9' e Perani al 12' (nel file 8' e 11').
+- Trombetta (Bologna-OFK Belgrado 17/6/1964): solo il cognome dal Corriere dello Sport; nome, data e luogo di nascita da trovare, nazionalità e ruolo presunti.
 - Coppa Mitropa 1964: date 18/6, 20/6, 24/6 (alcune fonti 27/6) e 1/7; marcatori noti solo in parte (Pantani, Corradi, autoreti di Tentorio nella semifinale di andata), senza formazioni; giocatori non inseriti.
 - Giocatori nuovi: Lorenzini, Demarco, Franzini, Renna (date di nascita da historical-lineups; nazionalità di Demarco da Wikipedia).
 
 ## 1964/65
 - Numerazione bolognafc.it (1517-1554) ricavata dall'ordine cronologico, senza leggere la pagina della stagione.
-- Coppa dei Campioni, primo turno con l'Anderlecht: spareggio a Barcellona il 14/10/1964 (0-0 dopo i supplementari, qualificazione per sorteggio); squadra di casa indicata: Anderlecht. Nessuna formazione per le tre gare europee né per la Coppa Italia.
+- Coppa dei Campioni, primo turno con l'Anderlecht: spareggio a Barcellona il 14/10/1964 (0-0 dopo i supplementari, qualificazione per sorteggio); squadra di casa indicata: Anderlecht. Formazioni di gare europee e Coppa Italia da Transfermarkt (Anderlecht 7/10/1964 compresa).
 - Coppa Italia, Bologna-Juventus 0-0 ai quarti (16/4/1965): rigori 4-5, rigoristi e marcatori non rilevati.
 - Espulsioni di Pascutti (Milan-Bologna), Maraschi (Bologna-Torino) e Nielsen (Catania-Bologna) senza minuto.
 - Tabellone Coppa dei Campioni: campo e date delle sfide non del Bologna dedotti dall'ordine della fonte (RSSSF), non verificati.
@@ -361,7 +363,7 @@ Da segnalare:
 - Verona-Bologna (18ª giornata): 16/2/1969 secondo Transfermarkt, worldfootball e footballdatabase; bolognafc.it e historical-lineups.com indicano il 15/2 (usato il 16/2).
 - Coppa delle Fiere, andata col Basilea: quarto gol del Bologna al 68' di Pascutti (Transfermarkt), Savoldi secondo bolognafc.it (usato Transfermarkt).
 - Allenatore: Cervellati fino alla 15ª giornata, Pugliese dalla 16ª (Transfermarkt); per la Coppa delle Alpi 1969 (non su Transfermarkt) assunto Pugliese.
-- Coppa delle Alpi: minuti dei gol non noti; autorete di Vavassori a Losanna; marcatori di Zurigo-Bologna 0-3 da bolognafc.it (Savoldi 2, Scala); Alemannia-Bologna 24/6 (bolognafc.it) o 25/6 (RSSSF, Wikipedia); finale: Hauser, Kiefer, Sundermann (RSSSF).
+- Coppa delle Alpi: formazioni e minuti di Zurigo, Alemannia (24/6) e Basilea dal Corriere dello Sport; Losanna (14/6) e Bayern Hof (21/6) senza formazioni né minuti (il giornale non usciva la domenica e il lunedì dà solo i risultati); autorete di Vavassori a Losanna; marcatori di Zurigo-Bologna 0-3 da bolognafc.it (Savoldi 2, Scala); Alemannia-Bologna 24/6 (bolognafc.it) o 25/6 (RSSSF, Wikipedia); finale: Hauser, Kiefer, Sundermann (RSSSF).
 - Espulsione di Ardizzon (2ª giornata): minuto non noto. Nessuna formazione per le 12 gare non di campionato.
 - Atalanta-Roma (14ª) e Palermo-Napoli (22ª) assegnate 0-2 a tavolino: motivo non verificato.
 
