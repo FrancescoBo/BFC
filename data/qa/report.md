@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 3402 (arricchite: 3352, solo seed: 50)
+- partite: 3436 (arricchite: 3386, solo seed: 50)
 - errori: 0
-- avvisi: 2535
+- avvisi: 2569
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1940-10-06-roma-serie-a: id diretta mancante
+- 1940-10-13-juventus-serie-a: id diretta mancante
+- 1940-10-20-torino-serie-a: id diretta mancante
+- 1940-10-27-genoa-serie-a: id diretta mancante
+- 1940-11-03-atalanta-serie-a: id diretta mancante
+- 1940-11-10-napoli-serie-a: id diretta mancante
+- 1940-11-17-venezia-serie-a: id diretta mancante
+- 1940-11-24-novara-serie-a: id diretta mancante
+- 1940-12-08-bari-serie-a: id diretta mancante
+- 1940-12-15-inter-serie-a: id diretta mancante
+- 1940-12-22-milan-serie-a: id diretta mancante
+- 1940-12-29-livorno-serie-a: id diretta mancante
+- 1941-01-05-fiorentina-serie-a: id diretta mancante
+- 1941-01-12-triestina-serie-a: id diretta mancante
+- 1941-01-19-lazio-serie-a: id diretta mancante
+- 1941-01-26-roma-serie-a: id diretta mancante
+- 1941-02-02-juventus-serie-a: id diretta mancante
+- 1941-02-09-torino-serie-a: id diretta mancante
+- 1941-02-16-genoa-serie-a: id diretta mancante
+- 1941-02-23-atalanta-serie-a: id diretta mancante
+- 1941-03-02-napoli-serie-a: id diretta mancante
+- 1941-03-09-venezia-serie-a: id diretta mancante
+- 1941-03-16-novara-serie-a: id diretta mancante
+- 1941-03-23-bari-serie-a: id diretta mancante
+- 1941-03-30-inter-serie-a: id diretta mancante
+- 1941-04-06-milan-serie-a: id diretta mancante
+- 1941-04-13-livorno-serie-a: id diretta mancante
+- 1941-04-20-fiorentina-serie-a: id diretta mancante
+- 1941-04-27-triestina-serie-a: id diretta mancante
+- 1941-05-04-lazio-serie-a: id diretta mancante
+- 1941-05-15-siena-coppa-italia: id diretta mancante
+- 1941-05-18-siena-coppa-italia: id diretta mancante
+- 1941-05-22-livorno-coppa-italia: id diretta mancante
+- 1941-05-25-venezia-coppa-italia: id diretta mancante
 - 1941-10-12-alessandria-coppa-italia: id diretta mancante
 - 1941-10-19-livorno-coppa-italia: id diretta mancante
 - 1941-10-26-genoa-serie-a: id diretta mancante
