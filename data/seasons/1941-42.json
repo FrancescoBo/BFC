@@ -1,0 +1,2975 @@
+{
+  "season": "1941/42",
+  "matches": [
+    {
+      "id": "1941-10-12-alessandria-coppa-italia",
+      "season": "1941/42",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Sedicesimi di finale",
+        "stage": "knockout",
+        "number": null,
+        "leg": null
+      },
+      "date": "1941-10-12",
+      "home": "Bologna",
+      "away": "Alessandria",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 710,
+      "mins": {
+        "ferrari-pietro": 90,
+        "zerbini-arcangelo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "andreolo-michele": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "sansone-raffaele",
+          "player_name": "Sansone R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "zerbini-arcangelo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "andreolo-michele",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1941-10-19-livorno-coppa-italia",
+      "season": "1941/42",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Ottavi di finale",
+        "stage": "knockout",
+        "number": null,
+        "leg": null
+      },
+      "date": "1941-10-19",
+      "home": "Livorno",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Livorno",
+      "num": 711,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "II V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Angelini S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Paolinelli J.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1941-10-26-genoa-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1941-10-26",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 712,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conti U.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conti U.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "marchese-aurelio",
+          "player_name": "Marchese A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conti U.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1941-11-02-roma-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1941-11-02",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 713,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "andreolo-michele": 90,
+        "andreoli-piero": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Donati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "andreoli-piero",
+          "player_name": "Andreoli P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kryeziu N.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "andreolo-michele",
+          "andreoli-piero",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1941-11-09-milan-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1941-11-09",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 714,
+      "mins": {
+        "ferrari-pietro": 90,
+        "zerbini-arcangelo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "marchese-aurelio",
+          "player_name": "Marchese A.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boffi A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "zerbini-arcangelo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1941-11-16-atalanta-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1941-11-16",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 715,
+      "mins": {
+        "vanz-glauco": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "fiorini-dino",
+          "pagotto-mario",
+          "montesanto-mario",
+          "andreolo-michele",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1941-11-23-venezia-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1941-11-23",
+      "home": "Venezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Venezia",
+      "num": 716,
+      "mins": {
+        "vanz-glauco": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "andreoli-piero": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pernigo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "fiorini-dino",
+          "pagotto-mario",
+          "montesanto-mario",
+          "andreolo-michele",
+          "andreoli-piero",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1941-11-30-triestina-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1941-11-30",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 717,
+      "mins": {
+        "vanz-glauco": 90,
+        "zerbini-arcangelo": 90,
+        "pagotto-mario": 90,
+        "marchi-franco": 90,
+        "montesanto-mario": 90,
+        "andreoli-piero": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "zerbini-arcangelo",
+          "pagotto-mario",
+          "marchi-franco",
+          "montesanto-mario",
+          "andreoli-piero",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1941-12-07-torino-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1941-12-07",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 718,
+      "mins": {
+        "vanz-glauco": 90,
+        "zerbini-arcangelo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "montesanto-mario": 90,
+        "andreoli-piero": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gabetto G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "zerbini-arcangelo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "montesanto-mario",
+          "andreoli-piero",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1941-12-14-liguria-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1941-12-14",
+      "home": "Bologna",
+      "away": "Liguria",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 719,
+      "mins": {
+        "vanz-glauco": 90,
+        "zerbini-arcangelo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Parvis G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Alghisi L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "zerbini-arcangelo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1941-12-21-lazio-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1941-12-21",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Roma",
+      "num": 720,
+      "mins": {
+        "ferrari-pietro": 90,
+        "zerbini-arcangelo": 90,
+        "fiorini-dino": 90,
+        "malagoli-vittorio": 90,
+        "montesanto-mario": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "nardi-dante": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Piola S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puccinelli A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Piola S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pisa S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Piola S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "zerbini-arcangelo",
+          "fiorini-dino",
+          "malagoli-vittorio",
+          "montesanto-mario",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "nardi-dante",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1941-12-28-inter-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1941-12-28",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 721,
+      "mins": {
+        "ferrari-pietro": 90,
+        "zerbini-arcangelo": 90,
+        "marchi-franco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "andreoli-piero": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Candiani E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "zerbini-arcangelo",
+          "marchi-franco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "andreoli-piero",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-01-04-livorno-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1942-01-04",
+      "home": "Livorno",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Livorno",
+      "num": 722,
+      "mins": {
+        "ferrari-pietro": 90,
+        "zerbini-arcangelo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "montesanto-mario": 90,
+        "andreoli-piero": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "andreoli-piero",
+          "player_name": "Andreoli P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cattaneo A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "zerbini-arcangelo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "montesanto-mario",
+          "andreoli-piero",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-01-11-modena-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1942-01-11",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 723,
+      "mins": {
+        "ferrari-pietro": 90,
+        "zerbini-arcangelo": 90,
+        "pagotto-mario": 90,
+        "montesanto-mario": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "zerbini-arcangelo",
+          "pagotto-mario",
+          "montesanto-mario",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-01-18-napoli-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1942-01-18",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Napoli",
+      "num": 724,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "montesanto-mario": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "fiorini-dino",
+          "player_name": "Fiorini D.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "andreoli-piero",
+          "player_name": "Andreoli P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "montesanto-mario",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-01-25-fiorentina-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1942-01-25",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          5
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Firenze",
+      "num": 725,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "montesanto-mario": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Degano P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "montesanto-mario",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-02-01-juventus-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1942-02-01",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 726,
+      "mins": {
+        "ferrari-pietro": 90,
+        "zerbini-arcangelo": 90,
+        "pagotto-mario": 90,
+        "montesanto-mario": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "zerbini-arcangelo",
+          "pagotto-mario",
+          "montesanto-mario",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-02-08-venezia-coppa-italia",
+      "season": "1941/42",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Quarti di finale",
+        "stage": "knockout",
+        "number": null,
+        "leg": null
+      },
+      "date": "1942-02-08",
+      "home": "Venezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Venezia",
+      "num": 727,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "montesanto-mario": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Diotalevi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Alberti J.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "montesanto-mario",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-02-15-genoa-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1942-02-15",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 728,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "montesanto-mario": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Allasio F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "montesanto-mario",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-02-22-roma-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1942-02-22",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Roma",
+      "num": 729,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "andreolo-michele": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cappellini R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "andreolo-michele",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-03-01-milan-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1942-03-01",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 730,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "andreolo-michele": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "sansone-raffaele",
+          "player_name": "Sansone R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boffi A.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "andreolo-michele",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "biavati-amedeo",
+          "busoni-giovanni",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-03-08-atalanta-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1942-03-08",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bergamo",
+      "num": 731,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "andreolo-michele": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "sansone-raffaele",
+          "player_name": "Sansone R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "andreolo-michele",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "biavati-amedeo",
+          "busoni-giovanni",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-03-15-venezia-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1942-03-15",
+      "home": "Bologna",
+      "away": "Venezia",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 732,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "andreolo-michele": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "andreolo-michele",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-03-22-triestina-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1942-03-22",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Trieste",
+      "num": 733,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "andreolo-michele": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "andreolo-michele",
+          "player_name": "Andreolo M.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "andreolo-michele",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "biavati-amedeo",
+          "busoni-giovanni",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-03-29-torino-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1942-03-29",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 734,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "andreolo-michele": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "nardi-dante": 90,
+        "reguzzoni-carlo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "andreolo-michele",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "nardi-dante",
+          "reguzzoni-carlo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-04-26-liguria-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1942-04-26",
+      "home": "Liguria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 735,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "andreolo-michele": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Meroni A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Alghisi L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "andreolo-michele",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-05-03-lazio-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1942-05-03",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 736,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "andreolo-michele": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "nardi-dante": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "andreolo-michele",
+          "player_name": "Andreolo M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Baldo G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Baldo G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "andreolo-michele",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "nardi-dante",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-05-10-inter-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1942-05-10",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 737,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "nardi-dante": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "nardi-dante",
+          "player_name": "Nardi D.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "nardi-dante",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-05-17-livorno-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1942-05-17",
+      "home": "Bologna",
+      "away": "Livorno",
+      "score": {
+        "ft": [
+          7,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 738,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "nardi-dante": 90,
+        "reguzzoni-carlo": 90,
+        "busoni-giovanni": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "nardi-dante",
+          "player_name": "Nardi D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "nardi-dante",
+          "player_name": "Nardi D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "II V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "nardi-dante",
+          "reguzzoni-carlo",
+          "busoni-giovanni",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-05-24-modena-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1942-05-24",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Modena",
+      "num": 739,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchese-aurelio": 90,
+        "nardi-dante": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Robotti L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchese-aurelio",
+          "nardi-dante",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-05-31-napoli-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1942-05-31",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 740,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "cavara-luigi": 90,
+        "malagoli-vittorio": 90,
+        "andreolo-michele": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "sansone-raffaele",
+          "player_name": "Sansone R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Verrina A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barrera E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "cavara-luigi",
+          "malagoli-vittorio",
+          "andreolo-michele",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "reguzzoni-carlo",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-06-07-fiorentina-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1942-06-07",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 741,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "andreolo-michele": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Penzo R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gei R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gei R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "andreolo-michele",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1942-06-14-juventus-serie-a",
+      "season": "1941/42",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1942-06-14",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 742,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "andreolo-michele": 90,
+        "andreoli-piero": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "nardi-dante": 90,
+        "reguzzoni-carlo": 90,
+        "puricelli-ettore": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lushta R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "andreolo-michele",
+          "andreoli-piero",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "nardi-dante",
+          "reguzzoni-carlo",
+          "puricelli-ettore"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

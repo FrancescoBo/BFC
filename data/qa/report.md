@@ -1,13 +1,46 @@
 # Report controlli
 
-- partite: 3369 (arricchite: 3319, solo seed: 50)
+- partite: 3402 (arricchite: 3352, solo seed: 50)
 - errori: 0
-- avvisi: 2502
+- avvisi: 2535
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1941-10-12-alessandria-coppa-italia: id diretta mancante
+- 1941-10-19-livorno-coppa-italia: id diretta mancante
+- 1941-10-26-genoa-serie-a: id diretta mancante
+- 1941-11-02-roma-serie-a: id diretta mancante
+- 1941-11-09-milan-serie-a: id diretta mancante
+- 1941-11-16-atalanta-serie-a: id diretta mancante
+- 1941-11-23-venezia-serie-a: id diretta mancante
+- 1941-11-30-triestina-serie-a: id diretta mancante
+- 1941-12-07-torino-serie-a: id diretta mancante
+- 1941-12-14-liguria-serie-a: id diretta mancante
+- 1941-12-21-lazio-serie-a: id diretta mancante
+- 1941-12-28-inter-serie-a: id diretta mancante
+- 1942-01-04-livorno-serie-a: id diretta mancante
+- 1942-01-11-modena-serie-a: id diretta mancante
+- 1942-01-18-napoli-serie-a: id diretta mancante
+- 1942-01-25-fiorentina-serie-a: id diretta mancante
+- 1942-02-01-juventus-serie-a: id diretta mancante
+- 1942-02-08-venezia-coppa-italia: id diretta mancante
+- 1942-02-15-genoa-serie-a: id diretta mancante
+- 1942-02-22-roma-serie-a: id diretta mancante
+- 1942-03-01-milan-serie-a: id diretta mancante
+- 1942-03-08-atalanta-serie-a: id diretta mancante
+- 1942-03-15-venezia-serie-a: id diretta mancante
+- 1942-03-22-triestina-serie-a: id diretta mancante
+- 1942-03-29-torino-serie-a: id diretta mancante
+- 1942-04-26-liguria-serie-a: id diretta mancante
+- 1942-05-03-lazio-serie-a: id diretta mancante
+- 1942-05-10-inter-serie-a: id diretta mancante
+- 1942-05-17-livorno-serie-a: id diretta mancante
+- 1942-05-24-modena-serie-a: id diretta mancante
+- 1942-05-31-napoli-serie-a: id diretta mancante
+- 1942-06-07-fiorentina-serie-a: id diretta mancante
+- 1942-06-14-juventus-serie-a: id diretta mancante
 - 1942-09-20-inter-coppa-italia: id diretta mancante
 - 1942-09-27-modena-coppa-italia: id diretta mancante
 - 1942-10-04-atalanta-serie-a: id diretta mancante
