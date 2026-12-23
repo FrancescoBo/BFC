@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 3572 (arricchite: 3522, solo seed: 50)
+- partite: 3606 (arricchite: 3556, solo seed: 50)
 - errori: 0
-- avvisi: 2705
+- avvisi: 2739
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1935-09-22-genoa-serie-a: id diretta mancante
+- 1935-09-29-fiorentina-serie-a: id diretta mancante
+- 1935-10-06-inter-serie-a: id diretta mancante
+- 1935-10-13-napoli-serie-a: id diretta mancante
+- 1935-10-20-juventus-serie-a: id diretta mancante
+- 1935-11-03-brescia-serie-a: id diretta mancante
+- 1935-11-10-milan-serie-a: id diretta mancante
+- 1935-11-17-roma-serie-a: id diretta mancante
+- 1935-12-01-sampierdarenese-serie-a: id diretta mancante
+- 1935-12-08-alessandria-serie-a: id diretta mancante
+- 1935-12-15-torino-serie-a: id diretta mancante
+- 1935-12-22-lazio-serie-a: id diretta mancante
+- 1935-12-25-novara-coppa-italia: id diretta mancante
+- 1935-12-29-bari-serie-a: id diretta mancante
+- 1936-01-05-palermo-serie-a: id diretta mancante
+- 1936-01-12-triestina-serie-a: id diretta mancante
+- 1936-01-18-milan-coppa-italia: id diretta mancante
+- 1936-01-26-genoa-serie-a: id diretta mancante
+- 1936-02-02-fiorentina-serie-a: id diretta mancante
+- 1936-02-09-inter-serie-a: id diretta mancante
+- 1936-02-16-napoli-serie-a: id diretta mancante
+- 1936-02-23-juventus-serie-a: id diretta mancante
+- 1936-03-01-brescia-serie-a: id diretta mancante
+- 1936-03-08-milan-serie-a: id diretta mancante
+- 1936-03-15-roma-serie-a: id diretta mancante
+- 1936-03-22-sampierdarenese-serie-a: id diretta mancante
+- 1936-03-29-alessandria-serie-a: id diretta mancante
+- 1936-04-12-torino-serie-a: id diretta mancante
+- 1936-04-19-lazio-serie-a: id diretta mancante
+- 1936-04-26-bari-serie-a: id diretta mancante
+- 1936-05-03-palermo-serie-a: id diretta mancante
+- 1936-05-10-triestina-serie-a: id diretta mancante
+- 1936-06-21-austria-vienna-mitropa: id diretta mancante
+- 1936-06-28-austria-vienna-mitropa: id diretta mancante
 - 1936-09-13-alessandria-serie-a: id diretta mancante
 - 1936-09-20-bari-serie-a: id diretta mancante
 - 1936-09-27-inter-serie-a: id diretta mancante
