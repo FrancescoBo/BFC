@@ -183,7 +183,6 @@ Da segnalare:
 - Partite del Bologna da Transfermarkt (saison_id 1957): titolari, cambi, marcatori, minuti (ricavati dall'icona dell'orologio). Marcatori e risultati di Serie A coincidono con RSSSF sul punteggio di tutte le 34 gare.
 - Inter-Bologna: RSSSF e un archivio di tifosi datano 19/1/1958, Transfermarkt 12/1: usato il 19/1. Bologna-Inter: usato il 24/5 (Transfermarkt e inter.it; RSSSF mette la giornata al 25/5).
 - Juventus-Bologna (3° posto): data 15/10/1958 (Transfermarkt), Wikipedia 4/11/1958. 3-3 dopo i supplementari (2-2 al 90'); l'esito ai rigori non è chiaro ("p: 4-4" su Wikipedia): non registrato.
-- Francia Oreste (subentrato a Gasperi il 7/6/1958): data di nascita non trovata, ruolo 'C' presunto.
 - Date di quarti e semifinali delle altre squadre non riportate.
 - Numerazione 1231-1273 ricavata a ritroso.
 

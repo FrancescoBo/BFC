@@ -40,7 +40,7 @@ Giocatori comparsi su diretta.it (formazioni/eventi) ma non presenti in players.
 - 1993/94 (da Transfermarkt, 14 nuovi): Campione G., Ermini F., Traversa M., Casabianca G., Evangelisti L., Pazzaglia L., Porro A., Affuso E., Zago A., Lorusso G., Bini C., Spigarelli M., Bonetti I., Murelli G. Allenatori nuovi: Zaccheroni A., Reja E.
 - 1992/93 (da Transfermarkt, 22 nuovi): Bellotti F., Bucaro G., Iuliano M., List P., Albasini G., Stringara P., Catanese T., Türkyilmaz K. (Svizzera), Pessotto G., Sottili S., Incocciati G., Baroni M., Pazzagli A., Casale S., Gualco L., Gerolin M., Sermenghi S., Bonini M. (San Marino), Borghi P. M., Neri D., Pilato M., Barbieri L. Allenatori nuovi: Bersellini E., Cerantola A., Fogli R.
 - 1991/92 (da Transfermarkt, 8 nuovi): Villa R., Poli F., Galvani R., Mariani P., Détári L. (Ungheria), Negro P., Di Già P., Rimondini R. Allenatori nuovi: Maifredi L., Sonetti N.
-- 1957/58 (da Transfermarkt, 9 nuovi): Gasperi, Malavasi, Pomelli, Berlinzani, Favalli, Ricciardelli, Nerozzi, Giovannini, Francia (nascita non trovata).
+- 1957/58 (da Transfermarkt, 9 nuovi): Gasperi, Malavasi, Pomelli, Berlinzani, Favalli, Ricciardelli, Nerozzi, Giovannini, Francia (13/10/1937, Cesena).
 - 1958/59 (da RSSSF e Wikipedia, 2 nuovi): Humberto Maschio (20/2/1933), Luigi Bodi (nascita non trovata).
 - 1959/60 (da RSSSF e Wikipedia, 3 nuovi): Gino Pivatelli (27/3/1933), Eugenio Fascetti (23/10/1938), Giovanni Mialich (17/2/1934).
 - 1960/61 (da historical-lineups, 7 nuovi): Anselmo Giorcelli (31/12/1928), Giambattista Rota (18/7/1932), Lorenzo Cappa (14/2/1935), Fedele Greco (30/3/1930), Guglielmo Burelli (30/6/1936), Sergio Campana (1/8/1934), Giulio Bonafin (20/6/1934).
