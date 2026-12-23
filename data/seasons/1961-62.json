@@ -763,18 +763,30 @@
           1
         ],
         "pens": [
-          7,
-          8
+          6,
+          7
         ]
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1396,
       "shootout_unknown": true,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 120,
+        "capra-bruno": 120,
+        "pavinato-mirko": 120,
+        "tumburus-paride": 120,
+        "janich-francesco": 120,
+        "fogli-romano": 120,
+        "perani-marino": 120,
+        "franzini-bruno": 120,
+        "vinicio-luis": 120,
+        "bulgarelli-giacomo": 120,
+        "pascutti-ezio": 120
+      },
       "events": [
         {
           "type": "goal",
@@ -796,7 +808,23 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "perani-marino",
+          "franzini-bruno",
+          "vinicio-luis",
+          "bulgarelli-giacomo",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      }
     },
     {
       "id": "1961-10-22-catania-serie-a",
@@ -3332,11 +3360,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1428,
-      "mins": {},
+      "mins": {
+        "cimpiel-paolo": 90,
+        "capra-bruno": 90,
+        "marini-franco": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "fogli-romano": 90,
+        "bonfada-luciano": 90,
+        "cervellati-cesarino": 90,
+        "nielsen-harald": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3368,7 +3408,23 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "marini-franco",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "fogli-romano",
+          "bonfada-luciano",
+          "cervellati-cesarino",
+          "nielsen-harald",
+          "demarco-hector",
+          "vinicio-luis"
+        ],
+        "bench": []
+      }
     },
     {
       "id": "1962-06-03-slovan-bratislava-coppa-mitropa",
@@ -3690,8 +3746,8 @@
           "min": null,
           "extra": null,
           "team": "BOL",
-          "player": "nielsen-harald",
-          "player_name": "Nielsen H.",
+          "player": "renna-antonio",
+          "player_name": "Renna A.",
           "assist": null,
           "kind": "open"
         }
@@ -3720,16 +3776,27 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1433,
-      "goal_minutes_unknown": true,
-      "mins": {},
+      "mins": {
+        "cimpiel-paolo": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "ragonesi-renzo": 90,
+        "demarco-hector": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "pascutti-ezio": 90
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 24,
           "extra": null,
           "team": "BOL",
           "player": "renna-antonio",
@@ -3739,7 +3806,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 42,
           "extra": null,
           "team": "BOL",
           "player": "pascutti-ezio",
@@ -3749,7 +3816,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 46,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3757,7 +3824,23 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cimpiel-paolo",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "ragonesi-renzo",
+          "demarco-hector",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      }
     },
     {
       "id": "1962-09-26-vasas-coppa-mitropa",

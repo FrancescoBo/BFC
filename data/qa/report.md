@@ -1,8 +1,8 @@
 # Report controlli
 
-- partite: 3322 (arricchite: 3259, solo seed: 63)
+- partite: 3322 (arricchite: 3263, solo seed: 59)
 - errori: 0
-- avvisi: 2442
+- avvisi: 2446
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
@@ -607,6 +607,7 @@
 - 1961-10-01-spal-serie-a: id diretta mancante
 - 1961-10-04-atalanta-serie-a: id diretta mancante
 - 1961-10-08-vicenza-serie-a: id diretta mancante
+- 1961-10-15-catanzaro-coppa-italia: id diretta mancante
 - 1961-10-22-catania-serie-a: id diretta mancante
 - 1961-10-29-juventus-serie-a: id diretta mancante
 - 1961-11-12-mantova-serie-a: id diretta mancante
@@ -634,10 +635,13 @@
 - 1962-04-15-udinese-serie-a: id diretta mancante
 - 1962-05-13-stella-rossa-coppa-mitropa: id diretta mancante
 - 1962-05-20-stella-rossa-coppa-mitropa: id diretta mancante
+- 1962-05-27-slovan-bratislava-coppa-mitropa: id diretta mancante
 - 1962-06-10-honved-coppa-mitropa: id diretta mancante
 - 1962-06-17-honved-coppa-mitropa: id diretta mancante
+- 1962-07-01-dinamo-zagabria-coppa-mitropa: id diretta mancante
 - 1962-09-26-vasas-coppa-mitropa: id diretta mancante
 - 1962-10-17-vasas-coppa-mitropa: id diretta mancante
+- 1962-09-09-sambenedettese-coppa-italia: id diretta mancante
 - 1962-09-16-vicenza-serie-a: id diretta mancante
 - 1962-09-23-venezia-serie-a: id diretta mancante
 - 1962-09-30-palermo-serie-a: id diretta mancante

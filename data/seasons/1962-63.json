@@ -24,11 +24,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "San Benedetto del Tronto",
       "num": 1434,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "franzini-bruno": 90,
+        "perani-marino": 90,
+        "bulgarelli-giacomo": 90,
+        "renna-antonio": 90,
+        "haller-helmut": 90,
+        "pascutti-ezio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -38,9 +50,25 @@
           "player": "perani-marino",
           "player_name": "Perani M.",
           "assist": null,
-          "kind": "open"
+          "kind": "penalty"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "franzini-bruno",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "renna-antonio",
+          "haller-helmut",
+          "pascutti-ezio"
+        ],
+        "bench": []
+      }
     },
     {
       "id": "1962-09-16-vicenza-serie-a",

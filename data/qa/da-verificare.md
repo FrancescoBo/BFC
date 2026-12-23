@@ -295,8 +295,9 @@ Da segnalare:
 - Numerazione ufficiale da bolognafc.it (1387-1425, Mitropa 1426-1433, 1437, 1441; 1399, 1401, 1419, 1423 appartengono alla Mitropa 1961 in 1960/61). Udinese-Bologna (34ª): 15/4/1962.
 - Date partite recuperate: Bologna-Lecco 17/1/1962 (historical-lineups: 31/12/1961), Bologna-Fiorentina 10/9/1961 (historical-lineups la data come 3/9).
 - Espulsioni di Vinicio (23ª) e Franzini (28ª) senza minuto. Inter-Bologna 4-6: elenco dei marcatori nerazzurri da ricontrollare.
-- Coppa Italia: Bologna-Catanzaro 1-1, rigori 7-8 (bolognafc.it e RSSSF; altre fonti 6-7); marcatori Vinicio e Mascalaito senza minuto.
-- Mitropa 1962: gironi e semifinali da RSSSF e de.wikipedia (che discordano sui campi di alcune gare dei gironi); minuti dei gol noti solo per le prime due gare; date delle semifinali Atalanta-Vasas non note. Formazioni non inserite. Associata alla stagione 1961/62 per scelta del progetto (finali a settembre-ottobre 1962).
+- Coppa Italia: Bologna-Catanzaro 1-1, rigori 6-7: il Corriere dello Sport del 16/10/1961 elenca i tiri (6-7) e titola 7-8 contando anche il gol (il 7-8 di bolognafc.it e RSSSF è il totale). Vinicio esce infortunato al 60' senza sostituzione: nei minuti è contato per l'intera gara.
+- Coppa Mitropa 1962, dal Corriere dello Sport: formazioni di Bologna-Slovan (28/5) e Bologna-Dinamo Zagabria (2/7). Nell'andata a Zagabria il gol del Bologna è di Renna (25/6), non di Nielsen. Mancano le formazioni di Slovan-Bologna e Dinamo-Bologna (solo brevi cronache il 4/6 e il 25/6). Per Slovan-Bologna il giornale indica il primo gol al 47' e Nielsen al 63' (nel file 49' e 62').
+- Mitropa 1962: gironi e semifinali da RSSSF e de.wikipedia (che discordano sui campi di alcune gare dei gironi); date delle semifinali Atalanta-Vasas non note. Associata alla stagione 1961/62 per scelta del progetto (finali a settembre-ottobre 1962).
 - Giocatori nuovi: Vinicio (Luis de Menezes, 28/2/1932, Brasile), Cervellati (Cesarino, 15/2/1930), Taverna (Bruno, 9/9/1941), Veronesi (Claudio, 5/7/1943).
 
 ## 1962/63
@@ -306,7 +307,7 @@ Da segnalare:
 - Inter-Bologna (30ª): 21/4/1963 per RSSSF, 28/4 per historical-lineups (stessa data di Bologna-Fiorentina, quindi probabile errore). Napoli-Bologna (32ª) giocata a Bari.
 - Espulsioni di Capra (1ª e 31ª), Lorenzini (16ª) e Tumburus (17ª): da RSSSF e historical-lineups, senza minuto; la 16ª e la 17ª risultano in un solo elenco.
 - Gol del Bologna a Inter e Fiorentina: autoreti avversarie (Zaglio, Rimbaldo), da RSSSF; il testo di RSSSF per Zaglio è ambiguo.
-- Coppa Italia: Sambenedettese-Bologna 9/9/1962; Bologna-Torino (3° turno) data indicativa 5/12/1962 (RSSSF indica 5-9 dicembre); rigori 5-6 per RSSSF, 3-4 per Wikipedia. Marcatori e formazioni del Bologna non trovati.
+- Coppa Italia: Sambenedettese-Bologna 9/9/1962 (formazione e rigore di Perani dal Corriere dello Sport del 10/9); Bologna-Torino (3° turno) data indicativa 5/12/1962 (RSSSF indica 5-9 dicembre); rigori 5-6 per RSSSF, 3-4 per Wikipedia. Per Bologna-Torino marcatori e formazione del Bologna non trovati.
 - Coppa Mitropa 1963: date 29/5 e 5/6/1963 (RSSSF indica solo i turni); ritorno a Bologna dedotto dall'ordine dei risultati. Marcatori e formazioni non trovati. La Mitropa 1962 (finale persa col Vasas) appartiene alla stagione 1961/62, non ancora inserita.
 - Giocatori nuovi: Santarelli, Cimpiel, F. Marini (date di nascita da historical-lineups).
 
