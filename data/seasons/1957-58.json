@@ -1,0 +1,3936 @@
+{
+  "season": "1957/58",
+  "matches": [
+    {
+      "id": "1957-09-08-udinese-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1957-09-08",
+      "home": "Bologna",
+      "away": "Udinese",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bencic-ljubomir",
+      "city": "Bologna",
+      "num": 1231,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "gasperi-vincenzo": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lindskog",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "vukas-bernard",
+          "player_name": "Vukas B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bettini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "capra-bruno",
+          "player_name": "Capra B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "gasperi-vincenzo",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-09-15-lazio-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1957-09-15",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bencic-ljubomir",
+      "city": "Roma",
+      "num": 1232,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "greco-fedele",
+          "player_name": "Greco F.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "maschio-humberto",
+          "player_name": "Maschio H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "gasperi-vincenzo",
+          "player_name": "Gasperi V.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vivolo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Selmosson",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "vukas-bernard",
+          "player_name": "Vukas B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-09-22-fiorentina-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1957-09-22",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bencic-ljubomir",
+      "city": "Bologna",
+      "num": 1233,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "malavasi-giuseppe": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "maschio-humberto": 90,
+        "vukas-bernard": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gratton",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lojacono",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Montuori",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "malavasi-giuseppe",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "maschio-humberto",
+          "vukas-bernard",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-09-29-genoa-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1957-09-29",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bencic-ljubomir",
+      "city": "Genova",
+      "num": 1234,
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "malavasi-giuseppe": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "maschio-humberto": 90,
+        "vukas-bernard": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "malavasi-giuseppe",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "maschio-humberto",
+          "vukas-bernard",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-10-06-torino-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1957-10-06",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bencic-ljubomir",
+      "city": "Bologna",
+      "num": 1235,
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "malavasi-giuseppe": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "vukas-bernard": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "malavasi-giuseppe",
+          "player_name": "Malavasi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santelli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "malavasi-giuseppe",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "bodi-luigi",
+          "vukas-bernard",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-10-13-sampdoria-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1957-10-13",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bencic-ljubomir",
+      "city": "Bologna",
+      "num": 1236,
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "pilmark-axel": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tortul",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tortul",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Firmani",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "pilmark-axel",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "cervellati-cesarino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-10-20-verona-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1957-10-20",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bencic-ljubomir",
+      "city": "Verona",
+      "num": 1237,
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Del Vecchio",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-10-27-alessandria-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1957-10-27",
+      "home": "Alessandria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bencic-ljubomir",
+      "city": "Alessandria",
+      "num": 1238,
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "malavasi-giuseppe": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "mialich-giovanni": 90,
+        "maschio-humberto": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Manenti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Manenti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "malavasi-giuseppe",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "mialich-giovanni",
+          "maschio-humberto",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-11-03-roma-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1957-11-03",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sansone-raffaele",
+      "city": "Bologna",
+      "num": 1239,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-11-10-spal-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1957-11-10",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Ferrara",
+      "num": 1240,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "maschio-humberto",
+          "player_name": "Maschio H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-11-17-juventus-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1957-11-17",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          3,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1241,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nicolè",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Charles",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stacchini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boniperti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "bodi-luigi",
+          "player_name": "Bodi L.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corradi",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-11-24-milan-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1957-11-24",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Milano",
+      "num": 1242,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-12-15-napoli-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1957-12-15",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Napoli",
+      "num": 1243,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "vukas-bernard": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "vukas-bernard",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-12-22-atalanta-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1957-12-22",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1244,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "vukas-bernard": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zavaglio",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "maschio-humberto",
+          "player_name": "Maschio H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "vukas-bernard",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1957-12-29-vicenza-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1957-12-29",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Vicenza",
+      "num": 1245,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Campana",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "bodi-luigi",
+          "player_name": "Bodi L.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Campana",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marchi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-01-05-padova-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1958-01-05",
+      "home": "Bologna",
+      "away": "Padova",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1246,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-01-19-inter-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1958-01-19",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Milano",
+      "num": 1247,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "maschio-humberto",
+          "player_name": "Maschio H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "maschio-humberto",
+          "player_name": "Maschio H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-01-26-udinese-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1958-01-26",
+      "home": "Udinese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Udine",
+      "num": 1248,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pentrelli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-02-02-lazio-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1958-02-02",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1249,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-02-09-fiorentina-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1958-02-09",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Firenze",
+      "num": 1250,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Julinho",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Virgili",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-02-16-genoa-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1958-02-16",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1251,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "pavinato-mirko": 90,
+        "gasperi-vincenzo": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corso",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "mialich-giovanni",
+          "player_name": "Mialich G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Leopardi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "maschio-humberto",
+          "player_name": "Maschio H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dal Monte",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "pavinato-mirko",
+          "gasperi-vincenzo",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "vukas-bernard"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-02-23-torino-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1958-02-23",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Torino",
+      "num": 1252,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-03-02-sampdoria-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1958-03-02",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Genova",
+      "num": 1253,
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "vukas-bernard": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "randon-francesco",
+          "player_name": "Randon F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "vukas-bernard",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-03-09-verona-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1958-03-09",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1254,
+      "mins": {
+        "santarelli-attilio": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "maschio-humberto",
+          "player_name": "Maschio H.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-03-16-alessandria-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1958-03-16",
+      "home": "Bologna",
+      "away": "Alessandria",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1255,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vitali",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-03-30-roma-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1958-03-30",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Roma",
+      "num": 1256,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "vukas-bernard": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Da Costa",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lojodice",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "vukas-bernard",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-04-06-spal-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1958-04-06",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1257,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vitali",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-04-13-juventus-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1958-04-13",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Torino",
+      "num": 1258,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "bodi-luigi",
+          "player_name": "Bodi L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sivori",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Charles",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boniperti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stacchini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-04-20-milan-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1958-04-20",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1259,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-04-27-napoli-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1958-04-27",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1260,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brugola",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "randon-francesco",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-05-04-atalanta-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1958-05-04",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bergamo",
+      "num": 1261,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pomelli-gian-carlo": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "bodi-luigi": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zavaglio",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pomelli-gian-carlo",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "bodi-luigi",
+          "randon-francesco",
+          "pascutti-ezio",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-05-11-vicenza-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1958-05-11",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1262,
+      "mins": {
+        "santarelli-attilio": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "mialich-giovanni": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "mialich-giovanni",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-05-18-padova-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1958-05-18",
+      "home": "Padova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Padova",
+      "num": 1263,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boscolo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Brighenti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boscolo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "bodi-luigi",
+          "player_name": "Bodi L.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-05-24-inter-serie-a",
+      "season": "1957/58",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1958-05-24",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1264,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "gasperi-vincenzo": 90,
+        "bodi-luigi": 90,
+        "maschio-humberto": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "gasperi-vincenzo",
+          "bodi-luigi",
+          "maschio-humberto",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-06-07-reggiana-coppa-italia",
+      "season": "1957/58",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1958-06-07",
+      "home": "Bologna",
+      "away": "Reggiana",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1265,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "pavinato-mirko": 90,
+        "berlinzani-pier-paolo": 90,
+        "gasperi-vincenzo": 46,
+        "fogli-romano": 90,
+        "maschio-humberto": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90,
+        "francia-oreste": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "pavinato-mirko",
+          "berlinzani-pier-paolo",
+          "gasperi-vincenzo",
+          "fogli-romano",
+          "maschio-humberto",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "francia-oreste",
+          "out": "gasperi-vincenzo"
+        }
+      ]
+    },
+    {
+      "id": "1958-06-14-spal-coppa-italia",
+      "season": "1957/58",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1958-06-14",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1266,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "favalli-bruno": 90,
+        "berlinzani-pier-paolo": 90,
+        "fogli-romano": 90,
+        "gasperi-vincenzo": 90,
+        "maschio-humberto": 46,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90,
+        "malavasi-giuseppe": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sorio",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "favalli-bruno",
+          "berlinzani-pier-paolo",
+          "fogli-romano",
+          "gasperi-vincenzo",
+          "maschio-humberto",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "malavasi-giuseppe",
+          "out": "maschio-humberto"
+        }
+      ]
+    },
+    {
+      "id": "1958-06-21-modena-coppa-italia",
+      "season": "1957/58",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1958-06-21",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          4,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Bologna",
+      "num": 1267,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "malavasi-giuseppe": 90,
+        "pomelli-gian-carlo": 90,
+        "berlinzani-pier-paolo": 90,
+        "ricciardelli-gennaro": 90,
+        "fogli-romano": 90,
+        "nerozzi-giuseppe": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fogliani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Campagnoli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pandolfini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "malavasi-giuseppe",
+          "pomelli-gian-carlo",
+          "berlinzani-pier-paolo",
+          "ricciardelli-gennaro",
+          "fogli-romano",
+          "nerozzi-giuseppe",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-06-29-reggiana-coppa-italia",
+      "season": "1957/58",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1958-06-29",
+      "home": "Reggiana",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "sarosi-gyorgy",
+      "city": "Reggio Emilia",
+      "num": 1268,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "malavasi-giuseppe": 90,
+        "berlinzani-pier-paolo": 90,
+        "ricciardelli-gennaro": 90,
+        "fogli-romano": 90,
+        "gasperi-vincenzo": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "malavasi-giuseppe",
+          "berlinzani-pier-paolo",
+          "ricciardelli-gennaro",
+          "fogli-romano",
+          "gasperi-vincenzo",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-07-06-spal-coppa-italia",
+      "season": "1957/58",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1958-07-06",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          6,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "foni-alfredo",
+      "city": "Ferrara",
+      "num": 1269,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "favalli-bruno": 90,
+        "greco-fedele": 90,
+        "berlinzani-pier-paolo": 90,
+        "ricciardelli-gennaro": 90,
+        "fogli-romano": 90,
+        "gasperi-vincenzo": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Malatrasi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Oltramari",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Malatrasi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Macor",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sorio",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sorio",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "favalli-bruno",
+          "greco-fedele",
+          "berlinzani-pier-paolo",
+          "ricciardelli-gennaro",
+          "fogli-romano",
+          "gasperi-vincenzo",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-07-13-modena-coppa-italia",
+      "season": "1957/58",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone 6",
+        "stage": "group",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1958-07-13",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "foni-alfredo",
+      "city": "Modena",
+      "num": 1270,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "capra-bruno": 90,
+        "greco-fedele": 90,
+        "giovannini-guglielmo": 90,
+        "berlinzani-pier-paolo": 90,
+        "fogli-romano": 90,
+        "gasperi-vincenzo": 90,
+        "randon-francesco": 90,
+        "pascutti-ezio": 90,
+        "cervellati-cesarino": 90,
+        "bonafin-giulio": 46,
+        "pomelli-gian-carlo": 45
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Campagnoli",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "pascutti-ezio",
+          "player_name": "Pascutti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "randon-francesco",
+          "player_name": "Randon F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "greco-fedele",
+          "giovannini-guglielmo",
+          "berlinzani-pier-paolo",
+          "fogli-romano",
+          "gasperi-vincenzo",
+          "randon-francesco",
+          "pascutti-ezio",
+          "cervellati-cesarino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "pomelli-gian-carlo",
+          "out": "bonafin-giulio"
+        }
+      ]
+    },
+    {
+      "id": "1958-09-06-milan-coppa-italia",
+      "season": "1957/58",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Quarti di finale",
+        "stage": "qf",
+        "number": null,
+        "leg": null
+      },
+      "date": "1958-09-06",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "foni-alfredo",
+      "city": "Milano",
+      "num": 1271,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "maschio-humberto": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "perani-marino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "vukas-bernard",
+          "player_name": "Vukas B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Altafini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "fogli-romano",
+          "player_name": "Fogli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Danova",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "maschio-humberto",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "perani-marino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-09-13-fiorentina-coppa-italia",
+      "season": "1957/58",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Semifinali",
+        "stage": "sf",
+        "number": null,
+        "leg": null
+      },
+      "date": "1958-09-13",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "foni-alfredo",
+      "city": "Firenze",
+      "num": 1272,
+      "mins": {
+        "santarelli-attilio": 90,
+        "pavinato-mirko": 90,
+        "rota-giambattista": 90,
+        "fogli-romano": 90,
+        "mialich-giovanni": 90,
+        "pilmark-axel": 90,
+        "maschio-humberto": 90,
+        "pascutti-ezio": 90,
+        "vukas-bernard": 90,
+        "perani-marino": 90,
+        "pivatelli-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lojacono",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Petris",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hamrin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "maschio-humberto",
+          "player_name": "Maschio H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hamrin",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "pavinato-mirko",
+          "rota-giambattista",
+          "fogli-romano",
+          "mialich-giovanni",
+          "pilmark-axel",
+          "maschio-humberto",
+          "pascutti-ezio",
+          "vukas-bernard",
+          "perani-marino",
+          "pivatelli-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1958-10-15-juventus-coppa-italia",
+      "season": "1957/58",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Finale 3° posto",
+        "stage": "third_place",
+        "number": null,
+        "leg": null
+      },
+      "date": "1958-10-15",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": [
+          3,
+          3
+        ],
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "foni-alfredo",
+      "city": "Bologna",
+      "num": 1273,
+      "mins": {
+        "giorcelli-anselmo": 120,
+        "capra-bruno": 120,
+        "pavinato-mirko": 120,
+        "mialich-giovanni": 120,
+        "bodi-luigi": 120,
+        "fascetti-eugenio": 120,
+        "randon-francesco": 120,
+        "cervellati-cesarino": 120,
+        "perani-marino": 120,
+        "pivatelli-gino": 120,
+        "bonafin-giulio": 120
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "pivatelli-gino",
+          "player_name": "Pivatelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sivori",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nicolè",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 97,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sivori",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 98,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonafin-giulio",
+          "player_name": "Bonafin G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "capra-bruno",
+          "pavinato-mirko",
+          "mialich-giovanni",
+          "bodi-luigi",
+          "fascetti-eugenio",
+          "randon-francesco",
+          "cervellati-cesarino",
+          "perani-marino",
+          "pivatelli-gino",
+          "bonafin-giulio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

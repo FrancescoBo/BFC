@@ -1,13 +1,56 @@
 # Report controlli
 
-- partite: 2838 (arricchite: 2782, solo seed: 56)
+- partite: 2881 (arricchite: 2825, solo seed: 56)
 - errori: 0
-- avvisi: 1965
+- avvisi: 2008
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1957-09-08-udinese-serie-a: id diretta mancante
+- 1957-09-15-lazio-serie-a: id diretta mancante
+- 1957-09-22-fiorentina-serie-a: id diretta mancante
+- 1957-09-29-genoa-serie-a: id diretta mancante
+- 1957-10-06-torino-serie-a: id diretta mancante
+- 1957-10-13-sampdoria-serie-a: id diretta mancante
+- 1957-10-20-verona-serie-a: id diretta mancante
+- 1957-10-27-alessandria-serie-a: id diretta mancante
+- 1957-11-03-roma-serie-a: id diretta mancante
+- 1957-11-10-spal-serie-a: id diretta mancante
+- 1957-11-17-juventus-serie-a: id diretta mancante
+- 1957-11-24-milan-serie-a: id diretta mancante
+- 1957-12-15-napoli-serie-a: id diretta mancante
+- 1957-12-22-atalanta-serie-a: id diretta mancante
+- 1957-12-29-vicenza-serie-a: id diretta mancante
+- 1958-01-05-padova-serie-a: id diretta mancante
+- 1958-01-19-inter-serie-a: id diretta mancante
+- 1958-01-26-udinese-serie-a: id diretta mancante
+- 1958-02-02-lazio-serie-a: id diretta mancante
+- 1958-02-09-fiorentina-serie-a: id diretta mancante
+- 1958-02-16-genoa-serie-a: id diretta mancante
+- 1958-02-23-torino-serie-a: id diretta mancante
+- 1958-03-02-sampdoria-serie-a: id diretta mancante
+- 1958-03-09-verona-serie-a: id diretta mancante
+- 1958-03-16-alessandria-serie-a: id diretta mancante
+- 1958-03-30-roma-serie-a: id diretta mancante
+- 1958-04-06-spal-serie-a: id diretta mancante
+- 1958-04-13-juventus-serie-a: id diretta mancante
+- 1958-04-20-milan-serie-a: id diretta mancante
+- 1958-04-27-napoli-serie-a: id diretta mancante
+- 1958-05-04-atalanta-serie-a: id diretta mancante
+- 1958-05-11-vicenza-serie-a: id diretta mancante
+- 1958-05-18-padova-serie-a: id diretta mancante
+- 1958-05-24-inter-serie-a: id diretta mancante
+- 1958-06-07-reggiana-coppa-italia: id diretta mancante
+- 1958-06-14-spal-coppa-italia: id diretta mancante
+- 1958-06-21-modena-coppa-italia: id diretta mancante
+- 1958-06-29-reggiana-coppa-italia: id diretta mancante
+- 1958-07-06-spal-coppa-italia: id diretta mancante
+- 1958-07-13-modena-coppa-italia: id diretta mancante
+- 1958-09-06-milan-coppa-italia: id diretta mancante
+- 1958-09-13-fiorentina-coppa-italia: id diretta mancante
+- 1958-10-15-juventus-coppa-italia: id diretta mancante
 - 1958-09-21-bari-serie-a: id diretta mancante
 - 1958-09-28-genoa-serie-a: id diretta mancante
 - 1958-10-05-udinese-serie-a: id diretta mancante

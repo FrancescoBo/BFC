@@ -179,6 +179,14 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1957/58
+- Partite del Bologna da Transfermarkt (saison_id 1957): titolari, cambi, marcatori, minuti (ricavati dall'icona dell'orologio). Marcatori e risultati di Serie A coincidono con RSSSF sul punteggio di tutte le 34 gare.
+- Inter-Bologna: RSSSF e un archivio di tifosi datano 19/1/1958, Transfermarkt 12/1: usato il 19/1. Bologna-Inter: usato il 24/5 (Transfermarkt e inter.it; RSSSF mette la giornata al 25/5).
+- Juventus-Bologna (3° posto): data 15/10/1958 (Transfermarkt), Wikipedia 4/11/1958. 3-3 dopo i supplementari (2-2 al 90'); l'esito ai rigori non è chiaro ("p: 4-4" su Wikipedia): non registrato.
+- Francia Oreste (subentrato a Gasperi il 7/6/1958): data di nascita non trovata, ruolo 'C' presunto.
+- Date di quarti e semifinali delle altre squadre non riportate.
+- Numerazione 1231-1273 ricavata a ritroso.
+
 ## 1958/59
 - Formazioni da Transfermarkt (11 titolari per gara, nessun cambio; minuti a 90 per tutti, 120 per i supplementari). Transfermarkt non riporta i minuti dei gol (restano quelli di RSSSF/Wikipedia). Transfermarkt data Sampdoria-Bologna (33ª) 2/6/1959, mentre RSSSF riporta il 31/5 (data mantenuta). Presenze di controllo: Pascutti 33 (altre fonti: 31), Maschio 16 (15).
 - Allenatore: Alfredo Foni (it.wikipedia, federossoblu, goal.com); worldfootball.net indica Ljubo Benčić per il 1958-59 e it.wikipedia lo elenca come allenatore insieme a Foni (direttore tecnico). Da chiarire il ruolo di ciascuno.
