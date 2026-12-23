@@ -24,12 +24,59 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1765,
-      "mins": {},
-      "events": []
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 90,
+        "liguori-francesco": 90,
+        "rizzo-francesco": 90,
+        "ciacci-vinicio": 46,
+        "perani-marino": 77,
+        "savoldi-giuseppe": 90,
+        "vastola-giovanni": 45,
+        "aristei-luciano": 14
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "scala-augusto",
+          "liguori-francesco",
+          "rizzo-francesco",
+          "ciacci-vinicio",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "vastola-giovanni",
+          "aristei-luciano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "out": "ciacci-vinicio",
+          "in": "vastola-giovanni"
+        },
+        {
+          "min": 77,
+          "extra": null,
+          "out": "perani-marino",
+          "in": "aristei-luciano"
+        }
+      ]
     },
     {
       "id": "1970-09-02-manchester-city-coppa-di-lega-italo-inglese",
@@ -54,16 +101,30 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1766,
       "country": "Inghilterra",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "ardizzon-mario": 46,
+        "cresci-franco": 90,
+        "battisodo-franco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 77,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "prini-roberto": 45,
+        "scala-augusto": 14
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 4,
           "extra": null,
           "team": "BOL",
           "player": "rizzo-francesco",
@@ -72,7 +133,39 @@
           "kind": "open"
         }
       ],
-      "goal_minutes_unknown": true
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "ardizzon-mario",
+          "cresci-franco",
+          "battisodo-franco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "prini-roberto",
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "out": "ardizzon-mario",
+          "in": "prini-roberto"
+        },
+        {
+          "min": 77,
+          "extra": null,
+          "out": "perani-marino",
+          "in": "scala-augusto"
+        }
+      ]
     },
     {
       "id": "1970-09-06-modena-coppa-italia",
@@ -365,16 +458,28 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Manchester",
       "num": 1770,
       "country": "Inghilterra",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "prini-roberto": 90,
+        "ardizzon-mario": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "liguori-francesco": 90,
+        "pace-bruno": 90
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 16,
           "extra": null,
           "team": "BOL",
           "player": "perani-marino",
@@ -384,7 +489,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 25,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -394,7 +499,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 73,
           "extra": null,
           "team": "BOL",
           "player": "savoldi-giuseppe",
@@ -404,7 +509,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 75,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -413,7 +518,22 @@
           "kind": "open"
         }
       ],
-      "goal_minutes_unknown": true
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "prini-roberto",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "liguori-francesco",
+          "pace-bruno"
+        ],
+        "bench": []
+      }
     },
     {
       "id": "1970-09-27-vicenza-serie-a",
@@ -3080,16 +3200,30 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Swindon",
       "num": 1802,
       "country": "Inghilterra",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "prini-roberto": 90,
+        "ardizzon-mario": 46,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "fedele-adriano": 90,
+        "perani-marino": 46,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 90,
+        "roversi-tazio": 45,
+        "gregori-ivan": 45
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 11,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3099,17 +3233,17 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 26,
           "extra": null,
           "team": "BOL",
-          "player": "pace-bruno",
-          "player_name": "Pace B.",
+          "player": "rizzo-francesco",
+          "player_name": "Rizzo F.",
           "assist": null,
           "kind": "open"
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 60,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3119,7 +3253,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 82,
           "extra": null,
           "team": "BOL",
           "player": "prini-roberto",
@@ -3128,7 +3262,39 @@
           "kind": "open"
         }
       ],
-      "goal_minutes_unknown": true
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "prini-roberto",
+          "ardizzon-mario",
+          "cresci-franco",
+          "janich-francesco",
+          "fedele-adriano",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "roversi-tazio",
+          "gregori-ivan"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "out": "ardizzon-mario",
+          "in": "roversi-tazio"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "out": "perani-marino",
+          "in": "gregori-ivan"
+        }
+      ]
     },
     {
       "id": "1971-05-29-huddersfield-town-coppa-anglo-italiana",
@@ -3162,11 +3328,41 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 17,
           "extra": null,
           "team": "BOL",
           "player": "savoldi-giuseppe",
           "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "bulgarelli-giacomo",
+          "player_name": "Bulgarelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Smith",
           "assist": null,
           "kind": "open"
         },
@@ -3177,36 +3373,6 @@
           "team": "OPP",
           "player": null,
           "player_name": "Cherry",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "BOL",
-          "player": "bulgarelli-giacomo",
-          "player_name": "Bulgarelli G.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "BOL",
-          "player": "bulgarelli-giacomo",
-          "player_name": "Bulgarelli G.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "OPP",
-          "player": null,
-          "player_name": "Smith",
           "assist": null,
           "kind": "open"
         }
@@ -3236,16 +3402,29 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1804,
       "country": "Inghilterra",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 90,
+        "pace-bruno": 46,
+        "pasqualini-mauro": 45
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 36,
           "extra": null,
           "team": "BOL",
           "player": "bulgarelli-giacomo",
@@ -3255,7 +3434,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 67,
           "extra": null,
           "team": "BOL",
           "player": "rizzo-francesco",
@@ -3265,7 +3444,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 81,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3275,7 +3454,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 90,
           "extra": null,
           "team": "BOL",
           "player": "cresci-franco",
@@ -3284,7 +3463,32 @@
           "kind": "open"
         }
       ],
-      "goal_minutes_unknown": true
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "pasqualini-mauro"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "out": "pace-bruno",
+          "in": "pasqualini-mauro"
+        }
+      ]
     },
     {
       "id": "1971-06-04-huddersfield-town-coppa-anglo-italiana",
@@ -3309,16 +3513,29 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1805,
       "country": "Inghilterra",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 90,
+        "rizzo-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "bulgarelli-giacomo": 40,
+        "pace-bruno": 90,
+        "scala-augusto": 51
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 61,
           "extra": null,
           "team": "BOL",
           "player": "rizzo-francesco",
@@ -3327,7 +3544,32 @@
           "kind": "open"
         }
       ],
-      "goal_minutes_unknown": true
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "bulgarelli-giacomo",
+          "pace-bruno"
+        ],
+        "bench": [
+          "scala-augusto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 40,
+          "extra": null,
+          "out": "bulgarelli-giacomo",
+          "in": "scala-augusto"
+        }
+      ]
     },
     {
       "id": "1971-06-12-blackpool-coppa-anglo-italiana",
@@ -3355,12 +3597,26 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1806,
       "country": "Inghilterra",
-      "mins": {},
+      "mins": {
+        "vavassori-giuseppe": 120,
+        "roversi-tazio": 120,
+        "fedele-adriano": 120,
+        "cresci-franco": 120,
+        "janich-francesco": 120,
+        "gregori-ivan": 120,
+        "perani-marino": 100,
+        "rizzo-francesco": 120,
+        "savoldi-giuseppe": 120,
+        "scala-augusto": 75,
+        "pace-bruno": 120,
+        "pasqualini-mauro": 46,
+        "ghetti-pierino": 21
+      },
       "events": [
         {
           "type": "goal",
@@ -3391,6 +3647,39 @@
           "player_name": "Burns M.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vavassori-giuseppe",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "janich-francesco",
+          "gregori-ivan",
+          "perani-marino",
+          "rizzo-francesco",
+          "savoldi-giuseppe",
+          "scala-augusto",
+          "pace-bruno"
+        ],
+        "bench": [
+          "pasqualini-mauro",
+          "ghetti-pierino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 75,
+          "extra": null,
+          "out": "scala-augusto",
+          "in": "pasqualini-mauro"
+        },
+        {
+          "min": 100,
+          "extra": null,
+          "out": "perani-marino",
+          "in": "ghetti-pierino"
         }
       ]
     }

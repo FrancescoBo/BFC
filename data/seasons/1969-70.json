@@ -1651,12 +1651,51 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Torino",
       "num": 1742,
-      "mins": {},
-      "events": []
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "prini-roberto": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 90,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 46,
+        "muiesan-lucio": 90,
+        "savoldi-giuseppe": 90,
+        "righi-federico": 45
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "prini-roberto",
+          "roversi-tazio",
+          "scala-augusto",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "righi-federico"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "out": "perani-marino",
+          "in": "righi-federico"
+        }
+      ]
     },
     {
       "id": "1970-01-18-lazio-serie-a",
@@ -2616,11 +2655,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "fabbri-edmondo",
       "city": "Bologna",
       "num": 1755,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "ardizzon-mario": 90,
+        "roversi-tazio": 90,
+        "scala-augusto": 69,
+        "gregori-ivan": 90,
+        "bulgarelli-giacomo": 90,
+        "perani-marino": 90,
+        "muiesan-lucio": 90,
+        "savoldi-giuseppe": 90,
+        "turra-faustino": 22
+      },
       "events": [
         {
           "type": "goal",
@@ -2631,6 +2683,32 @@
           "player_name": "Perani M.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "ardizzon-mario",
+          "roversi-tazio",
+          "scala-augusto",
+          "gregori-ivan",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "muiesan-lucio",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "turra-faustino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 69,
+          "extra": null,
+          "out": "scala-augusto",
+          "in": "turra-faustino"
         }
       ]
     },

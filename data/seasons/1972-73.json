@@ -631,11 +631,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pesaola-bruno",
       "city": "Bologna",
       "num": 1858,
-      "mins": {},
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "gregori-ivan": 90,
+        "lancini-carlo": 17,
+        "liguori-francesco": 90,
+        "savoldi-giuseppe": 90,
+        "ghetti-pierino": 90,
+        "filippi-roberto": 90,
+        "modenese": 44,
+        "landini-fausto": 31
+      },
       "events": [
         {
           "type": "goal",
@@ -676,6 +690,39 @@
           "player_name": "Fedele A.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "scorsa-francesco",
+          "cresci-franco",
+          "gregori-ivan",
+          "lancini-carlo",
+          "liguori-francesco",
+          "savoldi-giuseppe",
+          "ghetti-pierino",
+          "filippi-roberto"
+        ],
+        "bench": [
+          "modenese",
+          "landini-fausto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 17,
+          "extra": null,
+          "out": "lancini-carlo",
+          "in": "modenese"
+        },
+        {
+          "min": 60,
+          "extra": null,
+          "out": "modenese",
+          "in": "landini-fausto"
         }
       ]
     },
@@ -2207,7 +2254,7 @@
       "subs": []
     },
     {
-      "id": "1973-03-07-oxford-united-coppa-anglo-italiana",
+      "id": "1973-02-21-oxford-united-coppa-anglo-italiana",
       "season": "1972/73",
       "competition": "Coppa Anglo-Italiana",
       "round": {
@@ -2216,7 +2263,7 @@
         "number": 1,
         "leg": null
       },
-      "date": "1973-03-07",
+      "date": "1973-02-21",
       "home": "Bologna",
       "away": "Oxford United",
       "score": {
@@ -3376,15 +3423,29 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pesaola-bruno",
       "city": "Firenze",
       "num": 1892,
-      "mins": {},
+      "mins": {
+        "battara-pietro": 90,
+        "roversi-tazio": 90,
+        "fedele-adriano": 90,
+        "cresci-franco": 90,
+        "caporale-vittorio": 90,
+        "gregori-ivan": 90,
+        "perani-marino": 46,
+        "ghetti-pierino": 62,
+        "savoldi-giuseppe": 90,
+        "vieri-roberto": 90,
+        "landini-fausto": 90,
+        "liguori-francesco": 45,
+        "sartori-carlo": 29
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 60,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3394,7 +3455,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 85,
           "extra": null,
           "team": "BOL",
           "player": "savoldi-giuseppe",
@@ -3403,7 +3464,39 @@
           "kind": "open"
         }
       ],
-      "goal_minutes_unknown": true
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "roversi-tazio",
+          "fedele-adriano",
+          "cresci-franco",
+          "caporale-vittorio",
+          "gregori-ivan",
+          "perani-marino",
+          "ghetti-pierino",
+          "savoldi-giuseppe",
+          "vieri-roberto",
+          "landini-fausto"
+        ],
+        "bench": [
+          "liguori-francesco",
+          "sartori-carlo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "out": "perani-marino",
+          "in": "liguori-francesco"
+        },
+        {
+          "min": 62,
+          "extra": null,
+          "out": "ghetti-pierino",
+          "in": "sartori-carlo"
+        }
+      ]
     },
     {
       "id": "1973-05-20-cagliari-serie-a",
@@ -3551,9 +3644,12 @@
       "score": {
         "ft": [
           1,
+          1
+        ],
+        "aet": [
+          1,
           2
         ],
-        "aet": null,
         "pens": null
       },
       "excel_score": null,
@@ -3566,17 +3662,7 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "BOL",
-          "player": "ghetti-pierino",
-          "player_name": "Ghetti P.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": null,
+          "min": 6,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3586,7 +3672,17 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 13,
+          "extra": null,
+          "team": "BOL",
+          "player": "ghetti-pierino",
+          "player_name": "Ghetti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 117,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3594,8 +3690,7 @@
           "assist": null,
           "kind": "open"
         }
-      ],
-      "goal_minutes_unknown": true
+      ]
     },
     {
       "id": "1973-05-27-inter-coppa-italia",
@@ -3797,11 +3892,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "pesaola-bruno",
       "city": "Bologna",
       "num": 1897,
-      "mins": {},
+      "mins": {
+        "battara-pietro": 90,
+        "caporale-vittorio": 90,
+        "scorsa-francesco": 90,
+        "cresci-franco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "vieri-roberto": 90,
+        "ghetti-pierino": 90,
+        "bulgarelli-giacomo": 90,
+        "novellini-adriano": 90,
+        "savoldi-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3843,7 +3950,23 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "battara-pietro",
+          "caporale-vittorio",
+          "scorsa-francesco",
+          "cresci-franco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "vieri-roberto",
+          "ghetti-pierino",
+          "bulgarelli-giacomo",
+          "novellini-adriano",
+          "savoldi-giuseppe"
+        ],
+        "bench": []
+      }
     },
     {
       "id": "1973-06-20-inter-coppa-italia",

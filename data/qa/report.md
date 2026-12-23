@@ -1,8 +1,8 @@
 # Report controlli
 
-- partite: 3322 (arricchite: 3270, solo seed: 52)
+- partite: 3322 (arricchite: 3283, solo seed: 39)
 - errori: 0
-- avvisi: 2453
+- avvisi: 2466
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
@@ -943,6 +943,7 @@
 - 1969-12-28-sampdoria-serie-a: id diretta mancante
 - 1970-01-04-roma-serie-a: id diretta mancante
 - 1970-01-11-inter-serie-a: id diretta mancante
+- 1970-01-14-juventus-coppa-italia: id diretta mancante
 - 1970-01-18-lazio-serie-a: id diretta mancante
 - 1970-01-25-juventus-serie-a: id diretta mancante
 - 1970-02-01-palermo-serie-a: id diretta mancante
@@ -955,6 +956,7 @@
 - 1970-03-22-vicenza-serie-a: id diretta mancante
 - 1970-03-29-cagliari-serie-a: id diretta mancante
 - 1970-04-05-napoli-serie-a: id diretta mancante
+- 1970-04-09-juventus-coppa-italia: id diretta mancante
 - 1970-04-12-torino-serie-a: id diretta mancante
 - 1970-04-19-sampdoria-serie-a: id diretta mancante
 - 1970-04-26-roma-serie-a: id diretta mancante
@@ -964,9 +966,12 @@
 - 1970-05-27-varese-coppa-italia: id diretta mancante
 - 1970-06-02-cagliari-coppa-italia: id diretta mancante
 - 1970-06-10-torino-coppa-italia: id diretta mancante
+- 1970-08-29-cesena-coppa-italia: id diretta mancante
+- 1970-09-02-manchester-city-coppa-di-lega-italo-inglese: id diretta mancante
 - 1970-09-06-modena-coppa-italia: id diretta mancante
 - 1970-09-12-vicenza-coppa-italia: id diretta mancante
 - 1970-09-16-vorwarts-berlino-coppa-delle-coppe: id diretta mancante
+- 1970-09-23-manchester-city-coppa-di-lega-italo-inglese: id diretta mancante
 - 1970-09-27-vicenza-serie-a: id diretta mancante
 - 1970-09-30-vorwarts-berlino-coppa-delle-coppe: id diretta mancante
 - 1970-10-04-juventus-serie-a: id diretta mancante
@@ -998,6 +1003,10 @@
 - 1971-05-02-milan-serie-a: id diretta mancante
 - 1971-05-16-napoli-serie-a: id diretta mancante
 - 1971-05-23-torino-serie-a: id diretta mancante
+- 1971-05-26-swindon-town-coppa-anglo-italiana: id diretta mancante
+- 1971-06-01-swindon-town-coppa-anglo-italiana: id diretta mancante
+- 1971-06-04-huddersfield-town-coppa-anglo-italiana: id diretta mancante
+- 1971-06-12-blackpool-coppa-anglo-italiana: id diretta mancante
 - 1971-08-29-reggiana-coppa-italia: id diretta mancante
 - 1971-09-05-modena-coppa-italia: id diretta mancante
 - 1971-09-08-cesena-coppa-italia: id diretta mancante
@@ -1038,6 +1047,7 @@
 - 1972-05-28-torino-serie-a: id diretta mancante
 - 1972-06-04-napoli-coppa-italia: id diretta mancante
 - 1972-06-08-fiorentina-coppa-italia: id diretta mancante
+- 1972-06-14-lazio-coppa-italia: id diretta mancante
 - 1972-06-25-napoli-coppa-italia: id diretta mancante
 - 1972-06-28-fiorentina-coppa-italia: id diretta mancante
 - 1972-07-01-lazio-coppa-italia: id diretta mancante
@@ -1048,6 +1058,7 @@
 - 1972-09-24-juventus-serie-a: id diretta mancante
 - 1972-10-01-inter-serie-a: id diretta mancante
 - 1972-10-15-roma-serie-a: id diretta mancante
+- 1972-10-25-dinamo-zagabria-coppa-mitropa: id diretta mancante
 - 1972-10-29-ternana-serie-a: id diretta mancante
 - 1972-11-05-palermo-serie-a: id diretta mancante
 - 1972-11-12-vicenza-serie-a: id diretta mancante
@@ -1076,9 +1087,11 @@
 - 1973-05-06-lazio-serie-a: id diretta mancante
 - 1973-05-09-tatabanya-coppa-mitropa: id diretta mancante
 - 1973-05-13-milan-serie-a: id diretta mancante
+- 1973-05-17-fiorentina-coppa-anglo-italiana: id diretta mancante
 - 1973-05-20-cagliari-serie-a: id diretta mancante
 - 1973-05-27-inter-coppa-italia: id diretta mancante
 - 1973-06-03-juventus-coppa-italia: id diretta mancante
+- 1973-06-13-reggiana-coppa-italia: id diretta mancante
 - 1973-06-20-inter-coppa-italia: id diretta mancante
 - 1973-06-24-juventus-coppa-italia: id diretta mancante
 - 1973-06-27-reggiana-coppa-italia: id diretta mancante

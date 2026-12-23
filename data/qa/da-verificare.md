@@ -373,6 +373,7 @@ Da segnalare:
 - historical-lineups.com riporta «N. Scala» alla 22ª e 24ª giornata: interpretato come Augusto Scala (unico Scala in rosa).
 - Espulsioni di Bulgarelli (2ª), Cresci (17ª) e Muiesan (25ª): minuti non noti (Transfermarkt non li riporta in modo leggibile); registrate senza minuto e senza riduzione dei minuti giocati.
 - Nessuna formazione per le 12 gare di Coppa Italia (solo risultato e marcatori); sedi degli spareggi e del girone finale da Transfermarkt/bolognafc.it.
+- Formazioni delle gare con la Juventus da Transfermarkt. L'andata è del 14/1/1970: rinviata il 31/12 (L'Unità del 2/1), anche se Transfermarkt la data 31/12.
 
 ## 1970/71
 - Coppa delle Coppe, ritorno col Vorwärts Berlino: bolognafc.it indica il 30/9/1970, Transfermarkt il 23/9 (usata la data di bolognafc.it).
@@ -380,6 +381,9 @@ Da segnalare:
 - Bologna-Sampdoria (7ª giornata): cambio Vastola-Pace al 46' (historical-lineups) o al 64' (Transfermarkt); usato il 46'.
 - Gare col Manchester City e Coppa Anglo-Italiana (girone): minuti dei gol non noti; nessuna formazione per le 12 gare non di campionato.
 - Napoli-Milan (10ª giornata) assegnata 0-2 a tavolino: motivo non verificato.
+- Formazioni di Manchester City (2) e Coppa Anglo-Italiana dal Corriere dello Sport (emeroteca CONI); finale col Blackpool da it.wikipedia (che cita La Stampa del 13/6/1971).
+- Swindon-Bologna 26/5: il primo gol del Bologna è di Rizzo per Corriere e Wikipedia (nel file era Pace); il secondo di Prini all'82' (Wikipedia 86').
+- Huddersfield-Bologna 29/5: formazione non trovata (Corriere, L'Unità); minuti di Savoldi, Bulgarelli e Smith da Wikipedia, quello di Cherry ignoto.
 
 ## 1971/72
 - Allenatori: Edmondo Fabbri fino a Bologna-Mantova del 13/2/1972, Cesarino Cervellati da Vicenza-Bologna del 20/2/1972 (historical-lineups.com: «from 20 February 1972»; Oronzo Pugliese collaboratore). Transfermarkt indica «Pesaola» per Bologna-Lazio del 1/7/1972 (ultima gara di Coppa Italia): usato Cervellati. Nuovo allenatore nel database: Edmondo Fabbri (nato il 16/11/1921 secondo historical-lineups.com; non va confuso con Giovan Battista Fabbri, 1986/87).
@@ -391,6 +395,7 @@ Da segnalare:
 - Classifica calcolata dai 240 risultati di RSSSF: coincide con la tabella finale di RSSSF/Wikipedia (Milan secondo sul Torino a pari punti, Napoli ottavo sulla Sampdoria: ordine delle fonti). Capocannoniere: Boninsegna 22 (Savoldi 11).
 - Rizzo F.: nascita 30/3/1943 (Transfermarkt), 30/5/1943 per national-football-teams.com.
 - Coppa Italia 1971/72: gironi del primo turno da Wikipedia (en); la finale del 5/7/1972 (Milan-Napoli 2-0) da RSSSF.
+- Lazio-Bologna di Coppa Italia: formazione da Transfermarkt, che la data 11/6/1972 (nel file 14/6).
 
 ## 1972/73
 - Allenatore: Pesaola per tutta la stagione (Transfermarkt; la pagina di Cagliari-Bologna cita Fabbri come allenatore del Cagliari).
@@ -401,6 +406,10 @@ Da segnalare:
 - Autoreti: Bulgarelli (Fiorentina-Bologna 59') e Fedele (Bologna-Dinamo Zagabria 52') a favore dell'avversario; Peccenini (Roma), Vavassori (Napoli), Zignoli (Milan) e Zoff (Juventus, coppa) a favore del Bologna.
 - Finale di Coppa Italia 1/7/1973: rigori 5-2 per Wikipedia; RSSSF e il sito del Milan indicano 6-3 (somma con l'1-1).
 - Classifica calcolata dai 240 risultati di RSSSF e coincide con la tabella finale; Roma-Inter (17/12/1972) 0-2 a tavolino. Capocannoniere: Savoldi, Pulici e Rivera 17 (Savoldi 17 nei nostri dati).
+- Bologna-Dinamo Zagabria 25/10/1972: L'Unità scrive «Lancini (Modenese al 17' e Landini al 60')», letto come due cambi a catena; il minuto 60 è poco leggibile. Modenese: solo il cognome (nome e nascita da trovare, ruolo presunto). Minuti dei gol lasciati quelli di Transfermarkt (L'Unità: 2', 52', 53', 66').
+- Fiorentina-Bologna 17/5/1973: minuti dei cambi non dati da L'Unità; stimati Liguori per Perani al 46' e Sartori per Ghetti al 62' (dopo il gol del 60').
+- Bologna-Oxford: data corretta dal 7/3 al 21/2/1973 (L'Unità del 22/2, 11v11.com); il numero progressivo non è stato cambiato.
+- Ancora senza formazione: Oxford, Dinamo (28/3), Newcastle, Blackpool, Fulham, Fiorentina (23/5). Non cercate in La Stampa.
 
 ## 1973/74
 - Allenatore: Pesaola per tutta la stagione (Transfermarkt, historical-lineups.com).

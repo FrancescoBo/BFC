@@ -3689,11 +3689,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "cervellati-cesarino",
       "city": "Roma",
       "num": 1847,
-      "mins": {},
+      "mins": {
+        "adani-amos": 90,
+        "cresci-franco": 90,
+        "janich-francesco": 90,
+        "fedele-adriano": 90,
+        "roversi-tazio": 90,
+        "liguori-francesco": 90,
+        "bulgarelli-giacomo": 90,
+        "rizzo-francesco": 90,
+        "pace-bruno": 56,
+        "perani-marino": 56,
+        "savoldi-giuseppe": 90,
+        "pasqualini-mauro": 35,
+        "prini-roberto": 35
+      },
       "events": [
         {
           "type": "goal",
@@ -3704,6 +3718,39 @@
           "player_name": "Savoldi G.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "adani-amos",
+          "cresci-franco",
+          "janich-francesco",
+          "fedele-adriano",
+          "roversi-tazio",
+          "liguori-francesco",
+          "bulgarelli-giacomo",
+          "rizzo-francesco",
+          "pace-bruno",
+          "perani-marino",
+          "savoldi-giuseppe"
+        ],
+        "bench": [
+          "pasqualini-mauro",
+          "prini-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 56,
+          "extra": null,
+          "out": "pace-bruno",
+          "in": "pasqualini-mauro"
+        },
+        {
+          "min": 56,
+          "extra": null,
+          "out": "perani-marino",
+          "in": "prini-roberto"
         }
       ]
     },
