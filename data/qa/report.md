@@ -1,13 +1,48 @@
 # Report controlli
 
-- partite: 3468 (arricchite: 3418, solo seed: 50)
+- partite: 3503 (arricchite: 3453, solo seed: 50)
 - errori: 0
-- avvisi: 2601
+- avvisi: 2636
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1938-09-18-genoa-serie-a: id diretta mancante
+- 1938-09-25-bari-serie-a: id diretta mancante
+- 1938-10-02-livorno-serie-a: id diretta mancante
+- 1938-10-09-torino-serie-a: id diretta mancante
+- 1938-10-16-lazio-serie-a: id diretta mancante
+- 1938-10-30-novara-serie-a: id diretta mancante
+- 1938-11-06-milan-serie-a: id diretta mancante
+- 1938-11-13-liguria-serie-a: id diretta mancante
+- 1938-11-27-juventus-serie-a: id diretta mancante
+- 1938-12-11-triestina-serie-a: id diretta mancante
+- 1938-12-18-lucchese-serie-a: id diretta mancante
+- 1938-12-25-triestina-coppa-italia: id diretta mancante
+- 1939-01-01-modena-serie-a: id diretta mancante
+- 1939-01-08-roma-serie-a: id diretta mancante
+- 1939-01-15-napoli-serie-a: id diretta mancante
+- 1939-01-22-inter-serie-a: id diretta mancante
+- 1939-01-29-genoa-serie-a: id diretta mancante
+- 1939-02-05-bari-serie-a: id diretta mancante
+- 1939-02-12-livorno-serie-a: id diretta mancante
+- 1939-02-19-torino-serie-a: id diretta mancante
+- 1939-02-26-lazio-serie-a: id diretta mancante
+- 1939-03-05-novara-serie-a: id diretta mancante
+- 1939-03-12-milan-serie-a: id diretta mancante
+- 1939-03-19-liguria-serie-a: id diretta mancante
+- 1939-04-02-juventus-serie-a: id diretta mancante
+- 1939-04-09-triestina-serie-a: id diretta mancante
+- 1939-04-16-lucchese-serie-a: id diretta mancante
+- 1939-04-21-modena-serie-a: id diretta mancante
+- 1939-04-30-roma-serie-a: id diretta mancante
+- 1939-05-21-napoli-serie-a: id diretta mancante
+- 1939-05-28-inter-serie-a: id diretta mancante
+- 1939-06-18-venus-bucarest-mitropa: id diretta mancante
+- 1939-06-25-venus-bucarest-mitropa: id diretta mancante
+- 1939-07-09-ferencvaros-mitropa: id diretta mancante
+- 1939-07-16-ferencvaros-mitropa: id diretta mancante
 - 1939-09-17-roma-serie-a: id diretta mancante
 - 1939-09-24-triestina-serie-a: id diretta mancante
 - 1939-10-01-modena-serie-a: id diretta mancante
