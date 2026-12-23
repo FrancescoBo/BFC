@@ -16,7 +16,7 @@
       "away": "Lecco",
       "score": {
         "ft": [
-          4,
+          2,
           2
         ],
         "aet": [
@@ -27,11 +27,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1348,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 120,
+        "rota-giambattista": 120,
+        "pavinato-mirko": 120,
+        "cappa-lorenzo": 120,
+        "greco-fedele": 120,
+        "tumburus-paride": 120,
+        "perani-marino": 120,
+        "bulgarelli-giacomo": 120,
+        "vinicio-luis": 120,
+        "campana-sergio": 45,
+        "renna-antonio": 120,
+        "demarco-hector": 75
+      },
       "events": [
         {
           "type": "goal",
@@ -79,7 +92,7 @@
           "extra": null,
           "team": "OPP",
           "player": null,
-          "player_name": "Cardarelli",
+          "player_name": "Bonacchi",
           "assist": null,
           "kind": "open"
         },
@@ -92,6 +105,32 @@
           "player_name": "Vinicio L.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "rota-giambattista",
+          "pavinato-mirko",
+          "cappa-lorenzo",
+          "greco-fedele",
+          "tumburus-paride",
+          "perani-marino",
+          "bulgarelli-giacomo",
+          "vinicio-luis",
+          "campana-sergio",
+          "renna-antonio"
+        ],
+        "bench": [
+          "demarco-hector"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "out": "campana-sergio",
+          "in": "demarco-hector"
         }
       ]
     },
@@ -2096,16 +2135,28 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "allasio-federico",
       "city": "Roma",
       "num": 1371,
       "goal_minutes_unknown": true,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 90,
+        "marini-franco": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "capra-bruno": 90,
+        "fogli-romano": 90,
+        "perani-marino": 90,
+        "demarco-hector": 90,
+        "vinicio-luis": 90,
+        "campana-sergio": 90,
+        "cervellati-cesarino": 90
+      },
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 4,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -2115,7 +2166,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 77,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -2125,7 +2176,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 85,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -2133,7 +2184,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "marini-franco",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "capra-bruno",
+          "fogli-romano",
+          "perani-marino",
+          "demarco-hector",
+          "vinicio-luis",
+          "campana-sergio",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1961-03-12-bari-serie-a",
@@ -3477,12 +3545,25 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Kladno",
       "num": 1399,
       "country": "Repubblica Ceca",
-      "mins": {},
+      "mins": {
+        "rado-rino": 90,
+        "marini-franco": 90,
+        "lorenzini-edmondo": 90,
+        "tumburus-paride": 90,
+        "nonino-lorenzo": 90,
+        "fogli-romano": 90,
+        "perani-marino": 29,
+        "franzini-bruno": 90,
+        "nielsen-harald": 90,
+        "demarco-hector": 90,
+        "renna-antonio": 90,
+        "bonfada-luciano": 62
+      },
       "events": [
         {
           "type": "goal",
@@ -3514,6 +3595,32 @@
           "assist": null,
           "kind": "open"
         }
+      ],
+      "lineups": {
+        "starters": [
+          "rado-rino",
+          "marini-franco",
+          "lorenzini-edmondo",
+          "tumburus-paride",
+          "nonino-lorenzo",
+          "fogli-romano",
+          "perani-marino",
+          "franzini-bruno",
+          "nielsen-harald",
+          "demarco-hector",
+          "renna-antonio"
+        ],
+        "bench": [
+          "bonfada-luciano"
+        ]
+      },
+      "subs": [
+        {
+          "min": 29,
+          "extra": null,
+          "out": "perani-marino",
+          "in": "bonfada-luciano"
+        }
       ]
     },
     {
@@ -3539,21 +3646,60 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "bernardini-fulvio",
       "city": "Bologna",
       "num": 1401,
-      "mins": {},
+      "mins": {
+        "santarelli-attilio": 45,
+        "capra-bruno": 90,
+        "lorenzini-edmondo": 90,
+        "nonino-lorenzo": 90,
+        "janich-francesco": 90,
+        "franzini-bruno": 90,
+        "perani-marino": 90,
+        "rossini-mario": 90,
+        "vinicio-luis": 90,
+        "cervellati-cesarino": 90,
+        "renna-antonio": 90,
+        "rado-rino": 45
+      },
       "events": [
         {
           "type": "goal",
-          "min": 70,
+          "min": 65,
           "extra": null,
           "team": "BOL",
-          "player": "franzini-bruno",
-          "player_name": "Franzini B.",
+          "player": "rossini-mario",
+          "player_name": "Rossini M.",
           "assist": null,
           "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "santarelli-attilio",
+          "capra-bruno",
+          "lorenzini-edmondo",
+          "nonino-lorenzo",
+          "janich-francesco",
+          "franzini-bruno",
+          "perani-marino",
+          "rossini-mario",
+          "vinicio-luis",
+          "cervellati-cesarino",
+          "renna-antonio"
+        ],
+        "bench": [
+          "rado-rino"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "out": "santarelli-attilio",
+          "in": "rado-rino"
         }
       ]
     },

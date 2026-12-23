@@ -1,9 +1,9 @@
 # Report controlli
 
-- partite: 3322 (arricchite: 3255, solo seed: 67)
+- partite: 3322 (arricchite: 3259, solo seed: 63)
 - errori: 0
-- avvisi: 2438
-- differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
+- avvisi: 2442
+- differenze di minuti Excel vs ricostruiti: 4 (vedi minutes_diff.csv)
 
 ## Errori
 
@@ -555,6 +555,7 @@
 - 1960-06-08-lazio-coppa-italia: id diretta mancante
 - 1960-07-03-hajduk-spalato-coppa-mitropa: id diretta mancante
 - 1960-07-10-hajduk-spalato-coppa-mitropa: id diretta mancante
+- 1960-09-18-lecco-coppa-italia: id diretta mancante
 - 1960-09-25-lazio-serie-a: id diretta mancante
 - 1960-10-02-vicenza-serie-a: id diretta mancante
 - 1960-10-09-milan-serie-a: id diretta mancante
@@ -577,6 +578,7 @@
 - 1961-02-19-milan-serie-a: id diretta mancante
 - 1961-02-26-napoli-serie-a: id diretta mancante
 - 1961-03-05-catania-serie-a: id diretta mancante
+- 1961-03-08-roma-coppa-italia: id diretta mancante
 - 1961-03-12-bari-serie-a: id diretta mancante
 - 1961-03-19-spal-serie-a: id diretta mancante
 - 1961-03-26-juventus-serie-a: id diretta mancante
@@ -592,6 +594,8 @@
 - 1961-06-18-sampdoria-coppa-mitropa: id diretta mancante
 - 1961-06-25-spartak-stalingrad-coppa-mitropa: id diretta mancante
 - 1961-07-02-austria-vienna-coppa-mitropa: id diretta mancante
+- 1961-11-01-kladno-coppa-mitropa: id diretta mancante
+- 1961-11-15-kladno-coppa-mitropa: id diretta mancante
 - 1962-03-14-slovan-nitra-coppa-mitropa: id diretta mancante
 - 1962-04-04-slovan-nitra-coppa-mitropa: id diretta mancante
 - 1961-08-27-palermo-serie-a: id diretta mancante

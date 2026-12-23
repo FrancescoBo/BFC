@@ -278,12 +278,16 @@ Da segnalare:
 - Giocatori nuovi: Pivatelli (Gino, 27/3/1933), Fascetti (Eugenio, 23/10/1938), Mialich (Giovanni, 17/2/1934); dalle formazioni di Transfermarkt anche Bonfada (8/4/1942), Rossini Mario (19/7/1942), Nardi Bruno (12/1/1939).
 
 ## 1960/61
+- 23/12/2026, completate le 4 gare senza formazioni. Roma-Coppa Italia: Transfermarkt e Corriere dello Sport del 9/3/1961 (Transfermarkt data la gara al 25/1: errata). Lecco: Corriere dello Sport del 19/9/1960 (90' sul 2-2; secondo gol del Lecco di Bonacchi, Transfermarkt indica Cardarelli). Kladno: Corriere dello Sport del 2/11 e 16/11/1961.
+- Minuto ignoto, assunto l'intervallo: Demarco per Campana (Lecco) e Rado per Santarelli (ritorno col Kladno).
+- Kladno andata: il giornale dà 1-0 per il Bologna all'intervallo, in contrasto con i minuti registrati (Kadraba 12', Demarco 76', Renna 85'): da verificare.
+- Kladno ritorno: gol di Rossini al 65' (giornale e Transfermarkt), non di Franzini 70'.
 - Numerazione ufficiale da bolognafc.it (1348-1383 e Mitropa 1384-1386, 1399, 1401, 1419, 1423).
 - Udinese-Bologna (11ª): 4/1/1961 per bolognafc.it e historical-lineups; RSSSF indica il 18/1/1961. SPAL-Bologna (24ª): 19/3/1961 (historical-lineups scrive 12/3).
 - Bologna-Atalanta (9ª): RSSSF cita quattro gol del Bologna ma il risultato è 3-1: il primo gol è un'autorete di Santarelli.
 - Allenatore Federico Allasio per campionato e Coppa Italia; per le tre gare del girone Mitropa (giugno-luglio 1961) attribuito a Bernardini senza verifica.
-- Coppa Italia: Bologna-Lecco 4-2 dopo i supplementari, punteggio al 90' non noto (registrato 4-2 anche dopo i 90'); minuti dei gol non noti. Bologna-Roma 0-3 (8/3/1961).
-- Mitropa 1961: tabelle dei gironi da Wikipedia (en); RSSSF riporta Sampdoria-Spartak Stalingrad 1-1 (Sampdoria 2 punti, Spartak 1). Il Kladno risulta qualificato con 3 punti mentre Austria Vienna e ČH Bratislava ne hanno 4: da verificare la regola di qualificazione o le tabelle. Marcatori Stalingrad-Bologna: Demarco e Veronesi 2 (bolognafc.it), Wikipedia cita solo «Gualtieri». Ritorno col Kladno: Franzini 70' (Wikipedia), Rossini per bolognafc.it. Minuti dei gol noti solo per semifinale e finale; formazioni non inserite.
+- Coppa Italia: Bologna-Lecco 4-2 dopo i supplementari (2-2 al 90'); Roma-Bologna 3-0 (8/3/1961).
+- Mitropa 1961: tabelle dei gironi da Wikipedia (en); RSSSF riporta Sampdoria-Spartak Stalingrad 1-1 (Sampdoria 2 punti, Spartak 1). Il Kladno risulta qualificato con 3 punti mentre Austria Vienna e ČH Bratislava ne hanno 4: da verificare la regola di qualificazione o le tabelle. Marcatori Stalingrad-Bologna: Demarco e Veronesi 2 (bolognafc.it), Wikipedia cita solo «Gualtieri». Minuti dei gol noti solo per semifinale e finale; formazioni inserite solo per la semifinale.
 - Espulsioni (Perani, Cervellati, Pascutti) senza minuto. Quarti e semifinali di Coppa Italia senza date.
 - Giocatori nuovi: Giorcelli, Rota, Cappa, Greco (Fedele), Burelli, Campana (Sergio), Bonafin; allenatore nuovo: Allasio.
 
