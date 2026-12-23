@@ -1,0 +1,3091 @@
+{
+  "season": "1946/47",
+  "matches": [
+    {
+      "id": "1946-09-22-venezia-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1946-09-22",
+      "home": "Bologna",
+      "away": "Venezia",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 829,
+      "mins": {
+        "ferrari-pietro": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "ricci-secondo": 90,
+        "bonaretti-alberto": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "valcareggi-ferruccio": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonaretti-alberto",
+          "player_name": "Bonaretti A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonaretti-alberto",
+          "player_name": "Bonaretti A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "ricci-secondo",
+          "bonaretti-alberto",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "valcareggi-ferruccio",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-09-29-vicenza-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1946-09-29",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Vicenza",
+      "num": 830,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "galassi-alberto": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "galassi-alberto",
+          "player_name": "Galassi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "galassi-alberto",
+          "player_name": "Galassi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "galassi-alberto",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-10-06-alessandria-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1946-10-06",
+      "home": "Alessandria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Alessandria",
+      "num": 831,
+      "mins": {
+        "vanz-glauco": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-10-13-genoa-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1946-10-13",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 832,
+      "mins": {
+        "vanz-glauco": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-10-20-triestina-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1946-10-20",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 833,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "sipos-vilmos": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "sipos-vilmos",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-10-27-sampdoria-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1946-10-27",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Genova",
+      "num": 834,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "sipos-vilmos": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "valcareggi-ferruccio",
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "sipos-vilmos",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-11-03-modena-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1946-11-03",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 835,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-11-10-torino-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1946-11-10",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Torino",
+      "num": 836,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Castigliano",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ossola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferraris",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Loik",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-11-17-lazio-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1946-11-17",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 837,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "pagotto-mario": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "galassi-alberto": 90,
+        "taiti-sauro": 90,
+        "sipos-vilmos": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonaretti-alberto",
+          "player_name": "Bonaretti A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "galassi-alberto",
+          "player_name": "Galassi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "De Andreis",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "pagotto-mario",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "galassi-alberto",
+          "taiti-sauro",
+          "sipos-vilmos"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-11-24-livorno-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1946-11-24",
+      "home": "Livorno",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Livorno",
+      "num": 838,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "galassi-alberto": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Grassi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "galassi-alberto",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-12-08-juventus-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1946-12-08",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 839,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "galassi-alberto": 90,
+        "biavati-amedeo": 90,
+        "sipos-vilmos": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "galassi-alberto",
+          "biavati-amedeo",
+          "sipos-vilmos"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-12-15-bari-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1946-12-15",
+      "home": "Bari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bari",
+      "num": 840,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "bonaretti-alberto": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "sipos-vilmos": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Spadavecchia",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "bonaretti-alberto",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "taiti-sauro",
+          "sipos-vilmos",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-12-22-napoli-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1946-12-22",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Napoli",
+      "num": 841,
+      "mins": {
+        "ferrari-pietro": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "galassi-alberto": 90,
+        "taiti-sauro": 90,
+        "sipos-vilmos": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barbieri",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Di Costanzo",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "galassi-alberto",
+          "taiti-sauro",
+          "sipos-vilmos"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1946-12-29-milan-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1946-12-29",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 842,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "malagoli-vittorio": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "galassi-alberto": 90,
+        "taiti-sauro": 90,
+        "sipos-vilmos": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tosolini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Annovazzi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "malagoli-vittorio",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "galassi-alberto",
+          "taiti-sauro",
+          "sipos-vilmos"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-01-05-brescia-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1947-01-05",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Brescia",
+      "num": 843,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "bernicchi-corrado": 90,
+        "arcari-bruno": 90,
+        "galassi-alberto": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "bernicchi-corrado",
+          "arcari-bruno",
+          "galassi-alberto",
+          "taiti-sauro",
+          "baiocchi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-01-12-roma-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1947-01-12",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 844,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "bernicchi-corrado": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "galassi-alberto": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrari",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Kryeziu",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "bernicchi-corrado",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "galassi-alberto",
+          "taiti-sauro",
+          "baiocchi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-01-19-atalanta-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1947-01-19",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bergamo",
+      "num": 845,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cergoli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "valcareggi-ferruccio",
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Salvi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-02-02-fiorentina-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1947-02-02",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Firenze",
+      "num": 846,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "cappello-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-02-09-inter-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1947-02-09",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 847,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-02-16-venezia-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1947-02-16",
+      "home": "Venezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Venezia",
+      "num": 848,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pernigo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ottino",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-02-23-vicenza-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1947-02-23",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 849,
+      "mins": {
+        "vanz-glauco": 90,
+        "spadoni-luigi": 90,
+        "ricci-secondo": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "matteucci-carlo": 90,
+        "taiti-sauro": 90,
+        "sipos-vilmos": 90,
+        "cappello-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "spadoni-luigi",
+          "ricci-secondo",
+          "marchi-franco",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "matteucci-carlo",
+          "taiti-sauro",
+          "sipos-vilmos",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-03-02-alessandria-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1947-03-02",
+      "home": "Bologna",
+      "away": "Alessandria",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 850,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "baiocchi-giuseppe",
+          "player_name": "Baiocchi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonaretti-alberto",
+          "player_name": "Bonaretti A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rava",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-03-09-genoa-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1947-03-09",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Genova",
+      "num": 851,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dalla Torre",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Verderi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dalla Torre",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-03-15-triestina-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1947-03-15",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Trieste",
+      "num": 852,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "bonaretti-alberto": 90,
+        "malagoli-vittorio": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zanolla",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zanolla",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zanolla",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "bonaretti-alberto",
+          "malagoli-vittorio",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-03-23-sampdoria-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1947-03-23",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 853,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "bonaretti-alberto": 90,
+        "malagoli-vittorio": 90,
+        "sarosi-bela": 90,
+        "marchese-aurelio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "bonaretti-alberto",
+          "malagoli-vittorio",
+          "sarosi-bela",
+          "marchese-aurelio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-03-30-modena-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1947-03-30",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Modena",
+      "num": 854,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "arcari-bruno": 90,
+        "galassi-alberto": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cassani",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "sarosi-bela",
+          "arcari-bruno",
+          "galassi-alberto",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-04-06-torino-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1947-04-06",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 855,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "valcareggi-ferruccio",
+          "player_name": "Valcareggi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Loik",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "baiocchi-giuseppe",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-04-13-lazio-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1947-04-13",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Roma",
+      "num": 856,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "biavati-amedeo": 90,
+        "sipos-vilmos": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gualtieri",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puccinelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Koenig",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "biavati-amedeo",
+          "sipos-vilmos",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-04-20-livorno-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1947-04-20",
+      "home": "Bologna",
+      "away": "Livorno",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 857,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-05-04-juventus-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1947-05-04",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Torino",
+      "num": 858,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "malagoli-vittorio": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Astorri",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Korostelev",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "malagoli-vittorio",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-05-18-bari-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1947-05-18",
+      "home": "Bologna",
+      "away": "Bari",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 859,
+      "mins": {
+        "vasirani-gino": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "malagoli-vittorio": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tontodonati",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "malagoli-vittorio",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-05-25-napoli-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1947-05-25",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 860,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-06-01-milan-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1947-06-01",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Milano",
+      "num": 861,
+      "mins": {
+        "ferrari-pietro": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "valcareggi-ferruccio": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puricelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tosolini",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puricelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puricelli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "sarosi-bela",
+          "valcareggi-ferruccio",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-06-08-brescia-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1947-06-08",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 862,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "pagotto-mario": 90,
+        "marchi-franco": 90,
+        "sarosi-bela": 90,
+        "bernicchi-corrado": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "pagotto-mario",
+          "marchi-franco",
+          "sarosi-bela",
+          "bernicchi-corrado",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goals_unknown": true
+    },
+    {
+      "id": "1947-06-15-roma-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "35",
+        "stage": "matchday",
+        "number": 35,
+        "leg": null
+      },
+      "date": "1947-06-15",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Roma",
+      "num": 863,
+      "mins": {
+        "vasirani-gino": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "pagotto-mario": 90,
+        "bonaretti-alberto": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Di Paola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "arcari-bruno",
+          "player_name": "Arcari B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "pagotto-mario",
+          "bonaretti-alberto",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-06-22-atalanta-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "36",
+        "stage": "matchday",
+        "number": 36,
+        "leg": null
+      },
+      "date": "1947-06-22",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Bologna",
+      "num": 864,
+      "mins": {
+        "vasirani-gino": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "bonaretti-alberto": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "arcari-bruno": 90,
+        "galassi-alberto": 90,
+        "taiti-sauro": 90,
+        "baiocchi-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "galassi-alberto",
+          "player_name": "Galassi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "bonaretti-alberto",
+          "player_name": "Bonaretti A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "bonaretti-alberto",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "arcari-bruno",
+          "galassi-alberto",
+          "taiti-sauro",
+          "baiocchi-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-06-29-inter-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "37",
+        "stage": "matchday",
+        "number": 37,
+        "leg": null
+      },
+      "date": "1947-06-29",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viola-giuseppe",
+      "city": "Milano",
+      "num": 865,
+      "mins": {
+        "vasirani-gino": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "bernicchi-corrado": 90,
+        "arcari-bruno": 90,
+        "filiput-livio": 90,
+        "galassi-alberto": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cominelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "galassi-alberto",
+          "player_name": "Galassi A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "marchi-franco",
+          "bernicchi-corrado",
+          "arcari-bruno",
+          "filiput-livio",
+          "galassi-alberto",
+          "taiti-sauro",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1947-07-06-fiorentina-serie-a",
+      "season": "1946/47",
+      "competition": "Serie A",
+      "round": {
+        "label": "38",
+        "stage": "matchday",
+        "number": 38,
+        "leg": null
+      },
+      "date": "1947-07-06",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 866,
+      "mins": {
+        "vasirani-gino": 90,
+        "giovannini-guglielmo": 90,
+        "spadoni-luigi": 90,
+        "ballacci-dino": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "bernicchi-corrado": 90,
+        "arcari-bruno": 90,
+        "taiti-sauro": 90,
+        "biavati-amedeo": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Badiali",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vasirani-gino",
+          "giovannini-guglielmo",
+          "spadoni-luigi",
+          "ballacci-dino",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "bernicchi-corrado",
+          "arcari-bruno",
+          "taiti-sauro",
+          "biavati-amedeo",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

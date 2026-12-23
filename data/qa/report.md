@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 3245 (arricchite: 3189, solo seed: 56)
+- partite: 3283 (arricchite: 3227, solo seed: 56)
 - errori: 0
-- avvisi: 2372
+- avvisi: 2410
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1946-09-22-venezia-serie-a: id diretta mancante
+- 1946-09-29-vicenza-serie-a: id diretta mancante
+- 1946-10-06-alessandria-serie-a: id diretta mancante
+- 1946-10-13-genoa-serie-a: id diretta mancante
+- 1946-10-20-triestina-serie-a: id diretta mancante
+- 1946-10-27-sampdoria-serie-a: id diretta mancante
+- 1946-11-03-modena-serie-a: id diretta mancante
+- 1946-11-10-torino-serie-a: id diretta mancante
+- 1946-11-17-lazio-serie-a: id diretta mancante
+- 1946-11-24-livorno-serie-a: id diretta mancante
+- 1946-12-08-juventus-serie-a: id diretta mancante
+- 1946-12-15-bari-serie-a: id diretta mancante
+- 1946-12-22-napoli-serie-a: id diretta mancante
+- 1946-12-29-milan-serie-a: id diretta mancante
+- 1947-01-05-brescia-serie-a: id diretta mancante
+- 1947-01-12-roma-serie-a: id diretta mancante
+- 1947-01-19-atalanta-serie-a: id diretta mancante
+- 1947-02-02-fiorentina-serie-a: id diretta mancante
+- 1947-02-09-inter-serie-a: id diretta mancante
+- 1947-02-16-venezia-serie-a: id diretta mancante
+- 1947-02-23-vicenza-serie-a: id diretta mancante
+- 1947-03-02-alessandria-serie-a: id diretta mancante
+- 1947-03-09-genoa-serie-a: id diretta mancante
+- 1947-03-15-triestina-serie-a: id diretta mancante
+- 1947-03-23-sampdoria-serie-a: id diretta mancante
+- 1947-03-30-modena-serie-a: id diretta mancante
+- 1947-04-06-torino-serie-a: id diretta mancante
+- 1947-04-13-lazio-serie-a: id diretta mancante
+- 1947-04-20-livorno-serie-a: id diretta mancante
+- 1947-05-04-juventus-serie-a: id diretta mancante
+- 1947-05-18-bari-serie-a: id diretta mancante
+- 1947-05-25-napoli-serie-a: id diretta mancante
+- 1947-06-01-milan-serie-a: id diretta mancante
+- 1947-06-08-brescia-serie-a: id diretta mancante
+- 1947-06-15-roma-serie-a: id diretta mancante
+- 1947-06-22-atalanta-serie-a: id diretta mancante
+- 1947-06-29-inter-serie-a: id diretta mancante
+- 1947-07-06-fiorentina-serie-a: id diretta mancante
 - 1947-09-14-pro-patria-serie-a: id diretta mancante
 - 1947-09-21-lucchese-serie-a: id diretta mancante
 - 1947-09-28-atalanta-serie-a: id diretta mancante
