@@ -226,7 +226,7 @@ const LEGAURL='https://it.wikipedia.org/wiki/Special:FilePath/Coppa_Lega_italoin
 const LEGA='<img class="cocc" src="'+LEGAURL+'" alt="Coppa di Lega Italo-Inglese" style="height:26px;vertical-align:-8px" onerror="this.replaceWith(document.createTextNode(\'🏆\'))">';
 const MITURL='https://it.wikipedia.org/wiki/Special:FilePath/Mitropa_Cup.svg';
 const MITRO='<img class="cocc" src="'+MITURL+'" alt="Coppa Mitropa" style="height:26px;vertical-align:-8px" onerror="this.replaceWith(document.createTextNode(\'🏆\'))">';
-const trophyIcon=c=>c==='Coppa Mitropa'?MITRO:c==='Coppa Italia'||c==='Coppa Alta Italia'?COCC:c==='Coppa Intertoto'?INTSM:c==='Coppa di Lega Italo-Inglese'?LEGA:'🏆';
+const trophyIcon=c=>c==='Coppa Mitropa'?MITRO:c==='Coppa Italia'?COCC:c==='Coppa Alta Italia'?COCC.replace('alt="Coppa Italia"','alt="Coppa Alta Italia"'):c==='Coppa Intertoto'?INTSM:c==='Coppa di Lega Italo-Inglese'?LEGA:'🏆';
 const flagHTML = n => FLAG[n]?`<img class="flag" src="assets/flags/${FLAG[n]}.svg" alt="${esc(n)}" title="${esc(n)}" width="18" height="14"> `:'<span style="display:inline-block;width:18px;margin-right:4px"></span>';
 const natHTML = n => n ? (FLAG[n]?`<img class="flag" src="assets/flags/${FLAG[n]}.svg" alt="" width="18" height="14"> `:'')+esc(n) : '';
 const ROLES={P:'Portiere',D:'Difensore',C:'Centrocampista',A:'Attaccante'};
@@ -278,6 +278,8 @@ function pstats(list,seedG){
       s.pres++; s.min+=v; if(v>=90) s.full++;
       if(m.lineups){ s.lu++; if(st.has(id)) s.st++; else if(sb.has(id)) s.sb++; }
     }
+  }
+  for(const m of list){ /* eventi in un secondo giro: contano anche i gol segnati (in gare senza formazione) prima della prima presenza */
     for(const e of evsOf(m)){ if(seedG&&e.t==='G'&&!o[e.p]&&!Object.keys(m.mins).length&&byId[e.p]) o[e.p]={id:e.p,pres:0,min:0,full:0,st:0,sb:0,lu:0,G:0,A:0,Y:0,R:0,first:m.date,last:m.date,ss:new Set()}; const s=o[e.p]; if(s&&s[e.t]!==undefined) s[e.t]++; }
   }
   return o;
@@ -578,7 +580,8 @@ function picker(items,cur,onpick,ph){
 const personItems=(ids,get)=>ids.map(id=>get(id)).sort((a,b)=>a.s.localeCompare(b.s,'it')||a.n.localeCompare(b.n,'it')).map(p=>({id:p.id,key:(p.s+' '+p.n).toLowerCase(),html:flagHTML(p.nat)+pnameHTML(p)}));
 function palmares(id){
   const played=new Set(D.matches.filter(m=>m.mins&&m.mins[id]>0).map(m=>m.season));
-  const tr=D.matches.filter(m=>wonFinal(m)&&played.has(m.season)).sort((a,b)=>a.date<b.date?-1:1);
+  /* Coppa Alta Italia: formazioni non note, vale anche per chi vi ha segnato */ const cai=new Set(D.matches.filter(m=>m.comp==='Coppa Alta Italia'&&evsOf(m).some(e=>e.t==='G'&&e.p===id)).map(m=>m.season));
+  const tr=D.matches.filter(m=>wonFinal(m)&&(played.has(m.season)||(m.comp==='Coppa Alta Italia'&&cai.has(m.season)))).sort((a,b)=>a.date<b.date?-1:1);
   const it=[...titleSeasons(id,false).map(k=>({d:D.matches.filter(m=>m.season===k&&m.comp==='Serie A').map(m=>m.date).sort().pop(),h:'<span class="pi">'+SCUD.replace('margin-left:5px','margin-left:0')+'</span><span>Serie A '+k+'</span>'})),...tr.map(m=>({d:m.date,h:'<span class="pi">'+trophyIcon(m.comp)+'</span><span>'+esc(trophyLbl(m))+'</span>'}))].sort((a,b)=>a.d<b.d?-1:1);
   if(!it.length) return null;
   return h('div',{class:'note',style:'margin:10px 0 0'},...it.map(x=>h('div',{class:'pal',html:x.h})));
@@ -669,7 +672,7 @@ function matchDetail(m){
 }
 function palmaresC(id){
   const ss=new Set(D.matches.filter(m=>m.coach===id).map(m=>m.season));
-  const tr=D.matches.filter(m=>wonFinal(m)&&ss.has(m.season)).sort((a,b)=>a.date<b.date?-1:1);
+  const tr=D.matches.filter(m=>wonFinal(m)&&ss.has(m.season)&&(m.comp!=='Coppa Alta Italia'||D.matches.some(x=>x.comp===m.comp&&x.season===m.season&&x.coach===id))).sort((a,b)=>a.date<b.date?-1:1);
   const it=[...titleSeasons(id,true).map(k=>({d:D.matches.filter(m=>m.season===k&&m.comp==='Serie A').map(m=>m.date).sort().pop(),h:'<span class="pi">'+SCUD.replace('margin-left:5px','margin-left:0')+'</span><span>Serie A '+k+'</span>'})),...tr.map(m=>({d:m.date,h:'<span class="pi">'+trophyIcon(m.comp)+'</span><span>'+esc(trophyLbl(m))+'</span>'}))].sort((a,b)=>a.d<b.d?-1:1);
   if(!it.length) return null;
   return h('div',{class:'note',style:'margin:10px 0 0'},...it.map(x=>h('div',{class:'pal',html:x.h})));
@@ -6291,7 +6294,7 @@ function viewData(v){
 <h3>Chi è stato giocatore e allenatore</h3>
 <p>Quando una stessa persona compare sia tra i giocatori sia tra gli allenatori (oggi Guidolin, Colomba, Cecconi e Vigiani) la scheda mostra a destra prima e ultima partita nell'altro ruolo e un collegamento alla scheda corrispondente. Il collegamento si basa sullo stesso id, assegnato solo se nome, cognome e data di nascita coincidono; per i quattro ho controllato le date di nascita su Wikipedia (Guidolin 3/10/1955, Colomba 6/2/1955, Cecconi 24/1/1964, Vigiani 25/8/1976). Marino Perani (giocatore del Bologna dal 1960 al 1974) e Romano Fogli (dal 1957 al 1968) sono stati giocatori prima del 1979/80, quindi non hanno una scheda da giocatore nel database; Claudio e Daniele Perani sono figli di Marino, Mirko Fogli di Romano. Altri omonimi (Delio Rossi e Paolo Rossi, Giacomo Tedesco e Domenico Tedesco, Thiago Motta e Marco Motta, Franco Fabbri e Giovan Battista Fabbri ecc.) sono persone diverse e non sono collegati.</p>
 <h3>1945/46: Divisione Nazionale e Coppa Alta Italia</h3>
-<p>39 partite: 26 di Divisione Nazionale Alta Italia (indicata come Serie A) e 13 di Coppa Alta Italia. Campionato: Transfermarkt per titolari, allenatore, marcatori e minuti; RSSSF per risultati e classifica. Coppa: it.wikipedia per date, risultati, marcatori e minuti; le formazioni non sono note, quindi le gare di coppa non danno presenze né minuti. Allenatore: per la prima giornata Transfermarkt indica Schiavio, it.wikipedia Popovic; per la coppa si è assunto Schiavio. Il numero progressivo delle partite (790-828) è ricavato a ritroso.</p>
+<p>39 partite: 26 di Divisione Nazionale Alta Italia (indicata come Serie A) e 13 di Coppa Alta Italia. Campionato: Transfermarkt per titolari, allenatore, marcatori e minuti; RSSSF per risultati e classifica. Coppa: it.wikipedia per date, risultati, marcatori e minuti; le formazioni non sono note, quindi le gare di coppa non danno presenze né minuti. Allenatore: per la prima giornata Transfermarkt indica Schiavio, it.wikipedia Popovic; per la coppa si è assunto Schiavio. Nelle schede, la vittoria in coppa è attribuita a chi ha giocato nella stagione o ha segnato in coppa, e tra gli allenatori solo a Schiavio. Il numero progressivo delle partite (790-828) è ricavato a ritroso.</p>
 <h3>1946/47: Serie A</h3>
 <p>38 partite di Serie A: la Coppa Italia non si è disputata. Fonti: Transfermarkt per titolari, allenatore, marcatori e minuti dei gol; RSSSF per i risultati e la classifica. Nessuna sostituzione riportata. Bologna-Brescia dell'8 giugno 1947 è stata assegnata 2-0 a tavolino al Brescia. Il numero progressivo delle partite (829-866) è ricavato a ritroso.</p>
 <h3>1947/48: Serie A</h3>
