@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 3053 (arricchite: 2997, solo seed: 56)
+- partite: 3091 (arricchite: 3035, solo seed: 56)
 - errori: 0
-- avvisi: 2180
+- avvisi: 2218
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1951-09-09-legnano-serie-a: id diretta mancante
+- 1951-09-16-napoli-serie-a: id diretta mancante
+- 1951-09-23-novara-serie-a: id diretta mancante
+- 1951-09-30-padova-serie-a: id diretta mancante
+- 1951-10-07-fiorentina-serie-a: id diretta mancante
+- 1951-10-14-atalanta-serie-a: id diretta mancante
+- 1951-10-21-triestina-serie-a: id diretta mancante
+- 1951-10-28-milan-serie-a: id diretta mancante
+- 1951-11-04-pro-patria-serie-a: id diretta mancante
+- 1951-11-18-spal-serie-a: id diretta mancante
+- 1951-12-02-sampdoria-serie-a: id diretta mancante
+- 1951-12-09-juventus-serie-a: id diretta mancante
+- 1951-12-16-lucchese-serie-a: id diretta mancante
+- 1951-12-23-torino-serie-a: id diretta mancante
+- 1951-12-30-lazio-serie-a: id diretta mancante
+- 1952-01-06-palermo-serie-a: id diretta mancante
+- 1952-01-13-udinese-serie-a: id diretta mancante
+- 1952-01-20-inter-serie-a: id diretta mancante
+- 1952-02-03-legnano-serie-a: id diretta mancante
+- 1952-02-10-napoli-serie-a: id diretta mancante
+- 1952-02-17-novara-serie-a: id diretta mancante
+- 1952-03-02-padova-serie-a: id diretta mancante
+- 1952-03-09-fiorentina-serie-a: id diretta mancante
+- 1952-03-16-atalanta-serie-a: id diretta mancante
+- 1952-03-19-como-serie-a: id diretta mancante
+- 1952-03-23-triestina-serie-a: id diretta mancante
+- 1952-03-30-milan-serie-a: id diretta mancante
+- 1952-04-06-pro-patria-serie-a: id diretta mancante
+- 1952-04-13-spal-serie-a: id diretta mancante
+- 1952-04-20-sampdoria-serie-a: id diretta mancante
+- 1952-04-27-juventus-serie-a: id diretta mancante
+- 1952-05-04-lucchese-serie-a: id diretta mancante
+- 1952-05-11-torino-serie-a: id diretta mancante
+- 1952-05-25-lazio-serie-a: id diretta mancante
+- 1952-06-01-palermo-serie-a: id diretta mancante
+- 1952-06-08-udinese-serie-a: id diretta mancante
+- 1952-06-15-inter-serie-a: id diretta mancante
+- 1952-06-22-como-serie-a: id diretta mancante
 - 1952-09-14-pro-patria-serie-a: id diretta mancante
 - 1952-09-21-juventus-serie-a: id diretta mancante
 - 1952-09-28-roma-serie-a: id diretta mancante
