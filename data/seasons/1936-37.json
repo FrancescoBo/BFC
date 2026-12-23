@@ -1,0 +1,3091 @@
+{
+  "season": "1936/37",
+  "matches": [
+    {
+      "id": "1936-09-13-alessandria-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1936-09-13",
+      "home": "Alessandria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Alessandria",
+      "num": 554,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-09-20-bari-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1936-09-20",
+      "home": "Bologna",
+      "away": "Bari",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 555,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "andreolo-michele",
+          "player_name": "Andreolo M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ivan Violi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ivan Violi A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-09-27-inter-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1936-09-27",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Milano",
+      "num": 556,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-10-04-lazio-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1936-10-04",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 557,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riccardi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "montesanto-mario",
+          "player_name": "Montesanto M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-10-11-lucchese-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1936-10-11",
+      "home": "Lucchese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Lucca",
+      "num": 558,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Andreoli P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Coppa E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-10-18-sampierdarenese-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1936-10-18",
+      "home": "Bologna",
+      "away": "Sampierdarenese",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 559,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mascheroni O.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "montesanto-mario",
+          "player_name": "Montesanto M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-11-01-genoa-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1936-11-01",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Genova",
+      "num": 560,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "maini-bruno": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "maini-bruno",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-11-08-torino-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1936-11-08",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 561,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galli R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-11-22-napoli-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1936-11-22",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Napoli",
+      "num": 562,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-11-29-juventus-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1936-11-29",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 563,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gabetto G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-12-06-roma-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1936-12-06",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Roma",
+      "num": 564,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-12-20-fiorentina-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1936-12-20",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 565,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "II V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1936-12-27-triestina-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1936-12-27",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Trieste",
+      "num": 566,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pasinati P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-01-03-novara-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1937-01-03",
+      "home": "Bologna",
+      "away": "Novara",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 567,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Romano M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "corsi-giordano",
+          "player_name": "Corsi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-01-06-sampierdarenese-coppa-italia",
+      "season": "1936/37",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Sedicesimi di finale",
+        "stage": "knockout",
+        "number": null,
+        "leg": null
+      },
+      "date": "1937-01-06",
+      "home": "Sampierdarenese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Genova",
+      "num": 568,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "maini-bruno": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Spivach A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "maini-bruno",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-01-10-milan-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1937-01-10",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Milano",
+      "num": 569,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bonizzoni G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-01-17-alessandria-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1937-01-17",
+      "home": "Bologna",
+      "away": "Alessandria",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 570,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "sansone-raffaele",
+          "player_name": "Sansone R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-01-24-bari-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1937-01-24",
+      "home": "Bari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bari",
+      "num": 571,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-01-31-inter-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1937-01-31",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 572,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-02-07-lazio-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1937-02-07",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Roma",
+      "num": 573,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-02-14-lucchese-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1937-02-14",
+      "home": "Bologna",
+      "away": "Lucchese",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 574,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-02-21-sampierdarenese-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1937-02-21",
+      "home": "Sampierdarenese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Genova",
+      "num": 575,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "de-filippis-lodovico": 90,
+        "reguzzoni-carlo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cappellini R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mascheroni O.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "andreolo-michele",
+          "player_name": "Andreolo M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "de-filippis-lodovico",
+          "reguzzoni-carlo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-02-28-genoa-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1937-02-28",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          4,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 576,
+      "mins": {
+        "ferrari-pietro": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "de-filippis-lodovico": 90,
+        "reguzzoni-carlo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Arcari P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "andreolo-michele",
+          "player_name": "Andreolo M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fasanelli C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "de-filippis-lodovico",
+          "player_name": "De Filippis L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marchionneschi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Arcari P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "andreolo-michele",
+          "player_name": "Andreolo M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "corsi-giordano",
+          "player_name": "Corsi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "de-filippis-lodovico",
+          "reguzzoni-carlo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-03-07-torino-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1937-03-07",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Torino",
+      "num": 577,
+      "mins": {
+        "ferrari-pietro": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "de-filippis-lodovico": 90,
+        "maini-bruno": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Buscaglia P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "gasperi-felice",
+          "player_name": "Gasperi F.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Allasio F.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "sansone-raffaele",
+          "player_name": "Sansone R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galli R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "de-filippis-lodovico",
+          "maini-bruno",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-03-14-napoli-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1937-03-14",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 578,
+      "mins": {
+        "ferrari-pietro": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "de-filippis-lodovico": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "andreolo-michele",
+          "player_name": "Andreolo M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrara N.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "fiorini-dino",
+          "pagotto-mario",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "de-filippis-lodovico",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-03-28-juventus-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1937-03-28",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Torino",
+      "num": 579,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-04-04-roma-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1937-04-04",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 580,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "sansone-raffaele",
+          "player_name": "Sansone R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-04-18-fiorentina-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1937-04-18",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Firenze",
+      "num": 581,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-05-02-triestina-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1937-05-02",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 582,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "busoni-giovanni": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "andreolo-michele",
+          "player_name": "Andreolo M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "busoni-giovanni"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-05-09-novara-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1937-05-09",
+      "home": "Novara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Novara",
+      "num": 583,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "busoni-giovanni": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Torri O.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "fiorini-dino",
+          "player_name": "Fiorini D.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rizzotti E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bellini S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "busoni-giovanni",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-05-16-milan-serie-a",
+      "season": "1936/37",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1937-05-16",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 584,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "busoni-giovanni": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "busoni-giovanni",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-05-30-sochaux-esposizione",
+      "season": "1936/37",
+      "competition": "Torneo dell’Esposizione",
+      "round": {
+        "label": "Quarti di finale",
+        "stage": "qf",
+        "number": null,
+        "leg": null
+      },
+      "date": "1937-05-30",
+      "home": "Bologna",
+      "away": "Sochaux",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Parigi",
+      "num": 585,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "gasperi-felice": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "busoni-giovanni": 90,
+        "sansone-raffaele": 90,
+        "schiavio-angelo": 90,
+        "fedullo-francesco": 90,
+        "reguzzoni-carlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Abegglen A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "sansone-raffaele",
+          "player_name": "Sansone R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "gasperi-felice",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "busoni-giovanni",
+          "sansone-raffaele",
+          "schiavio-angelo",
+          "fedullo-francesco",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-06-03-slavia-praga-esposizione",
+      "season": "1936/37",
+      "competition": "Torneo dell’Esposizione",
+      "round": {
+        "label": "Semifinale",
+        "stage": "sf",
+        "number": null,
+        "leg": null
+      },
+      "date": "1937-06-03",
+      "home": "Bologna",
+      "away": "Slavia Praga",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Lilla",
+      "num": 586,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "pagotto-mario": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "busoni-giovanni": 90,
+        "sansone-raffaele": 90,
+        "schiavio-angelo": 90,
+        "fedullo-francesco": 90,
+        "reguzzoni-carlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "pagotto-mario",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "busoni-giovanni",
+          "sansone-raffaele",
+          "schiavio-angelo",
+          "fedullo-francesco",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-06-06-chelsea-esposizione",
+      "season": "1936/37",
+      "competition": "Torneo dell’Esposizione",
+      "round": {
+        "label": "Finale",
+        "stage": "final",
+        "number": null,
+        "leg": null
+      },
+      "date": "1937-06-06",
+      "home": "Bologna",
+      "away": "Chelsea",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Parigi",
+      "num": 587,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "fiorini-dino": 90,
+        "gasperi-felice": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "busoni-giovanni": 90,
+        "sansone-raffaele": 90,
+        "schiavio-angelo": 90,
+        "fedullo-francesco": 90,
+        "reguzzoni-carlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "busoni-giovanni",
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Weaver G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "fiorini-dino",
+          "gasperi-felice",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "busoni-giovanni",
+          "sansone-raffaele",
+          "schiavio-angelo",
+          "fedullo-francesco",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-06-13-austria-vienna-mitropa",
+      "season": "1936/37",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Ottavi di finale - Andata",
+        "stage": "r16",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1937-06-13",
+      "home": "Bologna",
+      "away": "Austria Vienna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 588,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "busoni-giovanni": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Neumer L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sindelar M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "busoni-giovanni",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1937-06-27-austria-vienna-mitropa",
+      "season": "1936/37",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Ottavi di finale - Ritorno",
+        "stage": "r16",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1937-06-27",
+      "home": "Austria Vienna",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Vienna",
+      "num": 589,
+      "mins": {
+        "ceresoli-carlo": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "andreolo-michele": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sindelar M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nausch W.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nausch W.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nausch W.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Jerusalem C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ceresoli-carlo",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "andreolo-michele",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

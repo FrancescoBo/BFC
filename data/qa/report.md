@@ -1,13 +1,49 @@
 # Report controlli
 
-- partite: 3536 (arricchite: 3486, solo seed: 50)
+- partite: 3572 (arricchite: 3522, solo seed: 50)
 - errori: 0
-- avvisi: 2669
+- avvisi: 2705
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1936-09-13-alessandria-serie-a: id diretta mancante
+- 1936-09-20-bari-serie-a: id diretta mancante
+- 1936-09-27-inter-serie-a: id diretta mancante
+- 1936-10-04-lazio-serie-a: id diretta mancante
+- 1936-10-11-lucchese-serie-a: id diretta mancante
+- 1936-10-18-sampierdarenese-serie-a: id diretta mancante
+- 1936-11-01-genoa-serie-a: id diretta mancante
+- 1936-11-08-torino-serie-a: id diretta mancante
+- 1936-11-22-napoli-serie-a: id diretta mancante
+- 1936-11-29-juventus-serie-a: id diretta mancante
+- 1936-12-06-roma-serie-a: id diretta mancante
+- 1936-12-20-fiorentina-serie-a: id diretta mancante
+- 1936-12-27-triestina-serie-a: id diretta mancante
+- 1937-01-03-novara-serie-a: id diretta mancante
+- 1937-01-06-sampierdarenese-coppa-italia: id diretta mancante
+- 1937-01-10-milan-serie-a: id diretta mancante
+- 1937-01-17-alessandria-serie-a: id diretta mancante
+- 1937-01-24-bari-serie-a: id diretta mancante
+- 1937-01-31-inter-serie-a: id diretta mancante
+- 1937-02-07-lazio-serie-a: id diretta mancante
+- 1937-02-14-lucchese-serie-a: id diretta mancante
+- 1937-02-21-sampierdarenese-serie-a: id diretta mancante
+- 1937-02-28-genoa-serie-a: id diretta mancante
+- 1937-03-07-torino-serie-a: id diretta mancante
+- 1937-03-14-napoli-serie-a: id diretta mancante
+- 1937-03-28-juventus-serie-a: id diretta mancante
+- 1937-04-04-roma-serie-a: id diretta mancante
+- 1937-04-18-fiorentina-serie-a: id diretta mancante
+- 1937-05-02-triestina-serie-a: id diretta mancante
+- 1937-05-09-novara-serie-a: id diretta mancante
+- 1937-05-16-milan-serie-a: id diretta mancante
+- 1937-05-30-sochaux-esposizione: id diretta mancante
+- 1937-06-03-slavia-praga-esposizione: id diretta mancante
+- 1937-06-06-chelsea-esposizione: id diretta mancante
+- 1937-06-13-austria-vienna-mitropa: id diretta mancante
+- 1937-06-27-austria-vienna-mitropa: id diretta mancante
 - 1937-09-12-napoli-serie-a: id diretta mancante
 - 1937-09-19-fiorentina-serie-a: id diretta mancante
 - 1937-09-26-atalanta-serie-a: id diretta mancante
