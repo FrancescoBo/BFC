@@ -1,13 +1,46 @@
 # Report controlli
 
-- partite: 3503 (arricchite: 3453, solo seed: 50)
+- partite: 3536 (arricchite: 3486, solo seed: 50)
 - errori: 0
-- avvisi: 2636
+- avvisi: 2669
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1937-09-12-napoli-serie-a: id diretta mancante
+- 1937-09-19-fiorentina-serie-a: id diretta mancante
+- 1937-09-26-atalanta-serie-a: id diretta mancante
+- 1937-10-03-liguria-serie-a: id diretta mancante
+- 1937-10-10-inter-serie-a: id diretta mancante
+- 1937-10-17-lazio-serie-a: id diretta mancante
+- 1937-10-24-roma-serie-a: id diretta mancante
+- 1937-11-07-lucchese-serie-a: id diretta mancante
+- 1937-11-14-torino-serie-a: id diretta mancante
+- 1937-11-21-bari-serie-a: id diretta mancante
+- 1937-11-28-triestina-serie-a: id diretta mancante
+- 1937-12-08-taranto-coppa-italia: id diretta mancante
+- 1937-12-12-genoa-serie-a: id diretta mancante
+- 1937-12-19-juventus-serie-a: id diretta mancante
+- 1937-12-26-spal-coppa-italia: id diretta mancante
+- 1938-01-06-milan-serie-a: id diretta mancante
+- 1938-01-09-livorno-serie-a: id diretta mancante
+- 1938-01-16-napoli-serie-a: id diretta mancante
+- 1938-01-23-fiorentina-serie-a: id diretta mancante
+- 1938-01-30-atalanta-serie-a: id diretta mancante
+- 1938-02-06-liguria-serie-a: id diretta mancante
+- 1938-02-13-inter-serie-a: id diretta mancante
+- 1938-02-20-lazio-serie-a: id diretta mancante
+- 1938-02-27-roma-serie-a: id diretta mancante
+- 1938-03-06-lucchese-serie-a: id diretta mancante
+- 1938-03-13-torino-serie-a: id diretta mancante
+- 1938-03-20-bari-serie-a: id diretta mancante
+- 1938-03-23-milan-coppa-italia: id diretta mancante
+- 1938-03-27-triestina-serie-a: id diretta mancante
+- 1938-04-03-genoa-serie-a: id diretta mancante
+- 1938-04-10-juventus-serie-a: id diretta mancante
+- 1938-04-17-milan-serie-a: id diretta mancante
+- 1938-04-24-livorno-serie-a: id diretta mancante
 - 1938-09-18-genoa-serie-a: id diretta mancante
 - 1938-09-25-bari-serie-a: id diretta mancante
 - 1938-10-02-livorno-serie-a: id diretta mancante
