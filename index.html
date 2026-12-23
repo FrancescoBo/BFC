@@ -87,6 +87,8 @@ tr.bfc td{background:var(--brand-navy);color:#fff;font-weight:600}
 @media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) tr.bfc td{background:#2c5282}}
 :root[data-theme="dark"] tr.bfc td{background:#2c5282}
 span.posb{display:inline-block;min-width:22px;padding:1px 0;border-radius:4px;text-align:center;font-weight:700}
+table.stato th,table.stato td{padding:1px 8px;font-size:12.8px;line-height:1.35}
+table.stato tr.st-ok td{background:rgba(31,163,74,.22)}table.stato tr.st-ko td{background:rgba(214,47,58,.28)}
 table.sm th,table.sm td{padding:4px 6px;font-size:12.8px}
 table.sm.tight th,table.sm.tight td{padding:4px 3px}
 table.eu2{width:100%}table.eu2 td.nm{max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}table.eu2 td,table.eu2 th{white-space:nowrap}
@@ -204,7 +206,7 @@ for(const m of D.matches){
   else if(sc.aet && sc.ft && sc.ft[0]===sc.ft[1] && m.res!=='N'){ m.so=m.res; m.res='N'; } /* deciso ai supplementari: nelle statistiche è un pareggio */
   m.dec = !!(m.pens||m.so); /* deciso oltre i 90' */
   m.hasEv = Array.isArray(m.events);
-  m.awarded = m.id==='1999-10-13-sampdoria-coppa-italia'; /* 0-2 a tavolino */
+  m.awarded = m.id==='1999-10-12-sampdoria-coppa-italia'; /* 0-2 a tavolino */
   const ids=Object.keys(m.mins||{}).filter(k=>m.mins[k]>0);
   const d=new Date(m.date); let sw=0,sm=0;
   ids.forEach(k=>{ if(bd[k]){ sw+=(d-bd[k])/31557600000*m.mins[k]; sm+=m.mins[k]; } });
@@ -6274,9 +6276,13 @@ function viewResults(v){
       h('tbody',{},R.map(r=>h('tr',{},h('td',{},r[0]),...r.slice(1).map((c,ci)=>h('td',{class:'tl',html:cell(c,ci,r[0]),onclick:e=>{ const a=e.target.closest('a[data-act]'); if(!a) return; if(a.dataset.act==='season'){S.stag=r[0].replace('/','-');S.tab='season';location.hash='season/'+S.stag;} else if(a.dataset.act==='eur'){S.eur=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+S.eur;} else if(a.dataset.act==='ec'){S.ec=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='ec';location.hash='ec/'+S.ec;} else if(a.dataset.act==='uefa'){S.uefa=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='uefa';location.hash='uefa/'+S.uefa;} else if(a.dataset.act==='mit'){S.mit=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='mit';location.hash='mit/'+S.mit;} else if(a.dataset.act==='ai'){S.ai=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='ai';location.hash='ai/'+S.ai;} else if(a.dataset.act==='lli'){S.lli=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='lli';location.hash='lli/'+S.lli;} else if(a.dataset.act==='fie'){S.fie=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='fie';location.hash='fie/'+S.fie;} else if(a.dataset.act==='cai'){S.cai=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='cai';location.hash='cai/'+S.cai;} else if(a.dataset.act==='alp'){S.alp=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='alp';location.hash='alp/'+S.alp;} else if(a.dataset.act==='cwc'){S.cwc=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='cwc';location.hash='cwc/'+S.cwc;} else if(a.dataset.act==='int'){S.int=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='int';location.hash='int/'+S.int;} else if(a.dataset.act==='cic'){S.cic=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='cic';location.hash='cic/'+S.cic;} else if(a.dataset.act==='sup'){S.sup=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='sup';location.hash='sup/'+S.sup;} else if(a.dataset.act==='ucl'){S.ucl=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='ucl';location.hash='ucl/'+S.ucl;} else {S.cup=r[0].replace('/','-');S.tab='cup';location.hash='cup/'+S.cup;} render();scrollTo(0,0);}})))))))));
 }
 function viewData(v){
-  const bySeason=SEASONS.map(s=>{const l=D.matches.filter(m=>m.season===s);return h('tr',{},h('td',{},s),h('td',{},l.length),h('td',{},l.filter(m=>m.status==='enriched').length),h('td',{},l.filter(m=>m.hasEv).length),h('td',{},l.filter(m=>m.score&&m.score.ft).length));});
-  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{},'Stato della raccolta'),h('p',{class:'note'},'“Arricchite” = partite con formazioni, cambi ed eventi da diretta.it, già controllate'),
-    h('table',{},h('thead',{},h('tr',{},h('th',{},'Stagione'),h('th',{},'Partite'),h('th',{},'Arricchite'),h('th',{},'Con eventi'),h('th',{},'Con punteggio 90′'))),h('tbody',{},bySeason))));
+  let full=0;
+  const bySeason=SEASONS.map(s=>{const l=D.matches.filter(m=>m.season===s);
+    const c=[l.length,l.filter(m=>m.status==='enriched').length,l.filter(m=>m.hasEv).length,l.filter(m=>m.score&&m.score.ft).length];
+    const ok=c.every(x=>x===c[0]); if(ok) full++;
+    return h('tr',{class:ok?'st-ok':'st-ko'},h('td',{},s),c.map(x=>h('td',{},x)));});
+  v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{},'Stato della raccolta'),h('p',{class:'note'},`“Arricchite” = partite con formazioni, cambi ed eventi già controllati (fonti indicate sotto). Righe verdi: i quattro numeri coincidono (${full} stagioni); righe rosse: manca qualcosa (${SEASONS.length-full}).`),
+    h('table',{class:'stato'},h('thead',{},h('tr',{},h('th',{},'Stagione'),h('th',{},'Partite'),h('th',{},'Arricchite'),h('th',{},'Con eventi'),h('th',{},'Con punteggio 90′'))),h('tbody',{},bySeason))));
   v.append(h('div',{class:'card doc',html:`
 <h2 style="font-size:18.3px">Convenzioni sui dati</h2>
 <h3>Minuti</h3>
