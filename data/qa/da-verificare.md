@@ -181,7 +181,7 @@ Da segnalare:
 
 ## 1945/46
 - Campionato Alta Italia: Transfermarkt (saison_id 1945); presenze coincidenti con it.wikipedia per tutti i 22 giocatori; risultati coincidenti con RSSSF.
-- Coppa Alta Italia (13 gare): solo it.wikipedia, senza formazioni. Wikipedia è incoerente sui totali: statistiche 11 V e 2 N (42-12), risultati elencati 12 V e 1 N (42-11); riga Bologna del girone H 6-1-0 25-4 contro 7-0-0 27-6 dei risultati. Controllare in particolare Vicenza-Bologna 7/7/1946 (1-2).
+- Coppa Alta Italia (13 gare): it.wikipedia, senza formazioni tranne la finale di ritorno (Biblioteca Salaborsa; nessuna sostituzione, 90' a tutti). Wikipedia è incoerente sui totali: statistiche 11 V e 2 N (42-12), risultati elencati 12 V e 1 N (42-11); riga Bologna del girone H 6-1-0 25-4 contro 7-0-0 27-6 dei risultati. Controllare in particolare Vicenza-Bologna 7/7/1946 (1-2).
 - Allenatore della 1ª giornata (Schiavio su Transfermarkt, Popovic su Wikipedia) e della coppa (assunto Schiavio) da verificare.
 - Data di nascita di Popovic non trovata.
 - Numerazione 790-828 ricavata a ritroso.

@@ -3064,11 +3064,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "schiavio-angelo",
       "city": "Bologna",
       "num": 828,
-      "mins": {},
+      "mins": {
+        "ferrari-pietro": 90,
+        "pagotto-mario": 90,
+        "ricci-secondo": 90,
+        "malagoli-vittorio": 90,
+        "todeschini-paolo": 90,
+        "marchese-aurelio": 90,
+        "biavati-amedeo": 90,
+        "arcari-bruno": 90,
+        "cappello-gino": 90,
+        "valcareggi-ferruccio": 90,
+        "reguzzoni-carlo": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -3120,7 +3132,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "pagotto-mario",
+          "ricci-secondo",
+          "malagoli-vittorio",
+          "todeschini-paolo",
+          "marchese-aurelio",
+          "biavati-amedeo",
+          "arcari-bruno",
+          "cappello-gino",
+          "valcareggi-ferruccio",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
     }
   ]
 }
