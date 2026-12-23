@@ -1,0 +1,529 @@
+{
+  "season": "1943/44",
+  "matches": [
+    {
+      "id": "1944-02-06-panigale-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Girone A Emilia - 1ª giornata",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1944-02-06",
+      "home": "Bologna",
+      "away": "Panigale",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Bologna",
+      "num": 776,
+      "mins": {}
+    },
+    {
+      "id": "1944-02-13-san-pietro-in-casale-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Girone A Emilia - 2ª giornata",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1944-02-13",
+      "home": "San Pietro in Casale",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          11
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "San Pietro in Casale",
+      "num": 777,
+      "mins": {}
+    },
+    {
+      "id": "1944-02-20-cesena-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Girone A Emilia - 3ª giornata",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1944-02-20",
+      "home": "Cesena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Cesena",
+      "num": 778,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zanelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Trevisani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Romani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Romani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lucchi",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1944-03-19-panigale-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Girone A Emilia - 4ª giornata",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1944-03-19",
+      "home": "Panigale",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Bologna",
+      "num": 779,
+      "mins": {}
+    },
+    {
+      "id": "1944-03-26-san-pietro-in-casale-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Girone A Emilia - 5ª giornata",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1944-03-26",
+      "home": "Bologna",
+      "away": "San Pietro in Casale",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Bologna",
+      "num": 780,
+      "mins": {}
+    },
+    {
+      "id": "1944-04-02-cesena-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Girone A Emilia - 6ª giornata",
+        "stage": "group",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1944-04-02",
+      "home": "Bologna",
+      "away": "Cesena",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Bologna",
+      "num": 781,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "guacci",
+          "player_name": "Guacci",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1944-05-07-faenza-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Semifinali Emilia, girone A - 1ª giornata",
+        "stage": "group",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1944-05-07",
+      "home": "Bologna",
+      "away": "Faenza",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Bologna",
+      "num": 782,
+      "mins": {}
+    },
+    {
+      "id": "1944-05-14-forlimpopoli-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Semifinali Emilia, girone A - 2ª giornata",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1944-05-14",
+      "home": "Bologna",
+      "away": "Forlimpopoli",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Bologna",
+      "num": 783,
+      "mins": {}
+    },
+    {
+      "id": "1944-05-18-cesena-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Semifinali Emilia, girone A - 3ª giornata",
+        "stage": "group",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1944-05-18",
+      "home": "Cesena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Cesena",
+      "num": 784,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Romani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Trevisani",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1944-05-21-faenza-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Semifinali Emilia, girone A - 4ª giornata",
+        "stage": "group",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1944-05-21",
+      "home": "Faenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Faenza",
+      "num": 785,
+      "mins": {}
+    },
+    {
+      "id": "1944-05-25-forlimpopoli-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Semifinali Emilia, girone A - 5ª giornata",
+        "stage": "group",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1944-05-25",
+      "home": "Forlimpopoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Forlimpopoli",
+      "num": 786,
+      "mins": {}
+    },
+    {
+      "id": "1944-05-28-cesena-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Semifinali Emilia, girone A - 6ª giornata",
+        "stage": "group",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1944-05-28",
+      "home": "Bologna",
+      "away": "Cesena",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Bologna",
+      "num": 787,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "puricelli-ettore",
+          "player_name": "Puricelli E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "nardi-dante",
+          "player_name": "Nardi D.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1944-06-11-vvf-spezia-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Finale Emilia - andata (a tavolino)",
+        "stage": "knockout",
+        "number": 1,
+        "leg": 1
+      },
+      "date": "1944-06-11",
+      "home": "Bologna",
+      "away": "VV.F. La Spezia",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Bologna",
+      "num": 788,
+      "mins": {}
+    },
+    {
+      "id": "1944-06-25-vvf-spezia-alta-italia",
+      "season": "1943/44",
+      "competition": "Campionato Alta Italia",
+      "round": {
+        "label": "Finale Emilia - ritorno (non disputata, a tavolino)",
+        "stage": "knockout",
+        "number": 1,
+        "leg": 2
+      },
+      "date": "1944-06-25",
+      "home": "VV.F. La Spezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "maini-bruno",
+      "city": "Carpi",
+      "num": 789,
+      "mins": {}
+    }
+  ]
+}

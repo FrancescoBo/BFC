@@ -587,3 +587,9 @@ Da segnalare:
 - Cambio Perani in Bologna-Roma CI 22/9/1968 (66-70'): su Transfermarkt senza il giocatore uscito, ignorato. Cambi dei portieri e dei giocatori avversari ignorati.
 - Giocatori nuovi (da Transfermarkt): Schlagowski Horst (1938), Ragonesi Renzo (1943), Nonino Lorenzo (1942), De Mecenas Francesco (1946), Pantani Mauro (1940), Vitali Alessandro (1945), Tonoli Alberto (1947), Aristei Luciano (1948), Barbana Giorgio (1949), Sabbadin Giorgio (1952), Montanari Maurizio (1953), Tremaglia Marco (1954); Macagni «N.N.» (nome e nascita non noti).
 - La gara Bologna-Anderlecht del 7/10/1964 ha su Transfermarkt solo i cognomi (con i numeri di maglia): risolti sui giocatori dell'epoca.
+
+## 1943/44
+- Campionato Alta Italia: 14 partite `seed` senza formazioni. Marcatori del Bologna noti solo il 2/4 e il 28/5.
+- Date semifinali: usate quelle di RSSSF e pagina del Cesena (7-28/5), la pagina it.wikipedia del Bologna riporta 9/4-14/5.
+- Ritorno con i VV.F. La Spezia: non disputato (RSSSF 25/6 a Carpi; pagina del Bologna 18/6, data poi rinviata).
+- Guacci: nome di battesimo non accertato.
