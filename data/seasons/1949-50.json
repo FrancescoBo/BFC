@@ -1,0 +1,3450 @@
+{
+  "season": "1949/50",
+  "matches": [
+    {
+      "id": "1949-09-11-atalanta-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1949-09-11",
+      "home": "Bologna",
+      "away": "Atalanta",
+      "score": {
+        "ft": [
+          2,
+          6
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Bologna",
+      "num": 945,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "ricci-secondo": 90,
+        "mezzadri-gianmarco": 90,
+        "visconti-giorgio": 90,
+        "tacconi-mario": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hansen",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Leschly",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Leschly",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hansen",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Randon",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hansen",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "ricci-secondo",
+          "mezzadri-gianmarco",
+          "visconti-giorgio",
+          "tacconi-mario",
+          "taiti-sauro",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-09-18-bari-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1949-09-18",
+      "home": "Bari",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Bari",
+      "num": 946,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "mezzadri-gianmarco": 90,
+        "visconti-giorgio": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vörös",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stradella",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vörös",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "mezzadri-gianmarco",
+          "visconti-giorgio",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "taiti-sauro",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-09-25-pro-patria-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1949-09-25",
+      "home": "Bologna",
+      "away": "Pro Patria",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Bologna",
+      "num": 947,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "mezzadri-gianmarco": 90,
+        "visconti-giorgio": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Turbeky",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "mezzadri-gianmarco",
+          "visconti-giorgio",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "taiti-sauro",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-10-02-palermo-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1949-10-02",
+      "home": "Palermo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Palermo",
+      "num": 948,
+      "mins": {
+        "boccardi-angelo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "visconti-giorgio": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marzani",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vycpalek",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "visconti-giorgio",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-10-09-roma-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1949-10-09",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Roma",
+      "num": 949,
+      "mins": {
+        "boccardi-angelo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "visconti-giorgio": 90,
+        "bernicchi-corrado": 90,
+        "tacconi-mario": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Spartano",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tontodonati",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tontodonati",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "visconti-giorgio",
+          "bernicchi-corrado",
+          "tacconi-mario",
+          "taiti-sauro",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-10-16-novara-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1949-10-16",
+      "home": "Bologna",
+      "away": "Novara",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Bologna",
+      "num": 950,
+      "mins": {
+        "boccardi-angelo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "visconti-giorgio": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Piola",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "visconti-giorgio",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-10-20-triestina-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1949-10-20",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Bologna",
+      "num": 951,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "visconti-giorgio": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ispiro",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "visconti-giorgio",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-10-23-fiorentina-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1949-10-23",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Firenze",
+      "num": 952,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "tacconi-mario": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Torre",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nagy",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Galassi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "tacconi-mario",
+          "taiti-sauro",
+          "cervellati-cesarino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-10-30-genoa-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1949-10-30",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Bologna",
+      "num": 953,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "garcia-jose",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-11-06-como-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1949-11-06",
+      "home": "Como",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Como",
+      "num": 954,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "visconti-giorgio": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "visconti-giorgio",
+          "player_name": "Visconti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ghiandi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Susmel",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "garcia-jose",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "visconti-giorgio",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "taiti-sauro",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-11-13-lazio-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1949-11-13",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Bologna",
+      "num": 955,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "visconti-giorgio": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "mike-istvan": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "garcia-jose",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "visconti-giorgio",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "taiti-sauro",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-11-20-sampdoria-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1949-11-20",
+      "home": "Sampdoria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Genova",
+      "num": 956,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "visconti-giorgio": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "matteucci-carlo": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bassetto",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gei",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "marchi-franco",
+          "player_name": "Marchi F.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "visconti-giorgio",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "matteucci-carlo",
+          "taiti-sauro",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-12-04-venezia-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1949-12-04",
+      "home": "Bologna",
+      "away": "Venezia",
+      "score": {
+        "ft": [
+          6,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Bologna",
+      "num": 957,
+      "mins": {
+        "vanz-glauco": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "taiti-sauro",
+          "player_name": "Taiti S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bercarich",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "taiti-sauro",
+          "cervellati-cesarino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-12-08-torino-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1949-12-08",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Torino",
+      "num": 958,
+      "mins": {
+        "vanz-glauco": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santos",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "marchi-franco",
+          "player_name": "Marchi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Carapellese",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santos",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "vanz-glauco",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "taiti-sauro",
+          "cervellati-cesarino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-12-11-milan-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1949-12-11",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cargnelli-anton",
+      "city": "Bologna",
+      "num": 959,
+      "mins": {
+        "boccardi-angelo": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "matteucci-carlo": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Burini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "matteucci-carlo",
+          "taiti-sauro",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-12-18-padova-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1949-12-18",
+      "home": "Padova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Padova",
+      "num": 960,
+      "mins": {
+        "boccardi-angelo": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "garcia-jose": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "gritti-mario": 90,
+        "matteucci-carlo": 90,
+        "cervellati-cesarino": 90,
+        "mike-istvan": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "garcia-jose",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "gritti-mario",
+          "matteucci-carlo",
+          "cervellati-cesarino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1949-12-26-juventus-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1949-12-26",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bologna",
+      "num": 961,
+      "mins": {
+        "boccardi-angelo": 90,
+        "cingolani-luigi": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "gritti-mario": 90,
+        "matteucci-carlo": 90,
+        "taiti-sauro": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Martino",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Martino",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hansen",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Boniperti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "cingolani-luigi",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "garcia-jose",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "gritti-mario",
+          "matteucci-carlo",
+          "taiti-sauro",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-01-01-inter-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1950-01-01",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Milano",
+      "num": 962,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "gritti-mario": 90,
+        "matteucci-carlo": 90,
+        "cervellati-cesarino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Amadei",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nyers",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "garcia-jose",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "gritti-mario",
+          "matteucci-carlo",
+          "cervellati-cesarino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-01-08-lucchese-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1950-01-08",
+      "home": "Lucchese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Lucca",
+      "num": 963,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "bonaretti-alberto": 90,
+        "garcia-jose": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "gritti-mario": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cattaneo",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "garcia-jose",
+          "player_name": "García J.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "bonaretti-alberto",
+          "garcia-jose",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "gritti-mario",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-01-15-atalanta-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1950-01-15",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bergamo",
+      "num": 964,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "bonaretti-alberto": 90,
+        "garcia-jose": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "gritti-mario": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hansen",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dalmonte",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "bonaretti-alberto",
+          "garcia-jose",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "gritti-mario",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-01-22-bari-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1950-01-22",
+      "home": "Bologna",
+      "away": "Bari",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bologna",
+      "num": 965,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "bonaretti-alberto": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "gritti-mario": 90,
+        "matteucci-carlo": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "marchi-franco",
+          "player_name": "Marchi F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "bonaretti-alberto",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "gritti-mario",
+          "matteucci-carlo",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-01-29-pro-patria-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1950-01-29",
+      "home": "Pro Patria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Busto Arsizio",
+      "num": 966,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "gritti-mario": 90,
+        "matteucci-carlo": 90,
+        "tacconi-mario": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fossati",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Borra",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rosa",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "gritti-mario",
+          "player_name": "Gritti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "tacconi-mario",
+          "player_name": "Tacconi M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Turconi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "gritti-mario",
+          "matteucci-carlo",
+          "tacconi-mario",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-02-05-palermo-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1950-02-05",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bologna",
+      "num": 967,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "gritti-mario": 90,
+        "matteucci-carlo": 90,
+        "tacconi-mario": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gimona",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "gritti-mario",
+          "matteucci-carlo",
+          "tacconi-mario",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-02-12-roma-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1950-02-12",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bologna",
+      "num": 968,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zecca",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-02-19-novara-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1950-02-19",
+      "home": "Novara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Novara",
+      "num": 969,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mainardi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "matteucci-carlo",
+          "player_name": "Matteucci C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-02-23-triestina-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1950-02-23",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Trieste",
+      "num": 970,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-03-05-fiorentina-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1950-03-05",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bologna",
+      "num": 971,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Janda",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-03-12-genoa-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1950-03-12",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Genova",
+      "num": 972,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Formentin",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Aballay",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "bernicchi-corrado",
+          "player_name": "Bernicchi C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "taiti-sauro",
+          "cervellati-cesarino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-03-19-como-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1950-03-19",
+      "home": "Bologna",
+      "away": "Como",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bologna",
+      "num": 973,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "tacconi-mario": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Meroni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Susmel",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "bernicchi-corrado",
+          "player_name": "Bernicchi C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "tacconi-mario",
+          "taiti-sauro",
+          "cervellati-cesarino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-03-26-lazio-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1950-03-26",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Roma",
+      "num": 974,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hofling",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hofling",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puccinelli",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-04-09-sampdoria-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1950-04-09",
+      "home": "Bologna",
+      "away": "Sampdoria",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bologna",
+      "num": 975,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "taiti-sauro",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-04-16-venezia-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1950-04-16",
+      "home": "Venezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Venezia",
+      "num": 976,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Golob",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-04-25-torino-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1950-04-25",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          5,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bologna",
+      "num": 977,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Frizzi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santos",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "cappello-gino",
+          "player_name": "Cappello G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "mike-istvan",
+          "player_name": "Mike I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-04-30-milan-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1950-04-30",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Milano",
+      "num": 978,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90,
+        "mike-istvan": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Nordahl",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Burini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "cervellati-cesarino",
+          "cappello-gino",
+          "mike-istvan"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-05-07-padova-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "35",
+        "stage": "matchday",
+        "number": 35,
+        "leg": null
+      },
+      "date": "1950-05-07",
+      "home": "Bologna",
+      "away": "Padova",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bologna",
+      "num": 979,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "gritti-mario": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "gritti-mario",
+          "taiti-sauro",
+          "cervellati-cesarino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-05-14-juventus-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "36",
+        "stage": "matchday",
+        "number": 36,
+        "leg": null
+      },
+      "date": "1950-05-14",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Torino",
+      "num": 980,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "bonaretti-alberto": 90,
+        "garcia-jose": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "taiti-sauro": 90,
+        "cervellati-cesarino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hansen",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hansen",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "jensen-ivan",
+          "player_name": "Jensen I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Præst",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "cervellati-cesarino",
+          "player_name": "Cervellati C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "bonaretti-alberto",
+          "garcia-jose",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "taiti-sauro",
+          "cervellati-cesarino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-05-21-inter-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "37",
+        "stage": "matchday",
+        "number": 37,
+        "leg": null
+      },
+      "date": "1950-05-21",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bologna",
+      "num": 981,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "bernicchi-corrado": 90,
+        "matteucci-carlo": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Wilkes",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Amadei",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Wilkes",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "garcia-jose",
+          "player_name": "García J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "garcia-jose",
+          "player_name": "García J.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "garcia-jose",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "bernicchi-corrado",
+          "matteucci-carlo",
+          "cervellati-cesarino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1950-05-28-lucchese-serie-a",
+      "season": "1949/50",
+      "competition": "Serie A",
+      "round": {
+        "label": "38",
+        "stage": "matchday",
+        "number": 38,
+        "leg": null
+      },
+      "date": "1950-05-28",
+      "home": "Bologna",
+      "away": "Lucchese",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "crawford-ted",
+      "city": "Bologna",
+      "num": 982,
+      "mins": {
+        "boccardi-angelo": 90,
+        "giovannini-guglielmo": 90,
+        "ballacci-dino": 90,
+        "garcia-jose": 90,
+        "marchi-franco": 90,
+        "mezzadri-gianmarco": 90,
+        "jensen-ivan": 90,
+        "matteucci-carlo": 90,
+        "tacconi-mario": 90,
+        "cervellati-cesarino": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "matteucci-carlo",
+          "player_name": "Matteucci C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cattaneo",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "boccardi-angelo",
+          "giovannini-guglielmo",
+          "ballacci-dino",
+          "garcia-jose",
+          "marchi-franco",
+          "mezzadri-gianmarco",
+          "jensen-ivan",
+          "matteucci-carlo",
+          "tacconi-mario",
+          "cervellati-cesarino",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

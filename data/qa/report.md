@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 3129 (arricchite: 3073, solo seed: 56)
+- partite: 3167 (arricchite: 3111, solo seed: 56)
 - errori: 0
-- avvisi: 2256
+- avvisi: 2294
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1949-09-11-atalanta-serie-a: id diretta mancante
+- 1949-09-18-bari-serie-a: id diretta mancante
+- 1949-09-25-pro-patria-serie-a: id diretta mancante
+- 1949-10-02-palermo-serie-a: id diretta mancante
+- 1949-10-09-roma-serie-a: id diretta mancante
+- 1949-10-16-novara-serie-a: id diretta mancante
+- 1949-10-20-triestina-serie-a: id diretta mancante
+- 1949-10-23-fiorentina-serie-a: id diretta mancante
+- 1949-10-30-genoa-serie-a: id diretta mancante
+- 1949-11-06-como-serie-a: id diretta mancante
+- 1949-11-13-lazio-serie-a: id diretta mancante
+- 1949-11-20-sampdoria-serie-a: id diretta mancante
+- 1949-12-04-venezia-serie-a: id diretta mancante
+- 1949-12-08-torino-serie-a: id diretta mancante
+- 1949-12-11-milan-serie-a: id diretta mancante
+- 1949-12-18-padova-serie-a: id diretta mancante
+- 1949-12-26-juventus-serie-a: id diretta mancante
+- 1950-01-01-inter-serie-a: id diretta mancante
+- 1950-01-08-lucchese-serie-a: id diretta mancante
+- 1950-01-15-atalanta-serie-a: id diretta mancante
+- 1950-01-22-bari-serie-a: id diretta mancante
+- 1950-01-29-pro-patria-serie-a: id diretta mancante
+- 1950-02-05-palermo-serie-a: id diretta mancante
+- 1950-02-12-roma-serie-a: id diretta mancante
+- 1950-02-19-novara-serie-a: id diretta mancante
+- 1950-02-23-triestina-serie-a: id diretta mancante
+- 1950-03-05-fiorentina-serie-a: id diretta mancante
+- 1950-03-12-genoa-serie-a: id diretta mancante
+- 1950-03-19-como-serie-a: id diretta mancante
+- 1950-03-26-lazio-serie-a: id diretta mancante
+- 1950-04-09-sampdoria-serie-a: id diretta mancante
+- 1950-04-16-venezia-serie-a: id diretta mancante
+- 1950-04-25-torino-serie-a: id diretta mancante
+- 1950-04-30-milan-serie-a: id diretta mancante
+- 1950-05-07-padova-serie-a: id diretta mancante
+- 1950-05-14-juventus-serie-a: id diretta mancante
+- 1950-05-21-inter-serie-a: id diretta mancante
+- 1950-05-28-lucchese-serie-a: id diretta mancante
 - 1950-09-10-roma-serie-a: id diretta mancante
 - 1950-09-17-novara-serie-a: id diretta mancante
 - 1950-09-24-napoli-serie-a: id diretta mancante
