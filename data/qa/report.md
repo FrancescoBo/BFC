@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 2915 (arricchite: 2859, solo seed: 56)
+- partite: 2949 (arricchite: 2893, solo seed: 56)
 - errori: 0
-- avvisi: 2042
+- avvisi: 2076
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1955-09-18-genoa-serie-a: id diretta mancante
+- 1955-09-25-torino-serie-a: id diretta mancante
+- 1955-10-02-novara-serie-a: id diretta mancante
+- 1955-10-09-pro-patria-serie-a: id diretta mancante
+- 1955-10-16-fiorentina-serie-a: id diretta mancante
+- 1955-10-23-spal-serie-a: id diretta mancante
+- 1955-10-30-lazio-serie-a: id diretta mancante
+- 1955-11-06-napoli-serie-a: id diretta mancante
+- 1955-11-13-inter-serie-a: id diretta mancante
+- 1955-12-04-atalanta-serie-a: id diretta mancante
+- 1955-12-08-triestina-serie-a: id diretta mancante
+- 1955-12-25-padova-serie-a: id diretta mancante
+- 1956-01-01-vicenza-serie-a: id diretta mancante
+- 1956-01-08-sampdoria-serie-a: id diretta mancante
+- 1956-01-15-roma-serie-a: id diretta mancante
+- 1956-01-22-milan-serie-a: id diretta mancante
+- 1956-01-29-juventus-serie-a: id diretta mancante
+- 1956-02-12-genoa-serie-a: id diretta mancante
+- 1956-02-26-novara-serie-a: id diretta mancante
+- 1956-03-04-pro-patria-serie-a: id diretta mancante
+- 1956-03-07-torino-serie-a: id diretta mancante
+- 1956-03-11-fiorentina-serie-a: id diretta mancante
+- 1956-03-18-spal-serie-a: id diretta mancante
+- 1956-03-25-lazio-serie-a: id diretta mancante
+- 1956-04-01-napoli-serie-a: id diretta mancante
+- 1956-04-08-inter-serie-a: id diretta mancante
+- 1956-04-15-atalanta-serie-a: id diretta mancante
+- 1956-04-29-triestina-serie-a: id diretta mancante
+- 1956-05-06-padova-serie-a: id diretta mancante
+- 1956-05-10-vicenza-serie-a: id diretta mancante
+- 1956-05-13-sampdoria-serie-a: id diretta mancante
+- 1956-05-20-roma-serie-a: id diretta mancante
+- 1956-05-27-milan-serie-a: id diretta mancante
+- 1956-06-03-juventus-serie-a: id diretta mancante
 - 1956-09-16-torino-serie-a: id diretta mancante
 - 1956-09-23-milan-serie-a: id diretta mancante
 - 1956-09-30-atalanta-serie-a: id diretta mancante
