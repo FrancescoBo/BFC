@@ -179,6 +179,12 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1953/54
+- Partite del Bologna da Transfermarkt (saison_id 1953): titolari, marcatori, minuti; nessun cambio. Risultati coincidenti con RSSSF per tutte le 34 gare.
+- Torino: 33 punti (Wikipedia, TuttoMercatoWeb), RSSSF indica 32.
+- Bologna-Udinese (30ª giornata): 1/5/1954 da Transfermarkt, la giornata RSSSF è del 2/5: da confermare.
+- Numerazione 1093-1126 ricavata a ritroso.
+
 ## 1954/55
 - Serie A e Mitropa da Transfermarkt (saison_id 1954): titolari, marcatori, minuti; nessun cambio. Risultati di campionato coincidenti con RSSSF per tutte le 34 gare.
 - Bologna-Udinese 13/3/1955: gol al 9' a Pivatelli (RSSSF; torna con le sue 17 reti in campionato), Transfermarkt indica Pozzan.

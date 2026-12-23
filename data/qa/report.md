@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 2985 (arricchite: 2929, solo seed: 56)
+- partite: 3019 (arricchite: 2963, solo seed: 56)
 - errori: 0
-- avvisi: 2112
+- avvisi: 2146
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1953-09-13-atalanta-serie-a: id diretta mancante
+- 1953-09-20-triestina-serie-a: id diretta mancante
+- 1953-09-27-torino-serie-a: id diretta mancante
+- 1953-10-04-genoa-serie-a: id diretta mancante
+- 1953-10-11-lazio-serie-a: id diretta mancante
+- 1953-10-18-inter-serie-a: id diretta mancante
+- 1953-10-25-fiorentina-serie-a: id diretta mancante
+- 1953-11-01-spal-serie-a: id diretta mancante
+- 1953-11-08-juventus-serie-a: id diretta mancante
+- 1953-11-22-novara-serie-a: id diretta mancante
+- 1953-11-29-legnano-serie-a: id diretta mancante
+- 1953-12-06-napoli-serie-a: id diretta mancante
+- 1953-12-20-udinese-serie-a: id diretta mancante
+- 1953-12-27-milan-serie-a: id diretta mancante
+- 1954-01-03-roma-serie-a: id diretta mancante
+- 1954-01-10-sampdoria-serie-a: id diretta mancante
+- 1954-01-17-palermo-serie-a: id diretta mancante
+- 1954-01-31-atalanta-serie-a: id diretta mancante
+- 1954-02-07-triestina-serie-a: id diretta mancante
+- 1954-02-21-genoa-serie-a: id diretta mancante
+- 1954-02-25-torino-serie-a: id diretta mancante
+- 1954-02-28-lazio-serie-a: id diretta mancante
+- 1954-03-07-inter-serie-a: id diretta mancante
+- 1954-03-14-fiorentina-serie-a: id diretta mancante
+- 1954-03-21-spal-serie-a: id diretta mancante
+- 1954-03-28-juventus-serie-a: id diretta mancante
+- 1954-04-04-novara-serie-a: id diretta mancante
+- 1954-04-18-legnano-serie-a: id diretta mancante
+- 1954-04-25-napoli-serie-a: id diretta mancante
+- 1954-05-01-udinese-serie-a: id diretta mancante
+- 1954-05-09-milan-serie-a: id diretta mancante
+- 1954-05-16-roma-serie-a: id diretta mancante
+- 1954-05-23-sampdoria-serie-a: id diretta mancante
+- 1954-05-30-palermo-serie-a: id diretta mancante
 - 1954-09-19-torino-serie-a: id diretta mancante
 - 1954-09-26-catania-serie-a: id diretta mancante
 - 1954-10-03-napoli-serie-a: id diretta mancante

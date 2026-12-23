@@ -40,6 +40,7 @@ Giocatori comparsi su diretta.it (formazioni/eventi) ma non presenti in players.
 - 1993/94 (da Transfermarkt, 14 nuovi): Campione G., Ermini F., Traversa M., Casabianca G., Evangelisti L., Pazzaglia L., Porro A., Affuso E., Zago A., Lorusso G., Bini C., Spigarelli M., Bonetti I., Murelli G. Allenatori nuovi: Zaccheroni A., Reja E.
 - 1992/93 (da Transfermarkt, 22 nuovi): Bellotti F., Bucaro G., Iuliano M., List P., Albasini G., Stringara P., Catanese T., Türkyilmaz K. (Svizzera), Pessotto G., Sottili S., Incocciati G., Baroni M., Pazzagli A., Casale S., Gualco L., Gerolin M., Sermenghi S., Bonini M. (San Marino), Borghi P. M., Neri D., Pilato M., Barbieri L. Allenatori nuovi: Bersellini E., Cerantola A., Fogli R.
 - 1991/92 (da Transfermarkt, 8 nuovi): Villa R., Poli F., Galvani R., Mariani P., Détári L. (Ungheria), Negro P., Di Già P., Rimondini R. Allenatori nuovi: Maifredi L., Sonetti N.
+- 1953/54 (da Transfermarkt, 5 nuovi): Cattozzo, Nolli, Mike, Turchi, Zani.
 - 1954/55 (da Transfermarkt, 2 nuovi): García, Pantaleoni.
 - 1955/56 (da Transfermarkt, 5 nuovi): Dell'Innocenti, Jensen, Cappello, Valentinuzzi, Tubaro.
 - 1956/57 (da Transfermarkt, 5 nuovi): Pozzan, Bonifaci, Seghini, Ballacci, Laforgia.
