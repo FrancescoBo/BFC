@@ -1,13 +1,46 @@
 # Report controlli
 
-- partite: 3336 (arricchite: 3286, solo seed: 50)
+- partite: 3369 (arricchite: 3319, solo seed: 50)
 - errori: 0
-- avvisi: 2469
+- avvisi: 2502
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1942-09-20-inter-coppa-italia: id diretta mancante
+- 1942-09-27-modena-coppa-italia: id diretta mancante
+- 1942-10-04-atalanta-serie-a: id diretta mancante
+- 1942-10-11-lazio-serie-a: id diretta mancante
+- 1942-10-18-triestina-serie-a: id diretta mancante
+- 1942-10-25-bari-serie-a: id diretta mancante
+- 1942-11-01-inter-serie-a: id diretta mancante
+- 1942-11-08-livorno-serie-a: id diretta mancante
+- 1942-11-15-juventus-serie-a: id diretta mancante
+- 1942-11-22-genoa-serie-a: id diretta mancante
+- 1942-11-29-roma-serie-a: id diretta mancante
+- 1942-12-06-fiorentina-serie-a: id diretta mancante
+- 1942-12-13-vicenza-serie-a: id diretta mancante
+- 1942-12-20-milan-serie-a: id diretta mancante
+- 1942-12-27-venezia-serie-a: id diretta mancante
+- 1943-01-03-torino-serie-a: id diretta mancante
+- 1943-01-10-liguria-serie-a: id diretta mancante
+- 1943-01-17-atalanta-serie-a: id diretta mancante
+- 1943-01-24-lazio-serie-a: id diretta mancante
+- 1943-01-31-triestina-serie-a: id diretta mancante
+- 1943-02-07-bari-serie-a: id diretta mancante
+- 1943-02-14-inter-serie-a: id diretta mancante
+- 1943-02-21-livorno-serie-a: id diretta mancante
+- 1943-02-28-juventus-serie-a: id diretta mancante
+- 1943-03-14-roma-serie-a: id diretta mancante
+- 1943-03-21-fiorentina-serie-a: id diretta mancante
+- 1943-03-28-vicenza-serie-a: id diretta mancante
+- 1943-04-04-milan-serie-a: id diretta mancante
+- 1943-04-11-venezia-serie-a: id diretta mancante
+- 1943-04-18-torino-serie-a: id diretta mancante
+- 1943-04-25-liguria-serie-a: id diretta mancante
+- 1943-05-07-genoa-serie-a: id diretta mancante
+- 1943-05-16-genoa-coppa-italia: id diretta mancante
 - 1945-10-14-modena-serie-a: id diretta mancante
 - 1945-10-21-atalanta-serie-a: id diretta mancante
 - 1945-10-28-andrea-doria-serie-a: id diretta mancante
