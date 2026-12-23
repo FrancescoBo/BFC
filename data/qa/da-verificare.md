@@ -179,6 +179,11 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1950/51
+- Partite del Bologna da Transfermarkt (saison_id 1950): titolari, marcatori, minuti; nessun cambio. Risultati coincidenti con RSSSF per tutte le 38 gare.
+- Udinese-Bologna 12/11/1950: minuto del gol di Cervellati non leggibile su Transfermarkt.
+- Numerazione 983-1020 ricavata a ritroso.
+
 ## 1951/52
 - Partite del Bologna da Transfermarkt (saison_id 1951): titolari, marcatori, minuti; nessun cambio. Risultati coincidenti con RSSSF per tutte le 38 gare salvo Novara-Bologna (TM 0-0 con gol di Piola; RSSSF 1-0).
 - Legnano-Bologna 3/2/1952: 0-2 a tavolino; risultato del campo e marcatori non noti. Formazione da Transfermarkt.
