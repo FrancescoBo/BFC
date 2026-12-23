@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 3167 (arricchite: 3111, solo seed: 56)
+- partite: 3205 (arricchite: 3149, solo seed: 56)
 - errori: 0
-- avvisi: 2294
+- avvisi: 2332
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1948-09-19-roma-serie-a: id diretta mancante
+- 1948-09-26-pro-patria-serie-a: id diretta mancante
+- 1948-10-03-padova-serie-a: id diretta mancante
+- 1948-10-10-genoa-serie-a: id diretta mancante
+- 1948-10-17-livorno-serie-a: id diretta mancante
+- 1948-10-24-novara-serie-a: id diretta mancante
+- 1948-10-31-modena-serie-a: id diretta mancante
+- 1948-11-04-triestina-serie-a: id diretta mancante
+- 1948-11-07-atalanta-serie-a: id diretta mancante
+- 1948-11-14-torino-serie-a: id diretta mancante
+- 1948-11-21-lazio-serie-a: id diretta mancante
+- 1948-11-28-fiorentina-serie-a: id diretta mancante
+- 1948-12-05-inter-serie-a: id diretta mancante
+- 1948-12-12-sampdoria-serie-a: id diretta mancante
+- 1948-12-19-milan-serie-a: id diretta mancante
+- 1948-12-26-palermo-serie-a: id diretta mancante
+- 1948-12-30-juventus-serie-a: id diretta mancante
+- 1949-01-02-lucchese-serie-a: id diretta mancante
+- 1949-01-05-bari-serie-a: id diretta mancante
+- 1949-01-09-roma-serie-a: id diretta mancante
+- 1949-01-16-pro-patria-serie-a: id diretta mancante
+- 1949-01-23-padova-serie-a: id diretta mancante
+- 1949-01-30-genoa-serie-a: id diretta mancante
+- 1949-02-06-livorno-serie-a: id diretta mancante
+- 1949-02-13-novara-serie-a: id diretta mancante
+- 1949-02-20-modena-serie-a: id diretta mancante
+- 1949-03-06-triestina-serie-a: id diretta mancante
+- 1949-03-13-atalanta-serie-a: id diretta mancante
+- 1949-03-20-torino-serie-a: id diretta mancante
+- 1949-04-03-lazio-serie-a: id diretta mancante
+- 1949-04-10-fiorentina-serie-a: id diretta mancante
+- 1949-04-17-inter-serie-a: id diretta mancante
+- 1949-04-24-juventus-serie-a: id diretta mancante
+- 1949-04-30-sampdoria-serie-a: id diretta mancante
+- 1949-05-08-milan-serie-a: id diretta mancante
+- 1949-05-15-palermo-serie-a: id diretta mancante
+- 1949-05-29-lucchese-serie-a: id diretta mancante
+- 1949-06-05-bari-serie-a: id diretta mancante
 - 1949-09-11-atalanta-serie-a: id diretta mancante
 - 1949-09-18-bari-serie-a: id diretta mancante
 - 1949-09-25-pro-patria-serie-a: id diretta mancante

@@ -179,6 +179,13 @@ Da segnalare:
 - Autogol di avversari registrati da Transfermarkt come gol del Bologna e corretti: Leoni (Fidelis Andria) 21/08/1991, Luzardi (Brescia) 16/02/1992, Giusti (Lucchese) 23/02/1992, Giuliani (Udinese) 18/04/1992; da verificare con altre fonti. Autogol Bologna: Villa (2) e Mariani.
 - Cartellini quasi tutti assenti su Transfermarkt per il campionato 1991/92 (solo 11 eventi): i dati di ammonizioni/espulsioni della stagione sono incompleti.
 
+## 1948/49
+- Partite del Bologna da Transfermarkt (saison_id 1948): titolari, marcatori, minuti; nessun cambio. Risultati coincidenti con RSSSF per tutte le 38 gare.
+- Juventus-Bologna 24/4/1949: 2-0 a tavolino (RSSSF); marcatori del campo non registrati.
+- Bologna-Inter 17/4/1949, gol del 34': Marchi (Transfermarkt) o Mike (RSSSF).
+- Mike: 20 reti dai tabellini Transfermarkt; statscrew ne riporta 23. Da chiarire se contano anche i gol della gara assegnata a tavolino.
+- Numerazione 907-944 ricavata a ritroso.
+
 ## 1949/50
 - Partite del Bologna da Transfermarkt (saison_id 1949): titolari, marcatori, minuti; nessun cambio. Risultati coincidenti con RSSSF per tutte le 38 gare.
 - Bologna-Novara 16/10/1949: Transfermarkt ha solo 10 titolari; aggiunto Cappello, ricavato dal totale di 26 presenze (RSSSF, national-football-teams). Da confermare con un tabellino.
