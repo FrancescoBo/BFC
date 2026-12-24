@@ -581,9 +581,11 @@ function picker(items,cur,onpick,ph){
 }
 const personItems=(ids,get)=>ids.map(id=>get(id)).sort((a,b)=>a.s.localeCompare(b.s,'it')||a.n.localeCompare(b.n,'it')).map(p=>({id:p.id,key:(p.s+' '+p.n).toLowerCase(),html:flagHTML(p.nat)+pnameHTML(p)}));
 function palmares(id){
-  const played=new Set(D.matches.filter(m=>m.mins&&m.mins[id]>0).map(m=>m.season));
-  /* Coppa Alta Italia: formazioni non note, vale anche per chi vi ha segnato */ const cai=new Set(D.matches.filter(m=>m.comp==='Coppa Alta Italia'&&evsOf(m).some(e=>e.t==='G'&&e.p===id)).map(m=>m.season));
-  const tr=D.matches.filter(m=>wonFinal(m)&&(played.has(m.season)||(m.comp==='Coppa Alta Italia'&&cai.has(m.season)))).sort((a,b)=>a.date<b.date?-1:1);
+  /* il trofeo va a chi ha giocato almeno una partita di quella competizione in quella stagione */
+  const played=new Set(D.matches.filter(m=>m.mins&&m.mins[id]>0).map(m=>m.season+'|'+m.comp));
+  /* Coppa Alta Italia: formazioni quasi tutte ignote, vale chi ha giocato nella stagione o vi ha segnato */
+  D.matches.forEach(m=>{ if((m.mins&&m.mins[id]>0)||(m.comp==='Coppa Alta Italia'&&evsOf(m).some(e=>e.t==='G'&&e.p===id))) played.add(m.season+'|Coppa Alta Italia'); });
+  const tr=D.matches.filter(m=>wonFinal(m)&&played.has(m.season+'|'+m.comp)).sort((a,b)=>a.date<b.date?-1:1);
   const it=[...titleSeasons(id,false).map(k=>({d:D.matches.filter(m=>m.season===k&&m.comp==='Serie A').map(m=>m.date).sort().pop(),h:'<span class="pi">'+SCUD.replace('margin-left:5px','margin-left:0')+'</span><span>Serie A '+k+'</span>'})),...tr.map(m=>({d:m.date,h:'<span class="pi">'+trophyIcon(m.comp)+'</span><span>'+esc(trophyLbl(m))+'</span>'}))].sort((a,b)=>a.d<b.d?-1:1);
   if(!it.length) return null;
   return h('div',{class:'note',style:'margin:10px 0 0'},...it.map(x=>h('div',{class:'pal',html:x.h})));
@@ -674,8 +676,8 @@ function matchDetail(m){
   return h('div',{onclick:e=>{const a=e.target.closest('[data-p]'); if(a){e.stopPropagation(); goToPlayer(a.dataset.p); scrollTo(0,0);}}},h('div',{class:'mgrid'},kids),h('details',{class:'ev'},h('summary',{},'Cronologia eventi'),h('div',{html:m.hasEv?((m.events||[]).filter(e=>e.type!=='sub').map(evHTML).join('<br>')||'Nessun evento'):'Eventi (gol, cartellini, cambi) non ancora raccolti'})));
 }
 function palmaresC(id){
-  const ss=new Set(D.matches.filter(m=>m.coach===id).map(m=>m.season));
-  const tr=D.matches.filter(m=>wonFinal(m)&&ss.has(m.season)&&(m.comp!=='Coppa Alta Italia'||D.matches.some(x=>x.comp===m.comp&&x.season===m.season&&x.coach===id))).sort((a,b)=>a.date<b.date?-1:1);
+  const ss=new Set(D.matches.filter(m=>m.coach===id).map(m=>m.season+'|'+m.comp));
+  const tr=D.matches.filter(m=>wonFinal(m)&&ss.has(m.season+'|'+m.comp)).sort((a,b)=>a.date<b.date?-1:1);
   const it=[...titleSeasons(id,true).map(k=>({d:D.matches.filter(m=>m.season===k&&m.comp==='Serie A').map(m=>m.date).sort().pop(),h:'<span class="pi">'+SCUD.replace('margin-left:5px','margin-left:0')+'</span><span>Serie A '+k+'</span>'})),...tr.map(m=>({d:m.date,h:'<span class="pi">'+trophyIcon(m.comp)+'</span><span>'+esc(trophyLbl(m))+'</span>'}))].sort((a,b)=>a.d<b.d?-1:1);
   if(!it.length) return null;
   return h('div',{class:'note',style:'margin:10px 0 0'},...it.map(x=>h('div',{class:'pal',html:x.h})));
@@ -6727,7 +6729,7 @@ function viewData(v){
 <h3>Chi è stato giocatore e allenatore</h3>
 <p>Quando una stessa persona compare sia tra i giocatori sia tra gli allenatori (oggi Guidolin, Colomba, Cecconi e Vigiani) la scheda mostra a destra prima e ultima partita nell'altro ruolo e un collegamento alla scheda corrispondente. Il collegamento si basa sullo stesso id, assegnato solo se nome, cognome e data di nascita coincidono; per i quattro ho controllato le date di nascita su Wikipedia (Guidolin 3/10/1955, Colomba 6/2/1955, Cecconi 24/1/1964, Vigiani 25/8/1976). Marino Perani (giocatore del Bologna dal 1960 al 1974) e Romano Fogli (dal 1957 al 1968) sono stati giocatori prima del 1979/80, quindi non hanno una scheda da giocatore nel database; Claudio e Daniele Perani sono figli di Marino, Mirko Fogli di Romano. Altri omonimi (Delio Rossi e Paolo Rossi, Giacomo Tedesco e Domenico Tedesco, Thiago Motta e Marco Motta, Franco Fabbri e Giovan Battista Fabbri ecc.) sono persone diverse e non sono collegati.</p>
 <h3>1931/32: Serie A e Coppa Mitropa</h3>
-<p>38 partite: 34 di Serie A e 4 di Coppa Mitropa, con la numerazione del sito del Bologna FC (376-413). La Coppa Italia non si disputò. Fonti: Transfermarkt per titolari, allenatore, marcatori e minuti; RSSSF per giornate, risultati e classifica; it.wikipedia per il tabellone di Mitropa. La finale non si giocò e la coppa fu assegnata al Bologna: nelle schede il trofeo è legato alla semifinale di ritorno. L'andata con lo Sparta Praga è al 19 giugno, come sul sito del Bologna (Transfermarkt e Wikipedia: 10 giugno); il ritorno al 28 giugno, come in queste ultime (sito del Bologna: 26).</p>
+<p>38 partite: 34 di Serie A e 4 di Coppa Mitropa, con la numerazione del sito del Bologna FC (376-413). La Coppa Italia non si disputò. Fonti: Transfermarkt per titolari, allenatore, marcatori e minuti; RSSSF per giornate, risultati e classifica; it.wikipedia per il tabellone di Mitropa. La finale non si giocò e la coppa fu assegnata al Bologna: nelle schede il trofeo va a chi ha giocato nella competizione, e la semifinale di ritorno è la gara segnata come decisiva. L'andata con lo Sparta Praga è al 19 giugno, come sul sito del Bologna (Transfermarkt e Wikipedia: 10 giugno); il ritorno al 28 giugno, come in queste ultime (sito del Bologna: 26).</p>
 <h3>1932/33: Serie A</h3>
 <p>34 partite di Serie A, con la numerazione del sito del Bologna FC (414-447). La Coppa Italia non si disputò e il Bologna non partecipò alla Coppa Mitropa 1933. Fonti: Transfermarkt per titolari, allenatori, marcatori e minuti; RSSSF per date, risultati e classifica. Pro Patria-Bologna 3-3 è al 16 giugno 1933 per Transfermarkt e RSSSF, mentre il sito del Bologna la riporta all'11 giugno.</p>
 <h3>1933/34: Serie A e Coppa Mitropa</h3>
