@@ -1,11 +1,12 @@
 # Report controlli
 
-- partite: 4130 (arricchite: 4039, solo seed: 91)
-- errori: 0
-- avvisi: 3219
-- differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
+- partite: 4130 (arricchite: 4040, solo seed: 90)
+- errori: 1
+- avvisi: 3220
+- differenze di minuti Excel vs ricostruiti: 3 (vedi minutes_diff.csv)
 
 ## Errori
+- 1988-12-08-banik-ostrava-coppa-mitropa: titolari = 10 (attesi 11)
 
 ## Avvisi
 - 1910-03-20-sempre-avanti-terza-categoria: id diretta mancante
@@ -2449,6 +2450,7 @@
 - 1988-11-20-sampdoria-serie-a: id diretta mancante
 - 1988-11-27-lazio-serie-a: id diretta mancante
 - 1988-12-04-cesena-serie-a: id diretta mancante
+- 1988-12-08-banik-ostrava-coppa-mitropa: id diretta mancante
 - 1988-12-11-torino-serie-a: id diretta mancante
 - 1988-12-18-napoli-serie-a: id diretta mancante
 - 1988-12-31-ascoli-serie-a: id diretta mancante

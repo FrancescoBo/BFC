@@ -2024,11 +2024,24 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "maifredi-luigi",
       "city": "Bologna",
       "num": 2508,
-      "mins": {},
+      "mins": {
+        "sorrentino-roberto": 90,
+        "monza-marco": 59,
+        "de-marchi-marco": 90,
+        "demol-stephane": 90,
+        "luppi-gianluca": 90,
+        "villa-renato": 90,
+        "poli-fabio": 90,
+        "aaltonen-mika": 45,
+        "alessio-angelo": 90,
+        "marronaro-lorenzo": 90,
+        "rubio-hugo": 45,
+        "stringara-paolo": 32
+      },
       "events": [
         {
           "type": "goal",
@@ -2139,6 +2152,38 @@
           "player": null,
           "player_name": "Nečas R.",
           "reason": null
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "sorrentino-roberto",
+          "monza-marco",
+          "de-marchi-marco",
+          "demol-stephane",
+          "luppi-gianluca",
+          "villa-renato",
+          "poli-fabio",
+          "aaltonen-mika",
+          "alessio-angelo",
+          "marronaro-lorenzo"
+        ],
+        "bench": [
+          "rubio-hugo",
+          "stringara-paolo"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "rubio-hugo",
+          "out": "aaltonen-mika"
+        },
+        {
+          "min": 59,
+          "extra": null,
+          "in": "stringara-paolo",
+          "out": "monza-marco"
         }
       ]
     },

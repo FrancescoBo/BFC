@@ -3623,11 +3623,41 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 23,
           "extra": null,
           "team": "OPP",
           "player": null,
           "player_name": "Balogh",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
           "assist": null,
           "kind": "open"
         },
@@ -3638,36 +3668,6 @@
           "team": "BOL",
           "player": "pascutti-ezio",
           "player_name": "Pascutti E.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "BOL",
-          "player": "nielsen-harald",
-          "player_name": "Nielsen H.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "BOL",
-          "player": "nielsen-harald",
-          "player_name": "Nielsen H.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "BOL",
-          "player": "nielsen-harald",
-          "player_name": "Nielsen H.",
           "assist": null,
           "kind": "open"
         },
@@ -3728,12 +3728,11 @@
       "city": "Zagabria",
       "num": 1432,
       "country": "Croazia",
-      "goal_minutes_unknown": true,
       "mins": {},
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 42,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3743,11 +3742,11 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 56,
           "extra": null,
           "team": "BOL",
-          "player": "renna-antonio",
-          "player_name": "Renna A.",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
           "assist": null,
           "kind": "open"
         }

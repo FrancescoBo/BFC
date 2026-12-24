@@ -3260,7 +3260,6 @@
       "city": "Spalato",
       "num": 1347,
       "country": "Croazia",
-      "goal_minutes_unknown": true,
       "mins": {
         "giorcelli-anselmo": 90,
         "greco-fedele": 90,
@@ -3277,7 +3276,7 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 44,
           "extra": null,
           "team": "OPP",
           "player": null,
