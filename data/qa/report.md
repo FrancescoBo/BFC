@@ -1,13 +1,38 @@
 # Report controlli
 
-- partite: 3915 (arricchite: 3863, solo seed: 52)
+- partite: 3940 (arricchite: 3888, solo seed: 52)
 - errori: 0
-- avvisi: 3046
+- avvisi: 3071
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1925-10-04-verona-prima-divisione: id diretta mancante
+- 1925-10-11-novara-prima-divisione: id diretta mancante
+- 1925-10-18-udinese-prima-divisione: id diretta mancante
+- 1925-10-25-modena-prima-divisione: id diretta mancante
+- 1925-11-15-legnano-prima-divisione: id diretta mancante
+- 1925-11-22-inter-prima-divisione: id diretta mancante
+- 1925-11-29-brescia-prima-divisione: id diretta mancante
+- 1925-12-06-pisa-prima-divisione: id diretta mancante
+- 1925-12-13-casale-prima-divisione: id diretta mancante
+- 1926-01-03-torino-prima-divisione: id diretta mancante
+- 1926-01-24-andrea-doria-prima-divisione: id diretta mancante
+- 1926-02-28-verona-prima-divisione: id diretta mancante
+- 1926-03-07-novara-prima-divisione: id diretta mancante
+- 1926-03-14-udinese-prima-divisione: id diretta mancante
+- 1926-03-28-modena-prima-divisione: id diretta mancante
+- 1926-04-04-legnano-prima-divisione: id diretta mancante
+- 1926-04-11-inter-prima-divisione: id diretta mancante
+- 1926-05-02-brescia-prima-divisione: id diretta mancante
+- 1926-05-16-pisa-prima-divisione: id diretta mancante
+- 1926-06-20-casale-prima-divisione: id diretta mancante
+- 1926-06-27-andrea-doria-prima-divisione: id diretta mancante
+- 1926-07-04-torino-prima-divisione: id diretta mancante
+- 1926-07-11-juventus-prima-divisione: id diretta mancante
+- 1926-07-25-juventus-prima-divisione: id diretta mancante
+- 1926-08-01-juventus-prima-divisione: id diretta mancante
 - 1926-10-03-padova-divisione-nazionale: id diretta mancante
 - 1926-10-10-livorno-divisione-nazionale: id diretta mancante
 - 1926-10-17-alessandria-divisione-nazionale: id diretta mancante

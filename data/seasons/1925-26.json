@@ -1,0 +1,2513 @@
+{
+  "season": "1925/26",
+  "matches": [
+    {
+      "id": "1925-10-04-verona-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1925-10-04",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          7,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 188,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "muzzioli-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "muzzioli-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1925-10-11-novara-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1925-10-11",
+      "home": "Bologna",
+      "away": "Novara",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 189,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "martelli-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "baldi-gastone",
+          "player_name": "Baldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Carrera S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "martelli-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1925-10-18-udinese-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1925-10-18",
+      "home": "Udinese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          7
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Udine",
+      "num": 190,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "urik-jozsef": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tosolini L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "gasperi-felice",
+          "player_name": "Gasperi F.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mulinaris R.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "urik-jozsef",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1925-10-25-modena-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1925-10-25",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 191,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "urik-jozsef": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "urik-jozsef",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1925-11-15-legnano-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1925-11-15",
+      "home": "Legnano",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Legnano",
+      "num": 192,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "urik-jozsef": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrè C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "urik-jozsef",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1925-11-22-inter-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1925-11-22",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 193,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conti L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1925-11-29-brescia-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1925-11-29",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Brescia",
+      "num": 194,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Frisoni B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1925-12-06-pisa-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1925-12-06",
+      "home": "Pisa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          6
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Pisa",
+      "num": 195,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1925-12-13-casale-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1925-12-13",
+      "home": "Bologna",
+      "away": "Casale",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 196,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-01-03-torino-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1926-01-03",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 197,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Calvi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Baloncieri A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-01-24-andrea-doria-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1926-01-24",
+      "home": "Andrea Doria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 198,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fontana E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Fontana E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rivolo R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-02-28-verona-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1926-02-28",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Verona",
+      "num": 199,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chiecchi E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chiecchi E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "gasperi-felice",
+          "player_name": "Gasperi F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-03-07-novara-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1926-03-07",
+      "home": "Novara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Novara",
+      "num": 200,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "weber-lajos": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "urik-jozsef": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marucco G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "weber-lajos",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "urik-jozsef",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-03-14-udinese-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1926-03-14",
+      "home": "Bologna",
+      "away": "Udinese",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 201,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "weber-lajos": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "martelli-giuseppe",
+          "player_name": "Martelli G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "weber-lajos",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-03-28-modena-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1926-03-28",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Modena",
+      "num": 202,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "weber-lajos": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "weber-lajos",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-04-04-legnano-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1926-04-04",
+      "home": "Bologna",
+      "away": "Legnano",
+      "score": {
+        "ft": [
+          6,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 203,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-04-11-inter-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1926-04-11",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 204,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "weber-lajos": 90,
+        "genovesi-pietro": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conti L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "weber-lajos",
+          "genovesi-pietro",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-05-02-brescia-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1926-05-02",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          6,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 205,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "weber-lajos": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "urik-jozsef": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "urik-jozsef",
+          "player_name": "Urik J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "urik-jozsef",
+          "player_name": "Urik J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "weber-lajos",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "urik-jozsef",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-05-16-pisa-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1926-05-16",
+      "home": "Bologna",
+      "away": "Pisa",
+      "score": {
+        "ft": [
+          7,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 206,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "weber-lajos": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "martelli-giuseppe",
+          "player_name": "Martelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "weber-lajos",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-06-20-casale-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1926-06-20",
+      "home": "Casale",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Casale Monferrato",
+      "num": 207,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "weber-lajos": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "weber-lajos",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-06-27-andrea-doria-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1926-06-27",
+      "home": "Bologna",
+      "away": "Andrea Doria",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 208,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "weber-lajos": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "urik-jozsef": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "martelli-giuseppe",
+          "player_name": "Martelli G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "BOL",
+          "player": "urik-jozsef",
+          "player_name": "Urik J.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "weber-lajos",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "urik-jozsef",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-07-04-torino-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1926-07-04",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          6,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 209,
+      "mins": {
+        "pedretti-paride": 90,
+        "zucchini-gualtiero": 90,
+        "bottacini-renato": 90,
+        "innocenti-paolo": 90,
+        "baldi-gastone": 90,
+        "spadoni-gino": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "urik-jozsef": 90,
+        "tarabusi-marcello": 90,
+        "badini-augusto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Janni A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "tarabusi-marcello",
+          "player_name": "Tarabusi M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Libonatti J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Baloncieri A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Janni A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "urik-jozsef",
+          "player_name": "Urik J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Janni A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Janni A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "pedretti-paride",
+          "zucchini-gualtiero",
+          "bottacini-renato",
+          "innocenti-paolo",
+          "baldi-gastone",
+          "spadoni-gino",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "urik-jozsef",
+          "tarabusi-marcello",
+          "badini-augusto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-07-11-juventus-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Finale Lega Nord - Andata",
+        "stage": "po_title",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1926-07-11",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 210,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "pozzi-alberto": 90,
+        "weber-lajos": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Híres F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Híres F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "pozzi-alberto",
+          "weber-lajos",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-07-25-juventus-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Finale Lega Nord - Ritorno",
+        "stage": "po_title",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1926-07-25",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 211,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "weber-lajos": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "weber-lajos",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1926-08-01-juventus-prima-divisione",
+      "season": "1925/26",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Finale Lega Nord - Spareggio",
+        "stage": "po_title",
+        "number": null,
+        "leg": null
+      },
+      "date": "1926-08-01",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 212,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "giordani-alberto": 90,
+        "weber-lajos": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pastore P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vojak A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "giordani-alberto",
+          "weber-lajos",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}
