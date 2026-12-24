@@ -1,0 +1,1698 @@
+{
+  "season": "1920/21",
+  "matches": [
+    {
+      "id": "1920-10-24-spal-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1920-10-24",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Ferrara",
+      "num": 71,
+      "mins": {
+        "modelli-giovanni": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "fini-ugo": 90,
+        "badini-emilio": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "alberti-cesare": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "rossi-federico",
+          "baldi-gastone",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "fini-ugo",
+          "badini-emilio",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "alberti-cesare"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1920-10-31-virtus-bologna-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1920-10-31",
+      "home": "Bologna",
+      "away": "Virtus Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 72,
+      "mins": {
+        "modelli-giovanni": 90,
+        "baldi-gastone": 90,
+        "rossi-federico": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "spadoni-gino": 90,
+        "alberti-cesare": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-augusto": 90,
+        "fini-ugo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-augusto",
+          "player_name": "Badini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vicini",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "rossi-federico",
+          "player_name": "Rossi F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "baldi-gastone",
+          "rossi-federico",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "spadoni-gino",
+          "alberti-cesare",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-augusto",
+          "fini-ugo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1920-11-14-nazionale-emilia-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1920-11-14",
+      "home": "Nazionale Emilia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 73,
+      "mins": {
+        "modelli-giovanni": 90,
+        "baldi-gastone": 90,
+        "rossi-federico": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "spadoni-gino": 90,
+        "alberti-cesare": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-augusto": 90,
+        "fini-ugo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Serasso",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "baldi-gastone",
+          "rossi-federico",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "spadoni-gino",
+          "alberti-cesare",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-augusto",
+          "fini-ugo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1920-11-21-mantova-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1920-11-21",
+      "home": "Mantova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Mantova",
+      "num": 74,
+      "mins": {
+        "modelli-giovanni": 90,
+        "baldi-gastone": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "pozzi-alberto": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-augusto": 90,
+        "fini-ugo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Agostinelli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "baldi-gastone",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "pozzi-alberto",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-augusto",
+          "fini-ugo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1920-12-12-spal-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1920-12-12",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          6,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 75,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "genovesi-pietro": 90,
+        "spadoni-gino": 90,
+        "pozzi-alberto": 90,
+        "della-valle-giuseppe": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "della-valle-mario": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "baldi-gastone",
+          "genovesi-pietro",
+          "spadoni-gino",
+          "pozzi-alberto",
+          "della-valle-giuseppe",
+          "alberti-cesare",
+          "perin-bernardo",
+          "della-valle-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-01-06-nazionale-emilia-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1921-01-06",
+      "home": "Bologna",
+      "away": "Nazionale Emilia",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 76,
+      "mins": {
+        "modelli-giovanni": 90,
+        "baldi-gastone": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "pozzi-alberto": 90,
+        "perin-bernardo": 90,
+        "alberti-cesare": 90,
+        "badini-augusto": 90,
+        "benchimol-giustino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-augusto",
+          "player_name": "Badini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Serasso",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "baldi-gastone",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "pozzi-alberto",
+          "perin-bernardo",
+          "alberti-cesare",
+          "badini-augusto",
+          "benchimol-giustino"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-01-09-mantova-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1921-01-09",
+      "home": "Bologna",
+      "away": "Mantova",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 77,
+      "mins": {
+        "modelli-giovanni": 90,
+        "baldi-gastone": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "pozzi-alberto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barbieri III",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "baldi-gastone",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "alberti-cesare",
+          "perin-bernardo",
+          "pozzi-alberto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-01-23-virtus-bologna-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1921-01-23",
+      "home": "Virtus Bologna",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 78,
+      "mins": {
+        "modelli-giovanni": 90,
+        "baldi-gastone": 90,
+        "modoni-luigi": 90,
+        "spadoni-gino": 90,
+        "barbieri-i": 90,
+        "genovesi-pietro": 90,
+        "pozzi-alberto": 90,
+        "perin-bernardo": 90,
+        "alberti-cesare": 90,
+        "della-valle-giuseppe": 90,
+        "della-valle-mario": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Giordani",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "baldi-gastone",
+          "modoni-luigi",
+          "spadoni-gino",
+          "barbieri-i",
+          "genovesi-pietro",
+          "pozzi-alberto",
+          "perin-bernardo",
+          "alberti-cesare",
+          "della-valle-giuseppe",
+          "della-valle-mario"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-02-06-modena-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Finale Emilia - andata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1921-02-06",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          10,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 79,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "baldi-gastone": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "pozzi-alberto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Manni",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Contini",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "baldi-gastone",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "alberti-cesare",
+          "perin-bernardo",
+          "pozzi-alberto"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1921-03-13-modena-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Finale Emilia - ritorno",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1921-03-13",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Modena",
+      "num": 80,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "carano-vincenzo": 90,
+        "perin-bernardo": 90,
+        "pozzi-alberto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Manfredini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "carano-vincenzo",
+          "perin-bernardo",
+          "pozzi-alberto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-04-03-modena-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Finale Emilia - spareggio (a oltranza)",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1921-04-03",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": [
+          1,
+          0
+        ],
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Ferrara",
+      "num": 81,
+      "mins": {
+        "gianese-franco": 120,
+        "zecchi-renzo": 120,
+        "rossi-federico": 120,
+        "genovesi-pietro": 120,
+        "baldi-gastone": 120,
+        "spadoni-gino": 120,
+        "pozzi-alberto": 120,
+        "della-valle-giuseppe": 120,
+        "alberti-cesare": 120,
+        "perin-bernardo": 120,
+        "badini-emilio": 120
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 149,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "baldi-gastone",
+          "spadoni-gino",
+          "pozzi-alberto",
+          "della-valle-giuseppe",
+          "alberti-cesare",
+          "perin-bernardo",
+          "badini-emilio"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-04-10-milan-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone A - 1ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1921-04-10",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 82,
+      "mins": {
+        "gianese-franco": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "della-valle-mario": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Azaghi R.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "zecchi-renzo",
+          "rossi-federico",
+          "baldi-gastone",
+          "della-valle-mario",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-04-17-genoa-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone A - 2ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1921-04-17",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 83,
+      "mins": {
+        "gianese-franco": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "spadoni-gino": 90,
+        "baldi-gastone": 90,
+        "genovesi-pietro": 90,
+        "degli-esposti-amleto": 90,
+        "della-valle-giuseppe": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "pozzi-alberto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sardi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "zecchi-renzo",
+          "rossi-federico",
+          "spadoni-gino",
+          "baldi-gastone",
+          "genovesi-pietro",
+          "degli-esposti-amleto",
+          "della-valle-giuseppe",
+          "alberti-cesare",
+          "perin-bernardo",
+          "pozzi-alberto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-05-22-novara-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone A - 3ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1921-05-22",
+      "home": "Bologna",
+      "away": "Novara",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 84,
+      "mins": {
+        "gianese-franco": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "genovesi-pietro": 90,
+        "baldi-gastone": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "pozzi-alberto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "zecchi-renzo",
+          "player_name": "Zecchi R.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "rossi-federico",
+          "zecchi-renzo",
+          "genovesi-pietro",
+          "baldi-gastone",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "alberti-cesare",
+          "perin-bernardo",
+          "pozzi-alberto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-05-29-milan-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone A - 4ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1921-05-29",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          5
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 85,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bronzini",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-06-05-genoa-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone A - 5ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1921-06-05",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 86,
+      "mins": {
+        "gianese-franco": 90,
+        "zecchi-renzo": 90,
+        "modoni-luigi": 90,
+        "genovesi-pietro": 90,
+        "baldi-gastone": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "pozzi-alberto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Della Casa",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "zecchi-renzo",
+          "modoni-luigi",
+          "genovesi-pietro",
+          "baldi-gastone",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "alberti-cesare",
+          "perin-bernardo",
+          "pozzi-alberto"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1921-06-12-novara-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone A - 6ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1921-06-12",
+      "home": "Novara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Novara",
+      "num": 87,
+      "mins": {
+        "gianese-franco": 90,
+        "zecchi-renzo": 90,
+        "modoni-luigi": 90,
+        "genovesi-pietro": 90,
+        "baldi-gastone": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "pozzi-alberto": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "zecchi-renzo",
+          "modoni-luigi",
+          "genovesi-pietro",
+          "baldi-gastone",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "alberti-cesare",
+          "perin-bernardo",
+          "pozzi-alberto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-07-17-pro-vercelli-prima-divisione",
+      "season": "1920/21",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Finale Italia Settentrionale (a oltranza)",
+        "stage": "po_title",
+        "number": null,
+        "leg": null
+      },
+      "date": "1921-07-17",
+      "home": "Pro Vercelli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": [
+          2,
+          1
+        ],
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Livorno",
+      "num": 88,
+      "mins": {
+        "gianese-franco": 120,
+        "zecchi-renzo": 120,
+        "rossi-federico": 120,
+        "genovesi-pietro": 120,
+        "baldi-gastone": 120,
+        "spadoni-gino": 120,
+        "della-valle-giuseppe": 120,
+        "della-valle-mario": 120,
+        "alberti-cesare": 120,
+        "perin-bernardo": 120,
+        "pozzi-alberto": 120
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ceria",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 128,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rampini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "baldi-gastone",
+          "spadoni-gino",
+          "della-valle-giuseppe",
+          "della-valle-mario",
+          "alberti-cesare",
+          "perin-bernardo",
+          "pozzi-alberto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

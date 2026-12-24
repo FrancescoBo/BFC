@@ -1,13 +1,30 @@
 # Report controlli
 
-- partite: 4039 (arricchite: 3986, solo seed: 53)
+- partite: 4057 (arricchite: 4003, solo seed: 54)
 - errori: 0
-- avvisi: 3169
+- avvisi: 3186
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1920-10-24-spal-prima-divisione: id diretta mancante
+- 1920-10-31-virtus-bologna-prima-divisione: id diretta mancante
+- 1920-11-14-nazionale-emilia-prima-divisione: id diretta mancante
+- 1920-11-21-mantova-prima-divisione: id diretta mancante
+- 1920-12-12-spal-prima-divisione: id diretta mancante
+- 1921-01-06-nazionale-emilia-prima-divisione: id diretta mancante
+- 1921-01-09-mantova-prima-divisione: id diretta mancante
+- 1921-01-23-virtus-bologna-prima-divisione: id diretta mancante
+- 1921-02-06-modena-prima-divisione: id diretta mancante
+- 1921-03-13-modena-prima-divisione: id diretta mancante
+- 1921-04-03-modena-prima-divisione: id diretta mancante
+- 1921-04-10-milan-prima-divisione: id diretta mancante
+- 1921-04-17-genoa-prima-divisione: id diretta mancante
+- 1921-05-22-novara-prima-divisione: id diretta mancante
+- 1921-06-05-genoa-prima-divisione: id diretta mancante
+- 1921-06-12-novara-prima-divisione: id diretta mancante
+- 1921-07-17-pro-vercelli-prima-divisione: id diretta mancante
 - 1921-10-02-andrea-doria-prima-divisione: id diretta mancante
 - 1921-10-09-us-milanese-prima-divisione: id diretta mancante
 - 1921-10-16-mantova-prima-divisione: id diretta mancante
