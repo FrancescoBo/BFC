@@ -1,13 +1,33 @@
 # Report controlli
 
-- partite: 4057 (arricchite: 4003, solo seed: 54)
+- partite: 4077 (arricchite: 4023, solo seed: 54)
 - errori: 0
-- avvisi: 3186
+- avvisi: 3206
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1919-10-12-gs-bolognese-prima-divisione: id diretta mancante
+- 1919-10-19-carpi-prima-divisione: id diretta mancante
+- 1919-10-26-nazionale-emilia-prima-divisione: id diretta mancante
+- 1919-11-02-mantova-prima-divisione: id diretta mancante
+- 1919-11-09-modena-prima-divisione: id diretta mancante
+- 1919-11-23-gs-bolognese-prima-divisione: id diretta mancante
+- 1919-11-30-carpi-prima-divisione: id diretta mancante
+- 1919-12-07-nazionale-emilia-prima-divisione: id diretta mancante
+- 1919-12-14-mantova-prima-divisione: id diretta mancante
+- 1919-12-21-modena-prima-divisione: id diretta mancante
+- 1920-01-04-enotria-goliardo-prima-divisione: id diretta mancante
+- 1920-02-01-novara-prima-divisione: id diretta mancante
+- 1920-02-08-andrea-doria-prima-divisione: id diretta mancante
+- 1920-02-15-inter-prima-divisione: id diretta mancante
+- 1920-02-29-torino-prima-divisione: id diretta mancante
+- 1920-03-07-enotria-goliardo-prima-divisione: id diretta mancante
+- 1920-03-14-inter-prima-divisione: id diretta mancante
+- 1920-03-21-torino-prima-divisione: id diretta mancante
+- 1920-04-11-novara-prima-divisione: id diretta mancante
+- 1920-04-18-andrea-doria-prima-divisione: id diretta mancante
 - 1920-10-24-spal-prima-divisione: id diretta mancante
 - 1920-10-31-virtus-bologna-prima-divisione: id diretta mancante
 - 1920-11-14-nazionale-emilia-prima-divisione: id diretta mancante

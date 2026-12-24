@@ -1,0 +1,2000 @@
+{
+  "season": "1919/20",
+  "matches": [
+    {
+      "id": "1919-10-12-gs-bolognese-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1919-10-12",
+      "home": "Bologna",
+      "away": "GS Bolognese",
+      "score": {
+        "ft": [
+          8,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 51,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "pavoni": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "fini-ugo": 90,
+        "biagi": 90,
+        "della-valle-mario": 90,
+        "badini-emilio": 90,
+        "badini-augusto": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-augusto",
+          "player_name": "Badini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "bertoli",
+          "player_name": "Bertoli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "pavoni",
+          "genovesi-pietro",
+          "badini-angelo",
+          "fini-ugo",
+          "biagi",
+          "della-valle-mario",
+          "badini-emilio",
+          "badini-augusto",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1919-10-19-carpi-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1919-10-19",
+      "home": "Bologna",
+      "away": "Carpi",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 52,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "pavoni": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "fini-ugo": 90,
+        "biagi": 90,
+        "della-valle-mario": 90,
+        "badini-emilio": 90,
+        "badini-augusto": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "biagi",
+          "player_name": "Biagi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-angelo",
+          "player_name": "Badini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "pavoni",
+          "genovesi-pietro",
+          "badini-angelo",
+          "fini-ugo",
+          "biagi",
+          "della-valle-mario",
+          "badini-emilio",
+          "badini-augusto",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1919-10-26-nazionale-emilia-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1919-10-26",
+      "home": "Bologna",
+      "away": "Nazionale Emilia",
+      "score": {
+        "ft": [
+          9,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 53,
+      "mins": {
+        "modelli-giovanni": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "biagi": 90,
+        "della-valle-mario": 90,
+        "badini-emilio": 90,
+        "perin-bernardo": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rossi-federico",
+          "player_name": "Rossi F.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-angelo",
+          "player_name": "Badini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "rossi-federico",
+          "zecchi-renzo",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "biagi",
+          "della-valle-mario",
+          "badini-emilio",
+          "perin-bernardo",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1919-11-02-mantova-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1919-11-02",
+      "home": "Mantova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Mantova",
+      "num": 54,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "biagi": 90,
+        "della-valle-mario": 90,
+        "badini-emilio": 90,
+        "perin-bernardo": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Barbieri III",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rossi-federico",
+          "player_name": "Rossi F.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "biagi",
+          "della-valle-mario",
+          "badini-emilio",
+          "perin-bernardo",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1919-11-09-modena-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1919-11-09",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Modena",
+      "num": 55,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "biagi": 90,
+        "della-valle-mario": 90,
+        "badini-emilio": 90,
+        "perin-bernardo": 90,
+        "bertoli": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "biagi",
+          "della-valle-mario",
+          "badini-emilio",
+          "perin-bernardo",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1919-11-23-gs-bolognese-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1919-11-23",
+      "home": "GS Bolognese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 56,
+      "mins": {
+        "modelli-giovanni": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "biagi": 90,
+        "della-valle-mario": 90,
+        "badini-emilio": 90,
+        "perin-bernardo": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-augusto",
+          "player_name": "Badini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gabusi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rossi-federico",
+          "player_name": "Rossi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cristiglio",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "rossi-federico",
+          "zecchi-renzo",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "biagi",
+          "della-valle-mario",
+          "badini-emilio",
+          "perin-bernardo",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1919-11-30-carpi-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1919-11-30",
+      "home": "Carpi",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          6
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Carpi",
+      "num": 57,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "ponti-pietro": 90,
+        "della-valle-mario": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "ponti-pietro",
+          "player_name": "Ponti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Casalini II",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Balasso",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "ponti-pietro",
+          "della-valle-mario",
+          "perin-bernardo",
+          "badini-emilio",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1919-12-07-nazionale-emilia-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1919-12-07",
+      "home": "Nazionale Emilia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 58,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "biagi": 90,
+        "della-valle-mario": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "bertoli",
+          "player_name": "Bertoli",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "biagi",
+          "della-valle-mario",
+          "perin-bernardo",
+          "badini-emilio",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1919-12-14-mantova-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1919-12-14",
+      "home": "Bologna",
+      "away": "Mantova",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 59,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "biagi": 90,
+        "della-valle-mario": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "bertoli": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "biagi",
+          "della-valle-mario",
+          "perin-bernardo",
+          "badini-emilio",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1919-12-21-modena-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1919-12-21",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 60,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "biagi": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rossi-federico",
+          "player_name": "Rossi F.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "biagi",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-emilio",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1920-01-04-enotria-goliardo-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone C - 1ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1920-01-04",
+      "home": "Bologna",
+      "away": "Enotria Goliardo",
+      "score": {
+        "ft": [
+          7,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 61,
+      "mins": {
+        "modelli-giovanni": 90,
+        "fini-ugo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bellolio",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "fini-ugo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-emilio",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1920-02-01-novara-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone C - 2ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1920-02-01",
+      "home": "Novara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Novara",
+      "num": 62,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Reynaudi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-emilio",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1920-02-08-andrea-doria-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone C - 3ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1920-02-08",
+      "home": "Andrea Doria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Genova",
+      "num": 63,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "badini-augusto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-mario",
+          "player_name": "Della Valle M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "badini-emilio",
+          "player_name": "Badini E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bagnasco",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-emilio",
+          "badini-augusto"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1920-02-15-inter-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone C - 4ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1920-02-15",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 64,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Scheidler",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-emilio",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1920-02-29-torino-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone C - 5ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1920-02-29",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 65,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "badini-augusto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Crotti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "rossi-federico",
+          "player_name": "Rossi F.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-emilio",
+          "badini-augusto"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1920-03-07-enotria-goliardo-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone C - 6ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1920-03-07",
+      "home": "Enotria Goliardo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Milano",
+      "num": 66,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "fini-ugo": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chieffi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "fini-ugo",
+          "badini-angelo",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-emilio",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1920-03-14-inter-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone C - 9ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1920-03-14",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Milano",
+      "num": 67,
+      "mins": {
+        "modelli-giovanni": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "fini-ugo": 90,
+        "badini-angelo": 90,
+        "genovesi-pietro": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "bertoli": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Scheidler",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Scheidler",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cevenini III",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cevenini III",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Agradi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "zecchi-renzo",
+          "rossi-federico",
+          "fini-ugo",
+          "badini-angelo",
+          "genovesi-pietro",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-emilio",
+          "bertoli"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1920-03-21-torino-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone C - 10ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1920-03-21",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Torino",
+      "num": 68,
+      "mins": {
+        "modelli-giovanni": 90,
+        "spadoni-gino": 90,
+        "zecchi-renzo": 90,
+        "rossi-federico": 90,
+        "badini-angelo": 90,
+        "genovesi-pietro": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "badini-augusto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Calvi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Calvi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Romano",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "spadoni-gino",
+          "zecchi-renzo",
+          "rossi-federico",
+          "badini-angelo",
+          "genovesi-pietro",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-emilio",
+          "badini-augusto"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1920-04-11-novara-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone C - recupero 7ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1920-04-11",
+      "home": "Bologna",
+      "away": "Novara",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 69,
+      "mins": {
+        "modelli-giovanni": 90,
+        "miani": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "badini-augusto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "miani",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-emilio",
+          "badini-augusto"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1920-04-18-andrea-doria-prima-divisione",
+      "season": "1919/20",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Semifinali, girone C - recupero 8ª giornata",
+        "stage": "po",
+        "number": null,
+        "leg": null
+      },
+      "date": "1920-04-18",
+      "home": "Bologna",
+      "away": "Andrea Doria",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": null,
+      "city": "Bologna",
+      "num": 70,
+      "mins": {
+        "modelli-giovanni": 90,
+        "miani": 90,
+        "rossi-federico": 90,
+        "genovesi-pietro": 90,
+        "badini-angelo": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "della-valle-giuseppe": 90,
+        "perin-bernardo": 90,
+        "badini-emilio": 90,
+        "badini-augusto": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "miani",
+          "rossi-federico",
+          "genovesi-pietro",
+          "badini-angelo",
+          "spadoni-gino",
+          "della-valle-mario",
+          "della-valle-giuseppe",
+          "perin-bernardo",
+          "badini-emilio",
+          "badini-augusto"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    }
+  ]
+}
