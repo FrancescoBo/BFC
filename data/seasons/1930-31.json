@@ -264,11 +264,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "felsner-hermann",
       "city": "Roma",
       "num": 344,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "pitto-alfredo": 90,
+        "baldi-gastone": 90,
+        "montesanto-mario": 90,
+        "grandi-manfredo": 90,
+        "fedullo-francesco": 90,
+        "reguzzoni-carlo": 90,
+        "busini-antonio": 90,
+        "facchini-allegro": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -290,7 +302,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "pitto-alfredo",
+          "baldi-gastone",
+          "montesanto-mario",
+          "grandi-manfredo",
+          "fedullo-francesco",
+          "reguzzoni-carlo",
+          "busini-antonio",
+          "facchini-allegro"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1930-10-19-legnano-serie-a",
@@ -315,11 +344,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "felsner-hermann",
       "city": "Legnano",
       "num": 345,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "genovesi-pietro": 90,
+        "baldi-gastone": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "maini-bruno": 90,
+        "ottani-gerardo": 90,
+        "reguzzoni-carlo": 90,
+        "muzzioli-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -341,7 +382,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "genovesi-pietro",
+          "baldi-gastone",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "maini-bruno",
+          "ottani-gerardo",
+          "reguzzoni-carlo",
+          "muzzioli-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1930-10-26-torino-serie-a",
@@ -456,11 +514,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "felsner-hermann",
       "city": "Milano",
       "num": 347,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "pitto-alfredo": 90,
+        "baldi-gastone": 90,
+        "montesanto-mario": 90,
+        "maini-bruno": 90,
+        "busini-antonio": 90,
+        "reguzzoni-carlo": 90,
+        "fedullo-francesco": 90,
+        "muzzioli-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -492,7 +562,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "pitto-alfredo",
+          "baldi-gastone",
+          "montesanto-mario",
+          "maini-bruno",
+          "busini-antonio",
+          "reguzzoni-carlo",
+          "fedullo-francesco",
+          "muzzioli-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1930-11-09-roma-serie-a",
@@ -637,11 +724,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "felsner-hermann",
       "city": "Genova",
       "num": 349,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "pitto-alfredo": 90,
+        "baldi-gastone": 90,
+        "montesanto-mario": 90,
+        "maini-bruno": 90,
+        "fedullo-francesco": 90,
+        "della-valle-giuseppe": 90,
+        "reguzzoni-carlo": 90,
+        "muzzioli-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -683,7 +782,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "pitto-alfredo",
+          "baldi-gastone",
+          "montesanto-mario",
+          "maini-bruno",
+          "fedullo-francesco",
+          "della-valle-giuseppe",
+          "reguzzoni-carlo",
+          "muzzioli-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1930-11-23-inter-serie-a",
@@ -708,11 +824,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "felsner-hermann",
       "city": "Milano",
       "num": 350,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "pitto-alfredo": 90,
+        "baldi-gastone": 90,
+        "genovesi-pietro": 90,
+        "ottani-gerardo": 90,
+        "della-valle-giuseppe": 90,
+        "maini-bruno": 90,
+        "busini-antonio": 90,
+        "reguzzoni-carlo": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -724,7 +852,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "pitto-alfredo",
+          "baldi-gastone",
+          "genovesi-pietro",
+          "ottani-gerardo",
+          "della-valle-giuseppe",
+          "maini-bruno",
+          "busini-antonio",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1930-11-30-modena-serie-a",
@@ -829,11 +974,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "felsner-hermann",
       "city": "Torino",
       "num": 352,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "pitto-alfredo": 90,
+        "baldi-gastone": 90,
+        "montesanto-mario": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90,
+        "fedullo-francesco": 90,
+        "reguzzoni-carlo": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -855,7 +1012,24 @@
           "assist": null,
           "kind": "penalty"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "pitto-alfredo",
+          "baldi-gastone",
+          "montesanto-mario",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo",
+          "fedullo-francesco",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1930-12-14-pro-patria-serie-a",
@@ -1130,11 +1304,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "felsner-hermann",
       "city": "Napoli",
       "num": 355,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "donati-aldo": 90,
+        "pitto-alfredo": 90,
+        "montesanto-mario": 90,
+        "ottani-gerardo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90,
+        "fedullo-francesco": 90,
+        "reguzzoni-carlo": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1156,7 +1342,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "donati-aldo",
+          "pitto-alfredo",
+          "montesanto-mario",
+          "ottani-gerardo",
+          "maini-bruno",
+          "schiavio-angelo",
+          "fedullo-francesco",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1931-01-11-alessandria-serie-a",
@@ -1240,11 +1443,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "lelovics-gyula",
       "city": "Casale Monferrato",
       "num": 357,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "montesanto-mario": 90,
+        "martelli-gastone": 90,
+        "reguzzoni-carlo": 90,
+        "della-valle-giuseppe": 90,
+        "maini-bruno": 90,
+        "fedullo-francesco": 90,
+        "facchini-allegro": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1276,7 +1491,24 @@
           "assist": null,
           "kind": "own_goal"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "montesanto-mario",
+          "martelli-gastone",
+          "reguzzoni-carlo",
+          "della-valle-giuseppe",
+          "maini-bruno",
+          "fedullo-francesco",
+          "facchini-allegro"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1931-02-01-pro-vercelli-serie-a",
@@ -1391,11 +1623,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "lelovics-gyula",
       "city": "Trieste",
       "num": 359,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "donati-aldo": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "ottani-gerardo": 90,
+        "della-valle-giuseppe": 90,
+        "maini-bruno": 90,
+        "fedullo-francesco": 90,
+        "facchini-allegro": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1417,7 +1661,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "donati-aldo",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "ottani-gerardo",
+          "della-valle-giuseppe",
+          "maini-bruno",
+          "fedullo-francesco",
+          "facchini-allegro"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1931-02-15-livorno-serie-a",
@@ -1442,11 +1703,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "lelovics-gyula",
       "city": "Livorno",
       "num": 360,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "donati-aldo": 90,
+        "montesanto-mario": 90,
+        "martelli-gastone": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90,
+        "fedullo-francesco": 90,
+        "muzzioli-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1468,7 +1741,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "donati-aldo",
+          "montesanto-mario",
+          "martelli-gastone",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo",
+          "fedullo-francesco",
+          "muzzioli-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1931-03-01-lazio-serie-a",
@@ -1683,11 +1973,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "lelovics-gyula",
       "city": "Torino",
       "num": 363,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "montesanto-mario": 90,
+        "baldi-gastone": 90,
+        "pitto-alfredo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90,
+        "fedullo-francesco": 90,
+        "muzzioli-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1709,7 +2011,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "montesanto-mario",
+          "baldi-gastone",
+          "pitto-alfredo",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo",
+          "fedullo-francesco",
+          "muzzioli-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1931-03-22-milan-serie-a",
@@ -1834,11 +2153,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "lelovics-gyula",
       "city": "Roma",
       "num": 365,
-      "mins": {},
+      "mins": {
+        "cassetti-bruno": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "pitto-alfredo": 90,
+        "baldi-gastone": 90,
+        "montesanto-mario": 90,
+        "maini-bruno": 90,
+        "busini-antonio": 90,
+        "reguzzoni-carlo": 90,
+        "schiavio-angelo": 90,
+        "muzzioli-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -1870,7 +2201,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "pitto-alfredo",
+          "baldi-gastone",
+          "montesanto-mario",
+          "maini-bruno",
+          "busini-antonio",
+          "reguzzoni-carlo",
+          "schiavio-angelo",
+          "muzzioli-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1931-04-26-genoa-serie-a",
@@ -2085,11 +2433,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "lelovics-gyula",
       "city": "Modena",
       "num": 368,
-      "mins": {},
+      "mins": {
+        "gianni-mario": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "montesanto-mario": 90,
+        "baldi-gastone": 90,
+        "martelli-gastone": 90,
+        "ottani-gerardo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90,
+        "fedullo-francesco": 90,
+        "reguzzoni-carlo": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -2111,7 +2471,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "montesanto-mario",
+          "baldi-gastone",
+          "martelli-gastone",
+          "ottani-gerardo",
+          "maini-bruno",
+          "schiavio-angelo",
+          "fedullo-francesco",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1931-05-24-juventus-serie-a",
@@ -2236,11 +2613,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "lelovics-gyula",
       "city": "Busto Arsizio",
       "num": 370,
-      "mins": {},
+      "mins": {
+        "gianni-mario": 90,
+        "monzeglio-eraldo": 90,
+        "minelli-ercole": 90,
+        "donati-aldo": 90,
+        "baldi-gastone": 90,
+        "maini-bruno": 90,
+        "ottani-gerardo": 90,
+        "busini-antonio": 90,
+        "schiavio-angelo": 90,
+        "fedullo-francesco": 90,
+        "reguzzoni-carlo": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -2272,7 +2661,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "monzeglio-eraldo",
+          "minelli-ercole",
+          "donati-aldo",
+          "baldi-gastone",
+          "maini-bruno",
+          "ottani-gerardo",
+          "busini-antonio",
+          "schiavio-angelo",
+          "fedullo-francesco",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1931-06-04-napoli-serie-a",
@@ -2377,11 +2783,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "lelovics-gyula",
       "city": "Brescia",
       "num": 372,
-      "mins": {},
+      "mins": {
+        "gianni-mario": 90,
+        "monzeglio-eraldo": 90,
+        "gasperi-felice": 90,
+        "montesanto-mario": 90,
+        "baldi-gastone": 90,
+        "martelli-gastone": 90,
+        "ottani-gerardo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90,
+        "fedullo-francesco": 90,
+        "muzzioli-giuseppe": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -2403,7 +2821,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "monzeglio-eraldo",
+          "gasperi-felice",
+          "montesanto-mario",
+          "baldi-gastone",
+          "martelli-gastone",
+          "ottani-gerardo",
+          "maini-bruno",
+          "schiavio-angelo",
+          "fedullo-francesco",
+          "muzzioli-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1931-06-14-alessandria-serie-a",
@@ -2428,11 +2863,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "lelovics-gyula",
       "city": "Alessandria",
       "num": 373,
-      "mins": {},
+      "mins": {
+        "gianni-mario": 90,
+        "minelli-ercole": 90,
+        "gasperi-felice": 90,
+        "montesanto-mario": 90,
+        "baldi-gastone": 90,
+        "martelli-gastone": 90,
+        "ottani-gerardo": 90,
+        "busini-antonio": 90,
+        "schiavio-angelo": 90,
+        "fedullo-francesco": 90,
+        "reguzzoni-carlo": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -2504,7 +2951,24 @@
           "assist": null,
           "kind": "open"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "minelli-ercole",
+          "gasperi-felice",
+          "montesanto-mario",
+          "baldi-gastone",
+          "martelli-gastone",
+          "ottani-gerardo",
+          "busini-antonio",
+          "schiavio-angelo",
+          "fedullo-francesco",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
     },
     {
       "id": "1931-06-21-casale-serie-a",
@@ -2659,11 +3123,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": "lelovics-gyula",
       "city": "Vercelli",
       "num": 375,
-      "mins": {},
+      "mins": {
+        "gianni-mario": 90,
+        "minelli-ercole": 90,
+        "gasperi-felice": 90,
+        "montesanto-mario": 90,
+        "baldi-gastone": 90,
+        "martelli-gastone": 90,
+        "ottani-gerardo": 90,
+        "busini-antonio": 90,
+        "maini-bruno": 90,
+        "fedullo-francesco": 90,
+        "reguzzoni-carlo": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -2685,7 +3161,24 @@
           "assist": null,
           "kind": "penalty"
         }
-      ]
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "minelli-ercole",
+          "gasperi-felice",
+          "montesanto-mario",
+          "baldi-gastone",
+          "martelli-gastone",
+          "ottani-gerardo",
+          "busini-antonio",
+          "maini-bruno",
+          "fedullo-francesco",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
     }
   ]
 }
