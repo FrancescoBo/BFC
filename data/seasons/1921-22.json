@@ -1,0 +1,2002 @@
+{
+  "season": "1921/22",
+  "matches": [
+    {
+      "id": "1921-10-02-andrea-doria-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1921-10-02",
+      "home": "Andrea Doria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 89,
+      "mins": {
+        "gianese-franco": 90,
+        "rossi-federico": 90,
+        "pilati-piero": 90,
+        "zecchi-renzo": 90,
+        "spadoni-gino": 90,
+        "pozzi-alberto": 90,
+        "della-valle-mario": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "alberti-cesare": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bisio O.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "rossi-federico",
+          "pilati-piero",
+          "zecchi-renzo",
+          "spadoni-gino",
+          "pozzi-alberto",
+          "della-valle-mario",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "alberti-cesare",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-10-09-us-milanese-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1921-10-09",
+      "home": "Bologna",
+      "away": "US Milanese",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 90,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "baldi-gastone": 90,
+        "guidastri-vincenzo": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pasqualetto P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "zecchi-renzo",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "baldi-gastone",
+          "guidastri-vincenzo",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-10-16-mantova-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1921-10-16",
+      "home": "Mantova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Mantova",
+      "num": 91,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "guidastri-vincenzo": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Agostinelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "guidastri-vincenzo",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-10-23-verona-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1921-10-23",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 92,
+      "mins": {
+        "gianese-franco": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "serrazanetti-mario": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "ponti-pietro": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chiecchi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "rossi-federico",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "serrazanetti-mario",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo",
+          "ponti-pietro"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1921-10-30-livorno-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1921-10-30",
+      "home": "Livorno",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Livorno",
+      "num": 93,
+      "mins": {
+        "gianese-franco": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "serrazanetti-mario": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "ponti-pietro": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Innocenti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Innocenti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "rossi-federico",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "serrazanetti-mario",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo",
+          "ponti-pietro"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1921-11-06-juventus-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1921-11-06",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 94,
+      "mins": {
+        "gianese-franco": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "modoni-luigi": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gallo G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "rossi-federico",
+          "zecchi-renzo",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo",
+          "modoni-luigi"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1921-11-13-vicenza-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1921-11-13",
+      "home": "Vicenza",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Vicenza",
+      "num": 95,
+      "mins": {
+        "gianese-franco": 90,
+        "gasperi-felice": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "baldi-gastone",
+          "player_name": "Baldi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "gasperi-felice",
+          "player_name": "Gasperi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertoli N.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "gasperi-felice",
+          "rossi-federico",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "modoni-luigi",
+          "perin-bernardo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1921-11-20-milan-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1921-11-20",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 96,
+      "mins": {
+        "gianese-franco": 90,
+        "gasperi-felice": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santagostino G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santagostino G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "baldi-gastone",
+          "player_name": "Baldi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "gasperi-felice",
+          "pilati-piero",
+          "rossi-federico",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1921-12-04-spezia-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1921-12-04",
+      "home": "Spezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "La Spezia",
+      "num": 97,
+      "mins": {
+        "gianese-franco": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "benchimol-giustino": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bergamino G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "rossi-federico",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "benchimol-giustino",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1921-12-11-novara-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1921-12-11",
+      "home": "Bologna",
+      "away": "Novara",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Modena",
+      "num": 98,
+      "mins": {
+        "modelli-giovanni": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "pozzi-alberto": 90,
+        "baldi-gastone": 90,
+        "della-valle-mario": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "alberti-cesare": 90,
+        "rubini-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Balossini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "pilati-piero",
+          "rossi-federico",
+          "zecchi-renzo",
+          "pozzi-alberto",
+          "baldi-gastone",
+          "della-valle-mario",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "alberti-cesare",
+          "rubini-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1921-12-18-andrea-doria-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1921-12-18",
+      "home": "Bologna",
+      "away": "Andrea Doria",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Verona",
+      "num": 99,
+      "mins": {
+        "modelli-giovanni": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90,
+        "ponti-pietro": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cornazzani A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "pilati-piero",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "modoni-luigi",
+          "perin-bernardo",
+          "ponti-pietro",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1922-01-29-mantova-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1922-01-29",
+      "home": "Bologna",
+      "away": "Mantova",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 100,
+      "mins": {
+        "modelli-giovanni": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "spadoni-gino": 90,
+        "della-valle-mario": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "spadoni-gino",
+          "player_name": "Spadoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ghirelli C.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "pilati-piero",
+          "rossi-federico",
+          "zecchi-renzo",
+          "spadoni-gino",
+          "della-valle-mario",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo",
+          "rubini-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1922-02-05-verona-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1922-02-05",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Verona",
+      "num": 101,
+      "mins": {
+        "modelli-giovanni": 90,
+        "pilati-piero": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Motta",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "pilati-piero",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1922-03-05-milan-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1922-03-05",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 102,
+      "mins": {
+        "modelli-giovanni": 90,
+        "pilati-piero": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rubini-giuseppe",
+          "player_name": "Rubini G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "pilati-piero",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1922-03-12-pro-vercelli-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1922-03-12",
+      "home": "Pro Vercelli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Vercelli",
+      "num": 103,
+      "mins": {
+        "modelli-giovanni": 90,
+        "pilati-piero": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Borello F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gay A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rampini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rampini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "modelli-giovanni",
+          "pilati-piero",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1922-03-19-spezia-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1922-03-19",
+      "home": "Bologna",
+      "away": "Spezia",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 104,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1922-03-26-novara-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1922-03-26",
+      "home": "Novara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Novara",
+      "num": 105,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mattuteia F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1922-04-02-pro-vercelli-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1922-04-02",
+      "home": "Bologna",
+      "away": "Pro Vercelli",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 106,
+      "mins": {
+        "gianese-franco": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "della-valle-mario": 90,
+        "baldi-gastone": 90,
+        "guidastri-vincenzo": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "modoni-luigi": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lavarino",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "rossi-federico",
+          "zecchi-renzo",
+          "della-valle-mario",
+          "baldi-gastone",
+          "guidastri-vincenzo",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "modoni-luigi",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1922-04-09-us-milanese-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1922-04-09",
+      "home": "US Milanese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 107,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pilati-piero",
+          "player_name": "Pilati P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Veronesi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1922-04-23-vicenza-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1922-04-23",
+      "home": "Bologna",
+      "away": "Vicenza",
+      "score": {
+        "ft": [
+          11,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 108,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "ponti-pietro": 90,
+        "modoni-luigi": 90,
+        "breviglieri-italo": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "ponti-pietro",
+          "player_name": "Ponti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "ponti-pietro",
+          "player_name": "Ponti P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "rossi-federico",
+          "player_name": "Rossi F.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "zecchi-renzo",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "ponti-pietro",
+          "modoni-luigi",
+          "breviglieri-italo",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1922-04-30-juventus-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1922-04-30",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 109,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "breviglieri-italo": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferraris P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "breviglieri-italo",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1922-05-07-livorno-prima-divisione",
+      "season": "1921/22",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1922-05-07",
+      "home": "Bologna",
+      "away": "Livorno",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 110,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "zecchi-renzo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "ponti-pietro": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pilati-piero",
+          "player_name": "Pilati P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "zecchi-renzo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "ponti-pietro",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    }
+  ]
+}

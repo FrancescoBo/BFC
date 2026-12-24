@@ -1,13 +1,35 @@
 # Report controlli
 
-- partite: 4017 (arricchite: 3964, solo seed: 53)
+- partite: 4039 (arricchite: 3986, solo seed: 53)
 - errori: 0
-- avvisi: 3147
+- avvisi: 3169
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1921-10-02-andrea-doria-prima-divisione: id diretta mancante
+- 1921-10-09-us-milanese-prima-divisione: id diretta mancante
+- 1921-10-16-mantova-prima-divisione: id diretta mancante
+- 1921-10-23-verona-prima-divisione: id diretta mancante
+- 1921-10-30-livorno-prima-divisione: id diretta mancante
+- 1921-11-06-juventus-prima-divisione: id diretta mancante
+- 1921-11-13-vicenza-prima-divisione: id diretta mancante
+- 1921-11-20-milan-prima-divisione: id diretta mancante
+- 1921-12-04-spezia-prima-divisione: id diretta mancante
+- 1921-12-11-novara-prima-divisione: id diretta mancante
+- 1921-12-18-andrea-doria-prima-divisione: id diretta mancante
+- 1922-01-29-mantova-prima-divisione: id diretta mancante
+- 1922-02-05-verona-prima-divisione: id diretta mancante
+- 1922-03-05-milan-prima-divisione: id diretta mancante
+- 1922-03-12-pro-vercelli-prima-divisione: id diretta mancante
+- 1922-03-19-spezia-prima-divisione: id diretta mancante
+- 1922-03-26-novara-prima-divisione: id diretta mancante
+- 1922-04-02-pro-vercelli-prima-divisione: id diretta mancante
+- 1922-04-09-us-milanese-prima-divisione: id diretta mancante
+- 1922-04-23-vicenza-prima-divisione: id diretta mancante
+- 1922-04-30-juventus-prima-divisione: id diretta mancante
+- 1922-05-07-livorno-prima-divisione: id diretta mancante
 - 1922-10-08-esperia-prima-divisione: id diretta mancante
 - 1922-10-15-legnano-prima-divisione: id diretta mancante
 - 1922-10-22-genoa-prima-divisione: id diretta mancante
