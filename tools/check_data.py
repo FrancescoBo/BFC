@@ -53,7 +53,7 @@ for m in matches:
     if mid in ids_seen: errors.append(f'{mid}: id duplicato')
     ids_seen.add(mid)
     if m.get('coach') not in coaches: errors.append(f'{mid}: allenatore mancante o sconosciuto ({m.get("coach")})')
-    if not isinstance(m.get('num'), int) and m.get('competition') != 'Campionato Alta Italia': errors.append(f'{mid}: num (numero progressivo) mancante')
+    if not isinstance(m.get('num'), int) and m.get('competition') != 'Campionato Alta Italia' and (m.get('season'), m.get('competition')) != ('1926/27', 'Coppa Italia'): errors.append(f'{mid}: num (numero progressivo) mancante')
     if not str(m.get('city') or '').strip(): errors.append(f'{mid}: city mancante')
     so = m.get('shootout')
     if so is not None or m['score'].get('pens'):

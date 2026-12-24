@@ -502,6 +502,114 @@
       "subs": []
     },
     {
+      "id": "1926-11-11-casalecchio-coppa-italia",
+      "season": "1926/27",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Primo turno",
+        "stage": "knockout",
+        "number": null,
+        "leg": null
+      },
+      "date": "1926-11-11",
+      "home": "Bologna",
+      "away": "Casalecchio",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": null,
+      "mins": {
+        "borgato-giovanni": 90,
+        "pozzi-alberto": 90,
+        "perin-bernardo": 90,
+        "gabba-eduardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "borgato-giovanni",
+          "player_name": "Borgato G.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "gabba-eduardo",
+          "player_name": "Gabba E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "borgato-giovanni",
+          "pozzi-alberto",
+          "perin-bernardo",
+          "gabba-eduardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
       "id": "1926-11-14-fortitudo-roma-divisione-nazionale",
       "season": "1926/27",
       "competition": "Divisione Nazionale",
@@ -1124,6 +1232,56 @@
           "muzzioli-giuseppe",
           "perin-bernardo",
           "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-01-06-legnano-coppa-italia",
+      "season": "1926/27",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Secondo turno",
+        "stage": "knockout",
+        "number": null,
+        "leg": null
+      },
+      "date": "1927-01-06",
+      "home": "Legnano",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "felsner-hermann",
+      "city": "Legnano",
+      "num": null,
+      "mins": {
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
           "schiavio-angelo"
         ],
         "bench": []
@@ -1857,7 +2015,7 @@
           "min": 26,
           "extra": null,
           "team": "BOL",
-          "player": null,
+          "player": "borgato-giovanni",
           "player_name": "Borgato G.",
           "assist": null,
           "kind": "own_goal"
