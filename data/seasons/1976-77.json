@@ -173,7 +173,7 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 29,
           "extra": null,
           "team": "BOL",
           "player": "cresci-franco",
@@ -183,7 +183,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 67,
           "extra": null,
           "team": "BOL",
           "player": "clerici-sergio",
@@ -217,8 +217,7 @@
           "in": "pozzato-doriano",
           "out": "nanni-franco"
         }
-      ],
-      "goal_minutes_unknown": true
+      ]
     },
     {
       "id": "1976-09-12-rimini-coppa-italia",
@@ -3012,7 +3011,7 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 18,
           "extra": null,
           "team": "BOL",
           "player": "nanni-franco",
@@ -3022,7 +3021,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 76,
           "extra": null,
           "team": "BOL",
           "player": "chiodi-stefano",
@@ -3032,7 +3031,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 88,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3066,107 +3065,7 @@
           "in": "grop-oriano",
           "out": "clerici-sergio"
         }
-      ],
-      "goal_minutes_unknown": true
-    },
-    {
-      "id": "1977-06-09-spal-coppa-italia",
-      "season": "1976/77",
-      "competition": "Coppa Italia",
-      "round": {
-        "label": "Girone A",
-        "stage": "group",
-        "number": 2,
-        "leg": null
-      },
-      "date": "1977-06-09",
-      "home": "SPAL",
-      "away": "Bologna",
-      "score": {
-        "ft": [
-          0,
-          2
-        ],
-        "aet": null,
-        "pens": null
-      },
-      "excel_score": null,
-      "diretta": null,
-      "status": "enriched",
-      "coach": "cervellati-cesarino",
-      "city": "Ferrara",
-      "num": 2050,
-      "mins": {
-        "mancini-franco": 90,
-        "cereser-angelo": 90,
-        "cresci-franco": 90,
-        "garuti-stefano": 90,
-        "roversi-tazio": 90,
-        "maselli-claudio": 90,
-        "massimelli-lionello": 60,
-        "paris-adelmo": 90,
-        "nanni-franco": 90,
-        "clerici-sergio": 90,
-        "grop-oriano": 70,
-        "pozzato-doriano": 31,
-        "mastalli-ennio": 21
-      },
-      "events": [
-        {
-          "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "BOL",
-          "player": "paris-adelmo",
-          "player_name": "Paris A.",
-          "assist": null,
-          "kind": "penalty"
-        },
-        {
-          "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "BOL",
-          "player": "nanni-franco",
-          "player_name": "Nanni F.",
-          "assist": null,
-          "kind": "penalty"
-        }
-      ],
-      "lineups": {
-        "starters": [
-          "mancini-franco",
-          "cereser-angelo",
-          "cresci-franco",
-          "garuti-stefano",
-          "roversi-tazio",
-          "maselli-claudio",
-          "massimelli-lionello",
-          "paris-adelmo",
-          "nanni-franco",
-          "clerici-sergio",
-          "grop-oriano"
-        ],
-        "bench": [
-          "pozzato-doriano",
-          "mastalli-ennio"
-        ]
-      },
-      "subs": [
-        {
-          "min": 60,
-          "extra": null,
-          "in": "pozzato-doriano",
-          "out": "massimelli-lionello"
-        },
-        {
-          "min": 70,
-          "extra": null,
-          "in": "mastalli-ennio",
-          "out": "grop-oriano"
-        }
-      ],
-      "goal_minutes_unknown": true
+      ]
     },
     {
       "id": "1977-06-15-milan-coppa-italia",
@@ -3213,7 +3112,7 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 16,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3223,7 +3122,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 56,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3233,7 +3132,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 58,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3243,7 +3142,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 70,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3253,7 +3152,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 74,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3294,8 +3193,105 @@
           "in": "pozzato-doriano",
           "out": "paris-adelmo"
         }
+      ]
+    },
+    {
+      "id": "1977-06-19-spal-coppa-italia",
+      "season": "1976/77",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Girone A",
+        "stage": "group",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1977-06-19",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "cervellati-cesarino",
+      "city": "Ferrara",
+      "num": 2050,
+      "mins": {
+        "mancini-franco": 90,
+        "cereser-angelo": 90,
+        "cresci-franco": 90,
+        "garuti-stefano": 90,
+        "roversi-tazio": 90,
+        "maselli-claudio": 90,
+        "massimelli-lionello": 60,
+        "paris-adelmo": 90,
+        "nanni-franco": 90,
+        "clerici-sergio": 90,
+        "grop-oriano": 70,
+        "pozzato-doriano": 31,
+        "mastalli-ennio": 21
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "paris-adelmo",
+          "player_name": "Paris A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "nanni-franco",
+          "player_name": "Nanni F.",
+          "assist": null,
+          "kind": "penalty"
+        }
       ],
-      "goal_minutes_unknown": true
+      "lineups": {
+        "starters": [
+          "mancini-franco",
+          "cereser-angelo",
+          "cresci-franco",
+          "garuti-stefano",
+          "roversi-tazio",
+          "maselli-claudio",
+          "massimelli-lionello",
+          "paris-adelmo",
+          "nanni-franco",
+          "clerici-sergio",
+          "grop-oriano"
+        ],
+        "bench": [
+          "pozzato-doriano",
+          "mastalli-ennio"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "pozzato-doriano",
+          "out": "massimelli-lionello"
+        },
+        {
+          "min": 70,
+          "extra": null,
+          "in": "mastalli-ennio",
+          "out": "grop-oriano"
+        }
+      ]
     },
     {
       "id": "1977-06-22-napoli-coppa-italia",
@@ -3411,17 +3407,17 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 8,
           "extra": null,
           "team": "OPP",
           "player": null,
-          "player_name": "Silva M.",
+          "player_name": "Braglia G.",
           "assist": null,
           "kind": "open"
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 90,
           "extra": null,
           "team": "BOL",
           "player": "cresci-franco",
@@ -3462,8 +3458,7 @@
           "in": "balacich-mirko",
           "out": "paris-adelmo"
         }
-      ],
-      "goal_minutes_unknown": true
+      ]
     },
     {
       "id": "1977-06-29-napoli-coppa-italia",
@@ -3510,7 +3505,7 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 19,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3551,8 +3546,7 @@
           "in": "cumani-stefano",
           "out": "soldati-gianclaudio"
         }
-      ],
-      "goal_minutes_unknown": true
+      ]
     }
   ]
 }

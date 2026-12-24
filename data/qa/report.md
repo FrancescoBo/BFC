@@ -1994,8 +1994,8 @@
 - 1977-05-15-sampdoria-serie-a: id diretta mancante
 - 1977-05-22-roma-serie-a: id diretta mancante
 - 1977-06-01-spal-coppa-italia: id diretta mancante
-- 1977-06-09-spal-coppa-italia: id diretta mancante
 - 1977-06-15-milan-coppa-italia: id diretta mancante
+- 1977-06-19-spal-coppa-italia: id diretta mancante
 - 1977-06-22-napoli-coppa-italia: id diretta mancante
 - 1977-06-26-milan-coppa-italia: id diretta mancante
 - 1977-06-29-napoli-coppa-italia: id diretta mancante
