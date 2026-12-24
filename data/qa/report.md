@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 3851 (arricchite: 3801, solo seed: 50)
+- partite: 3885 (arricchite: 3835, solo seed: 50)
 - errori: 0
-- avvisi: 2984
+- avvisi: 3018
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1927-09-25-pro-patria-divisione-nazionale: id diretta mancante
+- 1927-10-02-livorno-divisione-nazionale: id diretta mancante
+- 1927-10-09-modena-divisione-nazionale: id diretta mancante
+- 1927-10-16-juventus-divisione-nazionale: id diretta mancante
+- 1927-10-30-roma-divisione-nazionale: id diretta mancante
+- 1927-11-13-la-dominante-divisione-nazionale: id diretta mancante
+- 1927-11-27-verona-divisione-nazionale: id diretta mancante
+- 1927-12-04-inter-divisione-nazionale: id diretta mancante
+- 1927-12-08-novara-divisione-nazionale: id diretta mancante
+- 1927-12-11-casale-divisione-nazionale: id diretta mancante
+- 1927-12-18-pro-patria-divisione-nazionale: id diretta mancante
+- 1927-12-25-livorno-divisione-nazionale: id diretta mancante
+- 1928-01-08-modena-divisione-nazionale: id diretta mancante
+- 1928-01-15-juventus-divisione-nazionale: id diretta mancante
+- 1928-01-22-roma-divisione-nazionale: id diretta mancante
+- 1928-01-29-la-dominante-divisione-nazionale: id diretta mancante
+- 1928-02-12-verona-divisione-nazionale: id diretta mancante
+- 1928-02-19-inter-divisione-nazionale: id diretta mancante
+- 1928-02-26-novara-divisione-nazionale: id diretta mancante
+- 1928-03-04-casale-divisione-nazionale: id diretta mancante
+- 1928-03-11-alessandria-divisione-nazionale: id diretta mancante
+- 1928-03-18-milan-divisione-nazionale: id diretta mancante
+- 1928-04-01-torino-divisione-nazionale: id diretta mancante
+- 1928-04-29-genoa-divisione-nazionale: id diretta mancante
+- 1928-05-06-inter-divisione-nazionale: id diretta mancante
+- 1928-05-13-juventus-divisione-nazionale: id diretta mancante
+- 1928-05-17-casale-divisione-nazionale: id diretta mancante
+- 1928-06-24-alessandria-divisione-nazionale: id diretta mancante
+- 1928-06-28-milan-divisione-nazionale: id diretta mancante
+- 1928-07-01-inter-divisione-nazionale: id diretta mancante
+- 1928-07-05-torino-divisione-nazionale: id diretta mancante
+- 1928-07-08-genoa-divisione-nazionale: id diretta mancante
+- 1928-07-15-juventus-divisione-nazionale: id diretta mancante
+- 1928-07-22-casale-divisione-nazionale: id diretta mancante
 - 1928-09-30-lazio-divisione-nazionale: id diretta mancante
 - 1928-10-07-venezia-divisione-nazionale: id diretta mancante
 - 1928-10-21-reggiana-divisione-nazionale: id diretta mancante

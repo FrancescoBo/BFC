@@ -1,0 +1,3103 @@
+{
+  "season": "1927/28",
+  "matches": [
+    {
+      "id": "1927-09-25-pro-patria-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1927-09-25",
+      "home": "Bologna",
+      "away": "Pro Patria",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 241,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "martelli-giuseppe": 90,
+        "busini-federico": 90,
+        "perin-bernardo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Varglien M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "martelli-giuseppe",
+          "busini-federico",
+          "perin-bernardo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-10-02-livorno-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1927-10-02",
+      "home": "Livorno",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Livorno",
+      "num": 242,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "borgato-giovanni": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "borgato-giovanni",
+          "baldi-gastone",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-10-09-modena-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1927-10-09",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 243,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rier F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "busini-federico",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-10-16-juventus-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1927-10-16",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 244,
+      "mins": {
+        "pedretti-paride": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "muzzioli-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cevenini L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "pedretti-paride",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "busini-federico",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "muzzioli-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-10-30-roma-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1927-10-30",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 245,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "busini-federico",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-11-13-la-dominante-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1927-11-13",
+      "home": "La Dominante",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 246,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "busini-federico",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-11-27-verona-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1927-11-27",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          10,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 247,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morandi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-12-04-inter-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1927-12-04",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 248,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conti L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gianfardoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-12-08-novara-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1927-12-08",
+      "home": "Bologna",
+      "away": "Novara",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 249,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-12-11-casale-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1927-12-11",
+      "home": "Casale",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Casale Monferrato",
+      "num": 250,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-12-18-pro-patria-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1927-12-18",
+      "home": "Pro Patria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Busto Arsizio",
+      "num": 251,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tognazzi",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "busini-antonio",
+          "pozzi-alberto",
+          "busini-federico",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1927-12-25-livorno-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1927-12-25",
+      "home": "Bologna",
+      "away": "Livorno",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 252,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "busini-antonio",
+          "pozzi-alberto",
+          "pitto-alfredo",
+          "busini-federico",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-01-08-modena-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1928-01-08",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Modena",
+      "num": 253,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rier F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rier F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-01-15-juventus-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1928-01-15",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 254,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-01-22-roma-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1928-01-22",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Roma",
+      "num": 255,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chini Ludueña A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-01-29-la-dominante-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1928-01-29",
+      "home": "Bologna",
+      "away": "La Dominante",
+      "score": {
+        "ft": [
+          7,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 256,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "pozzi-alberto",
+          "pitto-alfredo",
+          "busini-federico",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-02-12-verona-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1928-02-12",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Verona",
+      "num": 257,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-02-19-inter-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1928-02-19",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 258,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conti L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-02-26-novara-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1928-02-26",
+      "home": "Novara",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Novara",
+      "num": 259,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "pozzi-alberto": 90,
+        "calanchi-alessandro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Crotti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Crotti",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ruffina",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Crotti",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "pozzi-alberto",
+          "calanchi-alessandro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-03-04-casale-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1928-03-04",
+      "home": "Bologna",
+      "away": "Casale",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 260,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "perin-bernardo": 90,
+        "pilati-angelo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gabba",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "perin-bernardo",
+          "pilati-angelo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-03-11-alessandria-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 1ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-03-11",
+      "home": "Bologna",
+      "away": "Alessandria",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 261,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "pilati-angelo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrari G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "busini-antonio",
+          "pozzi-alberto",
+          "pitto-alfredo",
+          "busini-federico",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "pilati-angelo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-03-18-milan-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 2ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-03-18",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 262,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santagostino G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "pozzi-alberto",
+          "busini-federico",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-04-01-torino-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 3ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-04-01",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 263,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossetti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-04-29-genoa-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 5ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-04-29",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 264,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chiecchi",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-05-06-inter-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 4ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-05-06",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 265,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bernardini F.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conti L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bernardini F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-05-13-juventus-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 6ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-05-13",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 266,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Munerati F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-05-17-casale-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 7ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-05-17",
+      "home": "Bologna",
+      "away": "Casale",
+      "score": {
+        "ft": [
+          7,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 267,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-06-24-alessandria-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 8ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-06-24",
+      "home": "Alessandria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Alessandria",
+      "num": 268,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gandini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "martelli-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-06-28-milan-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 9ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-06-28",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 269,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-07-01-inter-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 11ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-07-01",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 270,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "genovesi-pietro": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Meazza G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "genovesi-pietro",
+          "busini-federico",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-07-05-torino-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 10ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-07-05",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 271,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossetti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "martelli-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-07-08-genoa-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 12ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-07-08",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 272,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Levratto F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Puerari G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "busini-federico",
+          "martelli-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-07-15-juventus-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 13ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-07-15",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 273,
+      "mins": {
+        "gianni-mario": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cevenini L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vojak A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "busini-federico",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1928-07-22-casale-divisione-nazionale",
+      "season": "1927/28",
+      "competition": "Divisione Nazionale",
+      "round": {
+        "label": "Girone finale - 14ª",
+        "stage": "final_group",
+        "number": null,
+        "leg": null
+      },
+      "date": "1928-07-22",
+      "home": "Casale",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Casale Monferrato",
+      "num": 274,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "martelli-giuseppe": 90,
+        "muzzioli-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "pitto-alfredo",
+          "player_name": "Pitto A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Caligaris U.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Patrucchi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Caligaris U.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "martelli-giuseppe",
+          "muzzioli-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}
