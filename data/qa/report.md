@@ -1,13 +1,41 @@
 # Report controlli
 
-- partite: 3885 (arricchite: 3835, solo seed: 50)
+- partite: 3913 (arricchite: 3863, solo seed: 50)
 - errori: 0
-- avvisi: 3018
+- avvisi: 3046
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1926-10-03-padova-divisione-nazionale: id diretta mancante
+- 1926-10-10-livorno-divisione-nazionale: id diretta mancante
+- 1926-10-17-alessandria-divisione-nazionale: id diretta mancante
+- 1926-10-24-cremonese-divisione-nazionale: id diretta mancante
+- 1926-11-07-torino-divisione-nazionale: id diretta mancante
+- 1926-11-14-fortitudo-roma-divisione-nazionale: id diretta mancante
+- 1926-11-21-milan-divisione-nazionale: id diretta mancante
+- 1926-11-28-sampierdarenese-divisione-nazionale: id diretta mancante
+- 1926-12-05-andrea-doria-divisione-nazionale: id diretta mancante
+- 1926-12-19-padova-divisione-nazionale: id diretta mancante
+- 1926-12-26-livorno-divisione-nazionale: id diretta mancante
+- 1927-01-02-alessandria-divisione-nazionale: id diretta mancante
+- 1927-01-09-cremonese-divisione-nazionale: id diretta mancante
+- 1927-01-16-torino-divisione-nazionale: id diretta mancante
+- 1927-02-13-fortitudo-roma-divisione-nazionale: id diretta mancante
+- 1927-03-06-milan-divisione-nazionale: id diretta mancante
+- 1927-03-13-sampierdarenese-divisione-nazionale: id diretta mancante
+- 1927-03-20-andrea-doria-divisione-nazionale: id diretta mancante
+- 1927-03-27-juventus-divisione-nazionale: id diretta mancante
+- 1927-04-03-genoa-divisione-nazionale: id diretta mancante
+- 1927-04-10-milan-divisione-nazionale: id diretta mancante
+- 1927-05-08-inter-divisione-nazionale: id diretta mancante
+- 1927-05-22-juventus-divisione-nazionale: id diretta mancante
+- 1927-06-05-genoa-divisione-nazionale: id diretta mancante
+- 1927-06-12-milan-divisione-nazionale: id diretta mancante
+- 1927-06-19-inter-divisione-nazionale: id diretta mancante
+- 1927-07-03-torino-divisione-nazionale: id diretta mancante
+- 1927-07-10-torino-divisione-nazionale: id diretta mancante
 - 1927-09-25-pro-patria-divisione-nazionale: id diretta mancante
 - 1927-10-02-livorno-divisione-nazionale: id diretta mancante
 - 1927-10-09-modena-divisione-nazionale: id diretta mancante
