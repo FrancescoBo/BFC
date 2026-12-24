@@ -87,6 +87,8 @@ for m in matches:
         if e.get('min') is None and not (e['type'] == 'card' and e['card'] in ('yellow', 'second_yellow', 'red')) and not (e['type'] == 'goal' and m.get('goal_minutes_unknown')): errors.append(f'{mid}: minuto mancante in evento {e["type"]} (ammesso solo per i cartellini)')
     if ev is None:
         errors.append(f'{mid}: events mancante')
+    elif m.get('awarded'):
+        pass  # risultato a tavolino: i gol non corrispondono al punteggio
     else:
         bol_home = m['home'].strip() == 'Bologna'
         def goals(max_min=None, min_min=None):

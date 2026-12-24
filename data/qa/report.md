@@ -1,13 +1,46 @@
 # Report controlli
 
-- partite: 3818 (arricchite: 3768, solo seed: 50)
+- partite: 3851 (arricchite: 3801, solo seed: 50)
 - errori: 0
-- avvisi: 2951
+- avvisi: 2984
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1928-09-30-lazio-divisione-nazionale: id diretta mancante
+- 1928-10-07-venezia-divisione-nazionale: id diretta mancante
+- 1928-10-21-reggiana-divisione-nazionale: id diretta mancante
+- 1928-10-28-biellese-divisione-nazionale: id diretta mancante
+- 1928-11-01-napoli-divisione-nazionale: id diretta mancante
+- 1928-11-05-inter-divisione-nazionale: id diretta mancante
+- 1928-11-18-juventus-divisione-nazionale: id diretta mancante
+- 1928-11-25-fiorentina-divisione-nazionale: id diretta mancante
+- 1928-12-09-pistoiese-divisione-nazionale: id diretta mancante
+- 1928-12-16-cremonese-divisione-nazionale: id diretta mancante
+- 1928-12-23-pro-vercelli-divisione-nazionale: id diretta mancante
+- 1929-01-06-verona-divisione-nazionale: id diretta mancante
+- 1929-01-13-genoa-divisione-nazionale: id diretta mancante
+- 1929-01-20-fiumana-divisione-nazionale: id diretta mancante
+- 1929-02-03-lazio-divisione-nazionale: id diretta mancante
+- 1929-02-10-venezia-divisione-nazionale: id diretta mancante
+- 1929-02-17-reggiana-divisione-nazionale: id diretta mancante
+- 1929-02-24-biellese-divisione-nazionale: id diretta mancante
+- 1929-03-17-napoli-divisione-nazionale: id diretta mancante
+- 1929-03-19-brescia-divisione-nazionale: id diretta mancante
+- 1929-03-31-inter-divisione-nazionale: id diretta mancante
+- 1929-04-14-juventus-divisione-nazionale: id diretta mancante
+- 1929-04-21-fiorentina-divisione-nazionale: id diretta mancante
+- 1929-05-12-cremonese-divisione-nazionale: id diretta mancante
+- 1929-05-19-pro-vercelli-divisione-nazionale: id diretta mancante
+- 1929-05-26-verona-divisione-nazionale: id diretta mancante
+- 1929-05-30-pistoiese-divisione-nazionale: id diretta mancante
+- 1929-06-02-genoa-divisione-nazionale: id diretta mancante
+- 1929-06-09-fiumana-divisione-nazionale: id diretta mancante
+- 1929-06-16-brescia-divisione-nazionale: id diretta mancante
+- 1929-06-23-torino-divisione-nazionale: id diretta mancante
+- 1929-06-30-torino-divisione-nazionale: id diretta mancante
+- 1929-07-07-torino-divisione-nazionale: id diretta mancante
 - 1929-10-06-lazio-serie-a: id diretta mancante
 - 1929-10-13-triestina-serie-a: id diretta mancante
 - 1929-10-20-inter-serie-a: id diretta mancante
