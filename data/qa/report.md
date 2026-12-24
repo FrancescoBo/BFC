@@ -1,13 +1,15 @@
 # Report controlli
 
-- partite: 4087 (arricchite: 4023, solo seed: 64)
+- partite: 4127 (arricchite: 4025, solo seed: 102)
 - errori: 0
-- avvisi: 3206
+- avvisi: 3208
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1910-03-20-sempre-avanti-terza-categoria: id diretta mancante
+- 1910-03-20-virtus-bologna-terza-categoria: id diretta mancante
 - 1919-10-12-gs-bolognese-prima-divisione: id diretta mancante
 - 1919-10-19-carpi-prima-divisione: id diretta mancante
 - 1919-10-26-nazionale-emilia-prima-divisione: id diretta mancante
