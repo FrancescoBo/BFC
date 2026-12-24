@@ -1,0 +1,2602 @@
+{
+  "season": "1934/35",
+  "matches": [
+    {
+      "id": "1934-09-30-sampierdarenese-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1934-09-30",
+      "home": "Sampierdarenese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Genova",
+      "num": 490,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Comini C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-10-07-torino-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1934-10-07",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 491,
+      "mins": {
+        "gianni-mario": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "spivach-aldo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "spivach-aldo",
+          "player_name": "Spivach A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Silano O.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "spivach-aldo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-10-14-lazio-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1934-10-14",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Roma",
+      "num": 492,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "spivach-aldo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Piola S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ninão",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "spivach-aldo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-10-21-inter-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1934-10-21",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 493,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-11-04-livorno-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1934-11-04",
+      "home": "Livorno",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Livorno",
+      "num": 494,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lami P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Busoni G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-11-18-triestina-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1934-11-18",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 495,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "sansone-raffaele": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mian G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Simonetti R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Simonetti R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "sansone-raffaele",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-11-25-palermo-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1934-11-25",
+      "home": "Palermo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Palermo",
+      "num": 496,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "spivach-aldo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "gasperi-felice",
+          "player_name": "Gasperi F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "spivach-aldo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-12-02-alessandria-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1934-12-02",
+      "home": "Alessandria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Alessandria",
+      "num": 497,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "spivach-aldo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gardini M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Notti A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "spivach-aldo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-12-16-juventus-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1934-12-16",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 498,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-12-23-roma-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1934-12-23",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Roma",
+      "num": 499,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bernardini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-01-06-milan-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1935-01-06",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          6,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 500,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Arcari P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bonizzoni G.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "sansone-raffaele",
+          "player_name": "Sansone R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Moretti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Moretti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-01-13-pro-vercelli-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1935-01-13",
+      "home": "Pro Vercelli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Vercelli",
+      "num": 501,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Casalino L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Degara L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-01-20-fiorentina-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1935-01-20",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 502,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gringa C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-01-27-brescia-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1935-01-27",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Brescia",
+      "num": 503,
+      "mins": {
+        "gianni-mario": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "spivach-aldo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marini N.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "spivach-aldo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-02-03-napoli-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1935-02-03",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 504,
+      "mins": {
+        "gianni-mario": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "frigeri-alberto": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "frigeri-alberto",
+          "player_name": "Frigeri A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "frigeri-alberto",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-02-10-sampierdarenese-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1935-02-10",
+      "home": "Bologna",
+      "away": "Sampierdarenese",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 505,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "frigeri-alberto": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Comini C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "frigeri-alberto",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-02-24-torino-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1935-02-24",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Torino",
+      "num": 506,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-03-03-lazio-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1935-03-03",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 507,
+      "mins": {
+        "gianni-mario": 90,
+        "fiorini-dino": 90,
+        "bernardi-ruggero": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ninão",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Levratto V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "fiorini-dino",
+          "bernardi-ruggero",
+          "donati-aldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-03-10-inter-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1935-03-10",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Milano",
+      "num": 508,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Agosteo P.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-03-17-livorno-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1935-03-17",
+      "home": "Bologna",
+      "away": "Livorno",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 509,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "fiorini-dino",
+          "player_name": "Fiorini D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-03-31-triestina-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1935-03-31",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Trieste",
+      "num": 510,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mian G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-04-07-palermo-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1935-04-07",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 511,
+      "mins": {
+        "gianni-mario": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "montesanto-mario": 90,
+        "sansone-raffaele": 90,
+        "spivach-aldo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "montesanto-mario",
+          "sansone-raffaele",
+          "spivach-aldo",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-04-14-alessandria-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1935-04-14",
+      "home": "Bologna",
+      "away": "Alessandria",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 512,
+      "mins": {
+        "gianni-mario": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "sansone-raffaele": 90,
+        "spivach-aldo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "spivach-aldo",
+          "player_name": "Spivach A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "spivach-aldo",
+          "player_name": "Spivach A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riccardi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cattaneo R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Notti A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "sansone-raffaele",
+          "player_name": "Sansone R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "martelli-gastone",
+          "montesanto-mario",
+          "sansone-raffaele",
+          "spivach-aldo",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-04-21-juventus-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1935-04-21",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Torino",
+      "num": 513,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "spivach-aldo": 90,
+        "reguzzoni-carlo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Varglien G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "spivach-aldo",
+          "reguzzoni-carlo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-04-28-roma-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1935-04-28",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 514,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "spivach-aldo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Scaramelli F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "spivach-aldo",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-05-05-milan-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1935-05-05",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Milano",
+      "num": 515,
+      "mins": {
+        "gianni-mario": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "spivach-aldo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "martelli-gastone",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "spivach-aldo",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-05-13-pro-vercelli-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1935-05-13",
+      "home": "Bologna",
+      "away": "Pro Vercelli",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 516,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "corsi-giordano",
+          "player_name": "Corsi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "fiorini-dino",
+          "donati-aldo",
+          "martelli-gastone",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-05-19-fiorentina-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1935-05-19",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Firenze",
+      "num": 517,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "spivach-aldo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Viani II",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "martelli-gastone",
+          "montesanto-mario",
+          "corsi-giordano",
+          "spivach-aldo",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-05-26-brescia-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1935-05-26",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Bologna",
+      "num": 518,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "fiorini-dino",
+          "player_name": "Fiorini D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "martelli-gastone",
+          "montesanto-mario",
+          "corsi-giordano",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1935-06-02-napoli-serie-a",
+      "season": "1934/35",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1935-06-02",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "weisz-arpad",
+      "city": "Napoli",
+      "num": 519,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "sansone-raffaele": 90,
+        "casadio-tolmino": 90,
+        "spivach-aldo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Buscaglia C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "spivach-aldo",
+          "player_name": "Spivach A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "martelli-gastone",
+          "sansone-raffaele",
+          "casadio-tolmino",
+          "spivach-aldo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

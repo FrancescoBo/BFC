@@ -1,13 +1,43 @@
 # Report controlli
 
-- partite: 3606 (arricchite: 3556, solo seed: 50)
+- partite: 3636 (arricchite: 3586, solo seed: 50)
 - errori: 0
-- avvisi: 2739
+- avvisi: 2769
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1934-09-30-sampierdarenese-serie-a: id diretta mancante
+- 1934-10-07-torino-serie-a: id diretta mancante
+- 1934-10-14-lazio-serie-a: id diretta mancante
+- 1934-10-21-inter-serie-a: id diretta mancante
+- 1934-11-04-livorno-serie-a: id diretta mancante
+- 1934-11-18-triestina-serie-a: id diretta mancante
+- 1934-11-25-palermo-serie-a: id diretta mancante
+- 1934-12-02-alessandria-serie-a: id diretta mancante
+- 1934-12-16-juventus-serie-a: id diretta mancante
+- 1934-12-23-roma-serie-a: id diretta mancante
+- 1935-01-06-milan-serie-a: id diretta mancante
+- 1935-01-13-pro-vercelli-serie-a: id diretta mancante
+- 1935-01-20-fiorentina-serie-a: id diretta mancante
+- 1935-01-27-brescia-serie-a: id diretta mancante
+- 1935-02-03-napoli-serie-a: id diretta mancante
+- 1935-02-10-sampierdarenese-serie-a: id diretta mancante
+- 1935-02-24-torino-serie-a: id diretta mancante
+- 1935-03-03-lazio-serie-a: id diretta mancante
+- 1935-03-10-inter-serie-a: id diretta mancante
+- 1935-03-17-livorno-serie-a: id diretta mancante
+- 1935-03-31-triestina-serie-a: id diretta mancante
+- 1935-04-07-palermo-serie-a: id diretta mancante
+- 1935-04-14-alessandria-serie-a: id diretta mancante
+- 1935-04-21-juventus-serie-a: id diretta mancante
+- 1935-04-28-roma-serie-a: id diretta mancante
+- 1935-05-05-milan-serie-a: id diretta mancante
+- 1935-05-13-pro-vercelli-serie-a: id diretta mancante
+- 1935-05-19-fiorentina-serie-a: id diretta mancante
+- 1935-05-26-brescia-serie-a: id diretta mancante
+- 1935-06-02-napoli-serie-a: id diretta mancante
 - 1935-09-22-genoa-serie-a: id diretta mancante
 - 1935-09-29-fiorentina-serie-a: id diretta mancante
 - 1935-10-06-inter-serie-a: id diretta mancante
