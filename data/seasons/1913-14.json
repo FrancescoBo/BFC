@@ -100,11 +100,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": null,
       "city": "Verona",
       "num": 26,
-      "mins": {},
+      "mins": {
+        "fontana-antonio-lazzaro": 90,
+        "donati-gino": 90,
+        "gazzotti": 90,
+        "alberti-guido": 90,
+        "fini-ugo": 90,
+        "rusconi": 90,
+        "brune-antonio": 90,
+        "pozzi-fernando": 90,
+        "badini-angelo": 90,
+        "sala-ernesto": 90,
+        "della-valle-mario": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -208,7 +220,19 @@
         }
       ],
       "lineups": {
-        "starters": [],
+        "starters": [
+          "fontana-antonio-lazzaro",
+          "donati-gino",
+          "gazzotti",
+          "alberti-guido",
+          "fini-ugo",
+          "rusconi",
+          "brune-antonio",
+          "pozzi-fernando",
+          "badini-angelo",
+          "sala-ernesto",
+          "della-valle-mario"
+        ],
         "bench": []
       },
       "subs": []
@@ -738,11 +762,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": null,
       "city": "Bologna",
       "num": 34,
-      "mins": {},
+      "mins": {
+        "fontana-antonio-lazzaro": 90,
+        "panza-lino": 90,
+        "palmieri-pietro": 90,
+        "sala-ernesto": 90,
+        "della-valle-guido": 90,
+        "fini-ugo": 90,
+        "donati-gino": 90,
+        "rivas-natalio": 90,
+        "badini-angelo": 90,
+        "badini-emilio": 90,
+        "brune-antonio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -786,7 +822,19 @@
         }
       ],
       "lineups": {
-        "starters": [],
+        "starters": [
+          "fontana-antonio-lazzaro",
+          "panza-lino",
+          "palmieri-pietro",
+          "sala-ernesto",
+          "della-valle-guido",
+          "fini-ugo",
+          "donati-gino",
+          "rivas-natalio",
+          "badini-angelo",
+          "badini-emilio",
+          "brune-antonio"
+        ],
         "bench": []
       },
       "subs": []

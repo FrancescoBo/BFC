@@ -24,11 +24,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": null,
       "city": "Bologna",
       "num": 9,
-      "mins": {},
+      "mins": {
+        "guardigli-enrico": 90,
+        "malfatti-domenico": 90,
+        "palmieri-pietro": 90,
+        "chiara-salvatore": 90,
+        "della-valle-guido": 90,
+        "gradi-arrigo": 90,
+        "donati-gino": 90,
+        "bernabeu-antonio": 90,
+        "de-martinis": 90,
+        "pessarelli-alfonso": 90,
+        "rivas-natalio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -72,7 +84,19 @@
         }
       ],
       "lineups": {
-        "starters": [],
+        "starters": [
+          "guardigli-enrico",
+          "malfatti-domenico",
+          "palmieri-pietro",
+          "chiara-salvatore",
+          "della-valle-guido",
+          "gradi-arrigo",
+          "donati-gino",
+          "bernabeu-antonio",
+          "de-martinis",
+          "pessarelli-alfonso",
+          "rivas-natalio"
+        ],
         "bench": []
       },
       "subs": []
@@ -252,11 +276,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": null,
       "city": "Verona",
       "num": 12,
-      "mins": {},
+      "mins": {
+        "guardigli-enrico": 90,
+        "malfatti-domenico": 90,
+        "palmieri-pietro": 90,
+        "chiara-salvatore": 90,
+        "della-valle-guido": 90,
+        "gradi-arrigo": 90,
+        "donati-gino": 90,
+        "bernabeu-antonio": 90,
+        "de-martinis": 90,
+        "pessarelli-alfonso": 90,
+        "rivas-natalio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -290,7 +326,19 @@
         }
       ],
       "lineups": {
-        "starters": [],
+        "starters": [
+          "guardigli-enrico",
+          "malfatti-domenico",
+          "palmieri-pietro",
+          "chiara-salvatore",
+          "della-valle-guido",
+          "gradi-arrigo",
+          "donati-gino",
+          "bernabeu-antonio",
+          "de-martinis",
+          "pessarelli-alfonso",
+          "rivas-natalio"
+        ],
         "bench": []
       },
       "subs": []

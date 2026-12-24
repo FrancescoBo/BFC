@@ -120,11 +120,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": null,
       "city": "Vicenza",
       "num": 4,
-      "mins": {},
+      "mins": {
+        "orlandi": 90,
+        "chiara-salvatore": 90,
+        "malfatti-domenico": 90,
+        "nanni-guido": 90,
+        "della-valle-guido": 90,
+        "bignardi": 90,
+        "pessarelli-alfonso": 90,
+        "gradi-arrigo": 90,
+        "bernabeu-antonio": 90,
+        "rauch-louis": 90,
+        "donati-gino": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -198,7 +210,19 @@
         }
       ],
       "lineups": {
-        "starters": [],
+        "starters": [
+          "orlandi",
+          "chiara-salvatore",
+          "malfatti-domenico",
+          "nanni-guido",
+          "della-valle-guido",
+          "bignardi",
+          "pessarelli-alfonso",
+          "gradi-arrigo",
+          "bernabeu-antonio",
+          "rauch-louis",
+          "donati-gino"
+        ],
         "bench": []
       },
       "subs": []
@@ -226,11 +250,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": null,
       "city": "Verona",
       "num": 5,
-      "mins": {},
+      "mins": {
+        "orlandi": 90,
+        "chiara-salvatore": 90,
+        "malfatti-domenico": 90,
+        "nanni-guido": 90,
+        "della-valle-guido": 90,
+        "bignardi": 90,
+        "donati-gino": 90,
+        "rauch-louis": 90,
+        "bernabeu-antonio": 90,
+        "gradi-arrigo": 90,
+        "pessarelli-alfonso": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -284,7 +320,19 @@
         }
       ],
       "lineups": {
-        "starters": [],
+        "starters": [
+          "orlandi",
+          "chiara-salvatore",
+          "malfatti-domenico",
+          "nanni-guido",
+          "della-valle-guido",
+          "bignardi",
+          "donati-gino",
+          "rauch-louis",
+          "bernabeu-antonio",
+          "gradi-arrigo",
+          "pessarelli-alfonso"
+        ],
         "bench": []
       },
       "subs": []
@@ -378,11 +426,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": null,
       "city": "Bologna",
       "num": 7,
-      "mins": {},
+      "mins": {
+        "orlandi": 90,
+        "chiara-salvatore": 90,
+        "della-valle-guido": 90,
+        "bignardi": 90,
+        "nanni-guido": 90,
+        "pessarelli-alfonso": 90,
+        "donati-gino": 90,
+        "venzo": 90,
+        "bernabeu-antonio": 90,
+        "gradi-arrigo": 90,
+        "rivas-natalio": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -426,7 +486,19 @@
         }
       ],
       "lineups": {
-        "starters": [],
+        "starters": [
+          "orlandi",
+          "chiara-salvatore",
+          "della-valle-guido",
+          "bignardi",
+          "nanni-guido",
+          "pessarelli-alfonso",
+          "donati-gino",
+          "venzo",
+          "bernabeu-antonio",
+          "gradi-arrigo",
+          "rivas-natalio"
+        ],
         "bench": []
       },
       "subs": []
@@ -454,11 +526,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": null,
       "city": "Bologna",
       "num": 8,
-      "mins": {},
+      "mins": {
+        "orlandi": 90,
+        "chiara-salvatore": 90,
+        "bignardi": 90,
+        "della-valle-guido": 90,
+        "nanni-guido": 90,
+        "pessarelli-alfonso": 90,
+        "donati-gino": 90,
+        "rauch-louis": 90,
+        "bernabeu-antonio": 90,
+        "gradi-arrigo": 90,
+        "muller": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -466,7 +550,7 @@
           "extra": null,
           "team": "OPP",
           "player": null,
-          "player_name": "Bernini",
+          "player_name": "Benini",
           "assist": null,
           "kind": "open"
         },
@@ -522,7 +606,19 @@
         }
       ],
       "lineups": {
-        "starters": [],
+        "starters": [
+          "orlandi",
+          "chiara-salvatore",
+          "bignardi",
+          "della-valle-guido",
+          "nanni-guido",
+          "pessarelli-alfonso",
+          "donati-gino",
+          "rauch-louis",
+          "bernabeu-antonio",
+          "gradi-arrigo",
+          "muller"
+        ],
         "bench": []
       },
       "subs": []

@@ -633,11 +633,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": null,
       "city": "Bologna",
       "num": 49,
-      "mins": {},
+      "mins": {
+        "fontana-antonio-lazzaro": 90,
+        "palmieri-pietro": 90,
+        "guardigli-enrico": 90,
+        "rivas-natalio": 90,
+        "badini-angelo": 90,
+        "gnudi": 90,
+        "della-valle-mario": 90,
+        "bernini-celso": 90,
+        "bianchi-agostino": 90,
+        "badini-emilio": 90,
+        "pozzi-fernando": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -651,7 +663,19 @@
         }
       ],
       "lineups": {
-        "starters": [],
+        "starters": [
+          "fontana-antonio-lazzaro",
+          "palmieri-pietro",
+          "guardigli-enrico",
+          "rivas-natalio",
+          "badini-angelo",
+          "gnudi",
+          "della-valle-mario",
+          "bernini-celso",
+          "bianchi-agostino",
+          "badini-emilio",
+          "pozzi-fernando"
+        ],
         "bench": []
       },
       "subs": []

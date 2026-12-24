@@ -263,11 +263,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": null,
       "city": "Bologna",
       "num": 18,
-      "mins": {},
+      "mins": {
+        "guardigli-enrico": 90,
+        "grazzi-aldo": 90,
+        "palmieri-pietro": 90,
+        "roveri": 90,
+        "zappoli-italo": 90,
+        "pessarelli-alfonso": 90,
+        "fiorio": 90,
+        "alberti-guido": 90,
+        "venzo": 90,
+        "rivas-natalio": 90,
+        "pera": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -301,7 +313,19 @@
         }
       ],
       "lineups": {
-        "starters": [],
+        "starters": [
+          "guardigli-enrico",
+          "grazzi-aldo",
+          "palmieri-pietro",
+          "roveri",
+          "zappoli-italo",
+          "pessarelli-alfonso",
+          "fiorio",
+          "alberti-guido",
+          "venzo",
+          "rivas-natalio",
+          "pera"
+        ],
         "bench": []
       },
       "subs": []
@@ -644,11 +668,23 @@
       },
       "excel_score": null,
       "diretta": null,
-      "status": "seed",
+      "status": "enriched",
       "coach": null,
       "city": "Verona",
       "num": 23,
-      "mins": {},
+      "mins": {
+        "guardigli-enrico": 90,
+        "grazzi-aldo": 90,
+        "palmieri-pietro": 90,
+        "linardi": 90,
+        "zappoli-italo": 90,
+        "pessarelli-alfonso": 90,
+        "alberti-guido": 90,
+        "nanni-guido": 90,
+        "sala-ernesto": 90,
+        "rivas-natalio": 90,
+        "gnudi": 90
+      },
       "events": [
         {
           "type": "goal",
@@ -682,7 +718,19 @@
         }
       ],
       "lineups": {
-        "starters": [],
+        "starters": [
+          "guardigli-enrico",
+          "grazzi-aldo",
+          "palmieri-pietro",
+          "linardi",
+          "zappoli-italo",
+          "pessarelli-alfonso",
+          "alberti-guido",
+          "nanni-guido",
+          "sala-ernesto",
+          "rivas-natalio",
+          "gnudi"
+        ],
         "bench": []
       },
       "subs": []
