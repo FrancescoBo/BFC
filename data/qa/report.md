@@ -3,7 +3,7 @@
 - partite: 4130 (arricchite: 4040, solo seed: 90)
 - errori: 0
 - avvisi: 3221
-- differenze di minuti Excel vs ricostruiti: 3 (vedi minutes_diff.csv)
+- differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
