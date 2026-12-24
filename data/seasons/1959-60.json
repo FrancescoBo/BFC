@@ -507,7 +507,6 @@
       "coach": "allasio-federico",
       "city": "Bologna",
       "num": 1316,
-      "goals_unknown": true,
       "mins": {
         "santarelli-attilio": 90,
         "capra-bruno": 90,
@@ -521,7 +520,16 @@
         "pivatelli-gino": 90,
         "campana-sergio": 90
       },
-      "events": [],
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "team": "BOL",
+          "player": "campana-sergio",
+          "player_name": "Campana S.",
+          "kind": "open"
+        }
+      ],
       "lineups": {
         "starters": [
           "santarelli-attilio",
@@ -538,7 +546,8 @@
         ],
         "bench": []
       },
-      "subs": []
+      "subs": [],
+      "goal_minutes_unknown": true
     },
     {
       "id": "1959-11-08-palermo-serie-a",
