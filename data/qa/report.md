@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 3678 (arricchite: 3628, solo seed: 50)
+- partite: 3712 (arricchite: 3662, solo seed: 50)
 - errori: 0
-- avvisi: 2811
+- avvisi: 2845
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1932-09-18-padova-serie-a: id diretta mancante
+- 1932-09-25-bari-serie-a: id diretta mancante
+- 1932-10-02-palermo-serie-a: id diretta mancante
+- 1932-10-09-torino-serie-a: id diretta mancante
+- 1932-10-16-genoa-serie-a: id diretta mancante
+- 1932-10-23-pro-vercelli-serie-a: id diretta mancante
+- 1932-11-06-roma-serie-a: id diretta mancante
+- 1932-11-13-fiorentina-serie-a: id diretta mancante
+- 1932-11-20-inter-serie-a: id diretta mancante
+- 1932-12-04-napoli-serie-a: id diretta mancante
+- 1932-12-11-casale-serie-a: id diretta mancante
+- 1932-12-18-alessandria-serie-a: id diretta mancante
+- 1933-01-08-milan-serie-a: id diretta mancante
+- 1933-01-15-juventus-serie-a: id diretta mancante
+- 1933-01-22-pro-patria-serie-a: id diretta mancante
+- 1933-01-29-lazio-serie-a: id diretta mancante
+- 1933-02-05-triestina-serie-a: id diretta mancante
+- 1933-02-19-padova-serie-a: id diretta mancante
+- 1933-02-26-bari-serie-a: id diretta mancante
+- 1933-03-05-palermo-serie-a: id diretta mancante
+- 1933-03-12-torino-serie-a: id diretta mancante
+- 1933-03-19-genoa-serie-a: id diretta mancante
+- 1933-03-26-pro-vercelli-serie-a: id diretta mancante
+- 1933-04-09-roma-serie-a: id diretta mancante
+- 1933-04-16-fiorentina-serie-a: id diretta mancante
+- 1933-04-23-inter-serie-a: id diretta mancante
+- 1933-04-30-napoli-serie-a: id diretta mancante
+- 1933-05-21-casale-serie-a: id diretta mancante
+- 1933-05-25-alessandria-serie-a: id diretta mancante
+- 1933-05-28-milan-serie-a: id diretta mancante
+- 1933-06-04-juventus-serie-a: id diretta mancante
+- 1933-06-16-pro-patria-serie-a: id diretta mancante
+- 1933-06-18-lazio-serie-a: id diretta mancante
+- 1933-06-25-triestina-serie-a: id diretta mancante
 - 1933-09-10-alessandria-serie-a: id diretta mancante
 - 1933-09-17-palermo-serie-a: id diretta mancante
 - 1933-09-24-milan-serie-a: id diretta mancante
