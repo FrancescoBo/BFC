@@ -1,13 +1,51 @@
 # Report controlli
 
-- partite: 3712 (arricchite: 3662, solo seed: 50)
+- partite: 3750 (arricchite: 3700, solo seed: 50)
 - errori: 0
-- avvisi: 2845
+- avvisi: 2883
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1931-09-20-pro-vercelli-serie-a: id diretta mancante
+- 1931-09-27-bari-serie-a: id diretta mancante
+- 1931-10-04-lazio-serie-a: id diretta mancante
+- 1931-10-11-fiorentina-serie-a: id diretta mancante
+- 1931-10-18-torino-serie-a: id diretta mancante
+- 1931-10-25-milan-serie-a: id diretta mancante
+- 1931-11-01-roma-serie-a: id diretta mancante
+- 1931-11-08-genoa-serie-a: id diretta mancante
+- 1931-11-22-inter-serie-a: id diretta mancante
+- 1931-11-29-modena-serie-a: id diretta mancante
+- 1931-12-06-juventus-serie-a: id diretta mancante
+- 1931-12-20-pro-patria-serie-a: id diretta mancante
+- 1931-12-27-brescia-serie-a: id diretta mancante
+- 1932-01-03-triestina-serie-a: id diretta mancante
+- 1932-01-10-alessandria-serie-a: id diretta mancante
+- 1932-01-17-casale-serie-a: id diretta mancante
+- 1932-01-24-napoli-serie-a: id diretta mancante
+- 1932-01-31-pro-vercelli-serie-a: id diretta mancante
+- 1932-02-07-bari-serie-a: id diretta mancante
+- 1932-02-21-lazio-serie-a: id diretta mancante
+- 1932-02-28-fiorentina-serie-a: id diretta mancante
+- 1932-03-06-torino-serie-a: id diretta mancante
+- 1932-03-13-milan-serie-a: id diretta mancante
+- 1932-03-27-roma-serie-a: id diretta mancante
+- 1932-04-03-genoa-serie-a: id diretta mancante
+- 1932-04-17-inter-serie-a: id diretta mancante
+- 1932-04-24-modena-serie-a: id diretta mancante
+- 1932-05-01-juventus-serie-a: id diretta mancante
+- 1932-05-15-pro-patria-serie-a: id diretta mancante
+- 1932-05-22-brescia-serie-a: id diretta mancante
+- 1932-05-26-triestina-serie-a: id diretta mancante
+- 1932-05-29-alessandria-serie-a: id diretta mancante
+- 1932-06-05-casale-serie-a: id diretta mancante
+- 1932-06-12-napoli-serie-a: id diretta mancante
+- 1932-06-19-sparta-praga-mitropa: id diretta mancante
+- 1932-06-28-sparta-praga-mitropa: id diretta mancante
+- 1932-07-10-first-vienna-mitropa: id diretta mancante
+- 1932-07-17-first-vienna-mitropa: id diretta mancante
 - 1932-09-18-padova-serie-a: id diretta mancante
 - 1932-09-25-bari-serie-a: id diretta mancante
 - 1932-10-02-palermo-serie-a: id diretta mancante
