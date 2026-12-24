@@ -2508,6 +2508,662 @@
           "reason": "Condotta antisportiva"
         }
       ]
+    },
+    {
+      "id": "2026-12-12-como-serie-a",
+      "season": "2026/27",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "2026-12-12",
+      "home": "Como",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": "nebCGv8U",
+      "status": "enriched",
+      "mins": {
+        "skorupski-lukasz": 90,
+        "darmian-matteo": 90,
+        "casale-nicolo": 60,
+        "theate-arthur": 90,
+        "zortea-nadir": 90,
+        "ferguson-lewis": 83,
+        "pobega-tommaso": 71,
+        "miranda-juan": 71,
+        "orsolini-riccardo": 60,
+        "odgaard-jens": 90,
+        "cambiaghi-nicolo": 90,
+        "helland-eivind": 31,
+        "bernardeschi-federico": 31,
+        "moro-nikola": 20,
+        "alhassane-rahim": 20,
+        "libra-marco": 8
+      },
+      "coach": "palladino-raffaele",
+      "num": 4114,
+      "city": "Como",
+      "lineups": {
+        "starters": [
+          "skorupski-lukasz",
+          "darmian-matteo",
+          "casale-nicolo",
+          "theate-arthur",
+          "zortea-nadir",
+          "ferguson-lewis",
+          "pobega-tommaso",
+          "miranda-juan",
+          "orsolini-riccardo",
+          "odgaard-jens",
+          "cambiaghi-nicolo"
+        ],
+        "bench": [
+          "alhassane-rahim",
+          "amondarain-mikel",
+          "bernardeschi-federico",
+          "de-silvestri-lorenzo",
+          "dovbyk-artem",
+          "el-azzouzi-oussama",
+          "helland-eivind",
+          "happonen-ukko",
+          "heggem-torbjorn",
+          "libra-marco",
+          "mbangula-tshifunda-samuel",
+          "moro-nikola",
+          "pessina-massimo",
+          "piccoli-roberto"
+        ]
+      },
+      "subs": [
+        {
+          "min": 60,
+          "extra": null,
+          "in": "helland-eivind",
+          "out": "casale-nicolo"
+        },
+        {
+          "min": 60,
+          "extra": null,
+          "in": "bernardeschi-federico",
+          "out": "orsolini-riccardo"
+        },
+        {
+          "min": 71,
+          "extra": null,
+          "in": "moro-nikola",
+          "out": "pobega-tommaso"
+        },
+        {
+          "min": 71,
+          "extra": null,
+          "in": "alhassane-rahim",
+          "out": "miranda-juan"
+        },
+        {
+          "min": 83,
+          "extra": null,
+          "in": "libra-marco",
+          "out": "ferguson-lewis"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "ferguson-lewis",
+          "player_name": "Ferguson L.",
+          "assist": "miranda-juan",
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "casale-nicolo",
+          "player_name": "Casale N.",
+          "reason": "Atterramento"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Addai J.",
+          "reason": "Eccesso di Foga"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "pobega-tommaso",
+          "player_name": "Pobega T.",
+          "reason": "Atterramento, Salterà la prossima partita"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ramon J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Valle A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 90,
+          "extra": 2,
+          "team": "BOL",
+          "player": "theate-arthur",
+          "player_name": "Theate A.",
+          "reason": "Atterramento"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-palermo-coppa-italia",
+      "season": "2026/27",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Ottavi di finale",
+        "stage": "r16",
+        "number": null,
+        "leg": null
+      },
+      "date": "2026-12-15",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": [
+          2,
+          1
+        ]
+      },
+      "excel_score": null,
+      "diretta": "dpdhYCmn",
+      "status": "enriched",
+      "mins": {
+        "skorupski-lukasz": 90,
+        "heggem-torbjorn": 90,
+        "casale-nicolo": 90,
+        "theate-arthur": 76,
+        "zortea-nadir": 90,
+        "moro-nikola": 76,
+        "pobega-tommaso": 90,
+        "darmian-matteo": 90,
+        "bernardeschi-federico": 64,
+        "mbangula-tshifunda-samuel": 90,
+        "piccoli-roberto": 64,
+        "odgaard-jens": 22,
+        "orsolini-riccardo": 27,
+        "el-azzouzi-oussama": 15,
+        "cambiaghi-nicolo": 15,
+        "dovbyk-artem": 6
+      },
+      "coach": "palladino-raffaele",
+      "num": 4115,
+      "city": "Bologna",
+      "lineups": {
+        "starters": [
+          "skorupski-lukasz",
+          "heggem-torbjorn",
+          "casale-nicolo",
+          "theate-arthur",
+          "zortea-nadir",
+          "moro-nikola",
+          "pobega-tommaso",
+          "darmian-matteo",
+          "bernardeschi-federico",
+          "mbangula-tshifunda-samuel",
+          "piccoli-roberto"
+        ],
+        "bench": [
+          "amondarain-mikel",
+          "cambiaghi-nicolo",
+          "de-silvestri-lorenzo",
+          "dovbyk-artem",
+          "el-azzouzi-oussama",
+          "helland-eivind",
+          "happonen-ukko",
+          "libra-marco",
+          "odgaard-jens",
+          "orsolini-riccardo",
+          "pessina-massimo",
+          "vitik-martin"
+        ]
+      },
+      "subs": [
+        {
+          "min": 64,
+          "extra": null,
+          "in": "odgaard-jens",
+          "out": "piccoli-roberto"
+        },
+        {
+          "min": 64,
+          "extra": null,
+          "in": "orsolini-riccardo",
+          "out": "bernardeschi-federico"
+        },
+        {
+          "min": 76,
+          "extra": null,
+          "in": "el-azzouzi-oussama",
+          "out": "moro-nikola"
+        },
+        {
+          "min": 76,
+          "extra": null,
+          "in": "cambiaghi-nicolo",
+          "out": "theate-arthur"
+        },
+        {
+          "min": 85,
+          "extra": null,
+          "in": "dovbyk-artem",
+          "out": "odgaard-jens"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "mbangula-tshifunda-samuel",
+          "player_name": "Mbangula S.",
+          "assist": "bernardeschi-federico",
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "piccoli-roberto",
+          "player_name": "Piccoli R.",
+          "reason": "Condotta antisportiva"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 45,
+          "extra": 1,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ceccaroni P.",
+          "reason": "Atterramento"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gabrielloni A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "cambiaghi-nicolo",
+          "player_name": "Cambiaghi N.",
+          "reason": "Simulazione"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 90,
+          "extra": 1,
+          "team": "BOL",
+          "player": "darmian-matteo",
+          "player_name": "Darmian M.",
+          "reason": "Trattenuta"
+        }
+      ],
+      "shootout": [
+        {
+          "seq": 1,
+          "n": 1,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pohjanpalo J.",
+          "scored": false
+        },
+        {
+          "seq": 2,
+          "n": 1,
+          "team": "BOL",
+          "player": "mbangula-tshifunda-samuel",
+          "player_name": "Mbangula S.",
+          "scored": true
+        },
+        {
+          "seq": 3,
+          "n": 2,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ranocchia F.",
+          "scored": false
+        },
+        {
+          "seq": 4,
+          "n": 2,
+          "team": "BOL",
+          "player": "dovbyk-artem",
+          "player_name": "Dovbyk A.",
+          "scored": false
+        },
+        {
+          "seq": 5,
+          "n": 3,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Augello T.",
+          "scored": false
+        },
+        {
+          "seq": 6,
+          "n": 3,
+          "team": "BOL",
+          "player": "heggem-torbjorn",
+          "player_name": "Heggem T.",
+          "scored": true
+        },
+        {
+          "seq": 7,
+          "n": 4,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Magnani G.",
+          "scored": true
+        },
+        {
+          "seq": 8,
+          "n": 4,
+          "team": "BOL",
+          "player": "pobega-tommaso",
+          "player_name": "Pobega T.",
+          "scored": false
+        },
+        {
+          "seq": 9,
+          "n": 5,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vavassori D.",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-fiorentina-serie-a",
+      "season": "2026/27",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "2026-12-20",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": "C0pkRULk",
+      "status": "enriched",
+      "mins": {
+        "skorupski-lukasz": 90,
+        "darmian-matteo": 62,
+        "casale-nicolo": 90,
+        "theate-arthur": 90,
+        "zortea-nadir": 46,
+        "el-azzouzi-oussama": 46,
+        "moro-nikola": 81,
+        "miranda-juan": 90,
+        "mbangula-tshifunda-samuel": 88,
+        "odgaard-jens": 90,
+        "cambiaghi-nicolo": 90,
+        "piccoli-roberto": 45,
+        "amondarain-mikel": 45,
+        "heggem-torbjorn": 29,
+        "bernardeschi-federico": 10,
+        "helland-eivind": 3
+      },
+      "coach": "palladino-raffaele",
+      "num": 4116,
+      "city": "Firenze",
+      "lineups": {
+        "starters": [
+          "skorupski-lukasz",
+          "darmian-matteo",
+          "casale-nicolo",
+          "theate-arthur",
+          "zortea-nadir",
+          "el-azzouzi-oussama",
+          "moro-nikola",
+          "miranda-juan",
+          "mbangula-tshifunda-samuel",
+          "odgaard-jens",
+          "cambiaghi-nicolo"
+        ],
+        "bench": [
+          "amondarain-mikel",
+          "badori-kwesi",
+          "bernardeschi-federico",
+          "de-silvestri-lorenzo",
+          "helland-eivind",
+          "happonen-ukko",
+          "heggem-torbjorn",
+          "libra-marco",
+          "lo-monaco-l",
+          "pessina-massimo",
+          "piccoli-roberto",
+          "vitik-martin"
+        ]
+      },
+      "subs": [
+        {
+          "min": 46,
+          "extra": null,
+          "in": "piccoli-roberto",
+          "out": "el-azzouzi-oussama"
+        },
+        {
+          "min": 46,
+          "extra": null,
+          "in": "amondarain-mikel",
+          "out": "zortea-nadir"
+        },
+        {
+          "min": 62,
+          "extra": null,
+          "in": "heggem-torbjorn",
+          "out": "darmian-matteo"
+        },
+        {
+          "min": 81,
+          "extra": null,
+          "in": "bernardeschi-federico",
+          "out": "moro-nikola"
+        },
+        {
+          "min": 88,
+          "extra": null,
+          "in": "helland-eivind",
+          "out": "mbangula-tshifunda-samuel"
+        }
+      ],
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pellegrino M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Dragusin R.",
+          "reason": "Atterramento"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "el-azzouzi-oussama",
+          "player_name": "El Azzouzi O.",
+          "reason": "Eccesso di Foga"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Viery",
+          "reason": "Condotta antisportiva"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "zortea-nadir",
+          "player_name": "Zortea N.",
+          "reason": "Atterramento"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 45,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Inao Oulai C.",
+          "reason": "Trattenuta"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "darmian-matteo",
+          "player_name": "Darmian M.",
+          "assist": "piccoli-roberto",
+          "kind": "open"
+        },
+        {
+          "type": "card",
+          "card": "second_yellow",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Inao Oulai C.",
+          "reason": "Trattenuta"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "darmian-matteo",
+          "player_name": "Darmian M.",
+          "reason": "Eccesso di Foga"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "piccoli-roberto",
+          "player_name": "Piccoli R.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "card",
+          "card": "yellow",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "miranda-juan",
+          "player_name": "Miranda J.",
+          "reason": "Condotta antisportiva"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "odgaard-jens",
+          "player_name": "Odgaard J.",
+          "assist": "mbangula-tshifunda-samuel",
+          "kind": "open"
+        }
+      ]
     }
   ]
 }
