@@ -33,7 +33,7 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 10,
           "extra": null,
           "team": "BOL",
           "player": "haller-helmut",
@@ -43,7 +43,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 40,
           "extra": null,
           "team": "BOL",
           "player": "nielsen-harald",
@@ -51,8 +51,7 @@
           "assist": null,
           "kind": "open"
         }
-      ],
-      "goal_minutes_unknown": true
+      ]
     },
     {
       "id": "1963-09-15-genoa-serie-a",

@@ -3318,36 +3318,35 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "BOL",
-          "player": "savoldi-giuseppe",
-          "player_name": "Savoldi G.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": null,
-          "extra": null,
-          "team": "BOL",
-          "player": "savoldi-giuseppe",
-          "player_name": "Savoldi G.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": null,
+          "min": 25,
           "extra": null,
           "team": "BOL",
           "player": "vavassori-giuseppe",
           "player_name": "Vavassori G.",
           "assist": null,
           "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "savoldi-giuseppe",
+          "player_name": "Savoldi G.",
+          "assist": null,
+          "kind": "open"
         }
-      ],
-      "goal_minutes_unknown": true
+      ]
     },
     {
       "id": "1969-06-17-zurigo-coppa-delle-alpi",
@@ -3471,7 +3470,7 @@
       "events": [
         {
           "type": "goal",
-          "min": null,
+          "min": 42,
           "extra": null,
           "team": "OPP",
           "player": null,
@@ -3481,7 +3480,7 @@
         },
         {
           "type": "goal",
-          "min": null,
+          "min": 56,
           "extra": null,
           "team": "BOL",
           "player": "savoldi-giuseppe",
@@ -3489,8 +3488,7 @@
           "assist": null,
           "kind": "open"
         }
-      ],
-      "goal_minutes_unknown": true
+      ]
     },
     {
       "id": "1969-06-24-alemannia-aquisgrana-coppa-delle-alpi",
