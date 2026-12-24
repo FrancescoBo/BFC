@@ -1,0 +1,3741 @@
+{
+  "season": "1933/34",
+  "matches": [
+    {
+      "id": "1933-09-10-alessandria-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1933-09-10",
+      "home": "Bologna",
+      "away": "Alessandria",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "gama-achille",
+      "city": "Bologna",
+      "num": 448,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Notti A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-09-17-palermo-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1933-09-17",
+      "home": "Palermo",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "gama-achille",
+      "city": "Palermo",
+      "num": 449,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Borel",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Scarone H.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "montesanto-mario",
+          "player_name": "Montesanto M.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-09-24-milan-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1933-09-24",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "gama-achille",
+      "city": "Bologna",
+      "num": 450,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "foglia-bruno",
+          "player_name": "Foglia B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "fiorini-dino",
+          "player_name": "Fiorini D.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "montesanto-mario",
+          "player_name": "Montesanto M.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "fiorini-dino",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-10-01-triestina-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1933-10-01",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "gama-achille",
+      "city": "Trieste",
+      "num": 451,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Niccolai R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-10-08-napoli-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1933-10-08",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "gama-achille",
+      "city": "Bologna",
+      "num": 452,
+      "mins": {
+        "gianni-mario": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "foglia-bruno",
+          "player_name": "Foglia B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-10-15-fiorentina-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1933-10-15",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "gama-achille",
+      "city": "Firenze",
+      "num": 453,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Viani II",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prendato G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prendato G.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-10-29-roma-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1933-10-29",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "gama-achille",
+      "city": "Bologna",
+      "num": 454,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-11-01-genoa-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1933-11-01",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "gama-achille",
+      "city": "Genova",
+      "num": 455,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrari G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-11-05-padova-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1933-11-05",
+      "home": "Bologna",
+      "away": "Padova",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "gama-achille",
+      "city": "Bologna",
+      "num": 456,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-11-12-torino-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1933-11-12",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "gama-achille",
+      "city": "Torino",
+      "num": 457,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-11-19-inter-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1933-11-19",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "gama-achille",
+      "city": "Bologna",
+      "num": 458,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Frione F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-11-26-casale-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1933-11-26",
+      "home": "Bologna",
+      "away": "Casale",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perin-bernardo",
+      "city": "Bologna",
+      "num": 459,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "trebbi-osvaldo": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "biavati-amedeo",
+          "player_name": "Biavati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "trebbi-osvaldo",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-12-10-brescia-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1933-12-10",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perin-bernardo",
+      "city": "Brescia",
+      "num": 460,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bonzi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "foglia-bruno",
+          "player_name": "Foglia B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 72,
+          "extra": null,
+          "team": "BOL",
+          "player": "foglia-bruno",
+          "player_name": "Foglia B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-12-21-juventus-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1933-12-21",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perin-bernardo",
+      "city": "Bologna",
+      "num": 461,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bertolini L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 58,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrari G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "montesanto-mario",
+          "player_name": "Montesanto M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-12-24-pro-vercelli-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1933-12-24",
+      "home": "Pro Vercelli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perin-bernardo",
+      "city": "Vercelli",
+      "num": 462,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Casalino L.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Casalino L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1933-12-31-lazio-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1933-12-31",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perin-bernardo",
+      "city": "Roma",
+      "num": 463,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Buscaglia P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Demaria A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Guarisi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-01-07-livorno-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1934-01-07",
+      "home": "Bologna",
+      "away": "Livorno",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perin-bernardo",
+      "city": "Bologna",
+      "num": 464,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 11,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-01-14-alessandria-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1934-01-14",
+      "home": "Alessandria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "perin-bernardo",
+      "city": "Alessandria",
+      "num": 465,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Milano L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Riccardi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-01-21-palermo-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1934-01-21",
+      "home": "Bologna",
+      "away": "Palermo",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 466,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "corsi-giordano",
+          "player_name": "Corsi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "gianni-mario",
+          "player_name": "Gianni M.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-01-28-milan-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1934-01-28",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Milano",
+      "num": 467,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Arcari P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-02-04-triestina-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1934-02-04",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 468,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-02-18-napoli-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1934-02-18",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Napoli",
+      "num": 469,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vojak A.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-02-25-fiorentina-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1934-02-25",
+      "home": "Bologna",
+      "away": "Fiorentina",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 470,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-03-04-roma-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1934-03-04",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Roma",
+      "num": 471,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-03-11-genoa-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1934-03-11",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 472,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "montesanto-mario",
+          "player_name": "Montesanto M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "monzeglio-eraldo",
+          "player_name": "Monzeglio E.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-03-18-padova-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1934-03-18",
+      "home": "Padova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Padova",
+      "num": 473,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "frigeri-alberto": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "frigeri-alberto",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-03-29-juventus-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1934-03-29",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Torino",
+      "num": 474,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "frigeri-alberto": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Borel F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Orsi R.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrari G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Monti L.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "frigeri-alberto",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-04-01-torino-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1934-04-01",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 475,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "frigeri-alberto": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "monzeglio-eraldo",
+          "player_name": "Monzeglio E.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "frigeri-alberto",
+          "player_name": "Frigeri A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zaccone",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zaccone",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "frigeri-alberto",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-04-08-inter-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1934-04-08",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Milano",
+      "num": 476,
+      "mins": {
+        "gianni-mario": 90,
+        "minelli-ercole": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "corsi-giordano",
+          "player_name": "Corsi G.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Masera N.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "minelli-ercole",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "biavati-amedeo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-04-12-lazio-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1934-04-12",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 477,
+      "mins": {
+        "gianni-mario": 90,
+        "bernardi-ruggero": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "frigeri-alberto": 90,
+        "reguzzoni-carlo": 90,
+        "biavati-amedeo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "bernardi-ruggero",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "frigeri-alberto",
+          "reguzzoni-carlo",
+          "biavati-amedeo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-04-15-casale-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1934-04-15",
+      "home": "Casale",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Casale Monferrato",
+      "num": 478,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "foglia-bruno": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "corsi-giordano",
+          "player_name": "Corsi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "foglia-bruno",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-04-22-brescia-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1934-04-22",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 479,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "corsi-giordano",
+          "player_name": "Corsi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 51,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gibertoni A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-04-26-livorno-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1934-04-26",
+      "home": "Livorno",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Livorno",
+      "num": 480,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-04-29-pro-vercelli-serie-a",
+      "season": "1933/34",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1934-04-29",
+      "home": "Bologna",
+      "away": "Pro Vercelli",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 481,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "corsi-giordano",
+          "player_name": "Corsi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Piola S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-06-17-bocskai-mitropa",
+      "season": "1933/34",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Ottavi di finale - Andata",
+        "stage": "r16",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1934-06-17",
+      "home": "Bologna",
+      "away": "Bocskai",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 482,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 31,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-06-24-bocskai-mitropa",
+      "season": "1933/34",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Ottavi di finale - Ritorno",
+        "stage": "r16",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1934-06-24",
+      "home": "Bocskai",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Debrecen",
+      "num": 483,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "corsi-giordano": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Hevesi S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vincze J.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "corsi-giordano",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-07-01-rapid-vienna-mitropa",
+      "season": "1933/34",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Quarti di finale - Andata",
+        "stage": "qf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1934-07-01",
+      "home": "Bologna",
+      "away": "Rapid Vienna",
+      "score": {
+        "ft": [
+          6,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 484,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "occhiuzzi-francesco": 90,
+        "perazzolo-mario": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "perazzolo-mario",
+          "player_name": "Perazzolo M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Binder F.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 78,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "occhiuzzi-francesco",
+          "perazzolo-mario",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-07-08-rapid-vienna-mitropa",
+      "season": "1933/34",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Quarti di finale - Ritorno",
+        "stage": "qf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1934-07-08",
+      "home": "Rapid Vienna",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Vienna",
+      "num": 485,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "perazzolo-mario": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pesser J.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Binder F.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Binder F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 80,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Binder F.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "fiorini-dino",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "perazzolo-mario",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-07-15-ferencvaros-mitropa",
+      "season": "1933/34",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Semifinale - Andata",
+        "stage": "sf",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1934-07-15",
+      "home": "Ferencváros",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Budapest",
+      "num": 486,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "fiorini-dino": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "perazzolo-mario": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Toldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "fiorini-dino",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "perazzolo-mario",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-07-22-ferencvaros-mitropa",
+      "season": "1933/34",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Semifinale - Ritorno",
+        "stage": "sf",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1934-07-22",
+      "home": "Bologna",
+      "away": "Ferencváros",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 487,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "perazzolo-mario": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "perazzolo-mario",
+          "player_name": "Perazzolo M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sárosi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "perazzolo-mario",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-09-05-admira-vienna-mitropa",
+      "season": "1933/34",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Finale - Andata",
+        "stage": "final",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1934-09-05",
+      "home": "Admira Vienna",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Vienna",
+      "num": 488,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "spivach-aldo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "spivach-aldo",
+          "player_name": "Spivach A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stoiber K.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vogl A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Schall A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "spivach-aldo",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1934-09-09-admira-vienna-mitropa",
+      "season": "1933/34",
+      "competition": "Coppa Mitropa",
+      "round": {
+        "label": "Finale - Ritorno",
+        "stage": "final",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1934-09-09",
+      "home": "Bologna",
+      "away": "Admira Vienna",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "kovacs-lajos",
+      "city": "Bologna",
+      "num": 489,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "corsi-giordano": 90,
+        "sansone-raffaele": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vogl A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "corsi-giordano",
+          "sansone-raffaele",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}

@@ -1,13 +1,55 @@
 # Report controlli
 
-- partite: 3636 (arricchite: 3586, solo seed: 50)
+- partite: 3678 (arricchite: 3628, solo seed: 50)
 - errori: 0
-- avvisi: 2769
+- avvisi: 2811
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1933-09-10-alessandria-serie-a: id diretta mancante
+- 1933-09-17-palermo-serie-a: id diretta mancante
+- 1933-09-24-milan-serie-a: id diretta mancante
+- 1933-10-01-triestina-serie-a: id diretta mancante
+- 1933-10-08-napoli-serie-a: id diretta mancante
+- 1933-10-15-fiorentina-serie-a: id diretta mancante
+- 1933-10-29-roma-serie-a: id diretta mancante
+- 1933-11-01-genoa-serie-a: id diretta mancante
+- 1933-11-05-padova-serie-a: id diretta mancante
+- 1933-11-12-torino-serie-a: id diretta mancante
+- 1933-11-19-inter-serie-a: id diretta mancante
+- 1933-11-26-casale-serie-a: id diretta mancante
+- 1933-12-10-brescia-serie-a: id diretta mancante
+- 1933-12-21-juventus-serie-a: id diretta mancante
+- 1933-12-24-pro-vercelli-serie-a: id diretta mancante
+- 1933-12-31-lazio-serie-a: id diretta mancante
+- 1934-01-07-livorno-serie-a: id diretta mancante
+- 1934-01-14-alessandria-serie-a: id diretta mancante
+- 1934-01-21-palermo-serie-a: id diretta mancante
+- 1934-01-28-milan-serie-a: id diretta mancante
+- 1934-02-04-triestina-serie-a: id diretta mancante
+- 1934-02-18-napoli-serie-a: id diretta mancante
+- 1934-02-25-fiorentina-serie-a: id diretta mancante
+- 1934-03-04-roma-serie-a: id diretta mancante
+- 1934-03-11-genoa-serie-a: id diretta mancante
+- 1934-03-18-padova-serie-a: id diretta mancante
+- 1934-03-29-juventus-serie-a: id diretta mancante
+- 1934-04-01-torino-serie-a: id diretta mancante
+- 1934-04-08-inter-serie-a: id diretta mancante
+- 1934-04-12-lazio-serie-a: id diretta mancante
+- 1934-04-15-casale-serie-a: id diretta mancante
+- 1934-04-22-brescia-serie-a: id diretta mancante
+- 1934-04-26-livorno-serie-a: id diretta mancante
+- 1934-04-29-pro-vercelli-serie-a: id diretta mancante
+- 1934-06-17-bocskai-mitropa: id diretta mancante
+- 1934-06-24-bocskai-mitropa: id diretta mancante
+- 1934-07-01-rapid-vienna-mitropa: id diretta mancante
+- 1934-07-08-rapid-vienna-mitropa: id diretta mancante
+- 1934-07-15-ferencvaros-mitropa: id diretta mancante
+- 1934-07-22-ferencvaros-mitropa: id diretta mancante
+- 1934-09-05-admira-vienna-mitropa: id diretta mancante
+- 1934-09-09-admira-vienna-mitropa: id diretta mancante
 - 1934-09-30-sampierdarenese-serie-a: id diretta mancante
 - 1934-10-07-torino-serie-a: id diretta mancante
 - 1934-10-14-lazio-serie-a: id diretta mancante
