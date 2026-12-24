@@ -1,13 +1,44 @@
 # Report controlli
 
-- partite: 3940 (arricchite: 3888, solo seed: 52)
+- partite: 3971 (arricchite: 3919, solo seed: 52)
 - errori: 0
-- avvisi: 3071
+- avvisi: 3102
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1924-10-05-sampierdarenese-prima-divisione: id diretta mancante
+- 1924-10-12-andrea-doria-prima-divisione: id diretta mancante
+- 1924-10-19-spal-prima-divisione: id diretta mancante
+- 1924-11-02-livorno-prima-divisione: id diretta mancante
+- 1924-11-09-juventus-prima-divisione: id diretta mancante
+- 1924-11-30-milan-prima-divisione: id diretta mancante
+- 1924-12-07-mantova-prima-divisione: id diretta mancante
+- 1924-12-14-alessandria-prima-divisione: id diretta mancante
+- 1924-12-21-padova-prima-divisione: id diretta mancante
+- 1924-12-28-pro-vercelli-prima-divisione: id diretta mancante
+- 1925-01-04-derthona-prima-divisione: id diretta mancante
+- 1925-01-11-novara-prima-divisione: id diretta mancante
+- 1925-02-01-sampierdarenese-prima-divisione: id diretta mancante
+- 1925-02-08-andrea-doria-prima-divisione: id diretta mancante
+- 1925-02-15-spal-prima-divisione: id diretta mancante
+- 1925-03-01-livorno-prima-divisione: id diretta mancante
+- 1925-03-08-juventus-prima-divisione: id diretta mancante
+- 1925-03-29-milan-prima-divisione: id diretta mancante
+- 1925-04-05-mantova-prima-divisione: id diretta mancante
+- 1925-04-12-alessandria-prima-divisione: id diretta mancante
+- 1925-04-19-padova-prima-divisione: id diretta mancante
+- 1925-04-26-pro-vercelli-prima-divisione: id diretta mancante
+- 1925-05-03-derthona-prima-divisione: id diretta mancante
+- 1925-05-10-novara-prima-divisione: id diretta mancante
+- 1925-05-24-genoa-prima-divisione: id diretta mancante
+- 1925-05-31-genoa-prima-divisione: id diretta mancante
+- 1925-06-07-genoa-prima-divisione: id diretta mancante
+- 1925-07-05-genoa-prima-divisione: id diretta mancante
+- 1925-08-09-genoa-prima-divisione: id diretta mancante
+- 1925-08-16-alba-roma-prima-divisione: id diretta mancante
+- 1925-08-23-alba-roma-prima-divisione: id diretta mancante
 - 1925-10-04-verona-prima-divisione: id diretta mancante
 - 1925-10-11-novara-prima-divisione: id diretta mancante
 - 1925-10-18-udinese-prima-divisione: id diretta mancante
