@@ -1,13 +1,30 @@
 # Report controlli
 
-- partite: 3750 (arricchite: 3700, solo seed: 50)
+- partite: 3784 (arricchite: 3717, solo seed: 67)
 - errori: 0
-- avvisi: 2883
+- avvisi: 2900
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1930-09-28-triestina-serie-a: id diretta mancante
+- 1930-10-05-livorno-serie-a: id diretta mancante
+- 1930-10-26-torino-serie-a: id diretta mancante
+- 1930-11-09-roma-serie-a: id diretta mancante
+- 1930-11-30-modena-serie-a: id diretta mancante
+- 1930-12-14-pro-patria-serie-a: id diretta mancante
+- 1930-12-21-brescia-serie-a: id diretta mancante
+- 1931-01-11-alessandria-serie-a: id diretta mancante
+- 1931-02-01-pro-vercelli-serie-a: id diretta mancante
+- 1931-03-01-lazio-serie-a: id diretta mancante
+- 1931-03-08-legnano-serie-a: id diretta mancante
+- 1931-03-22-milan-serie-a: id diretta mancante
+- 1931-04-26-genoa-serie-a: id diretta mancante
+- 1931-05-03-inter-serie-a: id diretta mancante
+- 1931-05-24-juventus-serie-a: id diretta mancante
+- 1931-06-04-napoli-serie-a: id diretta mancante
+- 1931-06-21-casale-serie-a: id diretta mancante
 - 1931-09-20-pro-vercelli-serie-a: id diretta mancante
 - 1931-09-27-bari-serie-a: id diretta mancante
 - 1931-10-04-lazio-serie-a: id diretta mancante

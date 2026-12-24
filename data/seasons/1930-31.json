@@ -1,0 +1,2691 @@
+{
+  "season": "1930/31",
+  "matches": [
+    {
+      "id": "1930-09-28-triestina-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1930-09-28",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          6,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 342,
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "facchini-allegro": 90,
+        "grandi-manfredo": 90,
+        "reguzzoni-carlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "monzeglio-eraldo",
+          "player_name": "Monzeglio E.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "grandi-manfredo",
+          "player_name": "Grandi M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "facchini-allegro",
+          "player_name": "Facchini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "facchini-allegro",
+          "grandi-manfredo",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-10-05-livorno-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1930-10-05",
+      "home": "Bologna",
+      "away": "Livorno",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 343,
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "facchini-allegro": 90,
+        "grandi-manfredo": 90,
+        "reguzzoni-carlo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "grandi-manfredo",
+          "player_name": "Grandi M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "facchini-allegro",
+          "grandi-manfredo",
+          "reguzzoni-carlo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-10-12-lazio-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1930-10-12",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "felsner-hermann",
+      "city": "Roma",
+      "num": 344,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Spivach A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cevenini C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1930-10-19-legnano-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1930-10-19",
+      "home": "Legnano",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "felsner-hermann",
+      "city": "Legnano",
+      "num": 345,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 90,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1930-10-26-torino-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1930-10-26",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 346,
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "facchini-allegro": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "facchini-allegro",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-11-02-milan-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1930-11-02",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 347,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sternisa R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1930-11-09-roma-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1930-11-09",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 348,
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "muzzioli-giuseppe": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chini Luduena A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Lombardo N.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Volk R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "muzzioli-giuseppe",
+          "reguzzoni-carlo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-11-16-genoa-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1930-11-16",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 349,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stábile G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stábile G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Stábile G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "pitto-alfredo",
+          "player_name": "Pitto A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1930-11-23-inter-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1930-11-23",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 350,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1930-11-30-modena-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1930-11-30",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 351,
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-12-07-juventus-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1930-12-07",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 352,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrari G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Orsi R.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ]
+    },
+    {
+      "id": "1930-12-14-pro-patria-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1930-12-14",
+      "home": "Bologna",
+      "away": "Pro Patria",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 353,
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Crosta V.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-12-21-brescia-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1930-12-21",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          7,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 354,
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 10,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ranelli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1931-01-04-napoli-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1931-01-04",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "felsner-hermann",
+      "city": "Napoli",
+      "num": 355,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Buscaglia C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sallustro A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1931-01-11-alessandria-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1931-01-11",
+      "home": "Bologna",
+      "away": "Alessandria",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 356,
+      "mins": {
+        "cassetti-bruno": 90,
+        "minelli-ercole": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "muzzioli-giuseppe": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "minelli-ercole",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "muzzioli-giuseppe",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1931-01-18-casale-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1931-01-18",
+      "home": "Casale",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "lelovics-gyula",
+      "city": "Casale Monferrato",
+      "num": 357,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "De Marchi L.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Castello P.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ]
+    },
+    {
+      "id": "1931-02-01-pro-vercelli-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1931-02-01",
+      "home": "Bologna",
+      "away": "Pro Vercelli",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 358,
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "facchini-allegro": 90,
+        "grandi-manfredo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "facchini-allegro",
+          "grandi-manfredo",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1931-02-08-triestina-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1931-02-08",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "lelovics-gyula",
+      "city": "Trieste",
+      "num": 359,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pasinati P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1931-02-15-livorno-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1931-02-15",
+      "home": "Livorno",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "lelovics-gyula",
+      "city": "Livorno",
+      "num": 360,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1931-03-01-lazio-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1931-03-01",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 361,
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 37,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1931-03-08-legnano-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1931-03-08",
+      "home": "Bologna",
+      "away": "Legnano",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 362,
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ostromann R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1931-03-15-torino-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1931-03-15",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "lelovics-gyula",
+      "city": "Torino",
+      "num": 363,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossetti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1931-03-22-milan-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1931-03-22",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 364,
+      "mins": {
+        "cassetti-bruno": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "donati-aldo": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santagostino G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Magnozzi M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "cassetti-bruno",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "donati-aldo",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1931-04-05-roma-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1931-04-05",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "lelovics-gyula",
+      "city": "Roma",
+      "num": 365,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Volk R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chini Luduena A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1931-04-26-genoa-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1931-04-26",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 366,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "muzzioli-giuseppe": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "gasperi-felice",
+          "player_name": "Gasperi F.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "muzzioli-giuseppe",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1931-05-03-inter-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1931-05-03",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 367,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "fedullo-francesco": 90,
+        "montesanto-mario": 90,
+        "pitto-alfredo": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Meazza G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "fedullo-francesco",
+          "montesanto-mario",
+          "pitto-alfredo",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1931-05-10-modena-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1931-05-10",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "lelovics-gyula",
+      "city": "Modena",
+      "num": 368,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1931-05-24-juventus-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1931-05-24",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 369,
+      "mins": {
+        "gianni-mario": 90,
+        "minelli-ercole": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "reguzzoni-carlo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "minelli-ercole",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "reguzzoni-carlo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1931-05-31-pro-patria-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1931-05-31",
+      "home": "Pro Patria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "lelovics-gyula",
+      "city": "Busto Arsizio",
+      "num": 370,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossi I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1931-06-04-napoli-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1931-06-04",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 371,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "muzzioli-giuseppe": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "muzzioli-giuseppe",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1931-06-07-brescia-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1931-06-07",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "lelovics-gyula",
+      "city": "Brescia",
+      "num": 372,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Reggiani E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ranelli R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1931-06-14-alessandria-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1931-06-14",
+      "home": "Alessandria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          6
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "lelovics-gyula",
+      "city": "Alessandria",
+      "num": 373,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 3,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Banchero E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "reguzzoni-carlo",
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "id": "1931-06-21-casale-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1931-06-21",
+      "home": "Bologna",
+      "away": "Casale",
+      "score": {
+        "ft": [
+          6,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "lelovics-gyula",
+      "city": "Bologna",
+      "num": 374,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "minelli-ercole": 90,
+        "ottani-gerardo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "fedullo-francesco": 90,
+        "martelli-gastone": 90,
+        "montesanto-mario": 90,
+        "reguzzoni-carlo": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gardini M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 46,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "fedullo-francesco",
+          "player_name": "Fedullo F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "minelli-ercole",
+          "ottani-gerardo",
+          "baldi-gastone",
+          "busini-antonio",
+          "fedullo-francesco",
+          "martelli-gastone",
+          "montesanto-mario",
+          "reguzzoni-carlo",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1931-06-28-pro-vercelli-serie-a",
+      "season": "1930/31",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1931-06-28",
+      "home": "Pro Vercelli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "lelovics-gyula",
+      "city": "Vercelli",
+      "num": 375,
+      "mins": {},
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Piola S.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zanello M.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ]
+    }
+  ]
+}
