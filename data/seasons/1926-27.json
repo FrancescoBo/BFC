@@ -528,13 +528,7 @@
       "coach": "felsner-hermann",
       "city": "Bologna",
       "num": null,
-      "mins": {
-        "borgato-giovanni": 90,
-        "pozzi-alberto": 90,
-        "perin-bernardo": 90,
-        "gabba-eduardo": 90,
-        "schiavio-angelo": 90
-      },
+      "mins": {},
       "events": [
         {
           "type": "goal",
@@ -607,7 +601,8 @@
         ],
         "bench": []
       },
-      "subs": []
+      "subs": [],
+      "nocount": true
     },
     {
       "id": "1926-11-14-fortitudo-roma-divisione-nazionale",
@@ -1265,9 +1260,7 @@
       "coach": "felsner-hermann",
       "city": "Legnano",
       "num": null,
-      "mins": {
-        "schiavio-angelo": 90
-      },
+      "mins": {},
       "events": [
         {
           "type": "goal",
@@ -1286,7 +1279,8 @@
         ],
         "bench": []
       },
-      "subs": []
+      "subs": [],
+      "nocount": true
     },
     {
       "id": "1927-01-09-cremonese-divisione-nazionale",

@@ -261,6 +261,7 @@ function goMatches(season,comp,range,set){
   S.tab='matches'; S.open=null; location.hash='matches'; render(); scrollTo(0,0);
 }
 function evsOf(m){
+  if(m.nocount) return []; /* gare mostrate ma non conteggiate (Coppa Italia 1926/27) */
   if(m._ev) return m._ev; const out=[];
   for(const e of (m.events||[])){
     if(e.team!=='BOL'||!e.player) continue;
@@ -660,11 +661,11 @@ function goToPlayer(id){ S.player=id; S.tab='player'; location.hash='player'; re
 function matchDetail(m){
   const lu=m.lineups, mins=m.mins||{}, ev=evsOf(m);
   const icons=id=>{ let o=''; for(const e of ev.filter(e=>e.p===id)){ if(e.t==='G')o+=ballI.replace('class="ico"','class="ico" title="gol"').replace('width="14" height="14"','width="12" height="12"');else if(e.t==='A')o+='<i class="ico-a" title="assist">A</i>'; else if(e.t==='OG')o+='<i class="ic og" title="autogol"></i>'; else if(e.t==='Y')o+='<i class="ic y" title="giallo"></i>'; else if(e.t==='R')o+='<i class="ic r" title="rosso"></i>'; } return o; };
-  const line=(id,extra)=>{ const p=byId[id]; const fl=FLAG[p.nat]?`<img class="flag" src="assets/flags/${FLAG[p.nat]}.svg" alt="${esc(p.nat)}" title="${esc(p.nat)}" width="18" height="14">`:'<span style="display:inline-block;width:18px"></span>'; return h('div',{class:'ml'},h('span',{html:fl,style:'display:inline-flex'}),h('a',{class:'pl',html:pnameHTML(p),onclick:()=>goToPlayer(id)}),h('span',{class:'ics',html:icons(id)}),h('span',{class:'mm',html:`${mins[id]||0}′${extra||''}`})); };
+  const line=(id,extra)=>{ const p=byId[id]; const fl=FLAG[p.nat]?`<img class="flag" src="assets/flags/${FLAG[p.nat]}.svg" alt="${esc(p.nat)}" title="${esc(p.nat)}" width="18" height="14">`:'<span style="display:inline-block;width:18px"></span>'; return h('div',{class:'ml'},h('span',{html:fl,style:'display:inline-flex'}),h('a',{class:'pl',html:pnameHTML(p),onclick:()=>goToPlayer(id)}),h('span',{class:'ics',html:icons(id)}),h('span',{class:'mm',html:m.nocount?'':`${mins[id]||0}′${extra||''}`})); };
   const kids=[];
   if(lu&&lu.starters){
     const subs=m.subs||[], inSub=new Map(subs.map(x=>[x.in,x]));
-    kids.push(h('div',{class:'mcol'},h('h4',{},'Titolari'),...lu.starters.filter(id=>byId[id]).map(id=>line(id))));
+    kids.push(h('div',{class:'mcol'},h('h4',{},m.nocount?'Giocatori documentati':'Titolari'),...lu.starters.filter(id=>byId[id]).map(id=>line(id))));
     const ent=subs.filter(x=>byId[x.in]&&(mins[x.in]||0)>0).sort((x,y)=>x.min-y.min);
     kids.push(h('div',{class:'mcol'},h('h4',{},'Subentrati'),...(ent.length?ent.map(x=>line(x.in,` <span class="muted">· dal ${x.min}′${x.extra?'+'+x.extra:''}${byId[x.out]?' per <a class="pl" data-p="'+esc(x.out)+'">'+esc(byId[x.out].s)+'</a>':''}</span>`)):[h('div',{class:'muted'},'Nessuno')])));
   } else {
@@ -846,7 +847,7 @@ function viewEvents(v){
   const topG=st.filter(s=>s.G).sort((a,b)=>b.G-a.G||a.min-b.min).slice(0,10).map(s=>({l:byId[s.id].s,v:s.G,s}));
   const topA=st.filter(s=>s.A).sort((a,b)=>b.A-a.A||a.min-b.min).slice(0,10).map(s=>({l:byId[s.id].s,v:s.A,s}));
   const bins=[[1,15,'1–15′'],[16,30,'16–30′'],[31,45,'31–45′+'],[46,60,'46–60′'],[61,75,'61–75′'],[76,90,'76–90′+'],[91,120,'Supplementari']].map(([a,b,l])=>({l,v:0,a,b}));
-  ms.forEach(m=>(m.events||[]).filter(e=>e.type==='goal'&&((e.team==='BOL')!==(e.kind==='own_goal'))).forEach(e=>{const b=bins.find(b=>e.min>=b.a&&e.min<=b.b);if(b)b.v++;}));
+  ms.forEach(m=>((!m.nocount&&m.events)||[]).filter(e=>e.type==='goal'&&((e.team==='BOL')!==(e.kind==='own_goal'))).forEach(e=>{const b=bins.find(b=>e.min>=b.a&&e.min<=b.b);if(b)b.v++;}));
   const cards=st.filter(s=>s.Y||s.R).sort((a,b)=>(b.R-a.R)||(b.Y-a.Y)).slice(0,12);
   v.append(h('div',{class:'grid g2'},
     h('div',{class:'card'},h('h2',{},'Classifica marcatori – top 10'),h('p',{class:'note'},'Primi 10 nel filtro (rigori inclusi, autogol esclusi)'),h('div',{id:'e1'})),
@@ -2881,7 +2882,7 @@ QF|Braga|Betis|1|1|||2026-04-08
 16|Dinamo Zagabria|Genk|1|3|||2026-02-19
 16|Fenerbahce|Nottingham|0|3|||2026-02-19
 16|PAOK|Celta Vigo|1|2|||2026-02-19`}};
-const CUP={'1926/27':{name:"Coppa Italia 1926/27",src:"it.wikipedia, Transfermarkt e La Stampa",note:"Coppa sospesa e mai conclusa: ai sedicesimi la FIGC la interruppe per mancanza di date libere e scarso interesse, e non assegnò il trofeo. Il Bologna aveva battuto il Casalecchio 5-1 (11 novembre 1926; Perin 2, Schiavio, Gabba, Pozzi, autogol di Borgato) e il Legnano 1-0 in trasferta (6 gennaio 1927; Schiavio). La gara successiva, Alessandria-Bologna, prevista per il 26 maggio 1927, non fu giocata."},
+const CUP={'1926/27':{name:"Coppa Italia 1926/27",src:"it.wikipedia, Transfermarkt e La Stampa",note:"Coppa sospesa e mai conclusa: ai sedicesimi la FIGC la interruppe per mancanza di date libere e scarso interesse, e non assegnò il trofeo. Il Bologna aveva battuto il Casalecchio 5-1 (11 novembre 1926; Perin 2, Schiavio, Gabba, Pozzi, autogol di Borgato) e il Legnano 1-0 in trasferta (6 gennaio 1927; Schiavio). La gara successiva, Alessandria-Bologna, prevista per il 26 maggio 1927, non fu giocata. Come sul sito del club, queste gare non contano per presenze e gol."},
 '1935/36':{name:"Coppa Italia 1935/36",src:"it.wikipedia (Coppa Italia 1935-1936) e Transfermarkt",note:"Vinta dal Torino, che ha battuto l'Alessandria 5-1 in finale a Genova. Il Bologna ha superato il Novara ai sedicesimi ed è uscito agli ottavi con il Milan (0-3). Il tabellone parte dai sedicesimi.",rows:`16|Inter|Brescia|4|0|||1935-12-25
 16|Bologna|Novara|1|0|||1935-12-25
 16|Catania|Palermo|1|0|||1935-12-25
@@ -6752,7 +6753,7 @@ function viewData(v){
 <h3>Chi è stato giocatore e allenatore</h3>
 <p>Quando una stessa persona compare sia tra i giocatori sia tra gli allenatori (oggi Guidolin, Colomba, Cecconi e Vigiani) la scheda mostra a destra prima e ultima partita nell'altro ruolo e un collegamento alla scheda corrispondente. Il collegamento si basa sullo stesso id, assegnato solo se nome, cognome e data di nascita coincidono; per i quattro ho controllato le date di nascita su Wikipedia (Guidolin 3/10/1955, Colomba 6/2/1955, Cecconi 24/1/1964, Vigiani 25/8/1976). Marino Perani (giocatore del Bologna dal 1960 al 1974) e Romano Fogli (dal 1957 al 1968) sono stati giocatori prima del 1979/80, quindi non hanno una scheda da giocatore nel database; Claudio e Daniele Perani sono figli di Marino, Mirko Fogli di Romano. Altri omonimi (Delio Rossi e Paolo Rossi, Giacomo Tedesco e Domenico Tedesco, Thiago Motta e Marco Motta, Franco Fabbri e Giovan Battista Fabbri ecc.) sono persone diverse e non sono collegati.</p>
 <h3>1926/27: Divisione Nazionale</h3>
-<p>28 partite (n. 213-240): 18 del girone B e 10 del girone finale. Formazioni da Transfermarkt, tranne Torino-Bologna del 3 luglio (La Stampa, 4 luglio 1927); numerazione dal sito del Bologna FC; date, risultati, classifiche e minuti dei gol da Wikipedia. La partita Torino-Bologna del 15 maggio, annullata e rigiocata, non è contata. La Coppa Italia, sospesa prima della conclusione per mancanza di date e scarso interesse, ha due gare del Bologna (Casalecchio e Legnano), non numerate come sul sito del club. Sono noti solo alcuni giocatori: i marcatori e, col Casalecchio, l'autore dell'autogol (Transfermarkt). Per Legnano-Bologna La Stampa del 7 gennaio 1927 segna il gol di Schiavio al 17' (Wikipedia: 20') e riporta le assenze di Della Valle, Pozzi e Perin, non la formazione. In Bologna-Milan del 10 aprile i minuti dei gol del Bologna non sono noti. In Bologna-Padova il terzo gol è un autogol di Mion per Wikipedia, mentre il sito del club lo attribuisce a Pozzi.</p>
+<p>28 partite (n. 213-240): 18 del girone B e 10 del girone finale. Formazioni da Transfermarkt, tranne Torino-Bologna del 3 luglio (La Stampa, 4 luglio 1927); numerazione dal sito del Bologna FC; date, risultati, classifiche e minuti dei gol da Wikipedia. La partita Torino-Bologna del 15 maggio, annullata e rigiocata, non è contata. La Coppa Italia, sospesa prima della conclusione per mancanza di date e scarso interesse, ha due gare del Bologna (Casalecchio e Legnano), non numerate come sul sito del club. Come sul sito del club, queste due gare non contano per presenze, minuti e gol dei giocatori. Sono noti solo alcuni giocatori: i marcatori e, col Casalecchio, l'autore dell'autogol (Transfermarkt). Per Legnano-Bologna La Stampa del 7 gennaio 1927 segna il gol di Schiavio al 17' (Wikipedia: 20') e riporta le assenze di Della Valle, Pozzi e Perin, non la formazione. In Bologna-Milan del 10 aprile i minuti dei gol del Bologna non sono noti. In Bologna-Padova il terzo gol è un autogol di Mion per Wikipedia, mentre il sito del club lo attribuisce a Pozzi.</p>
 <h3>1927/28: Divisione Nazionale</h3>
 <p>In alto il girone finale scudetto, poi le classifiche dei due gironi. 34 partite (n. 241-274): 20 del girone B e 14 del girone finale. Formazioni da Transfermarkt; numerazione e date dal sito del Bologna FC; risultati dei gironi, classifiche e minuti dei gol da Wikipedia. Dove il sito del club indica un marcatore diverso (Meazza e non Moretti in Bologna-Inter del 1° luglio, Rossetti e non Libonatti in Torino-Bologna del 5 luglio) sono stati seguiti Transfermarkt e Wikipedia.</p>
 <h3>1928/29: Divisione Nazionale</h3>
