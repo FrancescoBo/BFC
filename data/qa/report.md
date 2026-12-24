@@ -1,13 +1,37 @@
 # Report controlli
 
-- partite: 3971 (arricchite: 3919, solo seed: 52)
+- partite: 3995 (arricchite: 3943, solo seed: 52)
 - errori: 0
-- avvisi: 3102
+- avvisi: 3126
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1923-10-07-verona-prima-divisione: id diretta mancante
+- 1923-10-14-spal-prima-divisione: id diretta mancante
+- 1923-10-21-milan-prima-divisione: id diretta mancante
+- 1923-10-28-cremonese-prima-divisione: id diretta mancante
+- 1923-11-04-pisa-prima-divisione: id diretta mancante
+- 1923-11-11-novese-prima-divisione: id diretta mancante
+- 1923-11-18-legnano-prima-divisione: id diretta mancante
+- 1923-11-25-spezia-prima-divisione: id diretta mancante
+- 1923-12-02-pro-vercelli-prima-divisione: id diretta mancante
+- 1923-12-09-andrea-doria-prima-divisione: id diretta mancante
+- 1923-12-16-torino-prima-divisione: id diretta mancante
+- 1924-04-21-verona-prima-divisione: id diretta mancante
+- 1924-01-27-spal-prima-divisione: id diretta mancante
+- 1924-02-03-milan-prima-divisione: id diretta mancante
+- 1924-02-10-cremonese-prima-divisione: id diretta mancante
+- 1924-02-17-pisa-prima-divisione: id diretta mancante
+- 1924-02-24-novese-prima-divisione: id diretta mancante
+- 1924-03-02-legnano-prima-divisione: id diretta mancante
+- 1924-03-16-spezia-prima-divisione: id diretta mancante
+- 1924-03-23-pro-vercelli-prima-divisione: id diretta mancante
+- 1924-03-30-andrea-doria-prima-divisione: id diretta mancante
+- 1924-04-13-torino-prima-divisione: id diretta mancante
+- 1924-06-15-genoa-prima-divisione: id diretta mancante
+- 1924-06-22-genoa-prima-divisione: id diretta mancante
 - 1924-10-05-sampierdarenese-prima-divisione: id diretta mancante
 - 1924-10-12-andrea-doria-prima-divisione: id diretta mancante
 - 1924-10-19-spal-prima-divisione: id diretta mancante

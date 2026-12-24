@@ -1,0 +1,2083 @@
+{
+  "season": "1923/24",
+  "matches": [
+    {
+      "id": "1923-10-07-verona-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1923-10-07",
+      "home": "Verona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Verona",
+      "num": 133,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "spadoni-gino": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "rubini-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chiecchi E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Recchia A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "spadoni-gino",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "rubini-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-10-14-spal-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1923-10-14",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 134,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "martelli-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Serra Zanetti M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 63,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "martelli-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1923-10-21-milan-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1923-10-21",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 135,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Savelli A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-10-28-cremonese-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1923-10-28",
+      "home": "Bologna",
+      "away": "Cremonese",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 136,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-11-04-pisa-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1923-11-04",
+      "home": "Pisa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Pisa",
+      "num": 137,
+      "mins": {
+        "bazzeghin-giuseppe": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Colombari E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sbrana D.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "bazzeghin-giuseppe",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-11-11-novese-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1923-11-11",
+      "home": "Bologna",
+      "away": "Novese",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 138,
+      "mins": {
+        "bazzeghin-giuseppe": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "bazzeghin-giuseppe",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-11-18-legnano-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1923-11-18",
+      "home": "Bologna",
+      "away": "Legnano",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 139,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossi I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossi I.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-11-25-spezia-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1923-11-25",
+      "home": "Spezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "La Spezia",
+      "num": 140,
+      "mins": {
+        "bazzeghin-giuseppe": 90,
+        "borgato-giovanni": 90,
+        "panzacchi-riccardo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "rubini-giuseppe": 90,
+        "muzzioli-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "bazzeghin-giuseppe",
+          "borgato-giovanni",
+          "panzacchi-riccardo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "rubini-giuseppe",
+          "muzzioli-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1923-12-02-pro-vercelli-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1923-12-02",
+      "home": "Bologna",
+      "away": "Pro Vercelli",
+      "score": {
+        "ft": [
+          3,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 141,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "panzacchi-riccardo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rubini-giuseppe",
+          "player_name": "Rubini G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ardissone M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ardissone M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zanello M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "panzacchi-riccardo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-12-09-andrea-doria-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1923-12-09",
+      "home": "Bologna",
+      "away": "Andrea Doria",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 142,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "panzacchi-riccardo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "martelli-giuseppe",
+          "player_name": "Martelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "panzacchi-riccardo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-12-16-torino-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1923-12-16",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 143,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "panzacchi-riccardo": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Martin D.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Schönfeld H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Schönfeld H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Calvi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "panzacchi-riccardo",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1924-04-21-verona-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1924-04-21",
+      "home": "Bologna",
+      "away": "Verona",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 144,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Morandi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1924-01-27-spal-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1924-01-27",
+      "home": "SPAL",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Ferrara",
+      "num": 145,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1924-02-03-milan-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1924-02-03",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          4,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 146,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "guidastri-vincenzo": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "martelli-giuseppe",
+          "player_name": "Martelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "guidastri-vincenzo",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1924-02-10-cremonese-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1924-02-10",
+      "home": "Cremonese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Cremona",
+      "num": 147,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1924-02-17-pisa-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1924-02-17",
+      "home": "Bologna",
+      "away": "Pisa",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 148,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1924-02-24-novese-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1924-02-24",
+      "home": "Novese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Novi Ligure",
+      "num": 149,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1924-03-02-legnano-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1924-03-02",
+      "home": "Legnano",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Legnano",
+      "num": 150,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Allemandi L.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1924-03-16-spezia-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1924-03-16",
+      "home": "Bologna",
+      "away": "Spezia",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 151,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "martelli-giuseppe",
+          "player_name": "Martelli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "martelli-giuseppe",
+          "player_name": "Martelli G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1924-03-23-pro-vercelli-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1924-03-23",
+      "home": "Pro Vercelli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Vercelli",
+      "num": 152,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1924-03-30-andrea-doria-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1924-03-30",
+      "home": "Andrea Doria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 153,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1924-04-13-torino-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1924-04-13",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 154,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Calvi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1924-06-15-genoa-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Finale Lega Nord - andata",
+        "stage": "po_title",
+        "number": null,
+        "leg": 1
+      },
+      "date": "1924-06-15",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 155,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Neri E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1924-06-22-genoa-prima-divisione",
+      "season": "1923/24",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "Finale Lega Nord - ritorno",
+        "stage": "po_title",
+        "number": null,
+        "leg": 2
+      },
+      "date": "1924-06-22",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 156,
+      "mins": {
+        "gianese-franco": 90,
+        "borgato-giovanni": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "martelli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santamaria A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "borgato-giovanni",
+          "gasperi-felice",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "martelli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true,
+      "awarded": true
+    }
+  ]
+}
