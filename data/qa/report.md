@@ -1,13 +1,34 @@
 # Report controlli
 
-- partite: 3995 (arricchite: 3943, solo seed: 52)
+- partite: 4017 (arricchite: 3964, solo seed: 53)
 - errori: 0
-- avvisi: 3126
+- avvisi: 3147
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1922-10-08-esperia-prima-divisione: id diretta mancante
+- 1922-10-15-legnano-prima-divisione: id diretta mancante
+- 1922-10-22-genoa-prima-divisione: id diretta mancante
+- 1922-11-05-milan-prima-divisione: id diretta mancante
+- 1922-11-12-cremonese-prima-divisione: id diretta mancante
+- 1922-11-19-udinese-prima-divisione: id diretta mancante
+- 1922-12-10-derthona-prima-divisione: id diretta mancante
+- 1922-12-17-rivarolese-prima-divisione: id diretta mancante
+- 1923-01-07-modena-prima-divisione: id diretta mancante
+- 1923-01-14-spezia-prima-divisione: id diretta mancante
+- 1923-01-28-juventus-prima-divisione: id diretta mancante
+- 1923-02-04-esperia-prima-divisione: id diretta mancante
+- 1923-02-18-genoa-prima-divisione: id diretta mancante
+- 1923-03-11-milan-prima-divisione: id diretta mancante
+- 1923-03-18-cremonese-prima-divisione: id diretta mancante
+- 1923-03-25-udinese-prima-divisione: id diretta mancante
+- 1923-04-01-derthona-prima-divisione: id diretta mancante
+- 1923-04-08-rivarolese-prima-divisione: id diretta mancante
+- 1923-04-29-spezia-prima-divisione: id diretta mancante
+- 1923-05-06-juventus-prima-divisione: id diretta mancante
+- 1923-05-13-legnano-prima-divisione: id diretta mancante
 - 1923-10-07-verona-prima-divisione: id diretta mancante
 - 1923-10-14-spal-prima-divisione: id diretta mancante
 - 1923-10-21-milan-prima-divisione: id diretta mancante

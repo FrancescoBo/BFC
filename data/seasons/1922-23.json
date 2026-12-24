@@ -1,0 +1,2182 @@
+{
+  "season": "1922/23",
+  "matches": [
+    {
+      "id": "1922-10-08-esperia-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1922-10-08",
+      "home": "Esperia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          4
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Como",
+      "num": 111,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "spadoni-gino": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "rubini-giuseppe": 90,
+        "perin-bernardo": 90,
+        "modoni-luigi": 90,
+        "alberti-cesare": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Castelli P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 27,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "baldi-gastone",
+          "player_name": "Baldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zanotto M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "spadoni-gino",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "rubini-giuseppe",
+          "perin-bernardo",
+          "modoni-luigi",
+          "alberti-cesare",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1922-10-15-legnano-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1922-10-15",
+      "home": "Bologna",
+      "away": "Legnano",
+      "score": {
+        "ft": [
+          5,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 112,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossi I.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "modoni-luigi",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1922-10-22-genoa-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1922-10-22",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 113,
+      "mins": {
+        "gianese-franco": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santamaria A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sardi E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "modoni-luigi",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1922-11-05-milan-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1922-11-05",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          8
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 114,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "baccilieri-giuseppe": 90,
+        "alberti-cesare": 90,
+        "modoni-luigi": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 4,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 71,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "alberti-cesare",
+          "player_name": "Alberti C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "baccilieri-giuseppe",
+          "alberti-cesare",
+          "modoni-luigi",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1922-11-12-cremonese-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1922-11-12",
+      "home": "Bologna",
+      "away": "Cremonese",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 115,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "alberti-cesare": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "alberti-cesare",
+          "modoni-luigi",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1922-11-19-udinese-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1922-11-19",
+      "home": "Udinese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Udine",
+      "num": 116,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "baccilieri-giuseppe": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "baccilieri-giuseppe",
+          "modoni-luigi",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1922-12-10-derthona-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1922-12-10",
+      "home": "Derthona",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Tortona",
+      "num": 117,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "gasperi-felice": 90,
+        "baldi-gastone": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bonzani",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "gasperi-felice",
+          "baldi-gastone",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "modoni-luigi",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1922-12-17-rivarolese-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1922-12-17",
+      "home": "Bologna",
+      "away": "Rivarolese",
+      "score": {
+        "ft": [
+          6,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 118,
+      "mins": {
+        "gianese-franco": 90,
+        "gasperi-felice": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "BOL",
+          "player": "baldi-gastone",
+          "player_name": "Baldi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 69,
+          "extra": null,
+          "team": "BOL",
+          "player": "gasperi-felice",
+          "player_name": "Gasperi F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "gasperi-felice",
+          "pilati-piero",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "modoni-luigi",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1923-01-07-modena-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1923-01-07",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 119,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "baccilieri-giuseppe": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "BOL",
+          "player": "baccilieri-giuseppe",
+          "player_name": "Baccilieri G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 64,
+          "extra": null,
+          "team": "BOL",
+          "player": "rubini-giuseppe",
+          "player_name": "Rubini G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "baccilieri-giuseppe",
+          "modoni-luigi",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1923-01-14-spezia-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1923-01-14",
+      "home": "Spezia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Pisa",
+      "num": 120,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Gallotti G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Conenna G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "modoni-luigi",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-01-28-juventus-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1923-01-28",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 121,
+      "mins": {
+        "gianese-franco": 90,
+        "rossi-federico": 90,
+        "micheli-rino": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 29,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Grabbi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "rossi-federico",
+          "micheli-rino",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1923-02-04-esperia-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1923-02-04",
+      "home": "Bologna",
+      "away": "Esperia",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 122,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rubini-giuseppe",
+          "player_name": "Rubini G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "modoni-luigi",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-02-18-genoa-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1923-02-18",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 123,
+      "mins": {
+        "gianese-franco": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "modoni-luigi": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Sardi E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Catto E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "pilati-piero",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "modoni-luigi",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-03-11-milan-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1923-03-11",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 124,
+      "mins": {
+        "bazzeghin-giuseppe": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Santagostino G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "bazzeghin-giuseppe",
+          "pilati-piero",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true,
+      "awarded": true
+    },
+    {
+      "id": "1923-03-18-cremonese-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1923-03-18",
+      "home": "Cremonese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Cremona",
+      "num": 125,
+      "mins": {
+        "bazzeghin-giuseppe": 90,
+        "gasperi-felice": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "busi-arrigo": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Talamazzini S.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "bazzeghin-giuseppe",
+          "gasperi-felice",
+          "pilati-piero",
+          "rossi-federico",
+          "busi-arrigo",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-03-25-udinese-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1923-03-25",
+      "home": "Bologna",
+      "away": "Udinese",
+      "score": {
+        "ft": [
+          14,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 126,
+      "mins": {
+        "bazzeghin-giuseppe": 90,
+        "busi-arrigo": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 2,
+          "extra": null,
+          "team": "BOL",
+          "player": "baldi-gastone",
+          "player_name": "Baldi G.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 14,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 60,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 61,
+          "extra": null,
+          "team": "BOL",
+          "player": "rubini-giuseppe",
+          "player_name": "Rubini G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 66,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Schiffo",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 82,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 83,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "bazzeghin-giuseppe",
+          "busi-arrigo",
+          "pilati-piero",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-04-01-derthona-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1923-04-01",
+      "home": "Bologna",
+      "away": "Derthona",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 127,
+      "mins": {
+        "bazzeghin-giuseppe": 90,
+        "micheli-rino": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rubini-giuseppe",
+          "player_name": "Rubini G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Crotti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Salamina O.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "bazzeghin-giuseppe",
+          "micheli-rino",
+          "pilati-piero",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-04-08-rivarolese-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1923-04-08",
+      "home": "Rivarolese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Rivarolo",
+      "num": 128,
+      "mins": {
+        "bazzeghin-giuseppe": 90,
+        "busi-arrigo": 90,
+        "gasperi-felice": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "bazzeghin-giuseppe",
+          "busi-arrigo",
+          "gasperi-felice",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1923-04-22-modena-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1923-04-22",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "seed",
+      "coach": "felsner-hermann",
+      "city": "Modena",
+      "num": 129,
+      "mins": {},
+      "events": [],
+      "lineups": {
+        "starters": [],
+        "bench": []
+      },
+      "subs": [],
+      "awarded": true,
+      "nocount": true
+    },
+    {
+      "id": "1923-04-29-spezia-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1923-04-29",
+      "home": "Bologna",
+      "away": "Spezia",
+      "score": {
+        "ft": [
+          5,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 130,
+      "mins": {
+        "bazzeghin-giuseppe": 90,
+        "micheli-rino": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "pozzi-alberto",
+          "player_name": "Pozzi A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "BOL",
+          "player": "rubini-giuseppe",
+          "player_name": "Rubini G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "bazzeghin-giuseppe",
+          "micheli-rino",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    },
+    {
+      "id": "1923-05-06-juventus-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1923-05-06",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 131,
+      "mins": {
+        "gianese-franco": 90,
+        "micheli-rino": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "spadoni-gino": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "perin-bernardo",
+          "player_name": "Perin B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Blando F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "genovesi-pietro",
+          "player_name": "Genovesi P.",
+          "assist": null,
+          "kind": "own_goal"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "micheli-rino",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "spadoni-gino",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1923-05-13-legnano-prima-divisione",
+      "season": "1922/23",
+      "competition": "Prima Divisione",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1923-05-13",
+      "home": "Legnano",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Legnano",
+      "num": 132,
+      "mins": {
+        "gianese-franco": 90,
+        "gasperi-felice": 90,
+        "micheli-rino": 90,
+        "pilati-piero": 90,
+        "rossi-federico": 90,
+        "baldi-gastone": 90,
+        "pozzi-alberto": 90,
+        "genovesi-pietro": 90,
+        "perin-bernardo": 90,
+        "rubini-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": null,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Tosi G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianese-franco",
+          "gasperi-felice",
+          "micheli-rino",
+          "pilati-piero",
+          "rossi-federico",
+          "baldi-gastone",
+          "pozzi-alberto",
+          "genovesi-pietro",
+          "perin-bernardo",
+          "rubini-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "goal_minutes_unknown": true
+    }
+  ]
+}
