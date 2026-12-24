@@ -1,13 +1,47 @@
 # Report controlli
 
-- partite: 3784 (arricchite: 3734, solo seed: 50)
+- partite: 3818 (arricchite: 3768, solo seed: 50)
 - errori: 0
-- avvisi: 2917
+- avvisi: 2951
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
 ## Errori
 
 ## Avvisi
+- 1929-10-06-lazio-serie-a: id diretta mancante
+- 1929-10-13-triestina-serie-a: id diretta mancante
+- 1929-10-20-inter-serie-a: id diretta mancante
+- 1929-10-27-napoli-serie-a: id diretta mancante
+- 1929-11-03-milan-serie-a: id diretta mancante
+- 1929-11-10-torino-serie-a: id diretta mancante
+- 1929-11-17-pro-patria-serie-a: id diretta mancante
+- 1929-11-24-padova-serie-a: id diretta mancante
+- 1929-12-08-livorno-serie-a: id diretta mancante
+- 1929-12-15-juventus-serie-a: id diretta mancante
+- 1929-12-22-genoa-serie-a: id diretta mancante
+- 1930-01-05-alessandria-serie-a: id diretta mancante
+- 1930-01-12-modena-serie-a: id diretta mancante
+- 1930-01-19-brescia-serie-a: id diretta mancante
+- 1930-01-26-cremonese-serie-a: id diretta mancante
+- 1930-02-02-roma-serie-a: id diretta mancante
+- 1930-02-16-pro-vercelli-serie-a: id diretta mancante
+- 1930-02-23-lazio-serie-a: id diretta mancante
+- 1930-03-09-triestina-serie-a: id diretta mancante
+- 1930-03-16-inter-serie-a: id diretta mancante
+- 1930-03-23-napoli-serie-a: id diretta mancante
+- 1930-03-30-milan-serie-a: id diretta mancante
+- 1930-04-13-torino-serie-a: id diretta mancante
+- 1930-04-20-pro-patria-serie-a: id diretta mancante
+- 1930-04-27-padova-serie-a: id diretta mancante
+- 1930-05-04-livorno-serie-a: id diretta mancante
+- 1930-05-18-juventus-serie-a: id diretta mancante
+- 1930-05-25-genoa-serie-a: id diretta mancante
+- 1930-05-29-alessandria-serie-a: id diretta mancante
+- 1930-06-01-modena-serie-a: id diretta mancante
+- 1930-06-08-brescia-serie-a: id diretta mancante
+- 1930-06-15-cremonese-serie-a: id diretta mancante
+- 1930-06-29-roma-serie-a: id diretta mancante
+- 1930-07-13-pro-vercelli-serie-a: id diretta mancante
 - 1930-09-28-triestina-serie-a: id diretta mancante
 - 1930-10-05-livorno-serie-a: id diretta mancante
 - 1930-10-12-lazio-serie-a: id diretta mancante

@@ -1,0 +1,3063 @@
+{
+  "season": "1929/30",
+  "matches": [
+    {
+      "id": "1929-10-06-lazio-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "1",
+        "stage": "matchday",
+        "number": 1,
+        "leg": null
+      },
+      "date": "1929-10-06",
+      "home": "Lazio",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Roma",
+      "num": 308,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "martelli-gastone": 90,
+        "genovesi-pietro": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Spivach A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rier F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 84,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pastore P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "martelli-gastone",
+          "genovesi-pietro",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1929-10-13-triestina-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "2",
+        "stage": "matchday",
+        "number": 2,
+        "leg": null
+      },
+      "date": "1929-10-13",
+      "home": "Bologna",
+      "away": "Triestina",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 309,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "mercatelli-romildo": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "De Manzano R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 45,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Pitacco G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "mercatelli-romildo",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1929-10-20-inter-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "3",
+        "stage": "matchday",
+        "number": 3,
+        "leg": null
+      },
+      "date": "1929-10-20",
+      "home": "Inter",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 310,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "martelli-gastone": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "pilati-angelo",
+          "player_name": "Pilati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Serantoni P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Balestrini U.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "martelli-gastone",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1929-10-27-napoli-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "4",
+        "stage": "matchday",
+        "number": 4,
+        "leg": null
+      },
+      "date": "1929-10-27",
+      "home": "Bologna",
+      "away": "Napoli",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 311,
+      "mins": {
+        "pedretti-paride": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "martelli-gastone": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 53,
+          "extra": null,
+          "team": "BOL",
+          "player": "pilati-angelo",
+          "player_name": "Pilati A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Buscaglia C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "pedretti-paride",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "martelli-gastone",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1929-11-03-milan-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "5",
+        "stage": "matchday",
+        "number": 5,
+        "leg": null
+      },
+      "date": "1929-11-03",
+      "home": "Bologna",
+      "away": "Milan",
+      "score": {
+        "ft": [
+          1,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 312,
+      "mins": {
+        "pedretti-paride": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Moroni O.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "pedretti-paride",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1929-11-10-torino-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "6",
+        "stage": "matchday",
+        "number": 6,
+        "leg": null
+      },
+      "date": "1929-11-10",
+      "home": "Torino",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 313,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1929-11-17-pro-patria-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "7",
+        "stage": "matchday",
+        "number": 7,
+        "leg": null
+      },
+      "date": "1929-11-17",
+      "home": "Bologna",
+      "away": "Pro Patria",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 314,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 52,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1929-11-24-padova-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "8",
+        "stage": "matchday",
+        "number": 8,
+        "leg": null
+      },
+      "date": "1929-11-24",
+      "home": "Padova",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Padova",
+      "num": 315,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 21,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prendato G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vecchina G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "pilati-angelo",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1929-12-08-livorno-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "9",
+        "stage": "matchday",
+        "number": 9,
+        "leg": null
+      },
+      "date": "1929-12-08",
+      "home": "Livorno",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Livorno",
+      "num": 316,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 17,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 76,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "pilati-angelo",
+          "maini-bruno",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1929-12-15-juventus-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1929-12-15",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 317,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Munerati F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1929-12-22-genoa-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "11",
+        "stage": "matchday",
+        "number": 11,
+        "leg": null
+      },
+      "date": "1929-12-22",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Genova",
+      "num": 318,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 65,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Casanova E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Banchero E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-01-05-alessandria-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "12",
+        "stage": "matchday",
+        "number": 12,
+        "leg": null
+      },
+      "date": "1930-01-05",
+      "home": "Bologna",
+      "away": "Alessandria",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 319,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 44,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 54,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Borelli R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 77,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Marchina R.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "pilati-angelo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-01-12-modena-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "13",
+        "stage": "matchday",
+        "number": 13,
+        "leg": null
+      },
+      "date": "1930-01-12",
+      "home": "Modena",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Modena",
+      "num": 320,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 12,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Camurri E.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzoni A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "pilati-angelo",
+          "player_name": "Pilati A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-01-19-brescia-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "14",
+        "stage": "matchday",
+        "number": 14,
+        "leg": null
+      },
+      "date": "1930-01-19",
+      "home": "Bologna",
+      "away": "Brescia",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 321,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "cogolli-nino": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90
+      },
+      "events": [],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "cogolli-nino",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-01-26-cremonese-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "15",
+        "stage": "matchday",
+        "number": 15,
+        "leg": null
+      },
+      "date": "1930-01-26",
+      "home": "Bologna",
+      "away": "Cremonese",
+      "score": {
+        "ft": [
+          4,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 322,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "martelli-gastone": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "pitto-alfredo",
+          "player_name": "Pitto A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 41,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 48,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Agosti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "martelli-gastone",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-02-02-roma-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "16",
+        "stage": "matchday",
+        "number": 16,
+        "leg": null
+      },
+      "date": "1930-02-02",
+      "home": "Roma",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Roma",
+      "num": 323,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "muzzioli-giuseppe": 90,
+        "pilati-angelo": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 5,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Chini Luduena A.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Volk R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 87,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "muzzioli-giuseppe",
+          "pilati-angelo",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-02-16-pro-vercelli-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "17",
+        "stage": "matchday",
+        "number": 17,
+        "leg": null
+      },
+      "date": "1930-02-16",
+      "home": "Bologna",
+      "away": "Pro Vercelli",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 324,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "baldi-gastone": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "maini-bruno": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Seccatore G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Seccatore G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "baldi-gastone",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "maini-bruno",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-02-23-lazio-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "18",
+        "stage": "matchday",
+        "number": 18,
+        "leg": null
+      },
+      "date": "1930-02-23",
+      "home": "Bologna",
+      "away": "Lazio",
+      "score": {
+        "ft": [
+          3,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 325,
+      "mins": {
+        "pedretti-paride": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "martelli-gastone": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90,
+        "schiavio-angelo": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 24,
+          "extra": null,
+          "team": "BOL",
+          "player": "muzzioli-giuseppe",
+          "player_name": "Muzzioli G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 34,
+          "extra": null,
+          "team": "BOL",
+          "player": "schiavio-angelo",
+          "player_name": "Schiavio A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 57,
+          "extra": null,
+          "team": "BOL",
+          "player": "monzeglio-eraldo",
+          "player_name": "Monzeglio E.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 67,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ziroli L.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "pedretti-paride",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "martelli-gastone",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe",
+          "schiavio-angelo"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-03-09-triestina-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "19",
+        "stage": "matchday",
+        "number": 19,
+        "leg": null
+      },
+      "date": "1930-03-09",
+      "home": "Triestina",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Trieste",
+      "num": 326,
+      "mins": {
+        "gianni-mario": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-03-16-inter-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "20",
+        "stage": "matchday",
+        "number": 20,
+        "leg": null
+      },
+      "date": "1930-03-16",
+      "home": "Bologna",
+      "away": "Inter",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 327,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Serantoni P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 25,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "penalty"
+        },
+        {
+          "type": "goal",
+          "min": 81,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Blasevich A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-03-23-napoli-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "21",
+        "stage": "matchday",
+        "number": 21,
+        "leg": null
+      },
+      "date": "1930-03-23",
+      "home": "Napoli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Napoli",
+      "num": 328,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "martelli-gastone": 90,
+        "busini-antonio": 90,
+        "genovesi-pietro": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 35,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Buscaglia C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 89,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Zoccola C.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "martelli-gastone",
+          "busini-antonio",
+          "genovesi-pietro",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-03-30-milan-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "22",
+        "stage": "matchday",
+        "number": 22,
+        "leg": null
+      },
+      "date": "1930-03-30",
+      "home": "Milan",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Milano",
+      "num": 329,
+      "mins": {
+        "gianni-mario": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "martelli-gastone": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 7,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-federico",
+          "player_name": "Busini F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "martelli-gastone",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-04-13-torino-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1930-04-13",
+      "home": "Bologna",
+      "away": "Torino",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 330,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "martelli-gastone": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 43,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Rossetti G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "martelli-gastone",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-04-20-pro-patria-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "24",
+        "stage": "matchday",
+        "number": 24,
+        "leg": null
+      },
+      "date": "1930-04-20",
+      "home": "Pro Patria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Busto Arsizio",
+      "num": 331,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "martelli-gastone": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 9,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Reguzzoni C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 40,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Vigna G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "martelli-gastone",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-04-27-padova-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1930-04-27",
+      "home": "Bologna",
+      "away": "Padova",
+      "score": {
+        "ft": [
+          1,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 332,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "martelli-gastone": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 36,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prendato G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 59,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prendato G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "martelli-gastone",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-05-04-livorno-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "26",
+        "stage": "matchday",
+        "number": 26,
+        "leg": null
+      },
+      "date": "1930-05-04",
+      "home": "Bologna",
+      "away": "Livorno",
+      "score": {
+        "ft": [
+          6,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 333,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "martelli-gastone": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 23,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Corsetti C.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 33,
+          "extra": null,
+          "team": "BOL",
+          "player": "pitto-alfredo",
+          "player_name": "Pitto A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 50,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 56,
+          "extra": null,
+          "team": "BOL",
+          "player": "della-valle-giuseppe",
+          "player_name": "Della Valle G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "pitto-alfredo",
+          "player_name": "Pitto A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 75,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "martelli-gastone",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-05-18-juventus-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "27",
+        "stage": "matchday",
+        "number": 27,
+        "leg": null
+      },
+      "date": "1930-05-18",
+      "home": "Juventus",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 334,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "martelli-gastone": 90,
+        "genovesi-pietro": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 30,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Cesarini R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 55,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Varglien M.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "martelli-gastone",
+          "genovesi-pietro",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-05-25-genoa-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "28",
+        "stage": "matchday",
+        "number": 28,
+        "leg": null
+      },
+      "date": "1930-05-25",
+      "home": "Bologna",
+      "away": "Genoa",
+      "score": {
+        "ft": [
+          0,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 335,
+      "mins": {
+        "pedretti-paride": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "muzzioli-giuseppe": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 6,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Banchero E.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "pedretti-paride",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "donati-aldo",
+          "martelli-gastone",
+          "pitto-alfredo",
+          "busini-federico",
+          "muzzioli-giuseppe",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-05-29-alessandria-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "29",
+        "stage": "matchday",
+        "number": 29,
+        "leg": null
+      },
+      "date": "1930-05-29",
+      "home": "Alessandria",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Alessandria",
+      "num": 336,
+      "mins": {
+        "pedretti-paride": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "pitto-alfredo": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferrari G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 49,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Avalle E.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 70,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 74,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "pedretti-paride",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "donati-aldo",
+          "martelli-gastone",
+          "pitto-alfredo",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-06-01-modena-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "30",
+        "stage": "matchday",
+        "number": 30,
+        "leg": null
+      },
+      "date": "1930-06-01",
+      "home": "Bologna",
+      "away": "Modena",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 337,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "pitto-alfredo": 90,
+        "muzzioli-giuseppe": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 19,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Mazzoni A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "pitto-alfredo",
+          "player_name": "Pitto A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 79,
+          "extra": null,
+          "team": "BOL",
+          "player": "ottani-gerardo",
+          "player_name": "Ottani G.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "donati-aldo",
+          "martelli-gastone",
+          "pitto-alfredo",
+          "muzzioli-giuseppe",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-06-08-brescia-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "31",
+        "stage": "matchday",
+        "number": 31,
+        "leg": null
+      },
+      "date": "1930-06-08",
+      "home": "Brescia",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Brescia",
+      "num": 338,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "muzzioli-giuseppe": 90,
+        "perin-bernardo": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Prosperi G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Frisoni P.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "donati-aldo",
+          "martelli-gastone",
+          "muzzioli-giuseppe",
+          "perin-bernardo",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-06-15-cremonese-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "32",
+        "stage": "matchday",
+        "number": 32,
+        "leg": null
+      },
+      "date": "1930-06-15",
+      "home": "Cremonese",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          0,
+          3
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Piacenza",
+      "num": 339,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "genovesi-pietro": 90,
+        "muzzioli-giuseppe": 90,
+        "maini-bruno": 90,
+        "della-valle-giuseppe": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 15,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 18,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 20,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "donati-aldo",
+          "martelli-gastone",
+          "genovesi-pietro",
+          "muzzioli-giuseppe",
+          "maini-bruno",
+          "della-valle-giuseppe"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-06-29-roma-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "33",
+        "stage": "matchday",
+        "number": 33,
+        "leg": null
+      },
+      "date": "1930-06-29",
+      "home": "Bologna",
+      "away": "Roma",
+      "score": {
+        "ft": [
+          5,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Bologna",
+      "num": 340,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "pitto-alfredo": 90,
+        "cogolli-nino": 90,
+        "perin-bernardo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 13,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Degni A.",
+          "assist": null,
+          "kind": "own_goal"
+        },
+        {
+          "type": "goal",
+          "min": 16,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Bernardini F.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 22,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 32,
+          "extra": null,
+          "team": "BOL",
+          "player": "busini-antonio",
+          "player_name": "Busini A.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 39,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Volk R.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 42,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "donati-aldo",
+          "martelli-gastone",
+          "pitto-alfredo",
+          "cogolli-nino",
+          "perin-bernardo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    },
+    {
+      "id": "1930-07-13-pro-vercelli-serie-a",
+      "season": "1929/30",
+      "competition": "Serie A",
+      "round": {
+        "label": "34",
+        "stage": "matchday",
+        "number": 34,
+        "leg": null
+      },
+      "date": "1930-07-13",
+      "home": "Pro Vercelli",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          2,
+          2
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "felsner-hermann",
+      "city": "Torino",
+      "num": 341,
+      "mins": {
+        "gianni-mario": 90,
+        "gasperi-felice": 90,
+        "ottani-gerardo": 90,
+        "monzeglio-eraldo": 90,
+        "busini-antonio": 90,
+        "donati-aldo": 90,
+        "martelli-gastone": 90,
+        "pitto-alfredo": 90,
+        "busini-federico": 90,
+        "perin-bernardo": 90,
+        "maini-bruno": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 8,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferraris P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 38,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ferraris P.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 47,
+          "extra": null,
+          "team": "BOL",
+          "player": "maini-bruno",
+          "player_name": "Maini B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 85,
+          "extra": null,
+          "team": "BOL",
+          "player": "pitto-alfredo",
+          "player_name": "Pitto A.",
+          "assist": null,
+          "kind": "penalty"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "gianni-mario",
+          "gasperi-felice",
+          "ottani-gerardo",
+          "monzeglio-eraldo",
+          "busini-antonio",
+          "donati-aldo",
+          "martelli-gastone",
+          "pitto-alfredo",
+          "busini-federico",
+          "perin-bernardo",
+          "maini-bruno"
+        ],
+        "bench": []
+      },
+      "subs": []
+    }
+  ]
+}
