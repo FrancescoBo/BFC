@@ -19,7 +19,6 @@
 - 1923-12-02-pro-vercelli-prima-divisione: id diretta mancante
 - 1923-12-09-andrea-doria-prima-divisione: id diretta mancante
 - 1923-12-16-torino-prima-divisione: id diretta mancante
-- 1924-04-21-verona-prima-divisione: id diretta mancante
 - 1924-01-27-spal-prima-divisione: id diretta mancante
 - 1924-02-03-milan-prima-divisione: id diretta mancante
 - 1924-02-10-cremonese-prima-divisione: id diretta mancante
@@ -30,6 +29,7 @@
 - 1924-03-23-pro-vercelli-prima-divisione: id diretta mancante
 - 1924-03-30-andrea-doria-prima-divisione: id diretta mancante
 - 1924-04-13-torino-prima-divisione: id diretta mancante
+- 1924-04-21-verona-prima-divisione: id diretta mancante
 - 1924-06-15-genoa-prima-divisione: id diretta mancante
 - 1924-06-22-genoa-prima-divisione: id diretta mancante
 - 1924-10-05-sampierdarenese-prima-divisione: id diretta mancante
