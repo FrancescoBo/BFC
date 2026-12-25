@@ -636,3 +636,14 @@ L'archivio parte dal 1946; L'Unità non uscì tra metà 2000 e marzo 2001.
 - Empoli-Bologna 1994 (due gare): pianetaempoli.it. Cesena-Bologna 20/2/1944: RSSSF, it.wikipedia e uomonelpallone.it.
 - Bologna-Genoa 5/6/1927: fondazionegenoa.com (precedenti). Bologna-OFK 17/6/1964: RSSSF Mitropa 1964.
 - Gare col Verona 19/2 e 12/3/1911, 10/12/1911, 19/10 e 28/12/1913: sito, it.wikipedia (Hellas) e hellastory.net. Nel primo controllo Wikipedia risultava mancante perché la squadra è indicata come Hellas.
+
+## Secondo giro: archivio storico La Stampa (25/12/2026)
+
+Confermate dal giornale del giorno dopo (archiviolastampa.it):
+- 1911-02-12 Vicenza-Bologna (La Stampa 13/2/1911)
+- 1921-01-06 Bologna-Nazionale Emilia (7/1/1921); 1921-01-09 Bologna-Mantova (10/1/1921); 1921-12-11 Bologna-Novara (12/12/1921, giocata a Modena)
+- 1923-01-28 Bologna-Juventus (29/1/1923)
+- 1927-01-06 Legnano-Bologna (7/1/1927)
+- 1958-09-06 Milan-Bologna (7/9/1958)
+
+Data corretta: Bologna-SPAL di Coppa Italia passa dal 14/6 al **17/6/1958** (sito Bologna, Wikipedia e Stampa Sera del 16/6, che la annuncia per il martedì). Transfermarkt riporta 14/6.
