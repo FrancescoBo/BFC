@@ -257,7 +257,7 @@ function goMatches(season,comp,range,set){
   S.range=range||null;
   if(season) S.season=season; else if(range) S.season='all';
   if(set) S.comps=new Set(set); else if(comp) S.comps=new Set([comp]);
-  S.tab='matches'; S.open=null; location.hash='matches'; render(); scrollTo(0,0);
+  S.tab='matches'; S.open=null; S.dayM=S.dayD=''; location.hash='matches'; render(); scrollTo(0,0);
 }
 function evsOf(m){
   if(m.nocount) return []; /* gare mostrate ma non conteggiate (Coppa Italia 1926/27) */
@@ -654,7 +654,7 @@ function evText(e){
   return `${t} ${e.type}`;
 }
 document.addEventListener('click',e=>{ const t=e.target.closest&&e.target.closest('[data-ct]'); if(t){ const c=t.dataset.ct; if(S.comps.has(c)){ if(S.comps.size>1) S.comps.delete(c); } else S.comps.add(c); render(true); return; } const a=e.target.closest&&e.target.closest('[data-gm]'); if(a){ goToMatch(a.dataset.gm); return; } const gc=e.target.closest&&e.target.closest('[data-gc]'); if(gc){ goToCoach(gc.dataset.gc); scrollTo(0,0); return; } const gp=e.target.closest&&e.target.closest('[data-gp]'); if(gp){ goToPlayer(gp.dataset.gp); scrollTo(0,0); } });
-function goToMatch(id){ if(!matches().some(m=>m.id===id)){ S.season='all'; S.range=null; S.comps=new Set(COMPS); } S.tab='matches'; S.open=id; location.hash='matches'; render(); const r=document.querySelector('[data-mid="'+CSS.escape(id)+'"]'); if(r) r.scrollIntoView({block:'start'}); else scrollTo(0,0); }
+function goToMatch(id){ S.dayM=S.dayD=''; if(!matches().some(m=>m.id===id)){ S.season='all'; S.range=null; S.comps=new Set(COMPS); } S.tab='matches'; S.open=id; location.hash='matches'; render(); const r=document.querySelector('[data-mid="'+CSS.escape(id)+'"]'); if(r) r.scrollIntoView({block:'start'}); else scrollTo(0,0); }
 function goToCoach(id){ S.coach=id; S.tab='coach'; location.hash='coach'; render(); }
 function goToPlayer(id){ S.player=id; S.tab='player'; location.hash='player'; render(); }
 function matchDetail(m){
@@ -735,11 +735,20 @@ function matchRows(ms){
   return rows;
 }
 function viewMatches(v){
-  const ms=matches().slice().reverse();
+  const dm=S.dayM||'', dd=S.dayD||''; /* filtro per giorno del calendario (vale solo in questa scheda) */
+  const ms=matches().filter(m=>(!dm||m.date.slice(5,7)===dm)&&(!dd||m.date.slice(8,10)===dd)).reverse();
   { const cv=S.comps.size===COMPS.length?'all':S.comps.size===1?[...S.comps][0]:'multi';
     const ss=h('select',{onchange:e=>{S.season=e.target.value;S.range=null;S.open=null;render();}},['all',...SEASONS].map(x=>{const o=h('option',{value:x},x==='all'?'Tutte le stagioni':x);if(x===S.season)o.selected=true;return o;}));
     const sc=h('select',{onchange:e=>{S.comps=e.target.value==='all'?new Set(COMPS):new Set([e.target.value]);S.open=null;render();}},[['all','Tutte le competizioni'],...(cv==='multi'?[['multi','Selezione multipla (filtri in alto)']]:[]),...COMPS.map(c=>[c,c])].map(([x,l])=>{const o=h('option',{value:x},l);if(x===cv)o.selected=true;if(x==='multi')o.disabled=true;return o;}));
-    v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Filtra partite'),ss,sc,h('span',{class:'muted',style:'font-size:13.3px'},`${ms.length} partite · gli stessi filtri valgono per tutte le schede`))); }
+    v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Filtra partite'),ss,sc,h('span',{class:'muted',style:'font-size:13.3px'},`${ms.length} partite · stagione e competizione valgono per tutte le schede`))); }
+  { const MESI=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'], p2=n=>String(n).padStart(2,'0');
+    const sel=(label,first,items,val,key)=>h('select',{'aria-label':label,onchange:e=>{S[key]=e.target.value;S.open=null;render(true);}},[['',first],...items].map(([x,l])=>{const o=h('option',{value:x},l);if(x===val)o.selected=true;return o;}));
+    const oggi=new Date();
+    v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Giorno dell’anno'),
+      sel('Giorno','Giorno',Array.from({length:31},(_,i)=>[p2(i+1),String(i+1)]),dd,'dayD'),
+      sel('Mese','Mese',MESI.map((n,i)=>[p2(i+1),n]),dm,'dayM'),
+      h('button',{type:'button',class:'btn',onclick:()=>{S.dayD=p2(oggi.getDate());S.dayM=p2(oggi.getMonth()+1);S.open=null;render(true);}},'Oggi'),
+      dm||dd?h('button',{type:'button',class:'btn',onclick:()=>{S.dayD='';S.dayM='';S.open=null;render(true);}},'Togli'):'')); }
   const rows=matchRows(ms);
   v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere titolari, subentrati e allenatore (con minuti, gol (pallone), assist (A) e cartellini; clic sul nome per la scheda del giocatore) e la cronologia degli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},rows)))));
