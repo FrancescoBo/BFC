@@ -634,3 +634,4 @@ L'archivio parte dal 1946; L'Unità non uscì tra metà 2000 e marzo 2001.
 - Fonti: Brizzi e Caliceti, "Alle origini del BFC" (cris.unibo.it; 20/3/1910, 5/2 e 26/2/1911, 23/11 e 30/11/1913); hellastory.net (date delle gare col Verona 1910-1914); lanerossivicenza.blogspot.com (5/3/1911).
 - Discordanza: hellastory mette Verona-Bologna del 1911-12 il 22/1/1912 (noi e il sito: 21/1).
 - Empoli-Bologna 1994 (due gare): pianetaempoli.it. Cesena-Bologna 20/2/1944: RSSSF, it.wikipedia e uomonelpallone.it.
+- Bologna-Genoa 5/6/1927: fondazionegenoa.com (precedenti). Bologna-OFK 17/6/1964: RSSSF Mitropa 1964.
