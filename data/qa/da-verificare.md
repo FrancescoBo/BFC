@@ -623,3 +623,8 @@ L'archivio parte dal 1946; L'Unità non uscì tra metà 2000 e marzo 2001.
 - Confermate dal programma del giorno (non dalla cronaca): Kladno-Bologna 1/11/1961, Ternana-Bologna 15/9/2004.
 - Verona-Bologna 2005: esclusa l'alternativa 8/9 (quel giorno il giornale presenta il turno con Bologna-Modena e Cremonese-Verona); il 4/10 non è ancora confermato dal giornale.
 - Nella ricerca nel testo vanno tolti spazi e trattini: i nomi spezzati a fine riga ("Terna-na") altrimenti sfuggono.
+
+## Date controllate con ricerche sul web (25/12/2026, a campione)
+
+- Confermate con 3 fonti: Bologna-Verona 20/1/2001 (Transfermarkt, FBref, 11v11), Lecce-Bologna 27/1/2001 e Reggina-Bologna 3/3/2001 (sito, Transfermarkt, FBref), Verona-Bologna 4/10/2005 (sito, Transfermarkt, RSSSF).
+- Indizi utili, non ancora sufficienti: Verona-Bologna 19/10/1913 (sito e hellastory.net); Brescia-Bologna 15/2/1914 (la tabella di it.wikipedia mette il 30/11 all'andata e il 15/2 al ritorno: la data diversa annotata era probabilmente una lettura errata).
