@@ -617,3 +617,9 @@ L'archivio parte dal 1946; L'Unità non uscì tra metà 2000 e marzo 2001.
 - Confermate: Bologna-Vicenza 17/4/1948, Bologna-Udinese 1/5/1954 (la classifica del 3/5 la indica giocata di sabato), Udinese-Bologna 8/9/1963, Bologna-Sparta Praga 24/6/1964, Bologna-Pescara 17/4/2007 (dal programma del giorno stesso).
 - Corretta: Spezia-Bologna giocata il 30/12/1994 (non il 31).
 - Restano aperte 16 delle 22: nelle pagine controllate non si è trovata una cronaca che decida la data.
+
+## Date controllate su l'Unità, terzo passaggio (25/12/2026)
+
+- Confermate dal programma del giorno (non dalla cronaca): Kladno-Bologna 1/11/1961, Ternana-Bologna 15/9/2004.
+- Verona-Bologna 2005: esclusa l'alternativa 8/9 (quel giorno il giornale presenta il turno con Bologna-Modena e Cremonese-Verona); il 4/10 non è ancora confermato dal giornale.
+- Nella ricerca nel testo vanno tolti spazi e trattini: i nomi spezzati a fine riga ("Terna-na") altrimenti sfuggono.
