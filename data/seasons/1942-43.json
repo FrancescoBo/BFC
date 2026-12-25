@@ -2145,6 +2145,107 @@
       "date_verified": true
     },
     {
+      "id": "1943-05-07-genoa-serie-a",
+      "season": "1942/43",
+      "competition": "Serie A",
+      "round": {
+        "label": "23",
+        "stage": "matchday",
+        "number": 23,
+        "leg": null
+      },
+      "date": "1943-03-07",
+      "home": "Genoa",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          3,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "montesanto-mario",
+      "city": "Genova",
+      "num": 788,
+      "mins": {
+        "ferrari-pietro": 90,
+        "ricci-secondo": 90,
+        "pagotto-mario": 90,
+        "malagoli-vittorio": 90,
+        "marchi-franco": 90,
+        "sansone-raffaele": 90,
+        "marchese-aurelio": 90,
+        "minelli-adriano": 90,
+        "nardi-dante": 90,
+        "reguzzoni-carlo": 90,
+        "matosic-frane": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 1,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ispiro B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 28,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Neri G.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 62,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Ispiro B.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 86,
+          "extra": null,
+          "team": "BOL",
+          "player": "matosic-frane",
+          "player_name": "Matosic F.",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "ferrari-pietro",
+          "ricci-secondo",
+          "pagotto-mario",
+          "malagoli-vittorio",
+          "marchi-franco",
+          "sansone-raffaele",
+          "marchese-aurelio",
+          "minelli-adriano",
+          "nardi-dante",
+          "reguzzoni-carlo",
+          "matosic-frane"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "date_verified": true
+    },
+    {
       "id": "1943-03-14-roma-serie-a",
       "season": "1942/43",
       "competition": "Serie A",
@@ -2830,106 +2931,6 @@
       },
       "subs": [],
       "date_verified": true
-    },
-    {
-      "id": "1943-05-07-genoa-serie-a",
-      "season": "1942/43",
-      "competition": "Serie A",
-      "round": {
-        "label": "23",
-        "stage": "matchday",
-        "number": 23,
-        "leg": null
-      },
-      "date": "1943-05-07",
-      "home": "Genoa",
-      "away": "Bologna",
-      "score": {
-        "ft": [
-          3,
-          1
-        ],
-        "aet": null,
-        "pens": null
-      },
-      "excel_score": null,
-      "diretta": null,
-      "status": "enriched",
-      "coach": "montesanto-mario",
-      "city": "Genova",
-      "num": 788,
-      "mins": {
-        "ferrari-pietro": 90,
-        "ricci-secondo": 90,
-        "pagotto-mario": 90,
-        "malagoli-vittorio": 90,
-        "marchi-franco": 90,
-        "sansone-raffaele": 90,
-        "marchese-aurelio": 90,
-        "minelli-adriano": 90,
-        "nardi-dante": 90,
-        "reguzzoni-carlo": 90,
-        "matosic-frane": 90
-      },
-      "events": [
-        {
-          "type": "goal",
-          "min": 1,
-          "extra": null,
-          "team": "OPP",
-          "player": null,
-          "player_name": "Ispiro B.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": 28,
-          "extra": null,
-          "team": "OPP",
-          "player": null,
-          "player_name": "Neri G.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": 62,
-          "extra": null,
-          "team": "OPP",
-          "player": null,
-          "player_name": "Ispiro B.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": 86,
-          "extra": null,
-          "team": "BOL",
-          "player": "matosic-frane",
-          "player_name": "Matosic F.",
-          "assist": null,
-          "kind": "open"
-        }
-      ],
-      "lineups": {
-        "starters": [
-          "ferrari-pietro",
-          "ricci-secondo",
-          "pagotto-mario",
-          "malagoli-vittorio",
-          "marchi-franco",
-          "sansone-raffaele",
-          "marchese-aurelio",
-          "minelli-adriano",
-          "nardi-dante",
-          "reguzzoni-carlo",
-          "matosic-frane"
-        ],
-        "bench": []
-      },
-      "subs": []
     },
     {
       "id": "1943-05-16-genoa-coppa-italia",

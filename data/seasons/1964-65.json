@@ -2612,73 +2612,6 @@
       "date_verified": true
     },
     {
-      "id": "1965-04-16-juventus-coppa-italia",
-      "season": "1964/65",
-      "competition": "Coppa Italia",
-      "round": {
-        "label": "Quarti di finale",
-        "stage": "qf",
-        "number": null,
-        "leg": null
-      },
-      "date": "1965-04-16",
-      "home": "Bologna",
-      "away": "Juventus",
-      "score": {
-        "ft": [
-          0,
-          0
-        ],
-        "aet": [
-          0,
-          0
-        ],
-        "pens": [
-          4,
-          5
-        ]
-      },
-      "excel_score": null,
-      "diretta": null,
-      "status": "enriched",
-      "coach": "bernardini-fulvio",
-      "city": "Bologna",
-      "num": 1548,
-      "shootout_unknown": true,
-      "mins": {
-        "negri-william": 120,
-        "muccini-manlio": 120,
-        "janich-francesco": 120,
-        "pavinato-mirko": 120,
-        "furlanis-carlo": 120,
-        "fara-mario": 120,
-        "fogli-romano": 120,
-        "bulgarelli-giacomo": 120,
-        "perani-marino": 120,
-        "maraschi-mario": 120,
-        "nielsen-harald": 120
-      },
-      "events": [],
-      "goal_minutes_unknown": true,
-      "lineups": {
-        "starters": [
-          "negri-william",
-          "muccini-manlio",
-          "janich-francesco",
-          "pavinato-mirko",
-          "furlanis-carlo",
-          "fara-mario",
-          "fogli-romano",
-          "bulgarelli-giacomo",
-          "perani-marino",
-          "maraschi-mario",
-          "nielsen-harald"
-        ],
-        "bench": []
-      },
-      "subs": []
-    },
-    {
       "id": "1965-04-25-foggia-serie-a",
       "season": "1964/65",
       "competition": "Serie A",
@@ -2773,6 +2706,74 @@
           "nielsen-harald",
           "haller-helmut",
           "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "date_verified": true
+    },
+    {
+      "id": "1965-04-16-juventus-coppa-italia",
+      "season": "1964/65",
+      "competition": "Coppa Italia",
+      "round": {
+        "label": "Quarti di finale",
+        "stage": "qf",
+        "number": null,
+        "leg": null
+      },
+      "date": "1965-05-05",
+      "home": "Bologna",
+      "away": "Juventus",
+      "score": {
+        "ft": [
+          0,
+          0
+        ],
+        "aet": [
+          0,
+          0
+        ],
+        "pens": [
+          4,
+          5
+        ]
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1548,
+      "shootout_unknown": true,
+      "mins": {
+        "negri-william": 120,
+        "muccini-manlio": 120,
+        "janich-francesco": 120,
+        "pavinato-mirko": 120,
+        "furlanis-carlo": 120,
+        "fara-mario": 120,
+        "fogli-romano": 120,
+        "bulgarelli-giacomo": 120,
+        "perani-marino": 120,
+        "maraschi-mario": 120,
+        "nielsen-harald": 120
+      },
+      "events": [],
+      "goal_minutes_unknown": true,
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "muccini-manlio",
+          "janich-francesco",
+          "pavinato-mirko",
+          "furlanis-carlo",
+          "fara-mario",
+          "fogli-romano",
+          "bulgarelli-giacomo",
+          "perani-marino",
+          "maraschi-mario",
+          "nielsen-harald"
         ],
         "bench": []
       },

@@ -1641,7 +1641,7 @@
         "number": 9,
         "leg": null
       },
-      "date": "2003-11-09",
+      "date": "2003-11-08",
       "home": "Brescia",
       "away": "Bologna",
       "score": {
@@ -1759,7 +1759,8 @@
       ],
       "coach": "mazzone-carlo",
       "city": "Brescia",
-      "num": 3133
+      "num": 3133,
+      "date_verified": true
     },
     {
       "id": "2003-11-23-roma-serie-a",
@@ -3783,7 +3784,8 @@
       ],
       "coach": "mazzone-carlo",
       "city": "Udine",
-      "num": 3146
+      "num": 3146,
+      "date_verified": true
     },
     {
       "id": "2004-02-15-modena-serie-a",
@@ -4492,7 +4494,8 @@
       ],
       "coach": "mazzone-carlo",
       "city": "Genova",
-      "num": 3150
+      "num": 3150,
+      "date_verified": true
     },
     {
       "id": "2004-03-21-brescia-serie-a",

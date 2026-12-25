@@ -749,6 +749,7 @@
 - 1943-02-14-inter-serie-a: id diretta mancante
 - 1943-02-21-livorno-serie-a: id diretta mancante
 - 1943-02-28-juventus-serie-a: id diretta mancante
+- 1943-05-07-genoa-serie-a: id diretta mancante
 - 1943-03-14-roma-serie-a: id diretta mancante
 - 1943-03-21-fiorentina-serie-a: id diretta mancante
 - 1943-03-28-vicenza-serie-a: id diretta mancante
@@ -756,7 +757,6 @@
 - 1943-04-11-venezia-serie-a: id diretta mancante
 - 1943-04-18-torino-serie-a: id diretta mancante
 - 1943-04-25-liguria-serie-a: id diretta mancante
-- 1943-05-07-genoa-serie-a: id diretta mancante
 - 1943-05-16-genoa-coppa-italia: id diretta mancante
 - 1945-10-14-modena-serie-a: id diretta mancante
 - 1945-10-21-atalanta-serie-a: id diretta mancante
@@ -1129,8 +1129,8 @@
 - 1955-10-30-lazio-serie-a: id diretta mancante
 - 1955-11-06-napoli-serie-a: id diretta mancante
 - 1955-11-13-inter-serie-a: id diretta mancante
-- 1955-12-04-atalanta-serie-a: id diretta mancante
 - 1955-12-08-triestina-serie-a: id diretta mancante
+- 1955-12-04-atalanta-serie-a: id diretta mancante
 - 1955-12-25-padova-serie-a: id diretta mancante
 - 1956-01-01-vicenza-serie-a: id diretta mancante
 - 1956-01-08-sampdoria-serie-a: id diretta mancante
@@ -1501,8 +1501,8 @@
 - 1965-03-28-fiorentina-serie-a: id diretta mancante
 - 1965-04-04-inter-serie-a: id diretta mancante
 - 1965-04-11-mantova-serie-a: id diretta mancante
-- 1965-04-16-juventus-coppa-italia: id diretta mancante
 - 1965-04-25-foggia-serie-a: id diretta mancante
+- 1965-04-16-juventus-coppa-italia: id diretta mancante
 - 1965-05-09-milan-serie-a: id diretta mancante
 - 1965-05-16-varese-serie-a: id diretta mancante
 - 1965-05-23-torino-serie-a: id diretta mancante

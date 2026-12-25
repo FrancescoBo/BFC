@@ -881,76 +881,6 @@
       "date_verified": true
     },
     {
-      "id": "1955-12-04-atalanta-serie-a",
-      "season": "1955/56",
-      "competition": "Serie A",
-      "round": {
-        "label": "10",
-        "stage": "matchday",
-        "number": 10,
-        "leg": null
-      },
-      "date": "1955-12-04",
-      "home": "Atalanta",
-      "away": "Bologna",
-      "score": {
-        "ft": [
-          1,
-          0
-        ],
-        "aet": null,
-        "pens": null
-      },
-      "excel_score": null,
-      "diretta": null,
-      "status": "enriched",
-      "coach": "viani-giuseppe",
-      "city": "Bergamo",
-      "num": 1172,
-      "mins": {
-        "giorcelli-anselmo": 90,
-        "greco-fedele": 90,
-        "ballacci-dino": 90,
-        "rota-giambattista": 90,
-        "pozzan-ugo": 90,
-        "jensen-ivan": 90,
-        "bonifaci-antoine": 90,
-        "pilmark-axel": 90,
-        "pivatelli-gino": 90,
-        "bonafin-giulio": 90,
-        "cappello-gino": 90
-      },
-      "events": [
-        {
-          "type": "goal",
-          "min": 68,
-          "extra": null,
-          "team": "OPP",
-          "player": null,
-          "player_name": "Longoni",
-          "assist": null,
-          "kind": "open"
-        }
-      ],
-      "lineups": {
-        "starters": [
-          "giorcelli-anselmo",
-          "greco-fedele",
-          "ballacci-dino",
-          "rota-giambattista",
-          "pozzan-ugo",
-          "jensen-ivan",
-          "bonifaci-antoine",
-          "pilmark-axel",
-          "pivatelli-gino",
-          "bonafin-giulio",
-          "cappello-gino"
-        ],
-        "bench": []
-      },
-      "subs": []
-    },
-    {
       "id": "1955-12-08-triestina-serie-a",
       "season": "1955/56",
       "competition": "Serie A",
@@ -1038,6 +968,77 @@
           "dell-innocenti-gianfranco",
           "greco-fedele",
           "ballacci-dino",
+          "pozzan-ugo",
+          "jensen-ivan",
+          "bonifaci-antoine",
+          "pilmark-axel",
+          "pivatelli-gino",
+          "bonafin-giulio",
+          "cappello-gino"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "date_verified": true
+    },
+    {
+      "id": "1955-12-04-atalanta-serie-a",
+      "season": "1955/56",
+      "competition": "Serie A",
+      "round": {
+        "label": "10",
+        "stage": "matchday",
+        "number": 10,
+        "leg": null
+      },
+      "date": "1955-12-21",
+      "home": "Atalanta",
+      "away": "Bologna",
+      "score": {
+        "ft": [
+          1,
+          0
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "viani-giuseppe",
+      "city": "Bergamo",
+      "num": 1172,
+      "mins": {
+        "giorcelli-anselmo": 90,
+        "greco-fedele": 90,
+        "ballacci-dino": 90,
+        "rota-giambattista": 90,
+        "pozzan-ugo": 90,
+        "jensen-ivan": 90,
+        "bonifaci-antoine": 90,
+        "pilmark-axel": 90,
+        "pivatelli-gino": 90,
+        "bonafin-giulio": 90,
+        "cappello-gino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 68,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Longoni",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "giorcelli-anselmo",
+          "greco-fedele",
+          "ballacci-dino",
+          "rota-giambattista",
           "pozzan-ugo",
           "jensen-ivan",
           "bonifaci-antoine",
@@ -1647,7 +1648,7 @@
         "number": 18,
         "leg": null
       },
-      "date": "1956-02-12",
+      "date": "1956-02-05",
       "home": "Genoa",
       "away": "Bologna",
       "score": {
@@ -1725,7 +1726,8 @@
         ],
         "bench": []
       },
-      "subs": []
+      "subs": [],
+      "date_verified": true
     },
     {
       "id": "1956-02-26-novara-serie-a",
