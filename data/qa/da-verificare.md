@@ -635,3 +635,4 @@ L'archivio parte dal 1946; L'Unità non uscì tra metà 2000 e marzo 2001.
 - Discordanza: hellastory mette Verona-Bologna del 1911-12 il 22/1/1912 (noi e il sito: 21/1).
 - Empoli-Bologna 1994 (due gare): pianetaempoli.it. Cesena-Bologna 20/2/1944: RSSSF, it.wikipedia e uomonelpallone.it.
 - Bologna-Genoa 5/6/1927: fondazionegenoa.com (precedenti). Bologna-OFK 17/6/1964: RSSSF Mitropa 1964.
+- Gare col Verona 19/2 e 12/3/1911, 10/12/1911, 19/10 e 28/12/1913: sito, it.wikipedia (Hellas) e hellastory.net. Nel primo controllo Wikipedia risultava mancante perché la squadra è indicata come Hellas.
