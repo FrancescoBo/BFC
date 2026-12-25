@@ -628,3 +628,8 @@ L'archivio parte dal 1946; L'Unità non uscì tra metà 2000 e marzo 2001.
 
 - Confermate con 3 fonti: Bologna-Verona 20/1/2001 (Transfermarkt, FBref, 11v11), Lecce-Bologna 27/1/2001 e Reggina-Bologna 3/3/2001 (sito, Transfermarkt, FBref), Verona-Bologna 4/10/2005 (sito, Transfermarkt, RSSSF).
 - Indizi utili, non ancora sufficienti: Verona-Bologna 19/10/1913 (sito e hellastory.net); Brescia-Bologna 15/2/1914 (la tabella di it.wikipedia mette il 30/11 all'andata e il 15/2 al ritorno: la data diversa annotata era probabilmente una lettura errata).
+
+## Ricerca per avversaria (25/12/2026)
+
+- Fonti: Brizzi e Caliceti, "Alle origini del BFC" (cris.unibo.it; 20/3/1910, 5/2 e 26/2/1911, 23/11 e 30/11/1913); hellastory.net (date delle gare col Verona 1910-1914); lanerossivicenza.blogspot.com (5/3/1911).
+- Discordanza: hellastory mette Verona-Bologna del 1911-12 il 22/1/1912 (noi e il sito: 21/1).
