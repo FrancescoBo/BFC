@@ -2118,96 +2118,6 @@
       "date_verified": true
     },
     {
-      "id": "1964-03-15-spal-serie-a",
-      "season": "1963/64",
-      "competition": "Serie A",
-      "round": {
-        "label": "25",
-        "stage": "matchday",
-        "number": 25,
-        "leg": null
-      },
-      "date": "1964-03-15",
-      "home": "Bologna",
-      "away": "SPAL",
-      "score": {
-        "ft": [
-          2,
-          1
-        ],
-        "aet": null,
-        "pens": null
-      },
-      "excel_score": null,
-      "diretta": null,
-      "status": "enriched",
-      "coach": "bernardini-fulvio",
-      "city": "Bologna",
-      "num": 1500,
-      "mins": {
-        "negri-william": 90,
-        "furlanis-carlo": 90,
-        "pavinato-mirko": 90,
-        "tumburus-paride": 90,
-        "janich-francesco": 90,
-        "fogli-romano": 90,
-        "renna-antonio": 90,
-        "bulgarelli-giacomo": 90,
-        "nielsen-harald": 90,
-        "haller-helmut": 90,
-        "perani-marino": 90
-      },
-      "events": [
-        {
-          "type": "goal",
-          "min": 26,
-          "extra": null,
-          "team": "BOL",
-          "player": "nielsen-harald",
-          "player_name": "Nielsen H.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": 73,
-          "extra": null,
-          "team": "BOL",
-          "player": "perani-marino",
-          "player_name": "Perani M.",
-          "assist": null,
-          "kind": "open"
-        },
-        {
-          "type": "goal",
-          "min": 88,
-          "extra": null,
-          "team": "OPP",
-          "player": null,
-          "player_name": "Muccini",
-          "assist": null,
-          "kind": "open"
-        }
-      ],
-      "lineups": {
-        "starters": [
-          "negri-william",
-          "furlanis-carlo",
-          "pavinato-mirko",
-          "tumburus-paride",
-          "janich-francesco",
-          "fogli-romano",
-          "renna-antonio",
-          "bulgarelli-giacomo",
-          "nielsen-harald",
-          "haller-helmut",
-          "perani-marino"
-        ],
-        "bench": []
-      },
-      "subs": []
-    },
-    {
       "id": "1964-03-22-roma-serie-a",
       "season": "1963/64",
       "competition": "Serie A",
@@ -2464,6 +2374,97 @@
           "nielsen-harald",
           "haller-helmut",
           "pascutti-ezio"
+        ],
+        "bench": []
+      },
+      "subs": [],
+      "date_verified": true
+    },
+    {
+      "id": "1964-03-15-spal-serie-a",
+      "season": "1963/64",
+      "competition": "Serie A",
+      "round": {
+        "label": "25",
+        "stage": "matchday",
+        "number": 25,
+        "leg": null
+      },
+      "date": "1964-04-14",
+      "home": "Bologna",
+      "away": "SPAL",
+      "score": {
+        "ft": [
+          2,
+          1
+        ],
+        "aet": null,
+        "pens": null
+      },
+      "excel_score": null,
+      "diretta": null,
+      "status": "enriched",
+      "coach": "bernardini-fulvio",
+      "city": "Bologna",
+      "num": 1500,
+      "mins": {
+        "negri-william": 90,
+        "furlanis-carlo": 90,
+        "pavinato-mirko": 90,
+        "tumburus-paride": 90,
+        "janich-francesco": 90,
+        "fogli-romano": 90,
+        "renna-antonio": 90,
+        "bulgarelli-giacomo": 90,
+        "nielsen-harald": 90,
+        "haller-helmut": 90,
+        "perani-marino": 90
+      },
+      "events": [
+        {
+          "type": "goal",
+          "min": 26,
+          "extra": null,
+          "team": "BOL",
+          "player": "nielsen-harald",
+          "player_name": "Nielsen H.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 73,
+          "extra": null,
+          "team": "BOL",
+          "player": "perani-marino",
+          "player_name": "Perani M.",
+          "assist": null,
+          "kind": "open"
+        },
+        {
+          "type": "goal",
+          "min": 88,
+          "extra": null,
+          "team": "OPP",
+          "player": null,
+          "player_name": "Muccini",
+          "assist": null,
+          "kind": "open"
+        }
+      ],
+      "lineups": {
+        "starters": [
+          "negri-william",
+          "furlanis-carlo",
+          "pavinato-mirko",
+          "tumburus-paride",
+          "janich-francesco",
+          "fogli-romano",
+          "renna-antonio",
+          "bulgarelli-giacomo",
+          "nielsen-harald",
+          "haller-helmut",
+          "perani-marino"
         ],
         "bench": []
       },

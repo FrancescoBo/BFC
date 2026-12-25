@@ -1453,10 +1453,10 @@
 - 1964-02-23-modena-serie-a: id diretta mancante
 - 1964-03-01-milan-serie-a: id diretta mancante
 - 1964-03-08-sampdoria-serie-a: id diretta mancante
-- 1964-03-15-spal-serie-a: id diretta mancante
 - 1964-03-22-roma-serie-a: id diretta mancante
 - 1964-03-29-inter-serie-a: id diretta mancante
 - 1964-04-05-vicenza-serie-a: id diretta mancante
+- 1964-03-15-spal-serie-a: id diretta mancante
 - 1964-04-19-bari-serie-a: id diretta mancante
 - 1964-04-26-catania-serie-a: id diretta mancante
 - 1964-05-03-mantova-serie-a: id diretta mancante

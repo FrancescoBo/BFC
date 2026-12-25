@@ -601,3 +601,13 @@ Da segnalare:
 - Bologna-Pro Vercelli 5-0: 12/05/1935 (era 13/05).
 Bologna-Torino 1-1 (aprile 1928) non verificabile: nel catalogo il Littoriale parte da settembre 1928.
 Il Corriere dello Sport sul CONI risulta consultabile solo in biblioteca (provati i numeri del 1946 e del 1964).
+
+## Date controllate su l'Unità (25/12/2026, archivio.unita.news)
+40 date certificate, di cui 5 corrette:
+- Bari-Bologna 3-0: 06/01/1949 (era 05/01).
+- Bologna-SPAL 2-1: 14/04/1964, recupero (era 15/03: partita rinviata).
+- Bologna-Lazio 1-2: 30/03/1975 (era 31/03; confermata dalla presentazione del giorno).
+- Bologna-Sambenedettese 3-1: 24/05/1987 (era 23/05).
+- Banik Ostrava-Bologna 2-1: 12/11/1988 (era 16/11).
+Napoli 10/02/1952 e Padova 02/03/1952 certificate sul programma del giorno (il numero del lunedì manca).
+L'archivio parte dal 1946; L'Unità non uscì tra metà 2000 e marzo 2001.
