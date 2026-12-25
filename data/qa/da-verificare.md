@@ -647,3 +647,17 @@ Confermate dal giornale del giorno dopo (archiviolastampa.it):
 - 1958-09-06 Milan-Bologna (7/9/1958)
 
 Data corretta: Bologna-SPAL di Coppa Italia passa dal 14/6 al **17/6/1958** (sito Bologna, Wikipedia e Stampa Sera del 16/6, che la annuncia per il martedì). Transfermarkt riporta 14/6.
+
+## Ricerca su Google partita per partita (25/12/2026, sera)
+
+Confermate:
+- 1913-14 (sito + Wikipedia + calcioantico.altervista.org, pagina "Campionati regionali veneti 1913-14"): 12/10 Petrarca-Bologna, 1/11 Vicenza-Bologna, 14/12 Bologna-Volontari, 21/12 Bologna-Petrarca, 4/1 Volontari-Bologna, 15/2 Brescia-Bologna, 22/2 Bologna-Udine (anche archivioudinese.com, letto solo nell'anteprima di Google), 8/3 Bologna-Vicenza
+- 1926-11-11 Bologna-Casalecchio (Transfermarkt, Wikipedia Coppa Italia, zerozero)
+- 1993-12-08 Montevarchi-Bologna (Wikipedia, La Nazione, pagina di storia dell'Aquila Montevarchi): il sito del Bologna dà 24/11, data dell'andata
+
+Dubbi aperti:
+- Udine-Bologna 7/12/1913: calcioantico dice "giocata l'1-3-1914"
+- Modena-Bologna 14/3/1914: calcioantico dice 15/3 (domenica)
+- Venezia-Bologna 16/11/1913 e Bologna-Venezia 18/1/1914: le intestazioni di calcioantico non coincidono (25/11 e 1/2)
+- Bologna-Verona 21/4/1924: hellastory dà 20/1/1924 (verosimilmente data di calendario, quel giorno giocava la Nazionale)
+- Bologna-Torino 1/4/1928: Transfermarkt e Wikipedia danno 2/4
