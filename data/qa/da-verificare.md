@@ -611,3 +611,9 @@ Il Corriere dello Sport sul CONI risulta consultabile solo in biblioteca (provat
 - Banik Ostrava-Bologna 2-1: 12/11/1988 (era 16/11).
 Napoli 10/02/1952 e Padova 02/03/1952 certificate sul programma del giorno (il numero del lunedì manca).
 L'archivio parte dal 1946; L'Unità non uscì tra metà 2000 e marzo 2001.
+
+## Date controllate su l'Unità, lettura delle pagine (25/12/2026, secondo passaggio)
+
+- Confermate: Bologna-Vicenza 17/4/1948, Bologna-Udinese 1/5/1954 (la classifica del 3/5 la indica giocata di sabato), Udinese-Bologna 8/9/1963, Bologna-Sparta Praga 24/6/1964, Bologna-Pescara 17/4/2007 (dal programma del giorno stesso).
+- Corretta: Spezia-Bologna giocata il 30/12/1994 (non il 31).
+- Restano aperte 16 delle 22: nelle pagine controllate non si è trovata una cronaca che decida la data.
