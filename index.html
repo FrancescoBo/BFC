@@ -120,7 +120,7 @@ svg text.t{fill:var(--text)}
 input[type=number]{width:62px}
 .kpi.clk-k:hover{border-color:var(--s1)}
 select,input[type=search],input[type=number],input[type=date]{font:inherit;padding:6px 9px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--text)}
-.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}.ast{display:inline-block;width:.6em;text-align:left;font-weight:700}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 24px;padding:8px 4px}
 .mcol h4{margin:0 0 6px;font-size:13.3px;text-transform:uppercase;letter-spacing:.04em;color:var(--text2)}
 .ml{display:flex;align-items:center;gap:8px;padding:2px 0;font-size:14.3px}
@@ -722,12 +722,13 @@ function viewCoach(v){
   const nn=mine.filter(m=>m.coach_note).length;
   if(nn) v.append(h('p',{class:'note',style:'margin-top:8px'},`In ${nn} partite diretta.it segnala in panchina un altro allenatore (squalifica o altro): sono comunque attribuite a ${c.n} ${c.s}.`));
 }
+const NOCERT='Data non ancora certa: mancano tre fonti concordi';
 function matchRows(ms){
   const rows=[]; const won=wonFinal;
   for(const m of ms){
     const open=S.open===m.id;
     rows.push(h('tr',{class:'clk'+(won(m)?' gold':''),title:won(m)?'Trofeo vinto':null,'data-mid':m.id,onclick:()=>{S.open=open?null:m.id;render(true);}},
-      h('td',{},m.num!=null?String(m.num):'—'),h('td',{},fd(m.date)),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl',html:esc(roundLabel(m))+(won(m)?' '+trophyIcon(m.comp):'')}),
+      h('td',{},m.num!=null?String(m.num):'—'),h('td',{title:m.date_verified?null:NOCERT,html:fd(m.date)+`<span class="ast">${m.date_verified?'':'*'}</span>`}),h('td',{class:'tl',html:`<i class="cd" style="background:${cc(m.comp)};height:10px"></i>${esc(cs(m.comp))}`}),h('td',{class:'tl',html:esc(roundLabel(m))+(won(m)?' '+trophyIcon(m.comp):'')}),
       h('td',{class:'tl'},m.home.trim()+'-'+m.away.trim()),h('td',{class:'tl'},m.city?m.city+(m.country?` (${m.country})`:''):'—'),h('td',{html:scoreHTML(m)}),
       h('td',{html:pillHTML(m)})));
     if(open) rows.push(h('tr',{class:won(m)?'gold':''},h('td',{colspan:9,class:'tl'},matchDetail(m))));
@@ -750,7 +751,7 @@ function viewMatches(v){
       h('button',{type:'button',class:'btn',onclick:()=>{S.dayD=p2(oggi.getDate());S.dayM=p2(oggi.getMonth()+1);S.open=null;render(true);}},'Oggi'),
       dm||dd?h('button',{type:'button',class:'btn',onclick:()=>{S.dayD='';S.dayM='';S.open=null;render(true);}},'Togli'):'')); }
   const rows=matchRows(ms);
-  v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere titolari, subentrati e allenatore (con minuti, gol (pallone), assist (A) e cartellini; clic sul nome per la scheda del giocatore) e la cronologia degli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati.'),
+  v.append(h('div',{class:'card'},h('h2',{},'Partite'),h('p',{class:'note'},'Clic su una riga per vedere titolari, subentrati e allenatore (con minuti, gol (pallone), assist (A) e cartellini; clic sul nome per la scheda del giocatore) e la cronologia degli eventi. Risultato: 90′, poi supplementari (d.t.s.) e rigori (d.c.r.) se ci sono stati. Un asterisco (*) accanto alla data vuol dire che la data non è certa.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},rows)))));
 }
 
@@ -790,7 +791,7 @@ function viewOpps(v){
   v.append(h('div',{class:'grid g6'},k('Partite',mine.length,'nel filtro attuale'),k('Vittorie',r.V,pc(r.V,mine.length)),k('Pareggi',r.N,pc(r.N,mine.length)),k('Sconfitte',r.P,pc(r.P,mine.length)),k('Gol fatti',r.GF,mine.length?f1(r.GF/mine.length)+' a partita':' '),k('Gol subiti',r.GA,mine.length?f1(r.GA/mine.length)+' a partita':' ')));
   v.append(h('div',{style:'margin-top:16px'}));
   if(!mine.length){ v.append(h('div',{class:'empty'},'Nessuna partita contro '+o+' con i filtri attuali (stagione e competizione).')); return; }
-  v.append(h('div',{class:'card'},h('h2',{},'Partite contro '+o),h('p',{class:'note'},'Dalla più recente · supplementari e rigori contano come pareggi · clic su una riga per il dettaglio. Valgono i filtri in alto (stagione, competizione).'),
+  v.append(h('div',{class:'card'},h('h2',{},'Partite contro '+o),h('p',{class:'note'},'Dalla più recente · supplementari e rigori contano come pareggi · clic su una riga per il dettaglio. Valgono i filtri in alto (stagione, competizione). Un asterisco (*) accanto alla data vuol dire che la data non è certa.'),
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},matchRows(mine.slice().reverse()))))));
 }
 function viewHeat(v){
@@ -6762,6 +6763,8 @@ function viewResults(v){
       h('tbody',{},R.map(r=>h('tr',{},h('td',{},r[0]),...r.slice(1).map((c,ci)=>h('td',{class:'tl',html:cell(c,ci,r[0]),onclick:e=>{ const a=e.target.closest('a[data-act]'); if(!a) return; if(a.dataset.act==='season'){S.stag=r[0].replace('/','-');S.tab='season';location.hash='season/'+S.stag;} else if(a.dataset.act==='eur'){S.eur=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='eur';location.hash='eur/'+S.eur;} else if(a.dataset.act==='ec'){S.ec=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='ec';location.hash='ec/'+S.ec;} else if(a.dataset.act==='uefa'){S.uefa=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='uefa';location.hash='uefa/'+S.uefa;} else if(a.dataset.act==='mit'){S.mit=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='mit';location.hash='mit/'+S.mit;} else if(a.dataset.act==='ai'){S.ai=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='ai';location.hash='ai/'+S.ai;} else if(a.dataset.act==='lli'){S.lli=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='lli';location.hash='lli/'+S.lli;} else if(a.dataset.act==='fie'){S.fie=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='fie';location.hash='fie/'+S.fie;} else if(a.dataset.act==='cai'){S.cai=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='cai';location.hash='cai/'+S.cai;} else if(a.dataset.act==='exp'){S.exp=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='exp';location.hash='exp/'+S.exp;} else if(a.dataset.act==='alp'){S.alp=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='alp';location.hash='alp/'+S.alp;} else if(a.dataset.act==='cwc'){S.cwc=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='cwc';location.hash='cwc/'+S.cwc;} else if(a.dataset.act==='int'){S.int=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='int';location.hash='int/'+S.int;} else if(a.dataset.act==='cic'){S.cic=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='cic';location.hash='cic/'+S.cic;} else if(a.dataset.act==='sup'){S.sup=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='sup';location.hash='sup/'+S.sup;} else if(a.dataset.act==='ucl'){S.ucl=r[0].replace('/','-');S.opp=null;S.open=null;S.tab='ucl';location.hash='ucl/'+S.ucl;} else {S.cup=r[0].replace('/','-');S.tab='cup';location.hash='cup/'+S.cup;} render();scrollTo(0,0);}})))))))));
 }
 function viewData(v){
+  { const nc=D.matches.filter(m=>!m.date_verified).length;
+    v.append(h('div',{class:'card',style:'margin-bottom:16px'},h('h2',{},'Date delle partite'),h('p',{class:'note',style:'margin:0'},`Una data è considerata certa quando concordano tre fonti. Negli elenchi delle partite un asterisco (*) accanto alla data vuol dire che non è ancora certa: oggi sono ${nc} su ${D.matches.length}.`))); }
   let full=0;
   const bySeason=SEASONS.map(s=>{const l=D.matches.filter(m=>m.season===s);
     const c=[l.length,l.filter(m=>m.status==='enriched').length,l.filter(m=>m.hasEv).length,l.filter(m=>m.score&&m.score.ft).length];
