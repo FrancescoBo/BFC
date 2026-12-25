@@ -32,6 +32,7 @@ Lista di allenatori con gli stessi campi di `players.json` (senza `role`): `id` 
 | `competition` | stringa | `Serie A`, `Serie B`, `Serie C1` (1994/95, girone A), `Coppa Italia`, `Coppa Italia Serie C` (1994/95), `Supercoppa italiana`, `Champions League`, `Europa League`, `Coppa Intertoto` (1998/99, 2002/03), `Coppa UEFA` (1998/99, 1999/00) (altre da aggiungere) |
 | `round` | oggetto | il **turno**, vedi sotto |
 | `date` | `YYYY-MM-DD` | |
+| `date_verified` | `true` se la data coincide in 3 fonti (poi non si ricontrolla, salvo nuove evidenze) | campo assente se non verificata; `tools/mark_dates.py` |
 | `home`, `away` | stringa | nomi come nel file Excel (`Bologna` per il Bologna) |
 | `num` | intero | numero progressivo della partita nella storia del club (da bolognafc.it/storia/rossoblu, stagioni 2024/25 = 3993…4099) |
 | `city` | stringa | città in cui si è giocata, da bolognafc.it (es. `Roma` per Lazio–Bologna, `Riyadh` per la Supercoppa) |
