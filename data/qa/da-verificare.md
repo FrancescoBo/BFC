@@ -593,3 +593,11 @@ Da segnalare:
 - Date semifinali: usate quelle di RSSSF e pagina del Cesena (7-28/5), la pagina it.wikipedia del Bologna riporta 9/4-14/5.
 - Ritorno con i VV.F. La Spezia: non disputato (RSSSF 25/6 a Carpi; pagina del Bologna 18/6, data poi rinviata).
 - Guacci: nome di battesimo non accertato.
+
+## Date controllate sul Littoriale (25/12/2026, emeroteca CONI)
+16 date controllate sul numero dell'epoca: 13 confermate, 3 corrette:
+- Inter-Bologna 1-1: 04/11/1928 (era 05/11).
+- Pro Patria-Bologna 3-3: 11/06/1933 (era 16/06).
+- Bologna-Pro Vercelli 5-0: 12/05/1935 (era 13/05).
+Bologna-Torino 1-1 (aprile 1928) non verificabile: nel catalogo il Littoriale parte da settembre 1928.
+Il Corriere dello Sport sul CONI risulta consultabile solo in biblioteca (provati i numeri del 1946 e del 1964).
