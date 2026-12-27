@@ -103,6 +103,68 @@
   "checked": "2026-12-27"
  },
  {
+  "id": "1951-08-07-raduno-turci-danesi",
+  "date": "1951-08-07",
+  "precision": "giorno",
+  "date_type": "evento",
+  "season": "1951/52",
+  "category": "societa",
+  "title": "Il Bologna comincia gli allenamenti in attesa di Jensen e Pilmark",
+  "text": "Il 7 agosto 1951 il Bologna comincia gli allenamenti. I danesi Jensen e Pilmark sono ancora in viaggio verso la città, mentre l'uruguaiano García deve atterrare a Roma nello stesso giorno. La società ha appena preso dal Carpi la mezzala Turci.",
+  "players": [
+   "jensen-ivan",
+   "pilmark-axel",
+   "garcia-jose"
+  ],
+  "coaches": [],
+  "others": [],
+  "relevance": 1,
+  "status": "da_verificare",
+  "sources": [
+   {
+    "name": "l'Unità, 7 agosto 1951, p. 4",
+    "url": "https://archivio.unita.news/assets/main/1951/08/07/page_004.pdf",
+    "type": "giornale_epoca",
+    "published": "1951-08-07",
+    "date": "1951-08-07",
+    "supports": "titolo «da oggi in allenamento»; dispaccio da Bologna del 6: allenamenti da martedì, Jensen e Pilmark in viaggio, García atteso a Roma, acquisto di Turci dal Carpi"
+   }
+  ],
+  "notes": "Una sola fonte (l'Unità), letta sull'immagine della pagina. Il 7 agosto 1951 era martedì. Turci non ha una scheda.",
+  "collected": "2026-12-27",
+  "checked": null
+ },
+ {
+  "id": "1952-07-05-viani-firma",
+  "date": "1952-07-05",
+  "precision": "giorno",
+  "date_type": "firma",
+  "season": "1952/53",
+  "category": "allenatori",
+  "title": "Gipo Viani firma per allenare il Bologna",
+  "text": "La sera del 5 luglio 1952 Giuseppe Viani firma il contratto con il Bologna. L'ex allenatore della Roma guiderà i rossoblù nella stagione successiva.",
+  "players": [],
+  "coaches": [
+   "viani-giuseppe"
+  ],
+  "others": [],
+  "relevance": 2,
+  "status": "da_verificare",
+  "sources": [
+   {
+    "name": "l'Unità, 6 luglio 1952, p. 4",
+    "url": "https://archivio.unita.news/assets/main/1952/07/06/page_004.pdf",
+    "type": "giornale_epoca",
+    "published": "1952-07-06",
+    "date": "1952-07-05",
+    "supports": "dispaccio da Bologna del 5: Viani, ex allenatore della Roma, ha firmato in serata"
+   }
+  ],
+  "notes": "Una sola fonte (l'Unità), letta sull'immagine della pagina.",
+  "collected": "2026-12-27",
+  "checked": null
+ },
+ {
   "id": "1952-07-18-cappello-radiato",
   "date": "1952-07-18",
   "precision": "giorno",
@@ -142,7 +204,42 @@
     "supports": "episodio del 5 luglio 1952 (Bar Otello contro Bar San Mamolo) e squalifica a vita; nessun giorno per il verdetto"
    }
   ],
-  "notes": "La data del dispaccio (Milano, 18) è poco leggibile nell'OCR: da controllare sull'immagine. Il 18 luglio ha già un fatto (Baggio), scelto comunque perché molto forte. Il 12 settembre (o l'8, secondo Wikipedia) il pretore lo assolse: fuori dal testo. Pagine de l'Unità lette attraverso la trascrizione OCR riassunta dallo strumento di lettura, non sull'immagine: conviene rivederle.",
+  "notes": "Il 18 luglio ha già un fatto (Baggio), scelto comunque perché molto forte. Il 12 settembre (o l'8, secondo Wikipedia) il pretore lo assolse: fuori dal testo. Data del dispaccio (Milano, 18) controllata sull'immagine della pagina.",
+  "collected": "2026-12-27",
+  "checked": null
+ },
+ {
+  "id": "1952-08-11-bacci-comproprieta",
+  "date": "1952-08-11",
+  "precision": "giorno",
+  "date_type": "ufficialita",
+  "season": "1952/53",
+  "category": "mercato",
+  "title": "Bacci al Bologna in comproprietà con la Roma",
+  "text": "L'11 agosto 1952, alla chiusura del mercato, il centravanti Giancarlo Bacci passa dalla Roma al Bologna in comproprietà, con un diritto di opzione per i giallorossi. Dall'Ara conferma l'operazione senza rivelare la cifra.",
+  "players": [
+   "bacci-giancarlo"
+  ],
+  "coaches": [],
+  "others": [
+   {
+    "name": "Renato Dall'Ara",
+    "role": "presidente"
+   }
+  ],
+  "relevance": 1,
+  "status": "da_verificare",
+  "sources": [
+   {
+    "name": "l'Unità, 12 agosto 1952, p. 4",
+    "url": "https://archivio.unita.news/assets/main/1952/08/12/page_004.pdf",
+    "type": "giornale_epoca",
+    "published": "1952-08-12",
+    "date": "1952-08-11",
+    "supports": "mercato chiuso il giorno prima a mezzanotte; Bacci ceduto al Bologna in comproprietà con opzione alla Roma; dirigenti a Firenze la sera per firmare il cartellino; conferma di Dall'Ara"
+   }
+  ],
+  "notes": "Una sola fonte (l'Unità), letta sull'immagine della pagina. L'accordo può risalire alla sera precedente (10 agosto): l'articolo non lo dice con chiarezza.",
   "collected": "2026-12-27",
   "checked": null
  },
@@ -180,6 +277,147 @@
    }
   ],
   "notes": "La lettura automatica riporta l'anno come 1983 (errore di OCR: il numero è del 1953). Pagine de l'Unità lette attraverso la trascrizione OCR riassunta dallo strumento di lettura, non sull'immagine: conviene rivederle.",
+  "collected": "2026-12-27",
+  "checked": null
+ },
+ {
+  "id": "1955-08-16-thillberg-dellinnocenti",
+  "date": "1955-08-16",
+  "precision": "giorno",
+  "date_type": "annuncio",
+  "season": "1955/56",
+  "category": "mercato",
+  "title": "Il Bologna prende lo svedese Thillberg e Dell'Innocenti",
+  "text": "Il 16 agosto 1955 il Bologna si assicura in Svezia la mezzala Henry Thillberg, del Malmö. Il presidente Dall'Ara annuncia anche l'acquisto del terzino Gianfranco Dell'Innocenti dall'Udinese.",
+  "players": [
+   "dell-innocenti-gianfranco"
+  ],
+  "coaches": [],
+  "others": [
+   {
+    "name": "Henry Thillberg",
+    "role": "calciatore"
+   },
+   {
+    "name": "Renato Dall'Ara",
+    "role": "presidente"
+   }
+  ],
+  "relevance": 1,
+  "status": "da_verificare",
+  "sources": [
+   {
+    "name": "l'Unità, 17 agosto 1955, p. 5",
+    "url": "https://archivio.unita.news/assets/main/1955/08/17/page_005.pdf",
+    "type": "giornale_epoca",
+    "published": "1955-08-17",
+    "date": "1955-08-16",
+    "supports": "acquisto di Thillberg dal Malmö il giorno prima; Dall'Ara annuncia Dell'Innocenti dall'Udinese"
+   }
+  ],
+  "notes": "Una sola fonte (l'Unità), letta sull'immagine della pagina. Cifra di Thillberg non nota all'epoca. Il mercato era in chiusura.",
+  "collected": "2026-12-27",
+  "checked": null
+ },
+ {
+  "id": "1959-08-04-raduno-dall-ara-demarco",
+  "date": "1959-08-04",
+  "precision": "giorno",
+  "date_type": "evento",
+  "season": "1959/60",
+  "category": "societa",
+  "title": "Raduno: Dall'Ara chiede di riscattare il campionato",
+  "text": "Il 4 agosto 1959 Renato Dall'Ara saluta i giocatori vecchi e nuovi radunati dal Bologna e li invita a far dimenticare le delusioni dell'ultimo campionato. La società ha intanto ottenuto i documenti da oriundo di Héctor Demarco, atteso dall'estero.",
+  "players": [
+   "demarco-hector"
+  ],
+  "coaches": [],
+  "others": [
+   {
+    "name": "Renato Dall'Ara",
+    "role": "presidente"
+   }
+  ],
+  "relevance": 1,
+  "status": "da_verificare",
+  "sources": [
+   {
+    "name": "l'Unità, 5 agosto 1959, p. 6",
+    "url": "https://archivio.unita.news/assets/main/1959/08/05/page_006.pdf",
+    "type": "giornale_epoca",
+    "published": "1959-08-05",
+    "date": "1959-08-04",
+    "supports": "dispaccio da Bologna del 4: saluto di Dall'Ara al raduno, documenti di Demarco già in mano al Bologna"
+   }
+  ],
+  "notes": "Una sola fonte (l'Unità), letta sull'immagine della pagina. L'articolo parla di «secondo raduno».",
+  "collected": "2026-12-27",
+  "checked": null
+ },
+ {
+  "id": "1961-07-09-janich-visite",
+  "date": "1961-07-09",
+  "precision": "giorno",
+  "date_type": "evento",
+  "season": "1961/62",
+  "category": "mercato",
+  "title": "Janich a Bologna per le visite mediche",
+  "text": "Il 9 luglio 1961 Francesco Janich sostiene a Bologna la visita medica. Il suo passaggio dalla Lazio ai rossoblù è dato ormai per certo.",
+  "players": [
+   "janich-francesco"
+  ],
+  "coaches": [],
+  "others": [],
+  "relevance": 2,
+  "status": "da_verificare",
+  "sources": [
+   {
+    "name": "l'Unità, 9 luglio 1961, p. 7",
+    "url": "https://archivio.unita.news/assets/main/1961/07/09/page_007.pdf",
+    "type": "giornale_epoca",
+    "published": "1961-07-09",
+    "date": "1961-07-09",
+    "supports": "«Janich al Bologna»: passaggio dato per certo dal club biancazzurro, visita medica a Bologna in giornata"
+   }
+  ],
+  "notes": "Una sola fonte (l'Unità), letta sull'immagine della pagina. Non ho trovato il giorno dell'ufficialità.",
+  "collected": "2026-12-27",
+  "checked": null
+ },
+ {
+  "id": "1961-08-06-haller-accordo",
+  "date": "1961-08-06",
+  "precision": "giorno",
+  "date_type": "decisione",
+  "season": "1961/62",
+  "category": "mercato",
+  "title": "Accordo con l'Augsburg: Helmut Haller al Bologna",
+  "text": "Il 6 agosto 1961 i rappresentanti del Bologna raggiungono l'accordo per Helmut Haller con l'Augsburg e con il giocatore. Il tedesco parte poi per l'Italia per le visite mediche; la cessione deve ancora essere ratificata dalla lega tedesca.",
+  "players": [
+   "haller-helmut"
+  ],
+  "coaches": [],
+  "others": [],
+  "relevance": 2,
+  "status": "da_verificare",
+  "sources": [
+   {
+    "name": "l'Unità, 8 agosto 1961, p. 10",
+    "url": "https://archivio.unita.news/assets/main/1961/08/08/page_010.pdf",
+    "type": "giornale_epoca",
+    "published": "1961-08-08",
+    "date": "1961-08-06",
+    "supports": "dispaccio da Augusta del 7: accordo raggiunto il giorno prima, partenza per Bologna per la visita, ratifica della lega tedesca ancora necessaria, contratto con l'Augsburg fino al 31 luglio 1962"
+   },
+   {
+    "name": "l'Unità, 2 agosto 1961, p. 7",
+    "url": "https://archivio.unita.news/assets/main/1961/08/02/page_007.pdf",
+    "type": "giornale_epoca",
+    "published": "1961-08-02",
+    "supports": "Haller ha firmato un contratto d'ingaggio con il Bologna; cifra di 93 milioni"
+   }
+  ],
+  "notes": "Due articoli de l'Unità (una sola testata), letti sull'immagine. Il 2 agosto, p. 7, il giornale scriveva già di un contratto d'ingaggio firmato con il Bologna per 93 milioni (dispaccio da Bonn, data poco leggibile).",
   "collected": "2026-12-27",
   "checked": null
  },
