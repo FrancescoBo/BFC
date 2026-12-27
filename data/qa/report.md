@@ -1,13 +1,28 @@
 # Report controlli
 
+## Fatti
+
+- fatti: 0
+- errori: 0
+- avvisi: 0
+- copertura dell'anno: vedi copertura-fatti.md
+
+### Errori sui fatti
+Nessuno.
+
+### Avvisi sui fatti
+Nessuno.
+
+## Partite
+
 - partite: 4130 (arricchite: 4040, solo seed: 90)
 - errori: 0
 - avvisi: 3221
 - differenze di minuti Excel vs ricostruiti: 2 (vedi minutes_diff.csv)
 
-## Errori
+### Errori sulle partite
 
-## Avvisi
+### Avvisi sulle partite
 - 1910-03-20-sempre-avanti-terza-categoria: id diretta mancante
 - 1910-03-20-virtus-bologna-terza-categoria: id diretta mancante
 - 1911-02-12-vicenza-prima-divisione: id diretta mancante

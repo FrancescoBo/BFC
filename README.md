@@ -30,11 +30,12 @@ data/
   seasons/2024-25.json   una file per stagione: partite con minuti, formazioni, cambi, eventi
   seasons/2025-26.json
   seasons/2026-27.json
+  facts.json             fatti fuori dalle partite (mercato, società, stadio, maglia…), con fonti e stato di verifica
   bfc-data.js            GENERATO da tools/build_data.py (è quello che legge la pagina)
-  qa/                    report dei controlli (report.md, minutes_diff.csv) e note sui dubbi
+  qa/                    report dei controlli (report.md, minutes_diff.csv, copertura-fatti.md) e note sui dubbi
 tools/
-  build_data.py          unisce players.json + seasons/*.json in data/bfc-data.js
-  check_data.py          controlli di coerenza (punteggi vs gol, minuti vs formazioni, ecc.)
+  build_data.py          unisce players.json, coaches.json, seasons/*.json e i fatti verificati in data/bfc-data.js
+  check_data.py          controlli di coerenza (punteggi vs gol, minuti vs formazioni, ecc.) e sui fatti
 docs/esempio-partita.json  una partita completa, come riferimento del formato
 prompts/                 prompt per Claude (Sonnet) per raccogliere i dati
 SCHEMA.md                descrizione di tutti i campi e delle convenzioni
@@ -43,7 +44,7 @@ SCHEMA.md                descrizione di tutti i campi e delle convenzioni
 ## Uso
 
 ```bash
-python3 tools/check_data.py    # controlli (scrive data/qa/report.md)
+python3 tools/check_data.py    # controlli (scrive data/qa/report.md e data/qa/copertura-fatti.md)
 python3 tools/build_data.py    # rigenera data/bfc-data.js
 # poi apri index.html nel browser (doppio clic, oppure: python3 -m http.server)
 ```
@@ -60,6 +61,16 @@ GitHub → Settings → Pages → Source: *Deploy from a branch* → branch `mai
 - `enriched`: formazioni, cambi ed eventi raccolti da diretta.it e superati i controlli.
 
 La dashboard funziona con partite in entrambi gli stati e dichiara quante partite hanno gli eventi.
+
+## Fatti
+
+`data/facts.json` raccoglie i fatti legati al Bologna ma non alle partite. Il formato è in `SCHEMA.md`.
+
+- Un fatto nuovo entra come `da_verificare` e passa a `verificato` solo con fonti sufficienti: un giornale d'epoca o un sito ufficiale, oppure due fonti diverse. Se le fonti non concordano è `discordante`.
+- Nella scheda «Fatti» arrivano solo i `verificato`. Gli altri restano in `facts.json`, che è comunque pubblico come il resto del repository.
+- `data/qa/copertura-fatti.md` conta partite, vittorie e fatti per ogni giorno dell'anno; in cima ci sono i giorni tra il 1° luglio e il 20 agosto ancora senza fatti.
+- Le nascite non vanno in `facts.json`: la scheda le ricava da `players.json` e `coaches.json`. Le soglie sono `BIRTH_MIN_PRES` (100 presenze) e `BIRTH_MIN_BENCH` (30 panchine) in `index.html`.
+- La barra in alto con stagione e competizione non compare in questa scheda, perché filtra le partite. La scelta fatta resta valida quando si torna alle altre schede.
 
 ## Convenzioni principali (dettagli in SCHEMA.md)
 

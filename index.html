@@ -149,6 +149,12 @@ footer{color:var(--text2);font-size:13.3px;padding:24px 0 40px}
 .pk .lst{max-height:340px;overflow:auto}
 .pk .it{display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:5px;cursor:pointer;white-space:nowrap}
 .pk .it:hover,.pk .it.on{background:var(--surface2)}
+.fact{display:grid;grid-template-columns:150px minmax(0,1fr);gap:2px 20px;padding:13px 0;border-top:1px solid var(--line)}
+.fact:last-child{padding-bottom:0}
+.fact .fdt{font-weight:700}.fact .flabel{display:block;margin:1px 0 0}
+.fact h3{margin:0;font-size:17.3px;line-height:1.3;overflow-wrap:anywhere}.fact p{margin:3px 0 0;max-width:78ch;overflow-wrap:anywhere}
+.fact .fpp{display:flex;flex-wrap:wrap;gap:3px 16px;margin-top:6px}.fact .fsrc{margin-top:5px;font-size:13.3px;color:var(--text2);overflow-wrap:anywhere}
+@media(max-width:700px){.fact{grid-template-columns:minmax(0,1fr)}.fact .fwhen{display:flex;justify-content:space-between;align-items:baseline;gap:12px}}
 </style>
 </head>
 <body>
@@ -249,7 +255,7 @@ const scoreText = m => { const sc=m.score||{}, f=a=>a?`${a[0]}-${a[1]}`:null; le
 
 /* ---------- stato e selezione ---------- */
 const S = {ec:(location.hash.split('/')[0]==='#ec'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, uefa:(location.hash.split('/')[0]==='#uefa'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, int:(location.hash.split('/')[0]==='#int'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, lli:(location.hash.split('/')[0]==='#lli'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, fie:(location.hash.split('/')[0]==='#fie'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, cai:(location.hash.split('/')[0]==='#cai'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, alp:(location.hash.split('/')[0]==='#alp'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, exp:(location.hash.split('/')[0]==='#exp'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, ai:(location.hash.split('/')[0]==='#ai'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, mit:(location.hash.split('/')[0]==='#mit'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, cwc:(location.hash.split('/')[0]==='#cwc'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, sup:(location.hash.split('/')[0]==='#sup'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, ucl:(location.hash.split('/')[0]==='#ucl'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, eur:(location.hash.split('/')[0]==='#eur'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, cic:(location.hash.split('/')[0]==='#cic'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, cup:(location.hash.split('/')[0]==='#cup'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, opp:null, stag:(location.hash.split('/')[0]==='#season'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, season:'all', comps:new Set(COMPS), tab:(location.hash||'#overview').slice(1).split('/')[0], player:(location.hash.split('/')[0]==='#player'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, sort:{k:'min',d:-1}, open:null, q:'', nat:'', cont:'', compact:false, coach:(location.hash.split('/')[0]==='#coach'?decodeURIComponent(location.hash.split('/')[1]||''):'')||null, qc:'', sortC:{k:'pres',d:-1}, age:{view:'match',mode:'filter',years:3,from:'',to:''}};
-const TABS = [['overview','Panoramica'],['results','Stagioni'],['season','Stagione'],['cup','Coppa'],['cic','Coppa Italia Serie C'],['eur','Europa League'],['ucl','Champions League'],['sup','Supercoppa italiana'],['int','Coppa Intertoto'],['mit','Coppa Mitropa'],['ai','Coppa Anglo-Italiana'],['lli','Coppa di Lega Italo-Inglese'],['fie','Coppa delle Fiere'],['alp','Coppa delle Alpi'],['exp','Torneo dell’Esposizione'],['cai','Coppa Alta Italia'],['cwc','Coppa delle Coppe'],['uefa','Coppa UEFA'],['ec','Coppa dei Campioni'],['players','Giocatori'],['coaches','Allenatori'],['player','Scheda giocatore'],['coach','Scheda allenatore'],['matches','Partite'],['heat','Minuti per partita'],['events','Gol e cartellini'],['opps','Avversari'],['data','Dati e convenzioni']];
+const TABS = [['overview','Panoramica'],['results','Stagioni'],['season','Stagione'],['cup','Coppa'],['cic','Coppa Italia Serie C'],['eur','Europa League'],['ucl','Champions League'],['sup','Supercoppa italiana'],['int','Coppa Intertoto'],['mit','Coppa Mitropa'],['ai','Coppa Anglo-Italiana'],['lli','Coppa di Lega Italo-Inglese'],['fie','Coppa delle Fiere'],['alp','Coppa delle Alpi'],['exp','Torneo dell’Esposizione'],['cai','Coppa Alta Italia'],['cwc','Coppa delle Coppe'],['uefa','Coppa UEFA'],['ec','Coppa dei Campioni'],['players','Giocatori'],['coaches','Allenatori'],['player','Scheda giocatore'],['coach','Scheda allenatore'],['matches','Partite'],['facts','Fatti'],['heat','Minuti per partita'],['events','Gol e cartellini'],['opps','Avversari'],['data','Dati e convenzioni']];
 if(!TABS.some(t=>t[0]===S.tab)) S.tab='overview';
 const matches = () => D.matches.filter(m => (S.season==='all'?(!S.range||(m.season>=S.range[0]&&m.season<=S.range[1])):m.season===S.season) && S.comps.has(m.comp));
 /* porta alla scheda Partite impostando i filtri (stagione e/o competizione; null = lascia com'è) */
@@ -313,7 +319,10 @@ function bannerText(list){
   return '';
 }
 function keepSeasonVisible(){ const fs=$('#f-season'); const a=fs&&fs.querySelector('.chip[aria-pressed="true"]:not(:first-of-type)'); if(a&&fs.scrollWidth>fs.clientWidth){ const keep=fs.dataset.sl; if(keep!==undefined&&!fs.dataset.init){ fs.scrollLeft=+keep; } else { fs.scrollLeft=Math.max(0,a.offsetLeft-fs.clientWidth/2+a.offsetWidth/2); } fs.dataset.init='1'; } }
-function buildFilters(){ const _f=$('#f-season'); if(_f) _f.dataset.sl=_f.scrollLeft; buildFilters0(); const f2=$('#f-season'); if(f2){ { const lb=f2.querySelector('.flabel'); if(lb) f2.style.setProperty('--lw',(lb.offsetWidth+10)+'px'); } f2.scrollLeft=+(f2.dataset.sl||0); if(!f2.dataset.init){ f2.dataset.init='1'; keepSeasonVisible(); } } }
+function buildFilters(){ const _f=$('#f-season'), bar=$('.filters'), was=bar.hidden; if(_f&&!was) _f.dataset.sl=_f.scrollLeft;
+  bar.hidden=S.tab==='facts'; /* stagione e competizione riguardano le partite: nei Fatti la barra non c'è, ma la scelta resta per le altre schede */
+  if(bar.hidden){ buildRest(); return; }
+  buildFilters0(); const f2=$('#f-season'); if(f2){ { const lb=f2.querySelector('.flabel'); if(lb) f2.style.setProperty('--lw',(lb.offsetWidth+10)+'px'); } f2.scrollLeft=+(f2.dataset.sl||0); if(!f2.dataset.init){ f2.dataset.init='1'; keepSeasonVisible(); } } }
 function buildFilters0(){
   if(S.tab==='season'||S.tab==='cup'||S.tab==='cic'||S.tab==='eur'||S.tab==='ucl'||S.tab==='sup'||S.tab==='int'||S.tab==='mit'||S.tab==='ai'||S.tab==='lli'||S.tab==='fie'||S.tab==='alp'||S.tab==='exp'||S.tab==='cai'||S.tab==='cwc'||S.tab==='uefa'||S.tab==='ec'){
     const pk=((S.tab==='season'?S.stag:S.tab==='eur'?S.eur:S.tab==='ucl'?S.ucl:S.tab==='sup'?S.sup:S.tab==='int'?S.int:S.tab==='mit'?S.mit:S.tab==='ai'?S.ai:S.tab==='lli'?S.lli:S.tab==='fie'?S.fie:S.tab==='alp'?S.alp:S.tab==='exp'?S.exp:S.tab==='cai'?S.cai:S.tab==='cwc'?S.cwc:S.tab==='uefa'?S.uefa:S.tab==='ec'?S.ec:S.tab==='cic'?S.cic:S.cup)||'').replace('-','/'), pc=S.tab==='season'?((STAND[pk]||{}).comp||'Serie A'):S.tab==='eur'?'Europa League':S.tab==='ucl'?'Champions League':S.tab==='sup'?'Supercoppa italiana':S.tab==='int'?'Coppa Intertoto':S.tab==='mit'?'Coppa Mitropa':S.tab==='ai'?'Coppa Anglo-Italiana':S.tab==='lli'?'Coppa di Lega Italo-Inglese':S.tab==='fie'?'Coppa delle Fiere':S.tab==='cai'?'Coppa Alta Italia':S.tab==='alp'?'Coppa delle Alpi':S.tab==='exp'?'Torneo dell’Esposizione':S.tab==='cwc'?'Coppa delle Coppe':S.tab==='uefa'?'Europa League':S.tab==='ec'?'Champions League':S.tab==='cic'?'Coppa Italia Serie C':'Coppa Italia';
@@ -337,7 +346,7 @@ function buildRest(){
   for(const [k,l] of TABS){ if(k==='player'||k==='coach'||k==='season'||k==='cup'||k==='cic'||k==='eur'||k==='ucl'||k==='sup'||k==='int'||k==='mit'||k==='ai'||k==='lli'||k==='fie'||k==='alp'||k==='exp'||k==='cai'||k==='cwc'||k==='uefa'||k==='ec') continue; const act=S.tab===k||(k==='results'&&(S.tab==='season'||S.tab==='cup'||S.tab==='cic'||S.tab==='eur'||S.tab==='ucl'||S.tab==='sup'||S.tab==='int'||S.tab==='mit'||S.tab==='ai'||S.tab==='lli'||S.tab==='fie'||S.tab==='alp'||S.tab==='exp'||S.tab==='cai'||S.tab==='cwc'||S.tab==='uefa'||S.tab==='ec'))||(k==='players'&&S.tab==='player')||(k==='coaches'&&S.tab==='coach'); t.append(h('button',{role:'tab','aria-selected':act,onclick:()=>{if(k==='opps')S.oppt=null;S.tab=k;location.hash=k;render();}},l));}
   const ms=matches(); COV=ms.filter(m=>m.hasEv).length;
   $('#count').textContent=`${ms.length} partite nel filtro`;
-  const bt=bannerText(ms); const b=$('#banner'); b.textContent=bt; b.hidden=!bt||['overview','heat','data'].includes(S.tab);
+  const bt=bannerText(ms); const b=$('#banner'); b.textContent=bt; b.hidden=!bt||['overview','heat','data','facts'].includes(S.tab);
   { const ds=D.matches.map(m=>m.date).sort(); $('#sub').textContent=`Dati dal ${fd(ds[0])} al ${fd(ds[ds.length-1])}`; }
   $('#foot').textContent=`${D.players.length} giocatori · ${D.matches.length} partite · schema v${D.meta.schema}`;
 }
@@ -755,6 +764,49 @@ function viewMatches(v){
     h('div',{class:'tw'},h('table',{},h('thead',{},h('tr',{},h('th',{},'N.'),h('th',{},'Data'),h('th',{class:'tl'},'Competizione'),h('th',{class:'tl'},'Turno'),h('th',{class:'tl'},'Partita'),h('th',{class:'tl'},'Città'),h('th',{},'Ris.'),h('th',{},'Esito'))),h('tbody',{},rows)))));
 }
 
+/* ---------- fatti (fuori dalle partite) ---------- */
+const BIRTH_MIN_PRES=100, BIRTH_MIN_BENCH=30; /* nascite mostrate: giocatori con almeno N presenze, allenatori con almeno N panchine */
+const FACT_CAT={mercato:'Mercato',societa:'Società',allenatori:'Allenatori',persone:'Persone',stadio:'Stadio',maglia:'Maglia',nazionale:'Nazionale',tifo:'Tifo'};
+const FACT_MESI=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+const factDate=d=>{ const [y,m,g]=d.split('-'); return (g?(+g===1?'1°':+g)+' ':'')+(m?FACT_MESI[+m-1]+' ':'')+y; }; /* mai un giorno inventato: "1952-07" = luglio 1952 */
+const factWho=f=>[...(f.players||[]),...(f.coaches||[]),...(f.others||[]).map(o=>'@'+o.name)]; /* chiavi del filtro persona: id, oppure @nome per chi non ha una scheda */
+let BIRTHS=null;
+function births(){ /* ricavate da players.json e coaches.json: non stanno in facts.json */
+  if(BIRTHS) return BIRTHS;
+  const st=pstats(D.matches,true), bench={}, o={}; D.matches.forEach(m=>{ if(m.coach) bench[m.coach]=(bench[m.coach]||0)+1; });
+  const add=(p,k)=>{ if(!p.b) return; const pr=(st[p.id]||{}).pres||0, bn=bench[p.id]||0, c=[pr?pr+(pr===1?' presenza':' presenze'):'',bn?bn+(bn===1?' panchina':' panchine'):''].filter(Boolean).join(' e ');
+    if(!o[p.id]) o[p.id]={id:'nascita-'+p.id,date:p.b,category:'persone',birth:true,title:'Nasce '+pname(p),text:(p.birthplace?(/^a/i.test(p.birthplace)?'Ad ':'A ')+p.birthplace+'. ':'')+'Con il Bologna: '+c+'.',[k]:[p.id]}; };
+  D.players.forEach(p=>{ if(((st[p.id]||{}).pres||0)>=BIRTH_MIN_PRES) add(p,'players'); });
+  (D.coaches||[]).forEach(p=>{ if((bench[p.id]||0)>=BIRTH_MIN_BENCH) add(p,'coaches'); });
+  return BIRTHS=Object.values(o);
+}
+function factRow(f){
+  const coach=id=>(D.coaches||[]).find(c=>c.id===id), link=(p,k)=>p?`<span>${FLAG[p.nat]?flagHTML(p.nat):''}<a class="mlink" data-${k}="${esc(p.id)}">${pnameHTML(p)}</a></span>`:'';
+  const who=[...(f.players||[]).map(id=>link(byId[id],'gp')),...(f.coaches||[]).filter(id=>!(f.players||[]).includes(id)).map(id=>link(coach(id),'gc')),...(f.others||[]).map(o=>`<span>${esc(o.name)} <span class="muted">(${esc(o.role)})</span></span>`)].join('');
+  const src=(f.sources||[]).map(x=>(/^https?:\/\//.test(x.url||'')?`<a class="mlink" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name))+(x.published?', '+factDate(x.published):'')).join(' · ');
+  return h('article',{class:'fact'},h('div',{class:'fwhen'},h('div',{class:'fdt'},factDate(f.date)),h('span',{class:'flabel'},f.birth?'Nascita':FACT_CAT[f.category]||f.category)),
+    h('div',{},h('h3',{},f.title),h('p',{},f.text),who?h('div',{class:'fpp',html:who}):null,src?h('div',{class:'fsrc',html:((f.sources||[]).length>1?'Fonti: ':'Fonte: ')+src}):null));
+}
+function viewFacts(v){
+  const F=S.fact||(S.fact={cat:'',who:'',dec:'',d:'',m:'',births:false}), p2=n=>String(n).padStart(2,'0'), set=o=>{Object.assign(F,o);render(true);};
+  const facts=D.facts||[], all=facts.concat(F.births?births():[]).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.id<b.id?-1:1);
+  const dec=f=>f.date.slice(0,3), decs=[...new Set(all.map(dec))].sort(), people=new Set(all.flatMap(factWho));
+  if(F.who&&!people.has(F.who)) F.who=''; if(F.dec&&!decs.includes(F.dec)) F.dec='';
+  const list=all.filter(f=>(!F.cat||f.category===F.cat)&&(!F.who||factWho(f).includes(F.who))&&(!F.dec||dec(f)===F.dec)&&(!F.m||f.date.slice(5,7)===F.m)&&(!F.d||f.date.slice(8,10)===F.d));
+  const sel=(label,first,items,key)=>h('select',{'aria-label':label,onchange:e=>set({[key]:e.target.value})},[['',first],...items].map(([x,l])=>{const o=h('option',{value:x},l);if(x===F[key])o.selected=true;return o;}));
+  const known=[...people].filter(k=>k[0]!=='@'), oth=[...people].filter(k=>k[0]==='@').sort((a,b)=>a.localeCompare(b,'it'));
+  const items=[{id:'',key:'',html:'Tutte le persone'},...personItems(known,id=>byId[id]||(D.coaches||[]).find(c=>c.id===id)),...(oth.length?[{head:'Altre persone'}]:[]),...oth.map(k=>({id:k,key:k.slice(1).toLowerCase(),html:esc(k.slice(1))}))];
+  v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Filtra fatti'),sel('Categoria','Tutte le categorie',Object.entries(FACT_CAT),'cat'),sel('Decennio','Tutti i decenni',decs.map(x=>[x,x+'0-'+x.slice(2)+'9']),'dec'),picker(items,F.who,id=>set({who:id}),'Cerca persona…')));
+  const oggi=new Date();
+  v.append(h('div',{class:'row'},h('span',{class:'flabel',style:'margin:0'},'Giorno dell’anno'),sel('Giorno','Giorno',Array.from({length:31},(_,i)=>[p2(i+1),String(i+1)]),'d'),sel('Mese','Mese',FACT_MESI.map((n,i)=>[p2(i+1),n]),'m'),
+    h('button',{type:'button',class:'btn',onclick:()=>set({d:p2(oggi.getDate()),m:p2(oggi.getMonth()+1)})},'Accadde oggi'),
+    F.cat||F.who||F.dec||F.d||F.m?h('button',{type:'button',class:'btn',onclick:()=>set({cat:'',who:'',dec:'',d:'',m:''})},'Togli i filtri'):'',
+    h('button',{type:'button',class:'chip',role:'switch','aria-checked':F.births,'aria-pressed':F.births,title:`Giocatori con almeno ${BIRTH_MIN_PRES} presenze e allenatori con almeno ${BIRTH_MIN_BENCH} panchine`,onclick:()=>set({births:!F.births})},'Mostra le nascite')));
+  const nb=list.filter(f=>f.birth).length, nf_=list.length-nb, cnt=(n,a,b)=>n+' '+(n===1?a:b);
+  const box=h('div',{class:'card'},h('h2',{},'Fatti'),h('p',{class:'note'},'Quello che è successo al Bologna fuori dalle partite, in ordine di data. '+cnt(nf_,'fatto','fatti')+(F.births?' e '+cnt(nb,'nascita','nascite')+` (giocatori con almeno ${BIRTH_MIN_PRES} presenze, allenatori con almeno ${BIRTH_MIN_BENCH} panchine)`:'')+'.'));
+  box.append(...(list.length?list.map(factRow):[h('div',{class:'empty'},all.length?'Nessun fatto con questi filtri.':'Non ci sono ancora fatti in archivio.')]));
+  v.append(box);
+}
 
 const OPPALIAS={'Spal':'SPAL','L.R. Vicenza':'Vicenza'};
 const oppName=m=>{ const n=m.opp.trim(); return OPPALIAS[n]||n; };
@@ -6946,7 +6998,7 @@ function viewData(v){
 <p>Modifica i file in <code>data/</code>, poi esegui <code>python3 tools/check_data.py</code> (controlli) e <code>python3 tools/build_data.py</code> (rigenera <code>data/bfc-data.js</code>). Dettagli in <code>README.md</code> e <code>SCHEMA.md</code>.</p>`}));
 }
 
-const VIEWS={overview:viewOverview,players:viewPlayers,coaches:viewCoaches,player:viewPlayer,coach:viewCoach,results:viewResults,cup:viewCup,cic:v=>viewCup(v,'cic'),eur:viewEur,ucl:viewUcl,sup:v=>viewCup(v,true),int:v=>viewCup(v,'int'),mit:v=>viewCup(v,'mit'),ai:v=>viewCup(v,'ai'),lli:v=>viewCup(v,'lli'),fie:v=>viewCup(v,'fie'),alp:v=>viewCup(v,'alp'),exp:v=>viewCup(v,'exp'),cai:v=>viewCup(v,'cai'),cwc:v=>viewCup(v,'cwc'),uefa:v=>viewCup(v,'uefa'), ec:v=>viewCup(v,'ec'),season:viewSeason,matches:viewMatches,heat:viewHeat,events:viewEvents,opps:viewOpps,data:viewData};
+const VIEWS={overview:viewOverview,players:viewPlayers,coaches:viewCoaches,player:viewPlayer,coach:viewCoach,results:viewResults,cup:viewCup,cic:v=>viewCup(v,'cic'),eur:viewEur,ucl:viewUcl,sup:v=>viewCup(v,true),int:v=>viewCup(v,'int'),mit:v=>viewCup(v,'mit'),ai:v=>viewCup(v,'ai'),lli:v=>viewCup(v,'lli'),fie:v=>viewCup(v,'fie'),alp:v=>viewCup(v,'alp'),exp:v=>viewCup(v,'exp'),cai:v=>viewCup(v,'cai'),cwc:v=>viewCup(v,'cwc'),uefa:v=>viewCup(v,'uefa'), ec:v=>viewCup(v,'ec'),season:viewSeason,matches:viewMatches,facts:viewFacts,heat:viewHeat,events:viewEvents,opps:viewOpps,data:viewData};
 function render(keep){ const x=scrollX,y=scrollY,v0=$('#view'),h0=v0.offsetHeight,tw=[...v0.querySelectorAll('.tw')].map(e=>[e.scrollLeft,e.scrollTop]);
   buildFilters(); { const id=S.tab==='player'?S.player:S.tab==='coach'?S.coach:S.tab==='season'?S.stag:S.tab==='cup'?S.cup:S.tab==='cic'?S.cic:S.tab==='eur'?S.eur:S.tab==='ucl'?S.ucl:S.tab==='sup'?S.sup:S.tab==='int'?S.int:S.tab==='mit'?S.mit:S.tab==='ai'?S.ai:S.tab==='lli'?S.lli:S.tab==='fie'?S.fie:S.tab==='alp'?S.alp:S.tab==='exp'?S.exp:S.tab==='cai'?S.cai:S.tab==='cwc'?S.cwc:S.tab==='uefa'?S.uefa:S.tab==='ec'?S.ec:null; const hh='#'+S.tab+(id?'/'+encodeURIComponent(id):''); if(location.hash!==hh) history.replaceState(null,'',hh); }
   const v=$('#view'); if(keep) v.style.minHeight=h0+'px'; v.replaceChildren(); tip.hidden=true; VIEWS[S.tab](v);

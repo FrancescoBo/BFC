@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Controlli di coerenza sui dati. Scrive data/qa/report.md e data/qa/minutes_diff.csv.
+"""Controlli di coerenza sui dati. Scrive data/qa/report.md, data/qa/minutes_diff.csv e data/qa/copertura-fatti.md.
 
 Uso:  python3 tools/check_data.py            (esce con codice 1 se ci sono ERRORI)
 
@@ -9,8 +9,12 @@ Cosa controlla per ogni partita con status "enriched":
   - i minuti ricostruiti da formazioni/cambi/rossi coincidono con "mins" (file Excel);
     le differenze NON correggono "mins": finiscono in minutes_diff.csv
 Per le partite "seed" segnala solo cosa manca.
+
+Controlla anche data/facts.json (regole in SCHEMA.md); errori e avvisi sui fatti sono contati a parte da quelli sulle partite.
 """
-import json, glob, os, csv, sys
+import json, glob, os, csv, sys, re, calendar, datetime as dt
+from collections import Counter, defaultdict
+from urllib.parse import urlparse
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 players = {p['id']: p for p in json.load(open(os.path.join(root, 'data/players.json'), encoding='utf-8'))}
 matches = []
@@ -117,12 +121,196 @@ for m in matches:
         a, b = m['mins'].get(p, 0), rb.get(p, 0)
         if a != b: diffs.append([mid, p, a, b, b - a])
 
+# ---------- fatti (data/facts.json) ----------
+F_PRECISION = {'giorno': 10, 'mese': 7, 'anno': 4}  # lunghezza di "date" per ogni precisione
+F_VALUES = {
+    'precision': set(F_PRECISION),
+    'date_type': {'annuncio', 'firma', 'ufficialita', 'presentazione', 'arrivo', 'decisione', 'evento', 'nascita', 'morte'},
+    'category': {'mercato', 'societa', 'allenatori', 'persone', 'stadio', 'maglia', 'nazionale', 'tifo'},
+    'relevance': {1, 2, 3},
+    'status': {'da_verificare', 'verificato', 'discordante'},
+}
+F_FIELDS = ('id', 'date', 'precision', 'date_type', 'season', 'category', 'title', 'text', 'players', 'coaches', 'others',
+            'relevance', 'status', 'sources', 'notes', 'collected', 'checked')
+F_SOURCES = {'giornale_epoca', 'sito_ufficiale', 'stampa', 'libro', 'enciclopedia', 'database', 'altro'}
+F_NO_URL = {'libro', 'giornale_epoca'}            # tipi di fonte che possono non avere un link
+F_STRONG = {'giornale_epoca', 'sito_ufficiale'}   # ne basta una per un fatto verificato
+F_TITLE_MAX, F_TEXT_MAX = 80, 500
+MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre']
+
+def is_text(v): return isinstance(v, str) and bool(v.strip())
+
+def valid_date(v, lengths=(4, 7, 10)):
+    """AAAA, AAAA-MM o AAAA-MM-GG (solo le lunghezze ammesse) ed esistente nel calendario."""
+    if not isinstance(v, str) or len(v) not in lengths or not re.fullmatch(r'\d{4}(-\d{2}(-\d{2})?)?', v): return False
+    try: dt.date.fromisoformat(v + '-01-01'[len(v) - 4:])
+    except ValueError: return False
+    return True
+
+def season_name(y): return f'{y}/{(y + 1) % 100:02d}'
+
+def late_seasons():
+    """Stagioni ancora in corso dopo il 1° luglio: {anno: ultima partita giocata prima che inizi la stagione successiva}."""
+    by = defaultdict(list)
+    for m in matches: by[int(m['season'][:4])].append(m['date'])
+    res = {}
+    for y, ds in by.items():
+        start = min(by[y + 1]) if y + 1 in by else '9999'
+        last = max((d for d in ds if d < start), default='')
+        if f'{y + 1}-07-01' <= last < f'{y + 2}-07-01': res[y + 1] = last
+    return res
+LATE = late_seasons()
+
+def allowed_seasons(date):
+    """Dal 1° luglio comincia la stagione nuova; se la vecchia era ancora in corso valgono tutte e due."""
+    if len(date) == 4: return [None]
+    y, mth = int(date[:4]), int(date[5:7])
+    if mth < 7: return [season_name(y - 1)]
+    res = [season_name(y)]
+    if date <= LATE.get(y, '')[:len(date)]: res.append(season_name(y - 1))
+    return res
+
+def source_key(s):
+    """Identità di una fonte: il dominio (senza sottodomini) oppure, se non c'è link, il nome."""
+    host = (urlparse(s['url']).hostname or '') if is_text(s.get('url')) else ''
+    if not host: return 'nome:' + ' '.join(str(s.get('name')).lower().split())
+    p = host.split('.')
+    return '.'.join(p[-3:] if len(p) > 2 and len(p[-1]) == 2 and p[-2] in ('co', 'com', 'org', 'net', 'gov', 'ac') else p[-2:])
+
+def check_facts(facts):
+    errs, wrn, seen, people = [], [], set(), defaultdict(list)
+    today = dt.date.today().isoformat()
+    if not isinstance(facts, list): return ['facts.json: deve essere una lista'], wrn
+    for i, f in enumerate(facts):
+        if not isinstance(f, dict): errs.append(f'fatto n. {i + 1}: non è un oggetto'); continue
+        fid = f['id'] if is_text(f.get('id')) else f'fatto n. {i + 1}'
+        def err(t): errs.append(f'{fid}: {t}')
+        def warn(t): wrn.append(f'{fid}: {t}')
+        for k in F_FIELDS:
+            if k not in f: err(f'campo "{k}" mancante')
+        for k in sorted(set(f) - set(F_FIELDS)): err(f'campo "{k}" non previsto')
+        for k in ('id', 'title', 'text'):
+            if k in f and not is_text(f[k]): err(f'"{k}" vuoto')
+        if 'notes' in f and not isinstance(f['notes'], str): err('"notes" deve essere un testo (anche vuoto)')
+        for k, ok in F_VALUES.items():
+            v = f.get(k)
+            if k in f and (isinstance(v, (bool, float, list, dict)) or v not in ok): err(f'"{k}" fuori elenco: {v!r}')
+        # id: la data nell'id non si confronta con "date", perché l'id non cambia se la data viene corretta
+        if is_text(f.get('id')):
+            if not re.fullmatch(r'\d{4}(-\d{2}){0,2}(-[a-z0-9]+)+', f['id']): err('id non valido (serve data-descrizione-breve, minuscolo e senza accenti)')
+            if f['id'] in seen: err('id duplicato')
+            seen.add(f['id'])
+        # date e stagione
+        date, prec = f.get('date'), f.get('precision')
+        date_ok = valid_date(date)
+        if 'date' in f and not date_ok: err(f'data impossibile: {date!r}')
+        if date_ok:
+            if isinstance(prec, str) and prec in F_PRECISION and len(date) != F_PRECISION[prec]: err(f'data {date} non coerente con precision "{prec}"')
+            if date > today[:len(date)]: err(f'data futura: {date}')
+            ok = allowed_seasons(date)
+            if 'season' in f and f['season'] not in ok: err(f'season {f["season"]!r} non coerente con {date} (attesa {" o ".join(x or "null" for x in ok)})')
+        for k in ('collected', 'checked'):
+            if f.get(k) is None:
+                if k == 'collected' and k in f: err('"collected" vuoto')
+            elif not valid_date(f[k], (10,)) or f[k] > today: err(f'"{k}" non valido o futuro: {f[k]!r}')
+        if f.get('status') == 'da_verificare' and f.get('checked'): warn('"checked" compilato ma stato "da_verificare"')
+        # persone
+        who = set()
+        for k, reg in (('players', players), ('coaches', coaches)):
+            v = f.get(k, [])
+            if not isinstance(v, list): err(f'"{k}" deve essere una lista'); continue
+            for x in v:
+                if not isinstance(x, str) or x not in reg: err(f'id inesistente in "{k}": {x!r}')
+                else: who.add(x)
+        v = f.get('others', [])
+        if not isinstance(v, list): err('"others" deve essere una lista'); v = []
+        for x in v:
+            if not isinstance(x, dict) or set(x) != {'name', 'role'} or not is_text(x['name']) or not is_text(x['role']): err(f'"others": serve {{"name", "role"}}, trovato {x!r}')
+            else: who.add(' '.join(x['name'].split()))
+        if date_ok:
+            for x in who: people[(date, x)].append(fid)
+        # fonti
+        src = f.get('sources', [])
+        if not isinstance(src, list): err('"sources" deve essere una lista'); src = []
+        elif not src and 'sources' in f: err('nessuna fonte')
+        good = []
+        for n, s in enumerate(src, 1):
+            if not isinstance(s, dict): err(f'fonte {n}: non è un oggetto'); continue
+            for k in ('name', 'supports'):
+                if not is_text(s.get(k)): err(f'fonte {n}: "{k}" mancante')
+            for k in sorted(set(s) - {'name', 'url', 'type', 'published', 'date', 'supports'}): err(f'fonte {n}: campo "{k}" non previsto')
+            typ = s.get('type') if isinstance(s.get('type'), str) else None
+            if typ not in F_SOURCES: err(f'fonte {n}: "type" fuori elenco: {s.get("type")!r}')
+            url = s.get('url')
+            if url:
+                if not isinstance(url, str) or not re.match(r'https?://[^/\s]+\.[^/\s]+', url): err(f'fonte {n}: "url" non valido: {url!r}'); continue
+            elif typ not in F_NO_URL: err(f'fonte {n}: "url" mancante (facoltativo solo per {" e ".join(sorted(F_NO_URL))})')
+            elif typ == 'giornale_epoca' and not s.get('published'): warn(f'fonte {n}: giornale senza link e senza "published", non è rintracciabile')
+            if s.get('published') and (not valid_date(s['published']) or s['published'] > today[:len(s['published'])]): err(f'fonte {n}: "published" non valido o futuro: {s["published"]!r}')
+            sd = s.get('date')
+            if sd:
+                if not valid_date(sd): err(f'fonte {n}: "date" impossibile: {sd!r}')
+                elif date_ok and f.get('status') == 'verificato' and not (sd.startswith(date) or date.startswith(sd)): warn(f'verificato, ma la fonte {n} indica un\'altra data ({sd})')
+            good.append(s)
+        if f.get('status') == 'verificato':
+            if not f.get('checked'): err('verificato senza "checked"')
+            if not any(s.get('type') in F_STRONG for s in good) and len({source_key(s) for s in good}) < 2:
+                err('verificato senza fonti sufficienti (serve un giornale d\'epoca o un sito ufficiale, oppure due fonti diverse)')
+            if src and not any(isinstance(s, dict) and s.get('url') for s in src): warn('verificato, ma nessuna fonte ha un link')
+        # lunghezze
+        if is_text(f.get('title')) and len(f['title']) > F_TITLE_MAX: warn(f'titolo di {len(f["title"])} caratteri (massimo {F_TITLE_MAX})')
+        if is_text(f.get('text')) and len(f['text']) > F_TEXT_MAX: warn(f'testo di {len(f["text"])} caratteri (massimo {F_TEXT_MAX})')
+    for (date, x), ids in sorted(people.items()):
+        if len(ids) > 1: wrn.append(f'{" e ".join(ids)}: stessa data ({date}) e stessa persona ({x}), possibile doppione')
+    return errs, wrn
+
+def is_win(m):
+    """Vittoria come nelle statistiche della dashboard: se si va oltre i 90' (supplementari o rigori) è un pareggio."""
+    sc = m['score']
+    if sc.get('pens') or 'dcr' in (m.get('excel_score') or ''): return False
+    fin = sc.get('aet') or sc.get('ft')
+    if not fin or (sc.get('aet') and sc.get('ft') and sc['ft'][0] == sc['ft'][1]): return False
+    return fin[0] > fin[1] if m['home'].strip() == 'Bologna' else fin[1] > fin[0]
+
+def write_coverage(facts):
+    games = Counter(m['date'][5:] for m in matches)
+    wins = Counter(m['date'][5:] for m in matches if is_win(m))
+    done = Counter(f['date'][5:] for f in facts if f.get('status') == 'verificato' and f.get('precision') == 'giorno' and valid_date(f.get('date'), (10,)))
+    days = [f'{m:02d}-{d:02d}' for m in range(1, 13) for d in range(1, calendar.monthrange(2024, m)[1] + 1)]  # 2024: c'è anche il 29 febbraio
+    summer = [d for d in days if '07-01' <= d <= '08-20']
+    todo = [d for d in summer if not done[d]]
+    st = Counter(f.get('status') for f in facts)
+    day = lambda d: f'{int(d[3:])} {MESI[int(d[:2]) - 1]}'
+    with open(os.path.join(root, 'data/qa/copertura-fatti.md'), 'w', encoding='utf-8') as f:
+        f.write('# Copertura dei fatti, giorno per giorno\n\nGenerato da `tools/check_data.py`: non modificare a mano. «Fatti» conta solo quelli `verificato` con giorno certo; «vittorie» segue le statistiche della dashboard (supplementari e rigori valgono come pareggio).\n\n')
+        f.write(f'- fatti in archivio: {len(facts)} (verificati {st["verificato"]}, da verificare {st["da_verificare"]}, discordanti {st["discordante"]})\n')
+        f.write(f'- giorni dell\'anno con almeno un fatto: {sum(1 for d in days if done[d])} su {len(days)}\n- giorni senza partite né fatti: {sum(1 for d in days if not games[d] and not done[d])}\n\n')
+        f.write(f'## Dal 1° luglio al 20 agosto: {len(todo)} giorni su {len(summer)} ancora senza fatti\n\n')
+        for title, l in (('Senza fatti e senza partite', [d for d in todo if not games[d]]), ('Senza fatti, ma con almeno una partita', [d for d in todo if games[d]])):
+            f.write(f'**{title} ({len(l)}):** ' + (', '.join(day(d) + (f' ({games[d]})' if games[d] else '') for d in l) or 'nessuno') + '\n\n')
+        f.write('Tra parentesi il numero di partite giocate in quel giorno.\n')
+        for m in range(1, 13):
+            f.write(f'\n## {MESI[m - 1].capitalize()}\n\n| giorno | partite | vittorie | fatti |\n|---|---:|---:|---:|\n')
+            for d in days:
+                if d[:2] == f'{m:02d}': f.write(f'| {day(d)} | {games[d]} | {wins[d]} | {done[d]} |\n')
+
+facts = json.load(open(os.path.join(root, 'data/facts.json'), encoding='utf-8'))
+f_errors, f_warns = check_facts(facts)
+
 os.makedirs(os.path.join(root, 'data/qa'), exist_ok=True)
+write_coverage([f for f in facts if isinstance(f, dict)] if isinstance(facts, list) else [])
 with open(os.path.join(root, 'data/qa/minutes_diff.csv'), 'w', newline='', encoding='utf-8') as f:
     w = csv.writer(f); w.writerow(['match', 'player', 'minuti_excel', 'minuti_ricostruiti', 'diff']); w.writerows(diffs)
 with open(os.path.join(root, 'data/qa/report.md'), 'w', encoding='utf-8') as f:
-    f.write(f'# Report controlli\n\n- partite: {len(matches)} (arricchite: {n_enr}, solo seed: {n_seed})\n- errori: {len(errors)}\n- avvisi: {len(warns)}\n- differenze di minuti Excel vs ricostruiti: {len(diffs)} (vedi minutes_diff.csv)\n\n')
-    f.write('## Errori\n' + ''.join(f'- {e}\n' for e in errors) + '\n## Avvisi\n' + ''.join(f'- {w}\n' for w in warns))
-print(f'partite {len(matches)} (arricchite {n_enr}, seed {n_seed}) · errori {len(errors)} · avvisi {len(warns)} · diff minuti {len(diffs)}')
+    # i fatti stanno in cima: in fondo si perderebbero tra le migliaia di avvisi sulle partite
+    f.write(f'# Report controlli\n\n## Fatti\n\n- fatti: {len(facts)}\n- errori: {len(f_errors)}\n- avvisi: {len(f_warns)}\n- copertura dell\'anno: vedi copertura-fatti.md\n\n')
+    f.write('### Errori sui fatti\n' + (''.join(f'- {e}\n' for e in f_errors) or 'Nessuno.\n') + '\n### Avvisi sui fatti\n' + (''.join(f'- {w}\n' for w in f_warns) or 'Nessuno.\n'))
+    f.write(f'\n## Partite\n\n- partite: {len(matches)} (arricchite: {n_enr}, solo seed: {n_seed})\n- errori: {len(errors)}\n- avvisi: {len(warns)}\n- differenze di minuti Excel vs ricostruiti: {len(diffs)} (vedi minutes_diff.csv)\n\n')
+    f.write('### Errori sulle partite\n' + ''.join(f'- {e}\n' for e in errors) + '\n### Avvisi sulle partite\n' + ''.join(f'- {w}\n' for w in warns))
+print(f'FATTI: {len(facts)} · errori {len(f_errors)} · avvisi {len(f_warns)}')
+for e in f_errors[:25]: print('  ERRORE', e)
+for w in f_warns[:25]: print('  AVVISO', w)
+if max(len(f_errors), len(f_warns)) > 25: print('  … elenco completo in data/qa/report.md')
+print(f'PARTITE: {len(matches)} (arricchite {n_enr}, seed {n_seed}) · errori {len(errors)} · avvisi {len(warns)} · diff minuti {len(diffs)}')
 for e in errors[:25]: print('ERRORE', e)
-sys.exit(1 if errors else 0)
+sys.exit(1 if errors or f_errors else 0)

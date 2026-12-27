@@ -19,6 +19,86 @@ Lista di oggetti:
 
 Lista di allenatori con gli stessi campi di `players.json` (senza `role`): `id` (slug), `surname`, `name`, `nationality`, `birth`, `diretta` (`slug/ID`). Ogni partita rimanda all'allenatore con il campo `coach`.
 
+## data/facts.json
+
+Lista dei fatti legati al Bologna ma non alle partite. Tutti i campi della tabella devono esserci sempre (liste vuote `[]`, testo vuoto `""` o `null` dove indicato) e non se ne possono aggiungere altri; `check_data.py` controlla queste regole.
+
+| campo | tipo | note |
+|---|---|---|
+| `id` | stringa | `data-descrizione-breve`, minuscolo, senza accenti, univoco. Non cambia più, nemmeno se poi la data viene corretta |
+| `date`, `precision` | stringa | `AAAA-MM-GG` con `giorno`, `AAAA-MM` con `mese`, `AAAA` con `anno`. Mai un giorno inventato |
+| `date_type` | stringa | che cosa è successo in quella data: `annuncio`, `firma`, `ufficialita`, `presentazione`, `arrivo`, `decisione`, `evento`, `nascita`, `morte` |
+| `season` | stringa o null | `1952/53`, vedi sotto; `null` se la data è solo un anno |
+| `category` | stringa | `mercato`, `societa`, `allenatori`, `persone`, `stadio`, `maglia`, `nazionale`, `tifo` |
+| `title`, `text` | stringa | titolo fino a 80 caratteri; testo di due o tre frasi scritte da noi, fino a 500 (oltre: avviso) |
+| `players`, `coaches` | lista di id | id già presenti in `players.json` e `coaches.json` |
+| `others` | lista di oggetti | chi non ha una scheda: `{ "name": "Nome Cognome", "role": "presidente" }`. Il nome va scritto sempre allo stesso modo, perché è la chiave del filtro per persona |
+| `relevance` | intero | 1 = curiosità, 2 = buon post breve, 3 = può reggere un carosello |
+| `status` | stringa | `da_verificare`, `verificato`, `discordante` |
+| `sources` | lista | almeno una fonte, vedi sotto |
+| `notes` | stringa | dubbi e appunti, anche vuota |
+| `collected` | `AAAA-MM-GG` | giorno in cui il fatto è stato raccolto |
+| `checked` | `AAAA-MM-GG` o null | giorno della verifica; `null` prima, obbligatorio se `verificato` |
+
+**Stagione.** Dal 1° luglio comincia la stagione nuova. Se però la vecchia era ancora in corso (per esempio il 1924/25, finito il 23 agosto 1925, o il 2019/20, finito il 2 agosto 2020), fino alla sua ultima partita sono valide entrambe: si indica quella a cui il fatto si riferisce (un acquisto di luglio di solito riguarda la nuova). I periodi si ricavano dalle partite in archivio, non c'è una lista da aggiornare.
+
+### Fonti (`sources`)
+
+| campo | note |
+|---|---|
+| `name` | obbligatorio: nome della fonte |
+| `url` | link `http(s)`, obbligatorio; facoltativo solo per `libro` e `giornale_epoca` |
+| `type` | obbligatorio: `giornale_epoca`, `sito_ufficiale`, `stampa`, `libro`, `enciclopedia`, `database`, `altro` |
+| `published` | facoltativo: data di pubblicazione (`AAAA`, `AAAA-MM` o `AAAA-MM-GG`). Da mettere sempre per un giornale senza link, altrimenti non si ritrova |
+| `date` | facoltativo: la data **del fatto** secondo questa fonte. Serve soprattutto nei fatti `discordante` |
+| `supports` | obbligatorio: che cosa conferma la fonte (es. «data dell'annuncio e cifra») |
+
+Un fatto è `verificato` se ha almeno una fonte `giornale_epoca` o `sito_ufficiale`, oppure due fonti diverse. Due fonti sono diverse se cambia il dominio (`archivio.esempio.it` ed `esempio.it` contano come uno solo) o, quando manca il link, il nome.
+
+Se nessuna fonte di un fatto `verificato` ha un link, il fatto è ammesso ma `check_data.py` lo segnala con un avviso.
+
+Esempio completo (inventato, serve solo a mostrare il formato), con tutti i campi:
+
+```json
+{
+  "id": "1952-07-10-esempio-di-fatto",
+  "date": "1952-07-10",
+  "precision": "giorno",
+  "date_type": "annuncio",
+  "season": "1952/53",
+  "category": "mercato",
+  "title": "Titolo breve, massimo 80 caratteri",
+  "text": "Due o tre frasi scritte da noi.",
+  "players": ["cognome-nome"],
+  "coaches": ["cognome-nome"],
+  "others": [
+    { "name": "Nome Cognome", "role": "presidente" }
+  ],
+  "relevance": 2,
+  "status": "verificato",
+  "sources": [
+    {
+      "name": "Nome del giornale",
+      "type": "giornale_epoca",
+      "published": "1952-07-11",
+      "date": "1952-07-10",
+      "supports": "data dell'annuncio e cifra"
+    },
+    {
+      "name": "Nome del sito",
+      "url": "https://www.esempio.it/pagina",
+      "type": "stampa",
+      "published": "2012-07",
+      "date": "1952-07",
+      "supports": "nomi delle persone; per la data indica solo il mese"
+    }
+  ],
+  "notes": "",
+  "collected": "2026-12-27",
+  "checked": "2026-12-27"
+}
+```
+
 ## data/seasons/AAAA-AA.json
 
 `{ "season": "2025/26", "matches": [ ... ] }`
