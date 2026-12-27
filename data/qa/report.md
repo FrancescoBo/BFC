@@ -2,7 +2,7 @@
 
 ## Fatti
 
-- fatti: 0
+- fatti: 15
 - errori: 0
 - avvisi: 0
 - copertura dell'anno: vedi copertura-fatti.md
