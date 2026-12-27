@@ -2,7 +2,7 @@
 
 Generato da `tools/check_data.py`: non modificare a mano. «Fatti» conta solo quelli `verificato` con giorno certo; «vittorie» segue le statistiche della dashboard (supplementari e rigori valgono come pareggio).
 
-- fatti in archivio: 27 (verificati 27, da verificare 0, discordanti 0)
+- fatti in archivio: 44 (verificati 27, da verificare 17, discordanti 0)
 - giorni dell'anno con almeno un fatto: 24 su 366
 - giorni senza partite né fatti: 5
 
