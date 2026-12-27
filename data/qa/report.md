@@ -4,14 +4,15 @@
 
 - fatti: 15
 - errori: 0
-- avvisi: 0
+- avvisi: 2
 - copertura dell'anno: vedi copertura-fatti.md
 
 ### Errori sui fatti
 Nessuno.
 
 ### Avvisi sui fatti
-Nessuno.
+- 1975-07-09-savoldi-al-napoli: verificato, ma la fonte 2 indica un'altra data (1975-07-09)
+- 1993-06-26-gazzoni-rileva-bologna: verificato, ma la fonte 3 indica un'altra data (1993-06-26)
 
 ## Partite
 

@@ -8,20 +8,18 @@
   "category": "societa",
   "title": "Alla birreria Ronzani nasce il Bologna",
   "text": "Domenica 3 ottobre 1909, nei locali della birreria Ronzani in via Spaderie, nasce il Bologna Football Club come sezione calcistica del Circolo Turistico Bolognese. Primo presidente è lo svizzero Louis Rauch; tra i promotori c'è Emilio Arnstein.",
-  "players": [],
+  "players": [
+   "rauch-louis"
+  ],
   "coaches": [],
   "others": [
    {
-    "name": "Louis Rauch",
-    "role": "presidente"
-   },
-   {
     "name": "Emilio Arnstein",
-    "role": "socio fondatore"
+    "role": "consigliere"
    }
   ],
   "relevance": 3,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
    {
     "name": "Bologna FC, History",
@@ -36,11 +34,19 @@
     "type": "altro",
     "date": "1909-10-03",
     "supports": "data, birreria Ronzani in via Spaderie, Rauch primo presidente, Arnstein"
+   },
+   {
+    "name": "R. Brizzi e C. Caliceti, Alle origini del Bologna Football Club (Università di Bologna, 2024)",
+    "url": "https://cris.unibo.it/bitstream/11585/974337/3/Brizzi%20e%20Caliceti%20Alle%20origini%20del%20BFC.pdf",
+    "type": "altro",
+    "published": "2024",
+    "date": "1909-10-03",
+    "supports": "riunione di domenica 3 ottobre alla Ronzani di via Spaderie, Circolo Turistico, Rauch presidente, Arnstein consigliere; cita il Resto del Carlino del 4 ottobre 1909"
    }
   ],
-  "notes": "",
+  "notes": "Una copia dello statuto riporta come data di costituzione il 6 ottobre 1909 (Brizzi e Caliceti): il 3 è il giorno della riunione di fondazione, di cui il Resto del Carlino scrisse già il 4.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "1925-06-12-prima-pietra-littoriale",
@@ -50,7 +56,7 @@
   "season": "1924/25",
   "category": "stadio",
   "title": "Il re posa la prima pietra del Littoriale",
-  "text": "Il 12 giugno 1925 Vittorio Emanuele III è a Bologna per l'avvio del Littoriale, l'impianto che diventerà la casa dei rossoblù e che oggi è lo stadio Dall'Ara. I fondi per costruirlo erano stati raccolti con una sottoscrizione pubblica.",
+  "text": "Il 12 giugno 1925 Vittorio Emanuele III, in visita a Bologna, dà il via ai lavori del Littoriale con la posa della prima pietra: è l'impianto che diventerà la casa dei rossoblù, oggi stadio Dall'Ara. A finanziarlo sono una sottoscrizione tra le aziende bolognesi, il governo e il partito fascista.",
   "players": [],
   "coaches": [],
   "others": [
@@ -60,26 +66,41 @@
    }
   ],
   "relevance": 2,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
    {
     "name": "Bologna FC, On this day in 1927",
     "url": "https://www.bolognafc.it/en/on-this-day-in-1927/",
     "type": "sito_ufficiale",
     "date": "1925-06-12",
-    "supports": "visita del re il 12 giugno 1925 all'avvio delle fondazioni"
+    "supports": "visita del re il 12 giugno 1925, mentre si cominciavano le fondazioni; non parla di prima pietra"
    },
    {
     "name": "1000 Cuori Rossoblù, Happy birthday Stadio",
     "url": "https://1000cuorirossoblu.it/?p=33962",
     "type": "stampa",
     "date": "1925-06-12",
-    "supports": "posa della prima pietra il 12 giugno 1925 e sottoscrizione pubblica"
+    "supports": "posa della prima pietra il 12 giugno 1925; sottoscrizione tra le aziende, più 1 milione dal governo e 3 dal partito fascista"
+   },
+   {
+    "name": "Biblioteca Salaborsa, Cronologia di Bologna, 1925",
+    "url": "https://www.bibliotecasalaborsa.it/bolognaonline/cronologia-di-bologna/1925",
+    "type": "altro",
+    "date": "1925-06-12",
+    "supports": "giornata del re a Bologna, avvio dei lavori e benedizione della prima pietra; il re firma la pergamena messa nelle fondamenta"
+   },
+   {
+    "name": "E. Cavazza, Diritto dello Sport 1/2021",
+    "url": "https://www.dirittodellosport.eu/sito/wp-content/uploads/2021/07/DdS-1-2021-e.-Cavazza.pdf",
+    "type": "altro",
+    "published": "2021",
+    "date": "1925-06-12",
+    "supports": "prima pietra posata personalmente dal re il 12 giugno 1925"
    }
   ],
-  "notes": "",
+  "notes": "Corretto il finanziamento: la sottoscrizione non fu l'unica entrata (e, secondo 1000 Cuori Rossoblù, fu volontaria solo di nome). Per le quote c'è una sola fonte.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "1964-06-03-morte-dall-ara",
@@ -89,17 +110,21 @@
   "season": "1963/64",
   "category": "persone",
   "title": "Muore Renato Dall'Ara, presidente da trent'anni",
-  "text": "Il 3 giugno 1964 Renato Dall'Ara muore a Milano, dove si trovava per un incontro in Lega, pochi giorni prima dello spareggio scudetto con l'Inter. Guidava il Bologna dal 1934.",
+  "text": "Il 3 giugno 1964 Renato Dall'Ara muore d'infarto a Milano, nella sede della Lega, durante un incontro con il presidente dell'Inter Angelo Moratti sui premi partita. Mancano quattro giorni allo spareggio scudetto proprio con l'Inter. Guidava il Bologna dal 1934.",
   "players": [],
   "coaches": [],
   "others": [
    {
     "name": "Renato Dall'Ara",
     "role": "presidente"
+   },
+   {
+    "name": "Angelo Moratti",
+    "role": "presidente dell'Inter"
    }
   ],
   "relevance": 3,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
    {
     "name": "l'Unità, 4 giugno 1964, p. 11",
@@ -114,7 +139,7 @@
     "url": "https://www.avvenire.it/agora/sport/bologna-1964-quello-scudetto-tinto-di-giallo_14711",
     "type": "stampa",
     "date": "1964-06-03",
-    "supports": "3 giugno, Milano, incontro in Lega"
+    "supports": "3 giugno, Milano, incontro con Moratti e il presidente della Lega Perlasca sui premi partita"
    },
    {
     "name": "TuttoMercatoWeb, Accadde oggi 7 giugno 1964",
@@ -122,11 +147,26 @@
     "type": "stampa",
     "date": "1964-06-03",
     "supports": "morte il 3 giugno"
+   },
+   {
+    "name": "Archivio TIMF, trascrizione de La Stampa del 4 giugno 1964",
+    "url": "https://archiviotimf.blogspot.com/2011/09/renato-dallara.html",
+    "type": "altro",
+    "published": "2011-09",
+    "date": "1964-06-03",
+    "supports": "dispaccio da Milano del 3 giugno: infarto verso le 17.30 nella sede della Lega, presenti Moratti e Perlasca; presidente da trent'anni"
+   },
+   {
+    "name": "Avvenire, Dall'Ara, l'ultima torre di Bologna",
+    "url": "https://www.avvenire.it/agora/sport/dallara-lultima-torre-di-bologna_57961",
+    "type": "stampa",
+    "date": "1964-06-03",
+    "supports": "morte il 3 giugno a Milano; investitura ufficiale a presidente l'8 giugno 1934"
    }
   ],
-  "notes": "La pagina de l'Unità è la rubrica televisiva: non dà luogo né circostanze.",
+  "notes": "La pagina de l'Unità è la rubrica televisiva: conferma il giorno, non le circostanze. La storia sul sito del Bologna e la Biblioteca Salaborsa scrivono «tre giorni prima» dello spareggio: sono quattro. La Stampa è stata letta in una trascrizione, non in originale. Prima dell'8 giugno 1934 Dall'Ara era commissario.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "1964-06-13-goldoni-candidato-presidenza",
@@ -144,11 +184,11 @@
   "others": [
    {
     "name": "Luigi Goldoni",
-    "role": "candidato presidente"
+    "role": "consigliere"
    }
   ],
-  "relevance": 2,
-  "status": "da_verificare",
+  "relevance": 1,
+  "status": "verificato",
   "sources": [
    {
     "name": "l'Unità, 15 giugno 1964, p. 11",
@@ -157,23 +197,33 @@
     "published": "1964-06-15",
     "date": "1964-06-13",
     "supports": "riunione della sera precedente il dispaccio del 14, candidatura di Goldoni, conferma di Bernardini"
+   },
+   {
+    "name": "Bologna FC, Il trentesimo Presidente della storia del Bologna",
+    "url": "https://www.bolognafc.it/il-trentesimo-presidente-della-storia-del-bologna/",
+    "type": "sito_ufficiale",
+    "published": "2014-10-15",
+    "date": "1964",
+    "supports": "Goldoni presidente dal 1964 al 1968, subito dopo Dall'Ara; nessun giorno"
    }
   ],
-  "notes": "Il dispaccio è datato «Bologna, 14» e dice che il consiglio si è riunito «ieri sera»: da qui il 13. Il verificatore controlli la pagina; non è ancora l'elezione. Una sola fonte.",
+  "notes": "Il dispaccio de l'Unità è datato «Bologna, 14» e dice che il consiglio si è riunito la sera prima, finendo a tarda notte: da qui il 13. Non ci fu un comunicato ufficiale. Goldoni quella sera era presente come consigliere. È la candidatura, non l'elezione: manca ancora la data dell'assemblea.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "1975-07-09-savoldi-al-napoli",
-  "date": "1975-07-09",
+  "date": "1975-07-10",
   "precision": "giorno",
-  "date_type": "firma",
+  "date_type": "annuncio",
   "season": "1975/76",
   "category": "mercato",
   "title": "Savoldi al Napoli per la cifra record di due miliardi",
-  "text": "Nella notte del 9 luglio 1975 Bologna e Napoli chiudono l'accordo per Giuseppe Savoldi. Ai rossoblù vanno 1 miliardo e 400 milioni di lire, Sergio Clerici e la comproprietà di Rosario Rampanti, per una valutazione complessiva di circa due miliardi.",
+  "text": "Il 10 luglio 1975, dopo una notte di trattative, il passaggio di Giuseppe Savoldi dal Bologna al Napoli è cosa fatta. Ai rossoblù vanno circa 1 miliardo e 400 milioni di lire, Sergio Clerici e la comproprietà di Rosario Rampanti: in tutto due miliardi, una cifra mai vista nel calcio italiano.",
   "players": [
-   "savoldi-giuseppe"
+   "savoldi-giuseppe",
+   "clerici-sergio",
+   "rampanti-rosario"
   ],
   "coaches": [],
   "others": [
@@ -187,22 +237,30 @@
    }
   ],
   "relevance": 3,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
+   {
+    "name": "l'Unità, 11 luglio 1975, p. 10",
+    "url": "https://archivio.unita.news/assets/main/1975/07/11/page_010.pdf",
+    "type": "giornale_epoca",
+    "published": "1975-07-11",
+    "date": "1975-07-10",
+    "supports": "dispaccio del 10 luglio: affare concluso, confermato da Janich e Montanari; 1.300 milioni più Clerici e la comproprietà di Rampanti, valore due miliardi"
+   },
    {
     "name": "Napoli Magazine (da Repubblica), la storia dell'approdo di Savoldi in azzurro",
     "url": "https://napolimagazine.com/calcio/articolo/repubblica-napoli-ecco-la-rocambolesca-storia-dell-approdo-di-savoldi-in-azzurro-27-03-2026",
     "type": "stampa",
     "published": "2026-03-27",
     "date": "1975-07-09",
-    "supports": "scrittura firmata, all'1.22 del 9 luglio; cifra e contropartite"
+    "supports": "scrittura già firmata, messa nella cassaforte dell'albergo all'1.22 del 9 luglio; cifra e contropartite"
    },
    {
     "name": "l'Unità, 10 luglio 1975, p. 12",
     "url": "https://archivio.unita.news/assets/main/1975/07/10/page_012.pdf",
     "type": "giornale_epoca",
     "published": "1975-07-10",
-    "supports": "il 9 luglio la trattativa è data per bene avviata, con Clerici, Rampanti e conguaglio ancora da definire"
+    "supports": "dispaccio del 9 luglio: trattativa bene avviata ma conguaglio ancora da definire, quindi affare non concluso; sarebbe la cifra più alta mai pagata in Italia"
    },
    {
     "name": "TuttoMercatoWeb, 1975, Savoldi è Mister 2 miliardi",
@@ -210,56 +268,86 @@
     "type": "stampa",
     "published": "2020-03-22",
     "supports": "1,4 miliardi, Clerici e comproprietà di Rampanti; nessun giorno di firma"
+   },
+   {
+    "name": "CalcioNapoli24, Retroscena: Savoldi al Napoli",
+    "url": "https://www.calcionapoli24.it/rassegna_stampa/retroscena-shock-savoldi-al-napoli-il-ds-di-ferlaino-fu-minacciato-n316859.html",
+    "type": "stampa",
+    "date": "1975-07-10",
+    "supports": "incontro del 9 luglio e via libera di Conti nella notte tra il 9 e il 10"
+   },
+   {
+    "name": "QuiFinanza, perché era chiamato Mister 2 miliardi",
+    "url": "https://quifinanza.it/sport-economy/morto-beppe-savoldi-perche-mister-2-miliardi/963720/",
+    "type": "stampa",
+    "date": "1975-07-10",
+    "supports": "acquisto definito il 10 luglio; 1,4 miliardi, Clerici e comproprietà di Rampanti"
    }
   ],
-  "notes": "Il giorno poggia su una sola ricostruzione (Repubblica, ripresa da Napoli Magazine). L'Unità del 10 parla ancora di conguaglio da trattare: il verificatore cerchi La Stampa o Stadio del 10-11 luglio. Secondo il Mattino (visto solo in anteprima) l'annuncio sul giornale è del 10.",
+  "notes": "Data corretta dal 9 al 10 luglio: il 9 per l'Unità mancava ancora l'accordo sul conguaglio. L'«1.22 del 9 luglio» viene da una sola ricostruzione del 2026 (Repubblica) e probabilmente è la notte tra il 9 e il 10. Un accordo privato tra i presidenti era stato firmato prima, in un giorno non accertato. Contanti: 1.300 milioni per l'Unità, 1.400 per tutte le altre fonti. La storia sul sito del Bologna mette la cessione nel 1974: è un errore. L'id conserva la vecchia data.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "1993-06-26-gazzoni-rileva-bologna",
-  "date": "1993-06-26",
+  "date": "1993-06-28",
   "precision": "giorno",
   "date_type": "evento",
   "season": "1992/93",
   "category": "societa",
-  "title": "Gazzoni rileva il Bologna fallito all'asta",
-  "text": "Dopo il fallimento della società, il 26 giugno 1993 Giuseppe Gazzoni Frascara è l'unico a partecipare all'asta e rileva il Bologna, salvando l'iscrizione in Serie C1. Nasce il Bologna FC 1909, con Alberto Zaccheroni in panchina ed Eraldo Pecci direttore sportivo.",
+  "title": "Gazzoni rileva all'asta il Bologna fallito",
+  "text": "Il 28 giugno 1993, dieci giorni dopo la sentenza di fallimento, Giuseppe Gazzoni Frascara è l'unico a presentarsi all'asta in tribunale e rileva il Bologna per 8 miliardi di lire. La società, appena retrocessa in Serie C1, ripartirà con il nome di Bologna FC 1909.",
   "players": [],
-  "coaches": [
-   "zaccheroni-alberto"
-  ],
+  "coaches": [],
   "others": [
    {
     "name": "Giuseppe Gazzoni Frascara",
-    "role": "presidente"
-   },
-   {
-    "name": "Eraldo Pecci",
-    "role": "direttore sportivo"
+    "role": "nuovo proprietario"
    }
   ],
   "relevance": 3,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
+   {
+    "name": "l'Unità, 29 giugno 1993, p. 28",
+    "url": "https://archivio.unita.news/assets/main/1993/06/29/page_028.pdf",
+    "type": "giornale_epoca",
+    "published": "1993-06-29",
+    "date": "1993-06-28",
+    "supports": "asta «ieri» alle 16 in tribunale, Gazzoni unico offerente, 8 miliardi, nuovo nome Bologna FC 1909"
+   },
+   {
+    "name": "l'Unità, 19 giugno 1993, p. 28",
+    "url": "https://archivio.unita.news/assets/main/1993/06/19/page_028.pdf",
+    "type": "giornale_epoca",
+    "published": "1993-06-19",
+    "supports": "sentenza di fallimento depositata il 18 giugno; retrocessione in C la domenica prima; asta ancora da fissare"
+   },
    {
     "name": "Biblioteca Salaborsa, Fallimento del Bologna FC",
     "url": "https://www.bibliotecasalaborsa.it/bolognaonline/cronologia-di-bologna/1993/fallimento_del_bologna_fc",
     "type": "altro",
     "date": "1993-06-26",
-    "supports": "asta del 26 giugno, unico partecipante, C1, Zaccheroni e Pecci"
+    "supports": "Gazzoni unico partecipante all'asta, nuovo nome, C1; data però l'asta al 26 giugno"
    },
    {
     "name": "magliarossonera.it, Speciale Gazzoni Frascara (raccolta di testi)",
     "url": "https://www.magliarossonera.it/stagincorso/1920/gazzonifrascara.pdf",
     "type": "altro",
     "date": "1993-06-28",
-    "supports": "acquisizione dopo il fallimento; indica però il 28 giugno"
+    "supports": "acquisto il 28 giugno 1993 (profilo di Lamberto Bertozzi); riproduce giornali del 29"
+   },
+   {
+    "name": "Guerin Sportivo, Il 5 maggio di Giuseppe Gazzoni Frascara",
+    "url": "https://www.guerinsportivo.it/news/calcio/2020/04/25-2943034/il_5_maggio_di_giuseppe_gazzoni_frascara",
+    "type": "stampa",
+    "published": "2020-04-25",
+    "supports": "fallimento il 18 giugno, offerte entro il 28 giugno, 8 miliardi; nuova società il 29"
    }
   ],
-  "notes": "Date discordanti: 26 giugno (asta, Salaborsa) contro 28 giugno (articolo di Radio Digitale raccolto in magliarossonera; anche una mostra online su badigit.comune.bologna.it, vista solo in anteprima, dà al 28 la dichiarazione di fallimento). Salaborsa mette la voce sul fallimento al 13 giugno. Non trovata la pagina de l'Unità.",
+  "notes": "Data corretta dal 26 al 28 giugno: l'Unità del 29 scrive che l'asta si è tenuta «ieri»; il 26 (Salaborsa) era un sabato. Salaborsa mette anche il fallimento al 13 giugno, giorno della retrocessione: la sentenza è del 18. Tolti Zaccheroni e Pecci: il 29 giugno per la panchina si parlava di Marchioro e Pecci era solo il favorito come dirigente. Gazzoni quel giorno è il nuovo proprietario; l'Unità scrive che diventerà presidente. L'id conserva la vecchia data.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "1997-07-18-baggio-al-bologna",
@@ -281,7 +369,7 @@
    }
   ],
   "relevance": 3,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
    {
     "name": "l'Unità, 19 luglio 1997, p. 18",
@@ -289,7 +377,7 @@
     "type": "giornale_epoca",
     "published": "1997-07-19",
     "date": "1997-07-18",
-    "supports": "firma il giorno prima e intenzione di puntare ai Mondiali"
+    "supports": "titolo «Ieri la firma»; sì di Baggio al Bologna e obiettivo Mondiali"
    },
    {
     "name": "l'Unità, 16 luglio 1997, p. 18",
@@ -297,11 +385,18 @@
     "type": "giornale_epoca",
     "published": "1997-07-16",
     "supports": "accordo tra Bologna e Milan in attesa del sì del giocatore; contratto biennale"
+   },
+   {
+    "name": "1000 Cuori Rossoblù, Destinazione Bologna: 1997, arriva Roberto Baggio",
+    "url": "https://www.1000cuorirossoblu.it/bologna/destinazione-bologna-1997-al-dall-ara-arriva-roberto-baggio/",
+    "type": "stampa",
+    "date": "1997-07-18",
+    "supports": "annuncio ufficiale il 18 luglio, dopo le 48 ore chieste da Baggio il 16"
    }
   ],
-  "notes": "Il 16 l'Unità riportava circa 3 miliardi al Milan e 2,5 miliardi a stagione a Baggio (cifre di trattativa, non messe nel testo). Le due pagine sono della stessa testata: una sola fonte indipendente.",
+  "notes": "Il 16 l'Unità riportava circa 3 miliardi al Milan e 2,5 miliardi a stagione a Baggio per due anni; altre fonti parlano di 5,5 miliardi al Milan: cifre non messe nel testo. La cronologia della Biblioteca Salaborsa mette l'arrivo al 19 luglio e parla di prestito: prevale il giornale dell'epoca.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "2009-02-12-morte-bulgarelli",
@@ -318,33 +413,40 @@
   "coaches": [],
   "others": [],
   "relevance": 2,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
    {
     "name": "Bologna FC, Ten years without Bulgarelli",
     "url": "https://www.bolognafc.it/en/ten-years-without-bulgarelli/",
     "type": "sito_ufficiale",
     "date": "2009-02-12",
-    "supports": "data della morte e carriera"
+    "supports": "data della morte, carriera e titoli; non cita la fascia di capitano"
    },
    {
     "name": "l'Unità, 14 febbraio 2009, p. 45",
     "url": "https://archivio.unita.news/assets/main/2009/02/14/page_045.pdf",
     "type": "giornale_epoca",
     "published": "2009-02-14",
-    "supports": "morte a 68 anni, capitano, scudetto 1964; non indica il giorno"
+    "supports": "morte a 68 anni, ex capitano, scudetto 1964; campione d'Europa 1968 senza giocare la fase finale; non indica il giorno"
    },
    {
     "name": "UEFA.com, Bologna and Italy icon Bulgarelli dies",
     "url": "https://www.uefa.com/news-media/news/01d6-0f85ad0484f7-77eaa64f10f3-1000--bologna-and-italy-icon-bulgarelli-dies/",
     "type": "sito_ufficiale",
     "published": "2009-02-13",
-    "supports": "morte, scudetto 1964, Europeo 1968"
+    "supports": "morte a 68 anni, capitano nello scudetto 1964, nella rosa dell'Europeo 1968"
+   },
+   {
+    "name": "FIGC, scheda di Giacomo Bulgarelli (riconoscimento alla memoria)",
+    "url": "https://figc.it/media/1423/bulgarelli-giacomo.pdf",
+    "type": "sito_ufficiale",
+    "date": "2009-02-12",
+    "supports": "morte a Bologna il 12 febbraio 2009, scudetto 1964, Europeo 1968"
    }
   ],
-  "notes": "Le fonti non concordano su presenze e gol (486/58, 391/43, 392/43: conteggi diversi), perciò non sono nel testo.",
+  "notes": "Le fonti non concordano su presenze e gol (486/58, 391/43, 392/43: conteggi diversi), perciò non sono nel testo. All'Europeo del 1968 era in rosa ma non giocò la fase finale: non scrivere che lo vinse in campo.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "2010-08-29-esonero-colomba",
@@ -366,7 +468,7 @@
    }
   ],
   "relevance": 2,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
    {
     "name": "Il Resto del Carlino, Franco Colomba esonerato",
@@ -383,11 +485,19 @@
     "published": "2010-08-29",
     "date": "2010-08-29",
     "supports": "esonero e motivazione di Porcedda"
+   },
+   {
+    "name": "UEFA.com, Bologna cut ties with coach Colomba",
+    "url": "https://www.uefa.com/news-media/news/01e8-0e754c564ebd-7675824b98b0-1000--bologna-cut-ties-with-coach-colomba",
+    "type": "sito_ufficiale",
+    "published": "2010-08-29",
+    "date": "2010-08-29",
+    "supports": "esonero alla vigilia dell'esordio con l'Inter, motivazioni di Porcedda"
    }
   ],
-  "notes": "",
+  "notes": "In panchina contro l'Inter andò Paolo Magnani, tecnico della Primavera; Malesani fu ufficializzato nei giorni successivi.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "2014-10-16-presentazione-tacopina-saputo",
@@ -397,7 +507,7 @@
   "season": "2014/15",
   "category": "societa",
   "title": "Tacopina e Saputo si presentano come nuovi proprietari",
-  "text": "Il 16 ottobre 2014, in una conferenza stampa allo stadio Dall'Ara, Joe Tacopina e Joey Saputo presentano il loro acquisto del Bologna. Tacopina assume la presidenza; Saputo, presidente dei Montreal Impact, entra nel consiglio.",
+  "text": "Il 16 ottobre 2014, in una conferenza stampa allo stadio Dall'Ara, Joe Tacopina e Joey Saputo si presentano come nuovi proprietari del Bologna. Tacopina è il trentesimo presidente del club; Saputo, presidente dei Montreal Impact, entra nel consiglio.",
   "players": [],
   "coaches": [],
   "others": [
@@ -410,8 +520,8 @@
     "role": "consigliere"
    }
   ],
-  "relevance": 3,
-  "status": "da_verificare",
+  "relevance": 2,
+  "status": "verificato",
   "sources": [
    {
     "name": "Adnkronos / PR Newswire, Bologna F.C. 1909 officially announces new ownership",
@@ -427,12 +537,26 @@
     "type": "stampa",
     "published": "2014-10-16",
     "date": "2014-10-16",
-    "supports": "acquisto annunciato mercoledì (15), ruoli, presentazione il giovedì"
+    "supports": "acquisto annunciato mercoledì 15, presentazione giovedì 16, Tacopina presidente, Saputo consigliere («director»)"
+   },
+   {
+    "name": "Montreal Impact, Bologna FC 1909 officially announces new ownership",
+    "url": "https://en.cfmontreal.com/news/bologna-fc-1909-officially-announces-new-ownership",
+    "type": "sito_ufficiale",
+    "supports": "conferenza di giovedì al Dall'Ara, passaggio ufficiale il giorno prima; Tacopina trentesimo presidente"
+   },
+   {
+    "name": "KSL (Associated Press), Tacopina and Saputo presented as Bologna owners",
+    "url": "https://www.ksl.com/article/31978097/tacopina-and-saputo-presented-as-bologna-owners",
+    "type": "stampa",
+    "published": "2014-10-16",
+    "date": "2014-10-16",
+    "supports": "presentazione del 16 ottobre, Tacopina presidente, Saputo maggiore investitore"
    }
   ],
-  "notes": "Altre date: 15 ottobre annuncio dell'acquisto da parte del club (Sports Illustrated). Scelta la presentazione.",
+  "notes": "Altre date: 15 ottobre passaggio ufficiale annunciato dal club, che lo stesso giorno indica già Tacopina come presidente. Scelta la presentazione. Saputo diventa «chairman» solo a dicembre 2014.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "2018-06-26-maglie-stemma-liu-jo",
@@ -446,8 +570,8 @@
   "players": [],
   "coaches": [],
   "others": [],
-  "relevance": 2,
-  "status": "da_verificare",
+  "relevance": 1,
+  "status": "verificato",
   "sources": [
    {
     "name": "Il Resto del Carlino, Bologna Fc, nuove maglie",
@@ -455,7 +579,7 @@
     "type": "stampa",
     "published": "2018-06-26",
     "date": "2018-06-26",
-    "supports": "presentazione a Casteldebole, stemma, sponsor, maglia da trasferta"
+    "supports": "presentazione a Casteldebole, stemma a colori, ingrandito e bordato di platino, sponsor, maglia da trasferta"
    },
    {
     "name": "Bologna FC, new Home and Away kits 2018-19",
@@ -463,7 +587,7 @@
     "type": "sito_ufficiale",
     "published": "2018-06-26",
     "date": "2018-06-26",
-    "supports": "data e descrizione delle maglie"
+    "supports": "data e maglia da trasferta ispirata al 1980/81; non descrive lo stemma"
    },
    {
     "name": "Bologna FC, Liu Jo named new Main Sponsor",
@@ -472,11 +596,19 @@
     "published": "2018-06-26",
     "date": "2018-06-26",
     "supports": "Liu Jo main sponsor"
+   },
+   {
+    "name": "Footy Headlines, Bologna 18-19 Home and Away Kit Released",
+    "url": "https://footyheadlines.com/2018/06/bologna-18-19-home-and-away-kit-released.html",
+    "type": "stampa",
+    "published": "2018-06-26",
+    "date": "2018-06-26",
+    "supports": "presentazione del 26 giugno, stemma di nuovo rosso e blu, maglia da trasferta ispirata al 1980/81"
    }
   ],
-  "notes": "Le maglie sono del 2018/19, ma per la regola del 1° luglio season è 2017/18.",
+  "notes": "Le maglie sono del 2018/19, ma per la regola del 1° luglio season è 2017/18. Dimensione dello stemma e bordo platino sono solo nel Carlino. Liu Jo era già partner del club dal 2015/16.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "2019-11-08-orsolini-prima-convocazione",
@@ -498,7 +630,7 @@
    }
   ],
   "relevance": 2,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
    {
     "name": "FIGC, i convocati per Bosnia e Armenia",
@@ -513,12 +645,20 @@
     "url": "https://www.figc.it/media/108848/cartella-stampa.pdf",
     "type": "sito_ufficiale",
     "published": "2019-11-11",
-    "supports": "prima chiamata di Orsolini (documento datato 11 novembre)"
+    "supports": "Orsolini tra i convocati, già chiamato da Mancini per lo stage di aprile (documento datato 11 novembre)"
+   },
+   {
+    "name": "Sky Sport, Convocati Italia, Mancini chiama 29 giocatori",
+    "url": "https://sport.sky.it/calcio/2019/11/08/italia-convocati-qualificazioni-europei-2020",
+    "type": "stampa",
+    "published": "2019-11-08",
+    "date": "2019-11-08",
+    "supports": "prima chiamata in assoluto di Orsolini, con la precisazione dello stage di aprile"
    }
   ],
-  "notes": "",
+  "notes": "È la prima convocazione, non l'esordio.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "2022-12-16-morte-mihajlovic",
@@ -528,19 +668,14 @@
   "season": "2022/23",
   "category": "persone",
   "title": "Addio a Sinisa Mihajlovic",
-  "text": "Il 16 dicembre 2022 muore Sinisa Mihajlovic, a 53 anni. Aveva allenato il Bologna nel 2008/09 e poi dal gennaio 2019 al settembre 2022; in segno di lutto il club annulla l'amichevole in programma il giorno dopo.",
+  "text": "Il 16 dicembre 2022 Sinisa Mihajlovic muore a Roma, a 53 anni. Aveva allenato il Bologna nel 2008/09 e poi dal gennaio 2019 al settembre 2022; in segno di lutto il club annulla l'amichevole in programma il giorno dopo.",
   "players": [],
   "coaches": [
    "mihajlovic-sinisa"
   ],
-  "others": [
-   {
-    "name": "Joey Saputo",
-    "role": "presidente"
-   }
-  ],
+  "others": [],
   "relevance": 3,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
    {
     "name": "Bologna FC, Goodbye, Mister",
@@ -557,11 +692,19 @@
     "published": "2022-12-16",
     "date": "2022-12-16",
     "supports": "morte, amichevole col Gorica annullata"
+   },
+   {
+    "name": "Il Post, È morto Sinisa Mihajlović",
+    "url": "https://www.ilpost.it/2022/12/16/morto-sinisa-mihajlovic/",
+    "type": "stampa",
+    "published": "2022-12-16",
+    "date": "2022-12-16",
+    "supports": "morte a Roma venerdì 16 dicembre, 53 anni, esonero a settembre"
    }
   ],
-  "notes": "",
+  "notes": "Periodi in panchina confrontati con l'archivio partite: 8 novembre 2008 - 11 aprile 2009 e 3 febbraio 2019 - 4 settembre 2022.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "2024-07-29-calafiori-all-arsenal",
@@ -578,8 +721,16 @@
   "coaches": [],
   "others": [],
   "relevance": 2,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
+   {
+    "name": "Bologna FC, Calafiori all'Arsenal",
+    "url": "https://www.bolognafc.it/calafiori-allarsenal/",
+    "type": "sito_ufficiale",
+    "published": "2024-07-29",
+    "date": "2024-07-29",
+    "supports": "comunicato della cessione a titolo definitivo"
+   },
    {
     "name": "Sky Sport, Arsenal, ufficiale Calafiori",
     "url": "https://sport.sky.it/calciomercato/2024/07/29/calafiori-arsenal-calciomercato-news",
@@ -593,11 +744,19 @@
     "url": "https://arsenal.com/node/104082",
     "type": "sito_ufficiale",
     "supports": "trasferimento dal Bologna ed Europeo; la pagina letta non riporta la data"
+   },
+   {
+    "name": "Premier League, Arsenal sign centre-back Calafiori from Bologna",
+    "url": "https://www.premierleague.com/news/4055342",
+    "type": "sito_ufficiale",
+    "published": "2024-07-29",
+    "date": "2024-07-29",
+    "supports": "trasferimento ufficiale il 29 luglio, Europeo 2024"
    }
   ],
-  "notes": "Secondo Sky: 27 milioni al Bologna su 50; il resto a Basilea e Roma.",
+  "notes": "Arsenal e Premier League parlano solo di contratto a lungo termine: i cinque anni e i 50 milioni sono di Sky, che ne assegna 27 al Bologna e il resto a Basilea e Roma.",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  },
  {
   "id": "2025-07-23-abbonamenti-vendita-libera",
@@ -607,12 +766,12 @@
   "season": "2025/26",
   "category": "tifo",
   "title": "Corsa all'abbonamento: code nei negozi e sito in tilt",
-  "text": "Il 23 luglio 2025 si apre a tutti la vendita degli abbonamenti, dopo oltre 17.000 rinnovi nella prima fase. Il sito del club si blocca, nelle ricevitorie si formano lunghe code e la curva Bulgarelli va subito esaurita.",
+  "text": "Il 23 luglio 2025 si apre a tutti la vendita degli abbonamenti, dopo oltre 17.000 rinnovi nella prima fase. Il sito del club si blocca, davanti ai punti vendita si formano lunghe code e la curva Bulgarelli va subito esaurita: a fine giornata le tessere sono più di 20.000.",
   "players": [],
   "coaches": [],
   "others": [],
   "relevance": 1,
-  "status": "da_verificare",
+  "status": "verificato",
   "sources": [
    {
     "name": "Il Resto del Carlino, lunghe code nei negozi e sito in tilt",
@@ -629,10 +788,18 @@
     "published": "2025-07-17",
     "date": "2025-07-23",
     "supports": "oltre 17.000 rinnovi e vendita libera dal 23 luglio (annuncio del 17)"
+   },
+   {
+    "name": "Tutto Bologna Web, La Campagna Abbonamenti vola a oltre 20mila tessere",
+    "url": "https://www.tuttobolognaweb.it/news/la-campagna-abbonamenti-vola-a-oltre-20mila-tessere/",
+    "type": "stampa",
+    "published": "2025-07-23",
+    "date": "2025-07-23",
+    "supports": "oltre 20.000 tessere dopo il primo giorno, curva Bulgarelli esaurita, sito indisponibile"
    }
   ],
   "notes": "",
   "collected": "2026-12-27",
-  "checked": null
+  "checked": "2026-12-27"
  }
 ]

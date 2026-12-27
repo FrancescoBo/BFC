@@ -2,15 +2,15 @@
 
 Generato da `tools/check_data.py`: non modificare a mano. «Fatti» conta solo quelli `verificato` con giorno certo; «vittorie» segue le statistiche della dashboard (supplementari e rigori valgono come pareggio).
 
-- fatti in archivio: 15 (verificati 0, da verificare 15, discordanti 0)
-- giorni dell'anno con almeno un fatto: 0 su 366
-- giorni senza partite né fatti: 7
+- fatti in archivio: 15 (verificati 15, da verificare 0, discordanti 0)
+- giorni dell'anno con almeno un fatto: 15 su 366
+- giorni senza partite né fatti: 6
 
-## Dal 1° luglio al 20 agosto: 51 giorni su 51 ancora senza fatti
+## Dal 1° luglio al 20 agosto: 47 giorni su 51 ancora senza fatti
 
-**Senza fatti e senza partite (7):** 19 luglio, 23 luglio, 24 luglio, 30 luglio, 3 agosto, 6 agosto, 10 agosto
+**Senza fatti e senza partite (6):** 19 luglio, 24 luglio, 30 luglio, 3 agosto, 6 agosto, 10 agosto
 
-**Senza fatti, ma con almeno una partita (44):** 1 luglio (6), 2 luglio (1), 3 luglio (2), 4 luglio (2), 5 luglio (3), 6 luglio (3), 7 luglio (2), 8 luglio (3), 9 luglio (1), 10 luglio (4), 11 luglio (1), 12 luglio (1), 13 luglio (2), 14 luglio (1), 15 luglio (3), 16 luglio (1), 17 luglio (2), 18 luglio (2), 20 luglio (1), 21 luglio (2), 22 luglio (2), 25 luglio (2), 26 luglio (1), 27 luglio (1), 28 luglio (1), 29 luglio (2), 31 luglio (1), 1 agosto (1), 2 agosto (1), 4 agosto (1), 5 agosto (1), 7 agosto (2), 8 agosto (1), 9 agosto (1), 11 agosto (2), 12 agosto (3), 13 agosto (2), 14 agosto (3), 15 agosto (1), 16 agosto (2), 17 agosto (2), 18 agosto (5), 19 agosto (2), 20 agosto (3)
+**Senza fatti, ma con almeno una partita (41):** 1 luglio (6), 2 luglio (1), 3 luglio (2), 4 luglio (2), 5 luglio (3), 6 luglio (3), 7 luglio (2), 8 luglio (3), 9 luglio (1), 11 luglio (1), 12 luglio (1), 13 luglio (2), 14 luglio (1), 15 luglio (3), 16 luglio (1), 17 luglio (2), 20 luglio (1), 21 luglio (2), 22 luglio (2), 25 luglio (2), 26 luglio (1), 27 luglio (1), 28 luglio (1), 31 luglio (1), 1 agosto (1), 2 agosto (1), 4 agosto (1), 5 agosto (1), 7 agosto (2), 8 agosto (1), 9 agosto (1), 11 agosto (2), 12 agosto (3), 13 agosto (2), 14 agosto (3), 15 agosto (1), 16 agosto (2), 17 agosto (2), 18 agosto (5), 19 agosto (2), 20 agosto (3)
 
 Tra parentesi il numero di partite giocate in quel giorno.
 
@@ -65,7 +65,7 @@ Tra parentesi il numero di partite giocate in quel giorno.
 | 9 febbraio | 14 | 5 | 0 |
 | 10 febbraio | 14 | 4 | 0 |
 | 11 febbraio | 13 | 3 | 0 |
-| 12 febbraio | 15 | 4 | 0 |
+| 12 febbraio | 15 | 4 | 1 |
 | 13 febbraio | 12 | 3 | 0 |
 | 14 febbraio | 16 | 7 | 0 |
 | 15 febbraio | 16 | 6 | 0 |
@@ -197,7 +197,7 @@ Tra parentesi il numero di partite giocate in quel giorno.
 |---|---:|---:|---:|
 | 1 giugno | 9 | 5 | 0 |
 | 2 giugno | 8 | 3 | 0 |
-| 3 giugno | 6 | 3 | 0 |
+| 3 giugno | 6 | 3 | 1 |
 | 4 giugno | 9 | 3 | 0 |
 | 5 giugno | 10 | 3 | 0 |
 | 6 giugno | 5 | 1 | 0 |
@@ -206,8 +206,8 @@ Tra parentesi il numero di partite giocate in quel giorno.
 | 9 giugno | 6 | 5 | 0 |
 | 10 giugno | 6 | 3 | 0 |
 | 11 giugno | 3 | 1 | 0 |
-| 12 giugno | 9 | 3 | 0 |
-| 13 giugno | 5 | 1 | 0 |
+| 12 giugno | 9 | 3 | 1 |
+| 13 giugno | 5 | 1 | 1 |
 | 14 giugno | 8 | 5 | 0 |
 | 15 giugno | 7 | 1 | 0 |
 | 16 giugno | 5 | 2 | 0 |
@@ -220,9 +220,9 @@ Tra parentesi il numero di partite giocate in quel giorno.
 | 23 giugno | 3 | 2 | 0 |
 | 24 giugno | 6 | 0 | 0 |
 | 25 giugno | 6 | 2 | 0 |
-| 26 giugno | 2 | 0 | 0 |
+| 26 giugno | 2 | 0 | 1 |
 | 27 giugno | 5 | 2 | 0 |
-| 28 giugno | 6 | 2 | 0 |
+| 28 giugno | 6 | 2 | 1 |
 | 29 giugno | 4 | 1 | 0 |
 | 30 giugno | 3 | 2 | 0 |
 
@@ -239,7 +239,7 @@ Tra parentesi il numero di partite giocate in quel giorno.
 | 7 luglio | 2 | 2 | 0 |
 | 8 luglio | 3 | 0 | 0 |
 | 9 luglio | 1 | 1 | 0 |
-| 10 luglio | 4 | 2 | 0 |
+| 10 luglio | 4 | 2 | 1 |
 | 11 luglio | 1 | 0 | 0 |
 | 12 luglio | 1 | 0 | 0 |
 | 13 luglio | 2 | 1 | 0 |
@@ -247,18 +247,18 @@ Tra parentesi il numero di partite giocate in quel giorno.
 | 15 luglio | 3 | 0 | 0 |
 | 16 luglio | 1 | 0 | 0 |
 | 17 luglio | 2 | 0 | 0 |
-| 18 luglio | 2 | 1 | 0 |
+| 18 luglio | 2 | 1 | 1 |
 | 19 luglio | 0 | 0 | 0 |
 | 20 luglio | 1 | 1 | 0 |
 | 21 luglio | 2 | 0 | 0 |
 | 22 luglio | 2 | 2 | 0 |
-| 23 luglio | 0 | 0 | 0 |
+| 23 luglio | 0 | 0 | 1 |
 | 24 luglio | 0 | 0 | 0 |
 | 25 luglio | 2 | 0 | 0 |
 | 26 luglio | 1 | 1 | 0 |
 | 27 luglio | 1 | 0 | 0 |
 | 28 luglio | 1 | 1 | 0 |
-| 29 luglio | 2 | 1 | 0 |
+| 29 luglio | 2 | 1 | 1 |
 | 30 luglio | 0 | 0 | 0 |
 | 31 luglio | 1 | 1 | 0 |
 
@@ -294,7 +294,7 @@ Tra parentesi il numero di partite giocate in quel giorno.
 | 26 agosto | 8 | 2 | 0 |
 | 27 agosto | 9 | 3 | 0 |
 | 28 agosto | 9 | 5 | 0 |
-| 29 agosto | 11 | 4 | 0 |
+| 29 agosto | 11 | 4 | 1 |
 | 30 agosto | 8 | 5 | 0 |
 | 31 agosto | 12 | 3 | 0 |
 
@@ -339,7 +339,7 @@ Tra parentesi il numero di partite giocate in quel giorno.
 |---|---:|---:|---:|
 | 1 ottobre | 13 | 6 | 0 |
 | 2 ottobre | 19 | 4 | 0 |
-| 3 ottobre | 14 | 5 | 0 |
+| 3 ottobre | 14 | 5 | 1 |
 | 4 ottobre | 21 | 5 | 0 |
 | 5 ottobre | 12 | 8 | 0 |
 | 6 ottobre | 16 | 8 | 0 |
@@ -352,7 +352,7 @@ Tra parentesi il numero di partite giocate in quel giorno.
 | 13 ottobre | 10 | 3 | 0 |
 | 14 ottobre | 13 | 7 | 0 |
 | 15 ottobre | 14 | 6 | 0 |
-| 16 ottobre | 14 | 3 | 0 |
+| 16 ottobre | 14 | 3 | 1 |
 | 17 ottobre | 15 | 5 | 0 |
 | 18 ottobre | 14 | 7 | 0 |
 | 19 ottobre | 18 | 7 | 0 |
@@ -380,7 +380,7 @@ Tra parentesi il numero di partite giocate in quel giorno.
 | 5 novembre | 12 | 5 | 0 |
 | 6 novembre | 16 | 5 | 0 |
 | 7 novembre | 14 | 7 | 0 |
-| 8 novembre | 19 | 7 | 0 |
+| 8 novembre | 19 | 7 | 1 |
 | 9 novembre | 13 | 2 | 0 |
 | 10 novembre | 17 | 9 | 0 |
 | 11 novembre | 9 | 5 | 0 |
@@ -423,7 +423,7 @@ Tra parentesi il numero di partite giocate in quel giorno.
 | 13 dicembre | 14 | 6 | 0 |
 | 14 dicembre | 14 | 5 | 0 |
 | 15 dicembre | 16 | 4 | 0 |
-| 16 dicembre | 15 | 7 | 0 |
+| 16 dicembre | 15 | 7 | 1 |
 | 17 dicembre | 15 | 6 | 0 |
 | 18 dicembre | 16 | 5 | 0 |
 | 19 dicembre | 17 | 5 | 0 |
